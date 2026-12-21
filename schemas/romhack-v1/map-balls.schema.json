@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flipper-pokemon.local/schemas/romhack-v1/map-balls.schema.json",
+  "title": "map-balls",
+  "description": "Caught-ball decision for every source item whose kind is ball. Empty when the source has no balls. This file does not certify learnsets or encounter legality.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "description": "Document contract version. Only the const is valid for this schema file.",
+      "const": 1
+    },
+    "entries": {
+      "description": "One outcome per source ball. May be an empty object when the source catalog has no balls. Drop is not a ball outcome.",
+      "type": "object",
+      "propertyNames": {
+        "description": "Source catalog key.",
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_.-]*$"
+      },
+      "additionalProperties": {
+        "description": "map or replace. The destination is the caught-ball id, independent of the held-item encoding.",
+        "oneOf": [
+          {
+            "description": "Write this caught-ball id.",
+            "type": "object",
+            "properties": {
+              "action": {
+                "description": "Use the destination as the unchanged identity. A reason is not required.",
+                "const": "map"
+              },
+              "warnings": {
+                "description": "Optional author-known mismatches. They do not change the action and cannot hide a validation error.",
+                "$ref": "common.schema.json#/$defs/warnings"
+              },
+              "destination": {
+                "description": "Destination values written for this action. Caught-ball id, not the inventory item id.",
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "description": "Destination id in this target format's own numbering. It is not a source encoded id and not a National Dex number.",
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 65535
+                  }
+                },
+                "required": [
+                  "id"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "action",
+              "destination"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "description": "Write a different caught ball. Say what was lost.",
+            "type": "object",
+            "properties": {
+              "action": {
+                "description": "Send this entry to a different destination. A nonempty reason is required.",
+                "const": "replace"
+              },
+              "warnings": {
+                "description": "Optional author-known mismatches. They do not change the action and cannot hide a validation error.",
+                "$ref": "common.schema.json#/$defs/warnings"
+              },
+              "destination": {
+                "description": "Destination values written for this action. Caught-ball id, not the inventory item id.",
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "description": "Destination id in this target format's own numbering. It is not a source encoded id and not a National Dex number.",
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 65535
+                  }
+                },
+                "required": [
+                  "id"
+                ],
+                "additionalProperties": false
+              },
+              "reason": {
+                "description": "Nonempty explanation of this action. The assessor copies it into the conversion report.",
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "action",
+              "destination",
+              "reason"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "minProperties": 0
+    },
+    "$schema": {
+      "description": "Optional editor pointer to this schema. Use the canonical $id or a relative path ending in schemas/romhack-v1/map-balls.schema.json. The validator reads the bundled file and does not fetch the URL.",
+      "anyOf": [
+        {
+          "const": "https://flipper-pokemon.local/schemas/romhack-v1/map-balls.schema.json"
+        },
+        {
+          "type": "string",
+          "pattern": "(^|/)schemas/romhack\\-v1/map\\-balls\\.schema\\.json$"
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "entries"
+  ],
+  "additionalProperties": false
+}

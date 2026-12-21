@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flipper-pokemon.local/schemas/vanilla-v1/abilities.schema.json",
+  "description": "Vanilla ability ids for one destination baseline. Names are display text. canonical_key is the join key. This file does not certify learnsets or encounter legality.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "description": "Document contract version. Only the const is valid for this schema file.",
+      "const": 1
+    },
+    "entries": {
+      "description": "Ability rows keyed by decimal id. Id 0 is omitted when the baseline's ability list starts at 1.",
+      "type": "object",
+      "propertyNames": {
+        "description": "Decimal ability id. No leading zeroes, except 0 itself.",
+        "pattern": "^(0|[1-9][0-9]*)$"
+      },
+      "additionalProperties": {
+        "description": "One ability.",
+        "type": "object",
+        "properties": {
+          "id": {
+            "description": "Ability id stored by this baseline.",
+            "type": "integer",
+            "minimum": 0
+          },
+          "canonical_key": {
+            "description": "ability:<id>. Join key. Independent of the display name.",
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "description": "English display name. Empty when upstream has no name.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "canonical_key",
+          "name"
+        ],
+        "additionalProperties": false
+      },
+      "minProperties": 1
+    },
+    "$schema": {
+      "description": "Optional editor pointer to this schema. Use the canonical $id or a relative path ending in schemas/vanilla-v1/abilities.schema.json. The validator reads the bundled file and does not fetch the URL.",
+      "anyOf": [
+        {
+          "const": "https://flipper-pokemon.local/schemas/vanilla-v1/abilities.schema.json"
+        },
+        {
+          "type": "string",
+          "pattern": "(^|/)schemas/vanilla\\-v1/abilities\\.schema\\.json$"
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "entries"
+  ],
+  "additionalProperties": false
+}

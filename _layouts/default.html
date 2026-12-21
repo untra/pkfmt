@@ -1,0 +1,54 @@
+<!doctype html>
+{% assign lang = site.active_lang %}{% assign t = site.data.ui[lang] %}{% assign d = site.data.generated %}
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ page.title }} · pkfmt</title>
+{% I18n_Headers %}
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/style.css">
+<script defer src="{{ site.baseurl }}/assets/site.js"></script>
+</head>
+<body data-root="{{ site.baseurl }}">
+<header><a class="brand" href="{{ site.baseurl }}/">◉ pkfmt</a>
+<nav>{% for item in t.nav %}<a href="{{ site.baseurl }}/{{item[0]}}/" {% if page.section == item[0] %}aria-current="page"{% endif %}>{{item[1]}}</a>{% endfor %}</nav>
+<a id="switch" {% static_href %}href="{{ site.baseurl }}{% if lang == 'en' %}/es{% endif %}{{ page.permalink }}"{% endstatic_href %}>{{t.switch}}</a></header>
+<main>
+<small>PKFMT &nbsp; / &nbsp; {{ d.version }}</small>
+<h1>{{page.title}}</h1>
+{{content}}
+{% if page.section == 'formats' or page.section == 'home' %}
+<div class="cards">{% for pair in d.layouts %}<a href="{{site.baseurl}}/formats/{{pair[0]}}/"><small>{{pair[0]}} ↗</small><strong>{{pair[1].name}}</strong>{{pair[1].stored}} / {{pair[1].party}} B</a>{% endfor %}</div>
+{% elsif page.format %}
+{% assign f = d.layouts[page.format] %}
+<p>{{t.stored}} {{f.stored}} B · {{t.party}} {{f.party}} B · {{f.byte_order}} {{f.codec}}</p>
+{% for w in f.wrappers %}<p>{{w[0]}} · {{w[1].size}} B</p>{% endfor %}
+<p>{{f.storage[lang]}}</p>
+{% for pair in f.segments %}<code>{{pair[0]}} {{pair[1] | jsonify}}</code><br>{% endfor %}
+<p><a href="{{f.evidence}}">{{t.source}}</a> · <a href="{{site.baseurl}}/registry/formats/{{page.format}}.json">JSON</a> · {{t.draft}}</p>
+<div class="bytes">{% for field in f.fields %}<a style="flex:{{field.size}}" href="#b{{field.offset}}" title="{{field.label[lang]}}" aria-label="{{field.label[lang]}}"></a>{% endfor %}</div>
+<table><thead><tr><th>HEX</th><th>DEC</th><th>Bytes</th><th>{{t.field}}</th></tr></thead>
+{% for field in f.fields %}<tr id="b{{field.offset}}"><td data-hex="{{field.offset}}"></td><td>{{field.offset}}</td><td>{{field.size}}</td><td>{{field.label[lang]}}<br><code>{{field.id}} {{field.type}} {{field.catalog}}</code></td></tr>{% endfor %}</table>
+{% elsif page.section == 'compare' %}
+<div class="filters">
+<label>{{t.from}}<select id="from">{% for pair in d.routes %}<option>{{pair[0]}}</option>{% endfor %}</select></label>
+<label>{{t.to}}<select id="to">{% for name in d.targets %}<option>{{name}}</option>{% endfor %}</select></label>
+<label>{{t.search}}<input id="q" type="search"></label>
+<label>{{t.action}}<select id="action"><option value="">{{t.all}}</option>{% for item in t.actions %}<option value="{{item[0]}}">{{item[1]}}</option>{% endfor %}</select></label>
+</div>
+<p id="count" role="status"></p>
+<table><thead><tr><th>{{t.field}}</th><th>{{t.from}}</th><th>{{t.action}}</th><th>{{t.to}}</th></tr></thead><tbody id="results"></tbody></table>
+<script type="application/json" id="config">{"routes":{{d.routes|jsonify}},"ui":{{t|jsonify}}}</script>
+{% elsif page.section == 'databases' %}
+<label>{{t.from}} <select id="profile">{% for pair in d.profiles %}<option value="{{site.baseurl}}/registry/{{pair[1].path}}">{{pair[0]}}</option>{% endfor %}</select></label>
+<label>{{t.field}} <select id="kind">{% for pair in t.kinds %}<option value="{{pair[0]}}">{{pair[1]}}</option>{% endfor %}</select></label>
+<label>{{t.search}} <input id="filter" type="search"></label>
+<a id="download">JSON</a><p role="status" id="status" data-error="{{t.error}}"></p>
+<table><thead><tr><th>ID</th><th>{{t.field}}</th><th>{{t.identity}}</th></tr></thead><tbody id="entries"></tbody></table>
+{% elsif page.section == 'romhacks' %}
+{% for pair in d.routes %}<h2>{{pair[0]}}</h2>{% for target in pair[1] %}<p><a href="{{site.baseurl}}/compare/?from={{pair[0]}}&to={{target[0]}}">→ {{target[0]}}</a></p>{% endfor %}{% endfor %}
+{% elsif page.section == 'developers' %}
+<p><a href="{{site.baseurl}}/downloads/pkfmt.zip">pkfmt.zip</a> · <a href="{{site.baseurl}}/registry/index.json">Index</a> · <a href="{{site.baseurl}}/schemas/profile-v3.json">Profile v3</a> · <a href="{{site.baseurl}}/schemas/layout-v2.json">Layout v2</a> · <a href="{{site.baseurl}}/downloads/pkfmt.lock.json">SHA-256</a> · <a href="{{site.baseurl}}/schemas/archive.json">JSON Schema</a></p>
+{% endif %}
+</main>
+<footer>{{t.footer}} · <a href="https://github.com/untra/pkfmt">GitHub ↗</a></footer>
+</body></html>

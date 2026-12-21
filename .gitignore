@@ -1,0 +1,10 @@
+_site/
+.jekyll-cache/
+.bundle/
+vendor/
+__pycache__/
+_data/generated.json
+downloads/
+.venv/
+registry/generated/
+registry/index.json

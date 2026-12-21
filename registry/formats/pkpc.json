@@ -1,0 +1,164 @@
+{
+  "name": "Polished Crystal · Flipper",
+  "stored": 94,
+  "party": 94,
+  "evidence": "https://github.com/untra/Flipper-Zero-Game-Boy-Pokemon-Trading/blob/polished-crystal/docs/pkpc-format.md",
+  "revision": 2,
+  "status": "draft",
+  "storage": {
+    "en": "Little-endian v1/v2 envelope. CRC-32 covers bytes 0–89. The embedded party record retains native byte order.",
+    "es": "Contenedor v1/v2 little endian. CRC-32 cubre los bytes 0–89. El registro de equipo conserva su orden original."
+  },
+  "fields": [
+    {
+      "size": 4,
+      "offset": 0,
+      "label": {
+        "en": "PKPC",
+        "es": "PKPC"
+      },
+      "id": "pkpc",
+      "type": "uint"
+    },
+    {
+      "size": 1,
+      "offset": 4,
+      "label": {
+        "en": "Version",
+        "es": "Versión"
+      },
+      "id": "version",
+      "type": "uint"
+    },
+    {
+      "size": 1,
+      "offset": 5,
+      "label": {
+        "en": "Header length",
+        "es": "Longitud de cabecera"
+      },
+      "id": "header_length",
+      "type": "uint"
+    },
+    {
+      "size": 2,
+      "offset": 6,
+      "label": {
+        "en": "Total length",
+        "es": "Longitud total"
+      },
+      "id": "total_length",
+      "type": "uint"
+    },
+    {
+      "size": 4,
+      "offset": 8,
+      "label": {
+        "en": "Link versions",
+        "es": "Versiones de enlace"
+      },
+      "id": "link_versions",
+      "type": "uint",
+      "count": 2
+    },
+    {
+      "size": 1,
+      "offset": 12,
+      "label": {
+        "en": "Game",
+        "es": "Juego"
+      },
+      "id": "game",
+      "type": "uint"
+    },
+    {
+      "size": 1,
+      "offset": 13,
+      "label": {
+        "en": "Slot",
+        "es": "Posición"
+      },
+      "id": "slot",
+      "type": "uint"
+    },
+    {
+      "size": 1,
+      "offset": 14,
+      "label": {
+        "en": "Export preference (v2)",
+        "es": "Destino (v2)"
+      },
+      "id": "export_preference_v2",
+      "type": "uint"
+    },
+    {
+      "size": 1,
+      "offset": 15,
+      "label": {
+        "en": "Reserved",
+        "es": "Reservado"
+      },
+      "id": "reserved",
+      "type": "bytes"
+    },
+    {
+      "size": 4,
+      "offset": 16,
+      "label": {
+        "en": "Unix time",
+        "es": "Fecha Unix"
+      },
+      "id": "unix_time",
+      "type": "uint"
+    },
+    {
+      "size": 48,
+      "offset": 20,
+      "label": {
+        "en": "Party record",
+        "es": "Registro de equipo"
+      },
+      "id": "party_record",
+      "type": "record",
+      "layout": "pc"
+    },
+    {
+      "size": 11,
+      "offset": 68,
+      "label": {
+        "en": "OT",
+        "es": "EO"
+      },
+      "id": "trainer_name",
+      "type": "text",
+      "encoding": "pc"
+    },
+    {
+      "size": 11,
+      "offset": 79,
+      "label": {
+        "en": "Nickname",
+        "es": "Mote"
+      },
+      "id": "nickname",
+      "type": "text",
+      "encoding": "pc"
+    },
+    {
+      "size": 4,
+      "offset": 90,
+      "label": {
+        "en": "CRC-32",
+        "es": "CRC-32"
+      },
+      "id": "crc_32",
+      "type": "uint"
+    }
+  ],
+  "schema_version": 2,
+  "format_id": "pkpc",
+  "byte_order": "little",
+  "codec": "pkpc-v1",
+  "offset_basis": "decoded",
+  "segments": {}
+}

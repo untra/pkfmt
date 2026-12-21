@@ -1,0 +1,1481 @@
+{
+ "$schema": "../../../../schemas/romhack-v2/source-items.schema.json",
+ "entries": {
+  "ability-cap": {
+   "encoded_id": 108,
+   "kind": "item",
+   "name": "Ability Cap"
+  },
+  "abilitypatch": {
+   "encoded_id": 109,
+   "kind": "item",
+   "name": "AbilityPatch"
+  },
+  "air-balloon": {
+   "encoded_id": 166,
+   "kind": "item",
+   "name": "Air Balloon",
+   "official_key": "item:541"
+  },
+  "amulet-coin": {
+   "encoded_id": 143,
+   "kind": "item",
+   "name": "Amulet Coin",
+   "official_key": "item:223"
+  },
+  "antidote": {
+   "encoded_id": 29,
+   "kind": "item",
+   "name": "Antidote",
+   "official_key": "item:18"
+  },
+  "apicot-berry": {
+   "encoded_id": 83,
+   "kind": "item",
+   "name": "Apicot Berry",
+   "official_key": "item:205"
+  },
+  "armor-suit": {
+   "encoded_id": 190,
+   "kind": "item",
+   "name": "Armor Suit"
+  },
+  "aspear-berry": {
+   "encoded_id": 66,
+   "kind": "item",
+   "name": "Aspear Berry",
+   "official_key": "item:153"
+  },
+  "assault-vest": {
+   "encoded_id": 171,
+   "kind": "item",
+   "name": "Assault Vest"
+  },
+  "awakening": {
+   "encoded_id": 32,
+   "kind": "item",
+   "name": "Awakening",
+   "official_key": "item:21"
+  },
+  "balmmushroom": {
+   "encoded_id": 233,
+   "kind": "item",
+   "name": "BalmMushroom",
+   "official_key": "item:580"
+  },
+  "berry-juice": {
+   "encoded_id": 92,
+   "kind": "item",
+   "name": "Berry Juice",
+   "official_key": "item:43"
+  },
+  "berserk-gene": {
+   "encoded_id": 139,
+   "kind": "item",
+   "name": "Berserk Gene"
+  },
+  "big-mushroom": {
+   "encoded_id": 232,
+   "kind": "item",
+   "name": "Big Mushroom",
+   "official_key": "item:87"
+  },
+  "big-nugget": {
+   "encoded_id": 230,
+   "kind": "item",
+   "name": "Big Nugget",
+   "official_key": "item:581"
+  },
+  "big-pearl": {
+   "encoded_id": 235,
+   "kind": "item",
+   "name": "Big Pearl",
+   "official_key": "item:89"
+  },
+  "big-root": {
+   "encoded_id": 163,
+   "kind": "item",
+   "name": "Big Root",
+   "official_key": "item:296"
+  },
+  "binding-band": {
+   "encoded_id": 168,
+   "kind": "item",
+   "name": "Binding Band",
+   "official_key": "item:544"
+  },
+  "black-belt": {
+   "encoded_id": 122,
+   "kind": "item",
+   "name": "Black Belt",
+   "official_key": "item:241"
+  },
+  "black-sludge": {
+   "encoded_id": 206,
+   "kind": "item",
+   "name": "Black Sludge",
+   "official_key": "item:281"
+  },
+  "blackglasses": {
+   "encoded_id": 137,
+   "kind": "item",
+   "name": "BlackGlasses",
+   "official_key": "item:240"
+  },
+  "bluesky-mail": {
+   "encoded_id": 252,
+   "kind": "mail",
+   "name": "BlueSky Mail"
+  },
+  "blundrpolicy": {
+   "encoded_id": 177,
+   "kind": "item",
+   "name": "BlundrPolicy"
+  },
+  "bottle-cap": {
+   "encoded_id": 228,
+   "kind": "item",
+   "name": "Bottle Cap"
+  },
+  "brick-piece": {
+   "encoded_id": 239,
+   "kind": "item",
+   "name": "Brick Piece"
+  },
+  "brightpowder": {
+   "encoded_id": 140,
+   "kind": "item",
+   "name": "BrightPowder",
+   "official_key": "item:213"
+  },
+  "burn-heal": {
+   "encoded_id": 30,
+   "kind": "item",
+   "name": "Burn Heal",
+   "official_key": "item:19"
+  },
+  "cake-of-rage": {
+   "encoded_id": 55,
+   "kind": "item",
+   "name": "Cake of Rage"
+  },
+  "calcium": {
+   "encoded_id": 46,
+   "kind": "item",
+   "name": "Calcium",
+   "official_key": "item:49"
+  },
+  "carbos": {
+   "encoded_id": 45,
+   "kind": "item",
+   "name": "Carbos",
+   "official_key": "item:48"
+  },
+  "charcoal": {
+   "encoded_id": 130,
+   "kind": "item",
+   "name": "Charcoal",
+   "official_key": "item:249"
+  },
+  "cheri-berry": {
+   "encoded_id": 62,
+   "kind": "item",
+   "name": "Cheri Berry",
+   "official_key": "item:149"
+  },
+  "cherish-ball": {
+   "encoded_id": 24,
+   "kind": "ball",
+   "name": "Cherish Ball"
+  },
+  "chesto-berry": {
+   "encoded_id": 63,
+   "kind": "item",
+   "name": "Chesto Berry",
+   "official_key": "item:150"
+  },
+  "choice-band": {
+   "encoded_id": 201,
+   "kind": "item",
+   "name": "Choice Band",
+   "official_key": "item:220"
+  },
+  "choice-scarf": {
+   "encoded_id": 202,
+   "kind": "item",
+   "name": "Choice Scarf",
+   "official_key": "item:287"
+  },
+  "choice-specs": {
+   "encoded_id": 203,
+   "kind": "item",
+   "name": "Choice Specs",
+   "official_key": "item:297"
+  },
+  "cleanse-tag": {
+   "encoded_id": 144,
+   "kind": "item",
+   "name": "Cleanse Tag",
+   "official_key": "item:224"
+  },
+  "clear-amulet": {
+   "encoded_id": 179,
+   "kind": "item",
+   "name": "Clear Amulet"
+  },
+  "covert-cloak": {
+   "encoded_id": 182,
+   "kind": "item",
+   "name": "Covert Cloak"
+  },
+  "custap-berry": {
+   "encoded_id": 87,
+   "kind": "item",
+   "name": "Custap Berry",
+   "official_key": "item:210"
+  },
+  "damp-rock": {
+   "encoded_id": 197,
+   "kind": "item",
+   "name": "Damp Rock",
+   "official_key": "item:285"
+  },
+  "destiny-knot": {
+   "encoded_id": 160,
+   "kind": "item",
+   "name": "Destiny Knot",
+   "official_key": "item:280"
+  },
+  "dire-hit": {
+   "encoded_id": 106,
+   "kind": "item",
+   "name": "Dire Hit",
+   "official_key": "item:56"
+  },
+  "dive-ball": {
+   "encoded_id": 17,
+   "kind": "ball",
+   "name": "Dive Ball",
+   "official_key": "item:7"
+  },
+  "dome-fossil": {
+   "encoded_id": 243,
+   "kind": "item",
+   "name": "Dome Fossil",
+   "official_key": "item:102"
+  },
+  "dragon-fang": {
+   "encoded_id": 136,
+   "kind": "item",
+   "name": "Dragon Fang",
+   "official_key": "item:250"
+  },
+  "dragon-scale": {
+   "encoded_id": 214,
+   "kind": "item",
+   "name": "Dragon Scale",
+   "official_key": "item:235"
+  },
+  "dream-ball": {
+   "encoded_id": 22,
+   "kind": "ball",
+   "name": "Dream Ball"
+  },
+  "dubious-disc": {
+   "encoded_id": 216,
+   "kind": "item",
+   "name": "Dubious Disc",
+   "official_key": "item:324"
+  },
+  "dusk-ball": {
+   "encoded_id": 21,
+   "kind": "ball",
+   "name": "Dusk Ball",
+   "official_key": "item:13"
+  },
+  "dusk-stone": {
+   "encoded_id": 117,
+   "kind": "item",
+   "name": "Dusk Stone",
+   "official_key": "item:108"
+  },
+  "eject-button": {
+   "encoded_id": 169,
+   "kind": "item",
+   "name": "Eject Button",
+   "official_key": "item:547"
+  },
+  "eject-pack": {
+   "encoded_id": 175,
+   "kind": "item",
+   "name": "Eject Pack"
+  },
+  "electirizer": {
+   "encoded_id": 218,
+   "kind": "item",
+   "name": "Electirizer",
+   "official_key": "item:322"
+  },
+  "elixir": {
+   "encoded_id": 40,
+   "kind": "item",
+   "name": "Elixir",
+   "official_key": "item:40"
+  },
+  "energy-root": {
+   "encoded_id": 58,
+   "kind": "item",
+   "name": "Energy Root",
+   "official_key": "item:35"
+  },
+  "energypowder": {
+   "encoded_id": 57,
+   "kind": "item",
+   "name": "EnergyPowder",
+   "official_key": "item:34"
+  },
+  "enigma-berry": {
+   "encoded_id": 86,
+   "kind": "item",
+   "name": "Enigma Berry",
+   "official_key": "item:208"
+  },
+  "eon-mail": {
+   "encoded_id": 250,
+   "kind": "mail",
+   "name": "Eon Mail"
+  },
+  "escape-rope": {
+   "encoded_id": 96,
+   "kind": "item",
+   "name": "Escape Rope",
+   "official_key": "item:78"
+  },
+  "ether": {
+   "encoded_id": 38,
+   "kind": "item",
+   "name": "Ether",
+   "official_key": "item:38"
+  },
+  "everstone": {
+   "encoded_id": 119,
+   "kind": "item",
+   "name": "Everstone",
+   "official_key": "item:229"
+  },
+  "eviolite": {
+   "encoded_id": 164,
+   "kind": "item",
+   "name": "Eviolite",
+   "official_key": "item:538"
+  },
+  "exp-share": {
+   "encoded_id": 120,
+   "kind": "item",
+   "name": "Exp.Share",
+   "official_key": "item:216"
+  },
+  "expert-belt": {
+   "encoded_id": 153,
+   "kind": "item",
+   "name": "Expert Belt",
+   "official_key": "item:268"
+  },
+  "fast-ball": {
+   "encoded_id": 10,
+   "kind": "ball",
+   "name": "Fast Ball"
+  },
+  "figy-berry": {
+   "encoded_id": 72,
+   "kind": "item",
+   "name": "Figy Berry",
+   "official_key": "item:159"
+  },
+  "fire-stone": {
+   "encoded_id": 111,
+   "kind": "item",
+   "name": "Fire Stone",
+   "official_key": "item:82"
+  },
+  "flame-orb": {
+   "encoded_id": 204,
+   "kind": "item",
+   "name": "Flame Orb",
+   "official_key": "item:273"
+  },
+  "flower-mail": {
+   "encoded_id": 245,
+   "kind": "mail",
+   "name": "Flower Mail"
+  },
+  "focus-band": {
+   "encoded_id": 146,
+   "kind": "item",
+   "name": "Focus Band",
+   "official_key": "item:230"
+  },
+  "focus-sash": {
+   "encoded_id": 156,
+   "kind": "item",
+   "name": "Focus Sash",
+   "official_key": "item:275"
+  },
+  "fresh-water": {
+   "encoded_id": 51,
+   "kind": "item",
+   "name": "Fresh Water",
+   "official_key": "item:30"
+  },
+  "friend-ball": {
+   "encoded_id": 9,
+   "kind": "ball",
+   "name": "Friend Ball"
+  },
+  "full-heal": {
+   "encoded_id": 34,
+   "kind": "item",
+   "name": "Full Heal",
+   "official_key": "item:27"
+  },
+  "full-restore": {
+   "encoded_id": 35,
+   "kind": "item",
+   "name": "Full Restore",
+   "official_key": "item:23"
+  },
+  "ganlon-berry": {
+   "encoded_id": 80,
+   "kind": "item",
+   "name": "Ganlon Berry",
+   "official_key": "item:202"
+  },
+  "gold-leaf": {
+   "encoded_id": 226,
+   "kind": "item",
+   "name": "Gold Leaf"
+  },
+  "great-ball": {
+   "encoded_id": 2,
+   "kind": "ball",
+   "name": "Great Ball",
+   "official_key": "item:3"
+  },
+  "grepa-berry": {
+   "encoded_id": 77,
+   "kind": "item",
+   "name": "Grepa Berry",
+   "official_key": "item:173"
+  },
+  "grip-claw": {
+   "encoded_id": 161,
+   "kind": "item",
+   "name": "Grip Claw",
+   "official_key": "item:286"
+  },
+  "guard-stats": {
+   "encoded_id": 107,
+   "kind": "item",
+   "name": "Guard Stats"
+  },
+  "hard-stone": {
+   "encoded_id": 126,
+   "kind": "item",
+   "name": "Hard Stone",
+   "official_key": "item:238"
+  },
+  "heal-ball": {
+   "encoded_id": 19,
+   "kind": "ball",
+   "name": "Heal Ball",
+   "official_key": "item:14"
+  },
+  "heal-powder": {
+   "encoded_id": 59,
+   "kind": "item",
+   "name": "Heal Powder",
+   "official_key": "item:36"
+  },
+  "heat-rock": {
+   "encoded_id": 198,
+   "kind": "item",
+   "name": "Heat Rock",
+   "official_key": "item:284"
+  },
+  "heavy-ball": {
+   "encoded_id": 11,
+   "kind": "ball",
+   "name": "Heavy Ball"
+  },
+  "heavy-boots": {
+   "encoded_id": 176,
+   "kind": "item",
+   "name": "Heavy Boots"
+  },
+  "helix-fossil": {
+   "encoded_id": 242,
+   "kind": "item",
+   "name": "Helix Fossil",
+   "official_key": "item:101"
+  },
+  "hondew-berry": {
+   "encoded_id": 76,
+   "kind": "item",
+   "name": "Hondew Berry",
+   "official_key": "item:172"
+  },
+  "hp-up": {
+   "encoded_id": 42,
+   "kind": "item",
+   "name": "HP Up",
+   "official_key": "item:45"
+  },
+  "hyper-potion": {
+   "encoded_id": 27,
+   "kind": "item",
+   "name": "Hyper Potion",
+   "official_key": "item:25"
+  },
+  "ice-heal": {
+   "encoded_id": 33,
+   "kind": "item",
+   "name": "Ice Heal",
+   "official_key": "item:20"
+  },
+  "ice-stone": {
+   "encoded_id": 114,
+   "kind": "item",
+   "name": "Ice Stone"
+  },
+  "icy-rock": {
+   "encoded_id": 200,
+   "kind": "item",
+   "name": "Icy Rock",
+   "official_key": "item:282"
+  },
+  "iron": {
+   "encoded_id": 44,
+   "kind": "item",
+   "name": "Iron",
+   "official_key": "item:47"
+  },
+  "iron-ball": {
+   "encoded_id": 158,
+   "kind": "ball",
+   "name": "Iron Ball",
+   "official_key": "item:278"
+  },
+  "jaboca-berry": {
+   "encoded_id": 88,
+   "kind": "item",
+   "name": "Jaboca Berry",
+   "official_key": "item:211"
+  },
+  "kee-berry": {
+   "encoded_id": 90,
+   "kind": "item",
+   "name": "Kee Berry"
+  },
+  "kelpsy-berry": {
+   "encoded_id": 74,
+   "kind": "item",
+   "name": "Kelpsy Berry",
+   "official_key": "item:170"
+  },
+  "king-s-rock": {
+   "encoded_id": 142,
+   "kind": "item",
+   "name": "King's Rock",
+   "official_key": "item:221"
+  },
+  "lagging-tail": {
+   "encoded_id": 159,
+   "kind": "item",
+   "name": "Lagging Tail",
+   "official_key": "item:279"
+  },
+  "lansat-berry": {
+   "encoded_id": 84,
+   "kind": "item",
+   "name": "Lansat Berry",
+   "official_key": "item:206"
+  },
+  "leaf-stone": {
+   "encoded_id": 110,
+   "kind": "item",
+   "name": "Leaf Stone",
+   "official_key": "item:85"
+  },
+  "leek": {
+   "encoded_id": 185,
+   "kind": "item",
+   "name": "Leek",
+   "official_key": "item:259"
+  },
+  "leftovers": {
+   "encoded_id": 148,
+   "kind": "item",
+   "name": "Leftovers",
+   "official_key": "item:234"
+  },
+  "lemonade": {
+   "encoded_id": 53,
+   "kind": "item",
+   "name": "Lemonade",
+   "official_key": "item:32"
+  },
+  "leppa-berry": {
+   "encoded_id": 67,
+   "kind": "item",
+   "name": "Leppa Berry",
+   "official_key": "item:154"
+  },
+  "level-ball": {
+   "encoded_id": 6,
+   "kind": "ball",
+   "name": "Level Ball"
+  },
+  "liechi-berry": {
+   "encoded_id": 79,
+   "kind": "item",
+   "name": "Liechi Berry",
+   "official_key": "item:201"
+  },
+  "life-orb": {
+   "encoded_id": 155,
+   "kind": "item",
+   "name": "Life Orb",
+   "official_key": "item:270"
+  },
+  "light-ball": {
+   "encoded_id": 184,
+   "kind": "ball",
+   "name": "Light Ball",
+   "official_key": "item:236"
+  },
+  "light-clay": {
+   "encoded_id": 154,
+   "kind": "item",
+   "name": "Light Clay",
+   "official_key": "item:269"
+  },
+  "linking-cord": {
+   "encoded_id": 224,
+   "kind": "item",
+   "name": "Linking Cord"
+  },
+  "litebluemail": {
+   "encoded_id": 247,
+   "kind": "mail",
+   "name": "LiteBlueMail"
+  },
+  "loaded-dice": {
+   "encoded_id": 183,
+   "kind": "item",
+   "name": "Loaded Dice"
+  },
+  "love-ball": {
+   "encoded_id": 12,
+   "kind": "ball",
+   "name": "Love Ball"
+  },
+  "lovely-mail": {
+   "encoded_id": 249,
+   "kind": "mail",
+   "name": "Lovely Mail"
+  },
+  "lucky-egg": {
+   "encoded_id": 147,
+   "kind": "item",
+   "name": "Lucky Egg",
+   "official_key": "item:231"
+  },
+  "lucky-punch": {
+   "encoded_id": 187,
+   "kind": "item",
+   "name": "Lucky Punch",
+   "official_key": "item:256"
+  },
+  "lum-berry": {
+   "encoded_id": 70,
+   "kind": "item",
+   "name": "Lum Berry",
+   "official_key": "item:157"
+  },
+  "lure-ball": {
+   "encoded_id": 7,
+   "kind": "ball",
+   "name": "Lure Ball"
+  },
+  "luxury-ball": {
+   "encoded_id": 18,
+   "kind": "ball",
+   "name": "Luxury Ball",
+   "official_key": "item:11"
+  },
+  "macho-brace": {
+   "encoded_id": 207,
+   "kind": "item",
+   "name": "Macho Brace",
+   "official_key": "item:215"
+  },
+  "magmarizer": {
+   "encoded_id": 219,
+   "kind": "item",
+   "name": "Magmarizer",
+   "official_key": "item:323"
+  },
+  "magnet": {
+   "encoded_id": 133,
+   "kind": "item",
+   "name": "Magnet",
+   "official_key": "item:242"
+  },
+  "marangaberry": {
+   "encoded_id": 91,
+   "kind": "item",
+   "name": "MarangaBerry"
+  },
+  "master-ball": {
+   "encoded_id": 4,
+   "kind": "ball",
+   "name": "Master Ball",
+   "official_key": "item:1"
+  },
+  "max-elixir": {
+   "encoded_id": 41,
+   "kind": "item",
+   "name": "Max Elixir",
+   "official_key": "item:41"
+  },
+  "max-ether": {
+   "encoded_id": 39,
+   "kind": "item",
+   "name": "Max Ether",
+   "official_key": "item:39"
+  },
+  "max-potion": {
+   "encoded_id": 28,
+   "kind": "item",
+   "name": "Max Potion",
+   "official_key": "item:24"
+  },
+  "max-repel": {
+   "encoded_id": 95,
+   "kind": "item",
+   "name": "Max Repel",
+   "official_key": "item:77"
+  },
+  "max-revive": {
+   "encoded_id": 37,
+   "kind": "item",
+   "name": "Max Revive",
+   "official_key": "item:29"
+  },
+  "mental-herb": {
+   "encoded_id": 194,
+   "kind": "item",
+   "name": "Mental Herb",
+   "official_key": "item:219"
+  },
+  "metal-coat": {
+   "encoded_id": 129,
+   "kind": "item",
+   "name": "Metal Coat",
+   "official_key": "item:233"
+  },
+  "metal-powder": {
+   "encoded_id": 188,
+   "kind": "item",
+   "name": "Metal Powder",
+   "official_key": "item:257"
+  },
+  "metronome": {
+   "encoded_id": 157,
+   "kind": "item",
+   "name": "Metronome",
+   "official_key": "item:277"
+  },
+  "mint-leaf": {
+   "encoded_id": 227,
+   "kind": "item",
+   "name": "Mint Leaf"
+  },
+  "miracle-seed": {
+   "encoded_id": 132,
+   "kind": "item",
+   "name": "Miracle Seed",
+   "official_key": "item:239"
+  },
+  "mirage-mail": {
+   "encoded_id": 254,
+   "kind": "mail",
+   "name": "Mirage Mail"
+  },
+  "mirror-herb": {
+   "encoded_id": 180,
+   "kind": "item",
+   "name": "Mirror Herb"
+  },
+  "moomoo-milk": {
+   "encoded_id": 54,
+   "kind": "item",
+   "name": "Moomoo Milk",
+   "official_key": "item:33"
+  },
+  "moon-ball": {
+   "encoded_id": 8,
+   "kind": "ball",
+   "name": "Moon Ball"
+  },
+  "moon-stone": {
+   "encoded_id": 115,
+   "kind": "item",
+   "name": "Moon Stone",
+   "official_key": "item:81"
+  },
+  "morph-mail": {
+   "encoded_id": 251,
+   "kind": "mail",
+   "name": "Morph Mail"
+  },
+  "mulch": {
+   "encoded_id": 98,
+   "kind": "item",
+   "name": "Mulch"
+  },
+  "muscle-band": {
+   "encoded_id": 151,
+   "kind": "item",
+   "name": "Muscle Band",
+   "official_key": "item:266"
+  },
+  "music-mail": {
+   "encoded_id": 253,
+   "kind": "mail",
+   "name": "Music Mail"
+  },
+  "mystic-water": {
+   "encoded_id": 131,
+   "kind": "item",
+   "name": "Mystic Water",
+   "official_key": "item:243"
+  },
+  "nest-ball": {
+   "encoded_id": 15,
+   "kind": "ball",
+   "name": "Nest Ball",
+   "official_key": "item:8"
+  },
+  "net-ball": {
+   "encoded_id": 16,
+   "kind": "ball",
+   "name": "Net Ball",
+   "official_key": "item:6"
+  },
+  "nevermeltice": {
+   "encoded_id": 135,
+   "kind": "item",
+   "name": "NeverMeltIce",
+   "official_key": "item:246"
+  },
+  "no-item": {
+   "encoded_id": 0,
+   "kind": "empty",
+   "name": "No Item",
+   "official_key": "item:0"
+  },
+  "nugget": {
+   "encoded_id": 229,
+   "kind": "item",
+   "name": "Nugget",
+   "official_key": "item:92"
+  },
+  "odd-souvenir": {
+   "encoded_id": 223,
+   "kind": "item",
+   "name": "Odd Souvenir"
+  },
+  "old-amber": {
+   "encoded_id": 244,
+   "kind": "item",
+   "name": "Old Amber",
+   "official_key": "item:103"
+  },
+  "oran-berry": {
+   "encoded_id": 68,
+   "kind": "item",
+   "name": "Oran Berry",
+   "official_key": "item:155"
+  },
+  "oval-stone": {
+   "encoded_id": 222,
+   "kind": "item",
+   "name": "Oval Stone",
+   "official_key": "item:110"
+  },
+  "paralyzeheal": {
+   "encoded_id": 31,
+   "kind": "item",
+   "name": "ParalyzeHeal",
+   "official_key": "item:22"
+  },
+  "pearl": {
+   "encoded_id": 234,
+   "kind": "item",
+   "name": "Pearl",
+   "official_key": "item:88"
+  },
+  "pearl-string": {
+   "encoded_id": 236,
+   "kind": "item",
+   "name": "Pearl String",
+   "official_key": "item:582"
+  },
+  "pecha-berry": {
+   "encoded_id": 64,
+   "kind": "item",
+   "name": "Pecha Berry",
+   "official_key": "item:151"
+  },
+  "persim-berry": {
+   "encoded_id": 69,
+   "kind": "item",
+   "name": "Persim Berry",
+   "official_key": "item:156"
+  },
+  "petaya-berry": {
+   "encoded_id": 82,
+   "kind": "item",
+   "name": "Petaya Berry",
+   "official_key": "item:204"
+  },
+  "pewtercrunch": {
+   "encoded_id": 56,
+   "kind": "item",
+   "name": "PewterCrunch"
+  },
+  "pink-bow": {
+   "encoded_id": 138,
+   "kind": "item",
+   "name": "Pink Bow"
+  },
+  "poison-barb": {
+   "encoded_id": 124,
+   "kind": "item",
+   "name": "Poison Barb",
+   "official_key": "item:245"
+  },
+  "poke-ball": {
+   "encoded_id": 1,
+   "kind": "ball",
+   "name": "Pok\u00e9 Ball",
+   "official_key": "item:4"
+  },
+  "poke-doll": {
+   "encoded_id": 97,
+   "kind": "item",
+   "name": "Pok\u00e9 Doll",
+   "official_key": "item:63"
+  },
+  "pomeg-berry": {
+   "encoded_id": 73,
+   "kind": "item",
+   "name": "Pomeg Berry",
+   "official_key": "item:169"
+  },
+  "portraitmail": {
+   "encoded_id": 248,
+   "kind": "mail",
+   "name": "PortraitMail"
+  },
+  "potion": {
+   "encoded_id": 25,
+   "kind": "ball",
+   "name": "Potion",
+   "official_key": "item:17"
+  },
+  "power-anklet": {
+   "encoded_id": 213,
+   "kind": "item",
+   "name": "Power Anklet",
+   "official_key": "item:293"
+  },
+  "power-band": {
+   "encoded_id": 212,
+   "kind": "item",
+   "name": "Power Band",
+   "official_key": "item:292"
+  },
+  "power-belt": {
+   "encoded_id": 210,
+   "kind": "item",
+   "name": "Power Belt",
+   "official_key": "item:290"
+  },
+  "power-bracer": {
+   "encoded_id": 209,
+   "kind": "item",
+   "name": "Power Bracer",
+   "official_key": "item:289"
+  },
+  "power-herb": {
+   "encoded_id": 195,
+   "kind": "item",
+   "name": "Power Herb",
+   "official_key": "item:271"
+  },
+  "power-lens": {
+   "encoded_id": 211,
+   "kind": "item",
+   "name": "Power Lens",
+   "official_key": "item:291"
+  },
+  "power-weight": {
+   "encoded_id": 208,
+   "kind": "item",
+   "name": "Power Weight",
+   "official_key": "item:294"
+  },
+  "pp-max": {
+   "encoded_id": 50,
+   "kind": "item",
+   "name": "PP Max",
+   "official_key": "item:53"
+  },
+  "pp-up": {
+   "encoded_id": 49,
+   "kind": "item",
+   "name": "PP Up",
+   "official_key": "item:51"
+  },
+  "premier-ball": {
+   "encoded_id": 23,
+   "kind": "ball",
+   "name": "Premier Ball",
+   "official_key": "item:12"
+  },
+  "protect-pads": {
+   "encoded_id": 173,
+   "kind": "item",
+   "name": "Protect Pads"
+  },
+  "protector": {
+   "encoded_id": 217,
+   "kind": "item",
+   "name": "Protector",
+   "official_key": "item:321"
+  },
+  "protein": {
+   "encoded_id": 43,
+   "kind": "item",
+   "name": "Protein",
+   "official_key": "item:46"
+  },
+  "punchinglove": {
+   "encoded_id": 181,
+   "kind": "item",
+   "name": "PunchinGlove"
+  },
+  "qualot-berry": {
+   "encoded_id": 75,
+   "kind": "item",
+   "name": "Qualot Berry",
+   "official_key": "item:171"
+  },
+  "quick-ball": {
+   "encoded_id": 20,
+   "kind": "ball",
+   "name": "Quick Ball",
+   "official_key": "item:15"
+  },
+  "quick-claw": {
+   "encoded_id": 141,
+   "kind": "item",
+   "name": "Quick Claw",
+   "official_key": "item:217"
+  },
+  "quick-powder": {
+   "encoded_id": 189,
+   "kind": "item",
+   "name": "Quick Powder",
+   "official_key": "item:274"
+  },
+  "rare-bone": {
+   "encoded_id": 240,
+   "kind": "item",
+   "name": "Rare Bone",
+   "official_key": "item:106"
+  },
+  "rare-candy": {
+   "encoded_id": 48,
+   "kind": "item",
+   "name": "Rare Candy",
+   "official_key": "item:50"
+  },
+  "rawst-berry": {
+   "encoded_id": 65,
+   "kind": "item",
+   "name": "Rawst Berry",
+   "official_key": "item:152"
+  },
+  "razor-claw": {
+   "encoded_id": 221,
+   "kind": "item",
+   "name": "Razor Claw",
+   "official_key": "item:326"
+  },
+  "razor-fang": {
+   "encoded_id": 220,
+   "kind": "item",
+   "name": "Razor Fang",
+   "official_key": "item:327"
+  },
+  "red-card": {
+   "encoded_id": 167,
+   "kind": "item",
+   "name": "Red Card",
+   "official_key": "item:542"
+  },
+  "repeat-ball": {
+   "encoded_id": 13,
+   "kind": "ball",
+   "name": "Repeat Ball",
+   "official_key": "item:9"
+  },
+  "repel": {
+   "encoded_id": 93,
+   "kind": "item",
+   "name": "Repel",
+   "official_key": "item:79"
+  },
+  "revival-herb": {
+   "encoded_id": 60,
+   "kind": "item",
+   "name": "Revival Herb",
+   "official_key": "item:37"
+  },
+  "revive": {
+   "encoded_id": 36,
+   "kind": "item",
+   "name": "Revive",
+   "official_key": "item:28"
+  },
+  "rocky-helmet": {
+   "encoded_id": 165,
+   "kind": "item",
+   "name": "Rocky Helmet",
+   "official_key": "item:540"
+  },
+  "room-service": {
+   "encoded_id": 178,
+   "kind": "item",
+   "name": "Room Service"
+  },
+  "rowap-berry": {
+   "encoded_id": 89,
+   "kind": "item",
+   "name": "Rowap Berry",
+   "official_key": "item:212"
+  },
+  "sacred-ash": {
+   "encoded_id": 61,
+   "kind": "item",
+   "name": "Sacred Ash",
+   "official_key": "item:44"
+  },
+  "safari-ball": {
+   "encoded_id": 5,
+   "kind": "ball",
+   "name": "Safari Ball"
+  },
+  "safe-goggles": {
+   "encoded_id": 172,
+   "kind": "item",
+   "name": "Safe Goggles"
+  },
+  "salac-berry": {
+   "encoded_id": 81,
+   "kind": "item",
+   "name": "Salac Berry",
+   "official_key": "item:203"
+  },
+  "scope-lens": {
+   "encoded_id": 191,
+   "kind": "item",
+   "name": "Scope Lens",
+   "official_key": "item:232"
+  },
+  "sharp-beak": {
+   "encoded_id": 123,
+   "kind": "item",
+   "name": "Sharp Beak",
+   "official_key": "item:244"
+  },
+  "shed-shell": {
+   "encoded_id": 162,
+   "kind": "item",
+   "name": "Shed Shell",
+   "official_key": "item:295"
+  },
+  "shell-bell": {
+   "encoded_id": 150,
+   "kind": "item",
+   "name": "Shell Bell",
+   "official_key": "item:253"
+  },
+  "shiny-stone": {
+   "encoded_id": 118,
+   "kind": "item",
+   "name": "Shiny Stone",
+   "official_key": "item:107"
+  },
+  "silk-scarf": {
+   "encoded_id": 121,
+   "kind": "item",
+   "name": "Silk Scarf",
+   "official_key": "item:251"
+  },
+  "silver-leaf": {
+   "encoded_id": 225,
+   "kind": "item",
+   "name": "Silver Leaf"
+  },
+  "silverpowder": {
+   "encoded_id": 127,
+   "kind": "item",
+   "name": "SilverPowder",
+   "official_key": "item:222"
+  },
+  "sitrus-berry": {
+   "encoded_id": 71,
+   "kind": "item",
+   "name": "Sitrus Berry",
+   "official_key": "item:158"
+  },
+  "slowpoketail": {
+   "encoded_id": 241,
+   "kind": "item",
+   "name": "SlowpokeTail"
+  },
+  "smoke-ball": {
+   "encoded_id": 145,
+   "kind": "ball",
+   "name": "Smoke Ball",
+   "official_key": "item:228"
+  },
+  "smooth-rock": {
+   "encoded_id": 199,
+   "kind": "item",
+   "name": "Smooth Rock",
+   "official_key": "item:283"
+  },
+  "soda-pop": {
+   "encoded_id": 52,
+   "kind": "item",
+   "name": "Soda Pop",
+   "official_key": "item:31"
+  },
+  "soft-sand": {
+   "encoded_id": 125,
+   "kind": "item",
+   "name": "Soft Sand",
+   "official_key": "item:237"
+  },
+  "soothe-bell": {
+   "encoded_id": 149,
+   "kind": "item",
+   "name": "Soothe Bell",
+   "official_key": "item:218"
+  },
+  "spell-tag": {
+   "encoded_id": 128,
+   "kind": "item",
+   "name": "Spell Tag",
+   "official_key": "item:247"
+  },
+  "star-piece": {
+   "encoded_id": 238,
+   "kind": "item",
+   "name": "Star Piece",
+   "official_key": "item:91"
+  },
+  "stardust": {
+   "encoded_id": 237,
+   "kind": "item",
+   "name": "Stardust",
+   "official_key": "item:90"
+  },
+  "starf-berry": {
+   "encoded_id": 85,
+   "kind": "item",
+   "name": "Starf Berry",
+   "official_key": "item:207"
+  },
+  "sun-stone": {
+   "encoded_id": 116,
+   "kind": "item",
+   "name": "Sun Stone",
+   "official_key": "item:80"
+  },
+  "super-potion": {
+   "encoded_id": 26,
+   "kind": "item",
+   "name": "Super Potion",
+   "official_key": "item:26"
+  },
+  "super-repel": {
+   "encoded_id": 94,
+   "kind": "item",
+   "name": "Super Repel",
+   "official_key": "item:76"
+  },
+  "surf-mail": {
+   "encoded_id": 246,
+   "kind": "mail",
+   "name": "Surf Mail"
+  },
+  "sweet-honey": {
+   "encoded_id": 99,
+   "kind": "item",
+   "name": "Sweet Honey"
+  },
+  "tamato-berry": {
+   "encoded_id": 78,
+   "kind": "item",
+   "name": "Tamato Berry",
+   "official_key": "item:174"
+  },
+  "thick-club": {
+   "encoded_id": 186,
+   "kind": "item",
+   "name": "Thick Club",
+   "official_key": "item:258"
+  },
+  "throat-spray": {
+   "encoded_id": 174,
+   "kind": "item",
+   "name": "Throat Spray"
+  },
+  "thunderstone": {
+   "encoded_id": 113,
+   "kind": "item",
+   "name": "ThunderStone",
+   "official_key": "item:83"
+  },
+  "timer-ball": {
+   "encoded_id": 14,
+   "kind": "ball",
+   "name": "Timer Ball",
+   "official_key": "item:10"
+  },
+  "tinymushroom": {
+   "encoded_id": 231,
+   "kind": "item",
+   "name": "TinyMushroom",
+   "official_key": "item:86"
+  },
+  "toxic-orb": {
+   "encoded_id": 205,
+   "kind": "item",
+   "name": "Toxic Orb",
+   "official_key": "item:272"
+  },
+  "twistedspoon": {
+   "encoded_id": 134,
+   "kind": "item",
+   "name": "TwistedSpoon",
+   "official_key": "item:248"
+  },
+  "ultra-ball": {
+   "encoded_id": 3,
+   "kind": "ball",
+   "name": "Ultra Ball",
+   "official_key": "item:2"
+  },
+  "up-grade": {
+   "encoded_id": 215,
+   "kind": "item",
+   "name": "Up-Grade",
+   "official_key": "item:252"
+  },
+  "water-stone": {
+   "encoded_id": 112,
+   "kind": "item",
+   "name": "Water Stone",
+   "official_key": "item:84"
+  },
+  "weak-policy": {
+   "encoded_id": 170,
+   "kind": "item",
+   "name": "Weak Policy"
+  },
+  "white-herb": {
+   "encoded_id": 196,
+   "kind": "item",
+   "name": "White Herb",
+   "official_key": "item:214"
+  },
+  "wide-lens": {
+   "encoded_id": 192,
+   "kind": "item",
+   "name": "Wide Lens",
+   "official_key": "item:265"
+  },
+  "wise-glasses": {
+   "encoded_id": 152,
+   "kind": "item",
+   "name": "Wise Glasses",
+   "official_key": "item:267"
+  },
+  "x-accuracy": {
+   "encoded_id": 105,
+   "kind": "item",
+   "name": "X Accuracy",
+   "official_key": "item:60"
+  },
+  "x-attack": {
+   "encoded_id": 100,
+   "kind": "item",
+   "name": "X Attack",
+   "official_key": "item:57"
+  },
+  "x-defend": {
+   "encoded_id": 101,
+   "kind": "item",
+   "name": "X Defend",
+   "official_key": "item:58"
+  },
+  "x-sp-atk": {
+   "encoded_id": 103,
+   "kind": "item",
+   "name": "X Sp.Atk",
+   "official_key": "item:61"
+  },
+  "x-sp-def": {
+   "encoded_id": 104,
+   "kind": "item",
+   "name": "X Sp.Def",
+   "official_key": "item:62"
+  },
+  "x-speed": {
+   "encoded_id": 102,
+   "kind": "item",
+   "name": "X Speed",
+   "official_key": "item:59"
+  },
+  "zinc": {
+   "encoded_id": 47,
+   "kind": "item",
+   "name": "Zinc",
+   "official_key": "item:52"
+  },
+  "zoom-lens": {
+   "encoded_id": 193,
+   "kind": "item",
+   "name": "Zoom Lens",
+   "official_key": "item:276"
+  }
+ },
+ "schema_version": 2
+}

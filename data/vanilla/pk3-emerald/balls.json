@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../schemas/vanilla-v1/balls.schema.json",
+  "entries": {
+    "1": {
+      "canonical_key": "ball:1",
+      "id": 1,
+      "inventory_item_id": 1,
+      "name": "Master Ball"
+    },
+    "10": {
+      "canonical_key": "ball:10",
+      "id": 10,
+      "inventory_item_id": 10,
+      "name": "Timer Ball"
+    },
+    "11": {
+      "canonical_key": "ball:11",
+      "id": 11,
+      "inventory_item_id": 11,
+      "name": "Luxury Ball"
+    },
+    "12": {
+      "canonical_key": "ball:12",
+      "id": 12,
+      "inventory_item_id": 12,
+      "name": "Premier Ball"
+    },
+    "2": {
+      "canonical_key": "ball:2",
+      "id": 2,
+      "inventory_item_id": 2,
+      "name": "Ultra Ball"
+    },
+    "3": {
+      "canonical_key": "ball:3",
+      "id": 3,
+      "inventory_item_id": 3,
+      "name": "Great Ball"
+    },
+    "4": {
+      "canonical_key": "ball:4",
+      "id": 4,
+      "inventory_item_id": 4,
+      "name": "Poké Ball"
+    },
+    "5": {
+      "canonical_key": "ball:5",
+      "id": 5,
+      "inventory_item_id": 5,
+      "name": "Safari Ball"
+    },
+    "6": {
+      "canonical_key": "ball:6",
+      "id": 6,
+      "inventory_item_id": 6,
+      "name": "Net Ball"
+    },
+    "7": {
+      "canonical_key": "ball:7",
+      "id": 7,
+      "inventory_item_id": 7,
+      "name": "Dive Ball"
+    },
+    "8": {
+      "canonical_key": "ball:8",
+      "id": 8,
+      "inventory_item_id": 8,
+      "name": "Nest Ball"
+    },
+    "9": {
+      "canonical_key": "ball:9",
+      "id": 9,
+      "inventory_item_id": 9,
+      "name": "Repeat Ball"
+    }
+  },
+  "schema_version": 1
+}

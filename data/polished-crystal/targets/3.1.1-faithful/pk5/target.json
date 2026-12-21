@@ -1,0 +1,24 @@
+{
+ "$schema": "../../../../../schemas/romhack-v2/target.schema.json",
+ "format": "pk5",
+ "mappings": {
+  "abilities": "targets/3.1.1-faithful/pk5/abilities.json",
+  "balls": "targets/3.1.1-faithful/pk4/balls.json",
+  "items": "targets/3.1.1-faithful/pk5/items.json",
+  "locations": "targets/3.1.1-faithful/pk5/locations.json",
+  "moves": "targets/3.1.1-faithful/pk5/moves.json",
+  "species_forms": "targets/3.1.1-faithful/pk4/species-forms.json"
+ },
+ "official_data": {
+  "provider": "PKHeX",
+  "revision": "74b88906e935e4a52d6d9243b8e373056409c738"
+ },
+ "policy": "targets/3.1.1-faithful/pk5/policy.json",
+ "ruleset": "b2w2",
+ "schema_version": 2,
+ "vanilla_reference": {
+  "catalog_id": "pk5-b2w2",
+  "manifest_sha256": "2d2baa64b878943e35b94cf328c673e8dec0054b0c10b8f7680125fd19cfc945",
+  "revision": 2
+ }
+}

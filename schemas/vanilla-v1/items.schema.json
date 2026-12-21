@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flipper-pokemon.local/schemas/vanilla-v1/items.schema.json",
+  "description": "Vanilla item ids for one destination baseline, including absent and unusable rows the upstream table defines. This file does not certify learnsets or encounter legality.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "description": "Document contract version. Only the const is valid for this schema file.",
+      "const": 1
+    },
+    "entries": {
+      "description": "Item rows keyed by decimal id, including id 0 and items that are not present.",
+      "type": "object",
+      "propertyNames": {
+        "description": "Decimal item id.",
+        "pattern": "^(0|[1-9][0-9]*)$"
+      },
+      "additionalProperties": {
+        "description": "One item.",
+        "type": "object",
+        "properties": {
+          "id": {
+            "description": "Item id stored by this baseline. Generation III keeps that generation's item ids.",
+            "type": "integer",
+            "minimum": 0
+          },
+          "canonical_key": {
+            "description": "item:<id>, or item:gen3:<id> when a Generation III item has no forward equivalent. Join key. Independent of the display name.",
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "description": "English item name. Empty when the id is past the name table.",
+            "type": "string"
+          },
+          "present": {
+            "description": "True when the id is in an inventory list or the held-item list. Item 0 is present so the empty slot stays in the table.",
+            "type": "boolean"
+          },
+          "holdable": {
+            "description": "True when this id is in the save's held-item list. Item 0 is holdable. Inventory membership alone does not make an item holdable.",
+            "type": "boolean"
+          },
+          "released": {
+            "description": "True when the item can legally sit in the general inventory. Item 0 is released. This is not a statement about the game's story.",
+            "type": "boolean"
+          },
+          "categories": {
+            "description": "PKHeX inventory type names, such as Medicine or Balls. Not a closed schema enum. Empty when the item is in no inventory list.",
+            "type": "array",
+            "items": {
+              "description": "One PKHeX InventoryType name.",
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "id",
+          "canonical_key",
+          "name",
+          "present",
+          "holdable",
+          "released",
+          "categories"
+        ],
+        "additionalProperties": false
+      },
+      "minProperties": 1
+    },
+    "$schema": {
+      "description": "Optional editor pointer to this schema. Use the canonical $id or a relative path ending in schemas/vanilla-v1/items.schema.json. The validator reads the bundled file and does not fetch the URL.",
+      "anyOf": [
+        {
+          "const": "https://flipper-pokemon.local/schemas/vanilla-v1/items.schema.json"
+        },
+        {
+          "type": "string",
+          "pattern": "(^|/)schemas/vanilla\\-v1/items\\.schema\\.json$"
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "entries"
+  ],
+  "additionalProperties": false
+}

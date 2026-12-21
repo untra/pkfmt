@@ -1,0 +1,1771 @@
+{
+ "$schema": "../../../../../schemas/romhack-v2/map-moves.schema.json",
+ "entries": {
+  "absorb": {
+   "action": "map",
+   "destination": {
+    "base_pp": 25,
+    "id": 71
+   }
+  },
+  "acid": {
+   "action": "map",
+   "destination": {
+    "base_pp": 30,
+    "id": 51
+   }
+  },
+  "acrobatics": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 512
+   }
+  },
+  "aerial-ace": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 332
+   }
+  },
+  "aeroblast": {
+   "action": "map",
+   "destination": {
+    "base_pp": 5,
+    "id": 177
+   }
+  },
+  "agility": {
+   "action": "map",
+   "destination": {
+    "base_pp": 30,
+    "id": 97
+   }
+  },
+  "air-slash": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 403
+   }
+  },
+  "amnesia": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 133
+   }
+  },
+  "ancientpower": {
+   "action": "map",
+   "destination": {
+    "base_pp": 5,
+    "id": 246
+   }
+  },
+  "aqua-jet": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 453
+   }
+  },
+  "aqua-tail": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 401
+   }
+  },
+  "astonish": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 310
+   }
+  },
+  "attract": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 213
+   }
+  },
+  "aura-sphere": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 396
+   }
+  },
+  "aurora-beam": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 62
+   }
+  },
+  "avalanche": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 419
+   }
+  },
+  "barrier": {
+   "action": "map",
+   "destination": {
+    "base_pp": 30,
+    "id": 112
+   }
+  },
+  "baton-pass": {
+   "action": "map",
+   "destination": {
+    "base_pp": 40,
+    "id": 226
+   }
+  },
+  "belly-drum": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 187
+   }
+  },
+  "bite": {
+   "action": "map",
+   "destination": {
+    "base_pp": 25,
+    "id": 44
+   }
+  },
+  "blizzard": {
+   "action": "map",
+   "destination": {
+    "base_pp": 5,
+    "id": 59
+   }
+  },
+  "body-slam": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 34
+   }
+  },
+  "bonemerang": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 155
+   }
+  },
+  "brave-bird": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 413
+   }
+  },
+  "brick-break": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 280
+   }
+  },
+  "bubble-beam": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 61
+   }
+  },
+  "bug-bite": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 450
+   }
+  },
+  "bug-buzz": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 405
+   }
+  },
+  "bulk-up": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 339
+   }
+  },
+  "bulldoze": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 523
+   }
+  },
+  "bullet-punch": {
+   "action": "map",
+   "destination": {
+    "base_pp": 30,
+    "id": 418
+   }
+  },
+  "calm-mind": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 347
+   }
+  },
+  "charm": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 204
+   }
+  },
+  "close-combat": {
+   "action": "map",
+   "destination": {
+    "base_pp": 5,
+    "id": 370
+   }
+  },
+  "confuse-ray": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 109
+   }
+  },
+  "confusion": {
+   "action": "map",
+   "destination": {
+    "base_pp": 25,
+    "id": 93
+   }
+  },
+  "conversion": {
+   "action": "map",
+   "destination": {
+    "base_pp": 30,
+    "id": 160
+   }
+  },
+  "counter": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 68
+   }
+  },
+  "crabhammer": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 152
+   }
+  },
+  "cross-chop": {
+   "action": "map",
+   "destination": {
+    "base_pp": 5,
+    "id": 238
+   }
+  },
+  "crunch": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 242
+   }
+  },
+  "curse": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 174
+   }
+  },
+  "cut": {
+   "action": "map",
+   "destination": {
+    "base_pp": 30,
+    "id": 15
+   }
+  },
+  "dark-pulse": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 399
+   }
+  },
+  "dazzlingleam": {
+   "action": "drop",
+   "reason": "DazzlinGleam is absent or unusable in the destination"
+  },
+  "defense-curl": {
+   "action": "map",
+   "destination": {
+    "base_pp": 40,
+    "id": 111
+   }
+  },
+  "destiny-bond": {
+   "action": "map",
+   "destination": {
+    "base_pp": 5,
+    "id": 194
+   }
+  },
+  "dig": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 91
+   }
+  },
+  "disable": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 50
+   }
+  },
+  "disarm-voice": {
+   "action": "drop",
+   "reason": "Disarm Voice is absent or unusable in the destination"
+  },
+  "dizzy-punch": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 146
+   }
+  },
+  "double-edge": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 38
+   }
+  },
+  "double-kick": {
+   "action": "map",
+   "destination": {
+    "base_pp": 30,
+    "id": 24
+   }
+  },
+  "double-team": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 104
+   }
+  },
+  "doubleslap": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 3
+   }
+  },
+  "dragon-claw": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 337
+   }
+  },
+  "dragon-dance": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 349
+   }
+  },
+  "dragon-pulse": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 406
+   }
+  },
+  "dragon-rage": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 82
+   }
+  },
+  "dragonbreath": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 225
+   }
+  },
+  "drain-punch": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 409
+   }
+  },
+  "drainingkiss": {
+   "action": "drop",
+   "reason": "DrainingKiss is absent or unusable in the destination"
+  },
+  "dream-eater": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 138
+   }
+  },
+  "drill-peck": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 65
+   }
+  },
+  "dynamicpunch": {
+   "action": "map",
+   "destination": {
+    "base_pp": 5,
+    "id": 223
+   }
+  },
+  "earth-power": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 414
+   }
+  },
+  "earthquake": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 89
+   }
+  },
+  "ember": {
+   "action": "map",
+   "destination": {
+    "base_pp": 25,
+    "id": 52
+   }
+  },
+  "encore": {
+   "action": "map",
+   "destination": {
+    "base_pp": 5,
+    "id": 227
+   }
+  },
+  "endure": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 203
+   }
+  },
+  "energy-ball": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 412
+   }
+  },
+  "explosion": {
+   "action": "map",
+   "destination": {
+    "base_pp": 5,
+    "id": 153
+   }
+  },
+  "extrasensory": {
+   "action": "map",
+   "destination": {
+    "base_pp": 30,
+    "id": 326
+   }
+  },
+  "extremespeed": {
+   "action": "map",
+   "destination": {
+    "base_pp": 5,
+    "id": 245
+   }
+  },
+  "facade": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 263
+   }
+  },
+  "false-swipe": {
+   "action": "map",
+   "destination": {
+    "base_pp": 40,
+    "id": 206
+   }
+  },
+  "feint-attack": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 185
+   }
+  },
+  "fire-blast": {
+   "action": "map",
+   "destination": {
+    "base_pp": 5,
+    "id": 126
+   }
+  },
+  "fire-punch": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 7
+   }
+  },
+  "fire-spin": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 83
+   }
+  },
+  "flame-charge": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 488
+   }
+  },
+  "flamethrower": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 53
+   }
+  },
+  "flare-blitz": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 394
+   }
+  },
+  "flash": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 148
+   }
+  },
+  "flash-cannon": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 430
+   }
+  },
+  "fly": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 19
+   }
+  },
+  "focus-blast": {
+   "action": "map",
+   "destination": {
+    "base_pp": 5,
+    "id": 411
+   }
+  },
+  "focus-energy": {
+   "action": "map",
+   "destination": {
+    "base_pp": 30,
+    "id": 116
+   }
+  },
+  "foresight": {
+   "action": "map",
+   "destination": {
+    "base_pp": 40,
+    "id": 193
+   }
+  },
+  "fresh-snack": {
+   "action": "drop",
+   "reason": "Fresh Snack is absent or unusable in the destination"
+  },
+  "fury-strikes": {
+   "action": "drop",
+   "reason": "Fury Strikes is absent or unusable in the destination"
+  },
+  "future-sight": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 248
+   }
+  },
+  "giga-drain": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 202
+   }
+  },
+  "giga-impact": {
+   "action": "map",
+   "destination": {
+    "base_pp": 5,
+    "id": 416
+   }
+  },
+  "glare": {
+   "action": "map",
+   "destination": {
+    "base_pp": 30,
+    "id": 137
+   }
+  },
+  "growl": {
+   "action": "map",
+   "destination": {
+    "base_pp": 40,
+    "id": 45
+   }
+  },
+  "growth": {
+   "action": "map",
+   "destination": {
+    "base_pp": 40,
+    "id": 74
+   }
+  },
+  "gunk-shot": {
+   "action": "map",
+   "destination": {
+    "base_pp": 5,
+    "id": 441
+   }
+  },
+  "gust": {
+   "action": "map",
+   "destination": {
+    "base_pp": 35,
+    "id": 16
+   }
+  },
+  "gyro-ball": {
+   "action": "map",
+   "destination": {
+    "base_pp": 5,
+    "id": 360
+   }
+  },
+  "hail": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 258
+   }
+  },
+  "haze": {
+   "action": "map",
+   "destination": {
+    "base_pp": 30,
+    "id": 114
+   }
+  },
+  "headbutt": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 29
+   }
+  },
+  "heal-bell": {
+   "action": "map",
+   "destination": {
+    "base_pp": 5,
+    "id": 215
+   }
+  },
+  "healinglight": {
+   "action": "drop",
+   "reason": "HealingLight is absent or unusable in the destination"
+  },
+  "hex": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 506
+   }
+  },
+  "hi-jump-kick": {
+   "action": "drop",
+   "reason": "Hi Jump Kick is absent or unusable in the destination"
+  },
+  "hidden-power": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 237
+   }
+  },
+  "hone-claws": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 468
+   }
+  },
+  "horn-attack": {
+   "action": "map",
+   "destination": {
+    "base_pp": 25,
+    "id": 30
+   }
+  },
+  "hurricane": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 542
+   }
+  },
+  "hydro-pump": {
+   "action": "map",
+   "destination": {
+    "base_pp": 5,
+    "id": 56
+   }
+  },
+  "hyper-beam": {
+   "action": "map",
+   "destination": {
+    "base_pp": 5,
+    "id": 63
+   }
+  },
+  "hyper-fang": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 158
+   }
+  },
+  "hyper-voice": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 304
+   }
+  },
+  "hypnosis": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 95
+   }
+  },
+  "ice-beam": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 58
+   }
+  },
+  "ice-punch": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 8
+   }
+  },
+  "ice-shard": {
+   "action": "map",
+   "destination": {
+    "base_pp": 30,
+    "id": 420
+   }
+  },
+  "icicle-crash": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 556
+   }
+  },
+  "icicle-spear": {
+   "action": "map",
+   "destination": {
+    "base_pp": 30,
+    "id": 333
+   }
+  },
+  "icy-wind": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 196
+   }
+  },
+  "iron-head": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 442
+   }
+  },
+  "iron-tail": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 231
+   }
+  },
+  "karate-chop": {
+   "action": "map",
+   "destination": {
+    "base_pp": 25,
+    "id": 2
+   }
+  },
+  "knock-off": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 282
+   }
+  },
+  "leech-life": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 141
+   }
+  },
+  "leech-seed": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 73
+   }
+  },
+  "leer": {
+   "action": "map",
+   "destination": {
+    "base_pp": 30,
+    "id": 43
+   }
+  },
+  "lick": {
+   "action": "map",
+   "destination": {
+    "base_pp": 30,
+    "id": 122
+   }
+  },
+  "light-screen": {
+   "action": "map",
+   "destination": {
+    "base_pp": 30,
+    "id": 113
+   }
+  },
+  "low-kick": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 67
+   }
+  },
+  "mach-punch": {
+   "action": "map",
+   "destination": {
+    "base_pp": 30,
+    "id": 183
+   }
+  },
+  "magnitude": {
+   "action": "map",
+   "destination": {
+    "base_pp": 30,
+    "id": 222
+   }
+  },
+  "mean-look": {
+   "action": "map",
+   "destination": {
+    "base_pp": 5,
+    "id": 212
+   }
+  },
+  "mega-drain": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 72
+   }
+  },
+  "megahorn": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 224
+   }
+  },
+  "metal-claw": {
+   "action": "map",
+   "destination": {
+    "base_pp": 35,
+    "id": 232
+   }
+  },
+  "metronome": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 118
+   }
+  },
+  "minimize": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 107
+   }
+  },
+  "mirror-coat": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 243
+   }
+  },
+  "moonblast": {
+   "action": "drop",
+   "reason": "Moonblast is absent or unusable in the destination"
+  },
+  "mud-slap": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 189
+   }
+  },
+  "nasty-plot": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 417
+   }
+  },
+  "night-shade": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 101
+   }
+  },
+  "night-slash": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 400
+   }
+  },
+  "no-move": {
+   "action": "map",
+   "destination": {
+    "base_pp": 0,
+    "id": 0
+   }
+  },
+  "octazooka": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 190
+   }
+  },
+  "outrage": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 200
+   }
+  },
+  "pain-split": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 220
+   }
+  },
+  "pay-day": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 6
+   }
+  },
+  "peck": {
+   "action": "map",
+   "destination": {
+    "base_pp": 35,
+    "id": 64
+   }
+  },
+  "perish-song": {
+   "action": "map",
+   "destination": {
+    "base_pp": 5,
+    "id": 195
+   }
+  },
+  "petal-dance": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 80
+   }
+  },
+  "pin-missile": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 42
+   }
+  },
+  "play-rough": {
+   "action": "drop",
+   "reason": "Play Rough is absent or unusable in the destination"
+  },
+  "poison-jab": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 398
+   }
+  },
+  "poison-sting": {
+   "action": "map",
+   "destination": {
+    "base_pp": 35,
+    "id": 40
+   }
+  },
+  "poisonpowder": {
+   "action": "map",
+   "destination": {
+    "base_pp": 35,
+    "id": 77
+   }
+  },
+  "power-gem": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 408
+   }
+  },
+  "power-whip": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 438
+   }
+  },
+  "protect": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 182
+   }
+  },
+  "psybeam": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 60
+   }
+  },
+  "psychic": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 94
+   }
+  },
+  "psystrike": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 540
+   }
+  },
+  "pursuit": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 228
+   }
+  },
+  "quick-attack": {
+   "action": "map",
+   "destination": {
+    "base_pp": 30,
+    "id": 98
+   }
+  },
+  "rage": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 99
+   }
+  },
+  "rain-dance": {
+   "action": "map",
+   "destination": {
+    "base_pp": 5,
+    "id": 240
+   }
+  },
+  "rapid-spin": {
+   "action": "map",
+   "destination": {
+    "base_pp": 40,
+    "id": 229
+   }
+  },
+  "razor-leaf": {
+   "action": "map",
+   "destination": {
+    "base_pp": 25,
+    "id": 75
+   }
+  },
+  "recover": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 105
+   }
+  },
+  "reflect": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 115
+   }
+  },
+  "rest": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 156
+   }
+  },
+  "return": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 216
+   }
+  },
+  "reversal": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 179
+   }
+  },
+  "roar": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 46
+   }
+  },
+  "rock-blast": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 350
+   }
+  },
+  "rock-slide": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 157
+   }
+  },
+  "rock-throw": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 88
+   }
+  },
+  "rollout": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 205
+   }
+  },
+  "roost": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 355
+   }
+  },
+  "sacred-fire": {
+   "action": "map",
+   "destination": {
+    "base_pp": 5,
+    "id": 221
+   }
+  },
+  "safeguard": {
+   "action": "map",
+   "destination": {
+    "base_pp": 25,
+    "id": 219
+   }
+  },
+  "sandstorm": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 201
+   }
+  },
+  "scald": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 503
+   }
+  },
+  "scary-face": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 184
+   }
+  },
+  "scratch": {
+   "action": "map",
+   "destination": {
+    "base_pp": 35,
+    "id": 10
+   }
+  },
+  "screech": {
+   "action": "map",
+   "destination": {
+    "base_pp": 40,
+    "id": 103
+   }
+  },
+  "seed-bomb": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 402
+   }
+  },
+  "seismic-toss": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 69
+   }
+  },
+  "shadow-ball": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 247
+   }
+  },
+  "shadow-claw": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 421
+   }
+  },
+  "shell-smash": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 504
+   }
+  },
+  "sing": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 47
+   }
+  },
+  "sketch": {
+   "action": "map",
+   "destination": {
+    "base_pp": 1,
+    "id": 166
+   }
+  },
+  "skill-swap": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 285
+   }
+  },
+  "slash": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 163
+   }
+  },
+  "sleep-powder": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 79
+   }
+  },
+  "sleep-talk": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 214
+   }
+  },
+  "sludge-bomb": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 188
+   }
+  },
+  "smokescreen": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 108
+   }
+  },
+  "solar-beam": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 76
+   }
+  },
+  "sonic-boom": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 49
+   }
+  },
+  "spark": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 209
+   }
+  },
+  "spikes": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 191
+   }
+  },
+  "splash": {
+   "action": "map",
+   "destination": {
+    "base_pp": 40,
+    "id": 150
+   }
+  },
+  "spore": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 147
+   }
+  },
+  "steel-wing": {
+   "action": "map",
+   "destination": {
+    "base_pp": 25,
+    "id": 211
+   }
+  },
+  "stomp": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 23
+   }
+  },
+  "stone-edge": {
+   "action": "map",
+   "destination": {
+    "base_pp": 5,
+    "id": 444
+   }
+  },
+  "strength": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 70
+   }
+  },
+  "string-shot": {
+   "action": "map",
+   "destination": {
+    "base_pp": 40,
+    "id": 81
+   }
+  },
+  "struggle": {
+   "action": "map",
+   "destination": {
+    "base_pp": 1,
+    "id": 165
+   }
+  },
+  "stun-spore": {
+   "action": "map",
+   "destination": {
+    "base_pp": 30,
+    "id": 78
+   }
+  },
+  "substitute": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 164
+   }
+  },
+  "sucker-punch": {
+   "action": "map",
+   "destination": {
+    "base_pp": 5,
+    "id": 389
+   }
+  },
+  "sunny-day": {
+   "action": "map",
+   "destination": {
+    "base_pp": 5,
+    "id": 241
+   }
+  },
+  "super-fang": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 162
+   }
+  },
+  "supersonic": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 48
+   }
+  },
+  "surf": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 57
+   }
+  },
+  "swagger": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 207
+   }
+  },
+  "sweet-kiss": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 186
+   }
+  },
+  "swift": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 129
+   }
+  },
+  "swords-dance": {
+   "action": "map",
+   "destination": {
+    "base_pp": 30,
+    "id": 14
+   }
+  },
+  "tackle": {
+   "action": "map",
+   "destination": {
+    "base_pp": 35,
+    "id": 33
+   }
+  },
+  "take-down": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 36
+   }
+  },
+  "teleport": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 100
+   }
+  },
+  "thief": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 168
+   }
+  },
+  "thrash": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 37
+   }
+  },
+  "thunder": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 87
+   }
+  },
+  "thunder-wave": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 86
+   }
+  },
+  "thunderbolt": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 85
+   }
+  },
+  "thunderpunch": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 9
+   }
+  },
+  "thundershock": {
+   "action": "map",
+   "destination": {
+    "base_pp": 30,
+    "id": 84
+   }
+  },
+  "toxic": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 92
+   }
+  },
+  "toxic-spikes": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 390
+   }
+  },
+  "transform": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 144
+   }
+  },
+  "tri-attack": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 161
+   }
+  },
+  "trick": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 271
+   }
+  },
+  "trick-room": {
+   "action": "map",
+   "destination": {
+    "base_pp": 5,
+    "id": 433
+   }
+  },
+  "u-turn": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 369
+   }
+  },
+  "venoshock": {
+   "action": "map",
+   "destination": {
+    "base_pp": 10,
+    "id": 474
+   }
+  },
+  "vine-whip": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 22
+   }
+  },
+  "volt-switch": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 521
+   }
+  },
+  "water-gun": {
+   "action": "map",
+   "destination": {
+    "base_pp": 25,
+    "id": 55
+   }
+  },
+  "water-pulse": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 352
+   }
+  },
+  "waterfall": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 127
+   }
+  },
+  "whirlpool": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 250
+   }
+  },
+  "wild-charge": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 528
+   }
+  },
+  "will-o-wisp": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 261
+   }
+  },
+  "wing-attack": {
+   "action": "map",
+   "destination": {
+    "base_pp": 35,
+    "id": 17
+   }
+  },
+  "wrap": {
+   "action": "map",
+   "destination": {
+    "base_pp": 20,
+    "id": 35
+   }
+  },
+  "x-scissor": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 404
+   }
+  },
+  "zap-cannon": {
+   "action": "map",
+   "destination": {
+    "base_pp": 5,
+    "id": 192
+   }
+  },
+  "zen-headbutt": {
+   "action": "map",
+   "destination": {
+    "base_pp": 15,
+    "id": 428
+   }
+  }
+ },
+ "schema_version": 2
+}

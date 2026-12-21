@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/romhack-v2/source-items.schema.json",
+  "schema_version": 2,
+  "entries": {
+    "none": {
+      "name": "No item",
+      "encoded_id": 0,
+      "kind": "empty",
+      "official_key": "item:0"
+    },
+    "poke-ball": {
+      "name": "Poke Ball",
+      "encoded_id": 1,
+      "kind": "ball",
+      "official_key": "item:4"
+    },
+    "moon-charm": {
+      "name": "Moon Charm",
+      "encoded_id": 22,
+      "kind": "item"
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flipper-pokemon.local/schemas/romhack-v1/source-moves.schema.json",
+  "title": "source-moves",
+  "description": "Source move catalog, including the single empty move. Numeric ids belong to the source ROM. This file does not certify learnsets or encounter legality.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "description": "Document contract version. Only the const is valid for this schema file.",
+      "const": 1
+    },
+    "entries": {
+      "description": "Source moves. Encoded ids are unique. Exactly one entry has kind empty.",
+      "type": "object",
+      "propertyNames": {
+        "description": "Stable entry key. A letter, then lowercase letters, digits, underscore, dot, or hyphen. Display names are not keys.",
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_.-]*$"
+      },
+      "additionalProperties": {
+        "description": "One source move.",
+        "type": "object",
+        "properties": {
+          "name": {
+            "description": "Display name from the source ROM.",
+            "type": "string",
+            "minLength": 1
+          },
+          "encoded_id": {
+            "description": "Move id in the source ROM.",
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 4294967295
+          },
+          "kind": {
+            "description": "move: a real move. empty: the single empty move, encoded id 0 and base PP 0. Map the empty move to destination id 0. Any other move sent to id 0 is invalid; use drop.",
+            "enum": [
+              "move",
+              "empty"
+            ]
+          },
+          "base_pp": {
+            "description": "Base PP before PP Ups, 0 through 255. The empty move is 0. This is not current PP.",
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 255
+          }
+        },
+        "required": [
+          "name",
+          "encoded_id",
+          "kind",
+          "base_pp"
+        ],
+        "additionalProperties": false
+      },
+      "minProperties": 1
+    },
+    "$schema": {
+      "description": "Optional editor pointer to this schema. Use the canonical $id or a relative path ending in schemas/romhack-v1/source-moves.schema.json. The validator reads the bundled file and does not fetch the URL.",
+      "anyOf": [
+        {
+          "const": "https://flipper-pokemon.local/schemas/romhack-v1/source-moves.schema.json"
+        },
+        {
+          "type": "string",
+          "pattern": "(^|/)schemas/romhack\\-v1/source\\-moves\\.schema\\.json$"
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "entries"
+  ],
+  "additionalProperties": false
+}

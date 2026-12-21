@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flipper-pokemon.local/schemas/vanilla-v1/moves.schema.json",
+  "description": "Vanilla move ids for one destination baseline, including empty and dummied rows. This file does not certify learnsets or encounter legality.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "description": "Document contract version. Only the const is valid for this schema file.",
+      "const": 1
+    },
+    "entries": {
+      "description": "Move rows keyed by decimal id, including id 0 and dummied moves.",
+      "type": "object",
+      "propertyNames": {
+        "description": "Decimal move id.",
+        "pattern": "^(0|[1-9][0-9]*)$"
+      },
+      "additionalProperties": {
+        "description": "One move.",
+        "type": "object",
+        "properties": {
+          "id": {
+            "description": "Move id stored by this baseline.",
+            "type": "integer",
+            "minimum": 0
+          },
+          "canonical_key": {
+            "description": "move:<id>. Join key. Independent of the display name.",
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "description": "English move name.",
+            "type": "string"
+          },
+          "base_pp": {
+            "description": "Base PP before PP Ups. A mapping that claims a different base PP is rejected.",
+            "type": "integer",
+            "minimum": 0
+          },
+          "pp_ups": {
+            "description": "True when this move can receive PP Ups. False for move 0 and for moves upstream marks ineligible.",
+            "type": "boolean"
+          },
+          "knowable": {
+            "description": "True when upstream says the move can be known. This is not a species learnset check.",
+            "type": "boolean"
+          },
+          "usable": {
+            "description": "True when the move is knowable and not dummied. Unusable moves are rejected as map destinations.",
+            "type": "boolean"
+          },
+          "dummied": {
+            "description": "True when upstream marks the move dummied in this context.",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "id",
+          "canonical_key",
+          "name",
+          "base_pp",
+          "pp_ups",
+          "knowable",
+          "usable",
+          "dummied"
+        ],
+        "additionalProperties": false
+      },
+      "minProperties": 1
+    },
+    "$schema": {
+      "description": "Optional editor pointer to this schema. Use the canonical $id or a relative path ending in schemas/vanilla-v1/moves.schema.json. The validator reads the bundled file and does not fetch the URL.",
+      "anyOf": [
+        {
+          "const": "https://flipper-pokemon.local/schemas/vanilla-v1/moves.schema.json"
+        },
+        {
+          "type": "string",
+          "pattern": "(^|/)schemas/vanilla\\-v1/moves\\.schema\\.json$"
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "entries"
+  ],
+  "additionalProperties": false
+}

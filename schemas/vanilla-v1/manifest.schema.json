@@ -1,0 +1,164 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flipper-pokemon.local/schemas/vanilla-v1/manifest.schema.json",
+  "description": "Vanilla catalog manifest. It pins the baseline, the PKHeX commit, the generator hash, and the SHA-256 of the other nine documents. The manifest hash is not listed inside the file.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "description": "Document contract version. Only the const is valid for this schema file.",
+      "const": 1
+    },
+    "catalog_id": {
+      "description": "Bundled baseline id. pk3-emerald, pk4-hgss, pk5-b2w2, or pk9-sv. Packs pin this id; they do not choose a path.",
+      "enum": [
+        "pk3-emerald",
+        "pk4-hgss",
+        "pk5-b2w2",
+        "pk9-sv"
+      ]
+    },
+    "revision": {
+      "description": "Catalog revision. Increment when the extracted documents change, then update every pack that pins this catalog.",
+      "type": "integer",
+      "minimum": 1
+    },
+    "format": {
+      "description": "Stored-file family of this baseline. pk3: Generation III. pk4: Generation IV. pk5: Generation V. pk9: Generation IX.",
+      "enum": [
+        "pk3",
+        "pk4",
+        "pk5",
+        "pk9"
+      ]
+    },
+    "ruleset": {
+      "description": "Game ruleset, such as emerald, hgss, b2w2, or sv.",
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "description": "PKHeX checkout this catalog was extracted from.",
+      "type": "object",
+      "properties": {
+        "repository": {
+          "description": "Upstream repository URL.",
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "description": "40-character commit id. The extractor refuses any other checkout.",
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "license": {
+          "description": "License of the upstream sources.",
+          "type": "string",
+          "minLength": 1
+        },
+        "input_tree_sha256": {
+          "description": "SHA-256 of the tracked PKHeX inputs the extractor read. It detects a dirty tree.",
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "repository",
+        "revision",
+        "license",
+        "input_tree_sha256"
+      ],
+      "additionalProperties": false
+    },
+    "generator_sha256": {
+      "description": "SHA-256 of the generator sources. A generator edit changes this even when the Pokemon facts do not.",
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "files": {
+      "description": "SHA-256 of the other nine catalog documents. The manifest is not included.",
+      "type": "object",
+      "properties": {
+        "capabilities.json": {
+          "description": "Hash of capabilities.json.",
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "species-forms.json": {
+          "description": "Hash of species-forms.json.",
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "personal.json": {
+          "description": "Hash of personal.json.",
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "moves.json": {
+          "description": "Hash of moves.json.",
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "items.json": {
+          "description": "Hash of items.json.",
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "abilities.json": {
+          "description": "Hash of abilities.json.",
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "balls.json": {
+          "description": "Hash of balls.json.",
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "locations.json": {
+          "description": "Hash of locations.json.",
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "field-values.json": {
+          "description": "Hash of field-values.json.",
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "capabilities.json",
+        "species-forms.json",
+        "personal.json",
+        "moves.json",
+        "items.json",
+        "abilities.json",
+        "balls.json",
+        "locations.json",
+        "field-values.json"
+      ],
+      "additionalProperties": false
+    },
+    "$schema": {
+      "description": "Optional editor pointer to this schema. Use the canonical $id or a relative path ending in schemas/vanilla-v1/manifest.schema.json. The validator reads the bundled file and does not fetch the URL.",
+      "anyOf": [
+        {
+          "const": "https://flipper-pokemon.local/schemas/vanilla-v1/manifest.schema.json"
+        },
+        {
+          "type": "string",
+          "pattern": "(^|/)schemas/vanilla\\-v1/manifest\\.schema\\.json$"
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "catalog_id",
+    "revision",
+    "format",
+    "ruleset",
+    "source",
+    "generator_sha256",
+    "files"
+  ],
+  "additionalProperties": false
+}

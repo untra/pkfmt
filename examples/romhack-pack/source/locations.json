@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/romhack-v2/source-locations.schema.json",
+  "schema_version": 2,
+  "entries": {
+    "new-bark": {
+      "name": "New Bark Town",
+      "encoded_id": 10,
+      "region": "Johto",
+      "official_key": "location:pk4:126"
+    },
+    "moon-grove": {
+      "name": "Moon Grove",
+      "encoded_id": 11,
+      "region": "Johto"
+    }
+  }
+}

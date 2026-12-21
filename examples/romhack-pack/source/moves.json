@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/romhack-v2/source-moves.schema.json",
+  "schema_version": 2,
+  "entries": {
+    "none": {
+      "name": "No move",
+      "encoded_id": 0,
+      "kind": "empty",
+      "base_pp": 0,
+      "official_key": "move:0"
+    },
+    "tackle": {
+      "name": "Tackle",
+      "encoded_id": 19,
+      "kind": "move",
+      "base_pp": 35,
+      "official_key": "move:33"
+    },
+    "dazzling-gleam": {
+      "name": "Dazzling Gleam",
+      "encoded_id": 1,
+      "kind": "move",
+      "base_pp": 10,
+      "official_key": "move:605"
+    }
+  }
+}

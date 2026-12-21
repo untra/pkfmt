@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flipper-pokemon.local/schemas/vanilla-v1/locations.schema.json",
+  "description": "Location ids for one destination baseline. A location key includes the format namespace and is not the same id in another generation. This file does not certify learnsets or encounter legality.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "description": "Document contract version. Only the const is valid for this schema file.",
+      "const": 1
+    },
+    "entries": {
+      "description": "Location rows keyed by decimal id. Other generations' places may appear and still be non-native.",
+      "type": "object",
+      "propertyNames": {
+        "description": "Decimal location id in this format only.",
+        "pattern": "^(0|[1-9][0-9]*)$"
+      },
+      "additionalProperties": {
+        "description": "One location.",
+        "type": "object",
+        "properties": {
+          "id": {
+            "description": "Location id in this format. The same number in another format is a different place.",
+            "type": "integer",
+            "minimum": 0
+          },
+          "canonical_key": {
+            "description": "location:<format>:<id>. Join key. Independent of the display name.",
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "description": "Upstream location label.",
+            "type": "string"
+          },
+          "native": {
+            "description": "True when this id is a met location of this baseline. This is the upstream met-location test, not a guess from the name.",
+            "type": "boolean"
+          },
+          "role": {
+            "description": "ordinary: native met location. special: leftover row, including towns from other games that appear in the list. placeholder: name starts with Faraway place. event: upstream event-location helper for this generation. transfer: the Generation III location in Generation IV, or the Generation IV location in Generation V. Later tests override earlier ones.",
+            "enum": [
+              "ordinary",
+              "special",
+              "placeholder",
+              "event",
+              "transfer"
+            ]
+          },
+          "origin_games": {
+            "description": "Origin game ids allowed to use this location for a synthetic origin. Filled for native, placeholder, and event rows. Empty otherwise. Not a history of transfer origins.",
+            "type": "array",
+            "items": {
+              "description": "One origin game id.",
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "namespace_id": {
+            "description": "Format namespace of this id. pk3: Generation III. pk4: Generation IV. pk5: Generation V. pk9: Generation IX. location:pk4:126 is not location 126 in another format.",
+            "enum": [
+              "pk3",
+              "pk4",
+              "pk5",
+              "pk9"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "canonical_key",
+          "name",
+          "native",
+          "role",
+          "origin_games",
+          "namespace_id"
+        ],
+        "additionalProperties": false
+      },
+      "minProperties": 1
+    },
+    "$schema": {
+      "description": "Optional editor pointer to this schema. Use the canonical $id or a relative path ending in schemas/vanilla-v1/locations.schema.json. The validator reads the bundled file and does not fetch the URL.",
+      "anyOf": [
+        {
+          "const": "https://flipper-pokemon.local/schemas/vanilla-v1/locations.schema.json"
+        },
+        {
+          "type": "string",
+          "pattern": "(^|/)schemas/vanilla\\-v1/locations\\.schema\\.json$"
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "entries"
+  ],
+  "additionalProperties": false
+}

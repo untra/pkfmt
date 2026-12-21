@@ -1,0 +1,172 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flipper-pokemon.local/schemas/romhack-v1/map-abilities.schema.json",
+  "title": "map-abilities",
+  "description": "Ability decision for every source species/form and every source slot. This file does not certify learnsets or encounter legality.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "description": "Document contract version. Only the const is valid for this schema file.",
+      "const": 1
+    },
+    "entries": {
+      "description": "Outer key is the source species/form. Inner key is the source slot number as a decimal string.",
+      "type": "object",
+      "propertyNames": {
+        "description": "Source species/form key.",
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_.-]*$"
+      },
+      "additionalProperties": {
+        "description": "Slot outcomes for one source species/form. An empty object is allowed only when that form has no slots to resolve.",
+        "type": "object",
+        "propertyNames": {
+          "description": "Source slot number, decimal, without a leading zero.",
+          "pattern": "^[1-9][0-9]*$"
+        },
+        "additionalProperties": {
+          "description": "map, replace, or refuse for one ability slot.",
+          "oneOf": [
+            {
+              "description": "Write this ability id and slot.",
+              "type": "object",
+              "properties": {
+                "action": {
+                  "description": "Use the destination as the unchanged identity. A reason is not required.",
+                  "const": "map"
+                },
+                "warnings": {
+                  "description": "Optional author-known mismatches. They do not change the action and cannot hide a validation error.",
+                  "$ref": "common.schema.json#/$defs/warnings"
+                },
+                "destination": {
+                  "description": "Destination values written for this action. The id is the destination ability id.",
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "description": "Destination id in this target format's own numbering. It is not a source encoded id and not a National Dex number.",
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 65535
+                    },
+                    "slot": {
+                      "description": "Destination ability slot. 1 and 2 are the normal slots. hidden is the hidden-ability slot. PK3 and PK4 cannot select hidden.",
+                      "enum": [
+                        1,
+                        2,
+                        "hidden"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "slot"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "required": [
+                "action",
+                "destination"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "description": "Write a different ability or a different slot kind, such as hidden ability becoming a normal slot. Explain both losses.",
+              "type": "object",
+              "properties": {
+                "action": {
+                  "description": "Send this entry to a different destination. A nonempty reason is required.",
+                  "const": "replace"
+                },
+                "warnings": {
+                  "description": "Optional author-known mismatches. They do not change the action and cannot hide a validation error.",
+                  "$ref": "common.schema.json#/$defs/warnings"
+                },
+                "destination": {
+                  "description": "Destination values written for this action. The id is the destination ability id.",
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "description": "Destination id in this target format's own numbering. It is not a source encoded id and not a National Dex number.",
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 65535
+                    },
+                    "slot": {
+                      "description": "Destination ability slot. 1 and 2 are the normal slots. hidden is the hidden-ability slot. PK3 and PK4 cannot select hidden.",
+                      "enum": [
+                        1,
+                        2,
+                        "hidden"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "slot"
+                  ],
+                  "additionalProperties": false
+                },
+                "reason": {
+                  "description": "Nonempty explanation of this action. The assessor copies it into the conversion report.",
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "action",
+                "destination",
+                "reason"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "description": "Do not export an ability for this slot.",
+              "type": "object",
+              "properties": {
+                "action": {
+                  "description": "Do not export this entry. A nonempty reason is required.",
+                  "const": "refuse"
+                },
+                "warnings": {
+                  "description": "Optional author-known mismatches. They do not change the action and cannot hide a validation error.",
+                  "$ref": "common.schema.json#/$defs/warnings"
+                },
+                "reason": {
+                  "description": "Nonempty explanation of this action. The assessor copies it into the conversion report.",
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "action",
+                "reason"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "minProperties": 0
+      },
+      "minProperties": 1
+    },
+    "$schema": {
+      "description": "Optional editor pointer to this schema. Use the canonical $id or a relative path ending in schemas/romhack-v1/map-abilities.schema.json. The validator reads the bundled file and does not fetch the URL.",
+      "anyOf": [
+        {
+          "const": "https://flipper-pokemon.local/schemas/romhack-v1/map-abilities.schema.json"
+        },
+        {
+          "type": "string",
+          "pattern": "(^|/)schemas/romhack\\-v1/map\\-abilities\\.schema\\.json$"
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "entries"
+  ],
+  "additionalProperties": false
+}

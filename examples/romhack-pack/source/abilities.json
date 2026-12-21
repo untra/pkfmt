@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/romhack-v2/source-abilities.schema.json",
+  "schema_version": 2,
+  "entries": {
+    "blaze": {
+      "name": "Blaze",
+      "encoded_id": 10,
+      "official_key": "ability:66"
+    },
+    "flash-fire": {
+      "name": "Flash Fire",
+      "encoded_id": 11,
+      "official_key": "ability:18"
+    },
+    "poison-touch": {
+      "name": "Poison Touch",
+      "encoded_id": 12,
+      "official_key": "ability:143"
+    },
+    "vital-spirit": {
+      "name": "Vital Spirit",
+      "encoded_id": 13,
+      "official_key": "ability:72"
+    }
+  }
+}

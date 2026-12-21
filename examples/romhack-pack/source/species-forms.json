@@ -1,0 +1,68 @@
+{
+  "$schema": "../../../schemas/romhack-v2/source-species-forms.schema.json",
+  "schema_version": 2,
+  "entries": {
+    "cyndaquil": {
+      "name": "Cyndaquil",
+      "encoded": {
+        "species": 17,
+        "form": 0
+      },
+      "kind": "base",
+      "official": {
+        "national": 155,
+        "form": 0
+      },
+      "ability_slots": [
+        {
+          "slot": 1,
+          "ability": "blaze",
+          "hidden": false
+        },
+        {
+          "slot": 3,
+          "ability": "flash-fire",
+          "hidden": true
+        }
+      ]
+    },
+    "grimer-alola": {
+      "name": "Alolan Grimer",
+      "encoded": {
+        "species": 88,
+        "form": 2
+      },
+      "kind": "regional",
+      "official": {
+        "national": 88,
+        "form": 1
+      },
+      "ability_slots": [
+        {
+          "slot": 1,
+          "ability": "poison-touch",
+          "hidden": false
+        }
+      ]
+    },
+    "annihilape": {
+      "name": "Annihilape",
+      "encoded": {
+        "species": 300,
+        "form": 0
+      },
+      "kind": "base",
+      "official": {
+        "national": 979,
+        "form": 0
+      },
+      "ability_slots": [
+        {
+          "slot": 1,
+          "ability": "vital-spirit",
+          "hidden": false
+        }
+      ]
+    }
+  }
+}

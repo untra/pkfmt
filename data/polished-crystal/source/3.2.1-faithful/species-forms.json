@@ -1,0 +1,11345 @@
+{
+ "$schema": "../../../../schemas/romhack-v2/source-species-forms.schema.json",
+ "entries": {
+  "abra": {
+   "ability_slots": [
+    {
+     "ability": "synchronize",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "magic-guard",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "trace",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 63
+   },
+   "kind": "base",
+   "name": "Abra",
+   "official": {
+    "form": 0,
+    "national": 63
+   }
+  },
+  "aerodactyl": {
+   "ability_slots": [
+    {
+     "ability": "rock-head",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "unnerve",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "tough-claws",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 142
+   },
+   "kind": "base",
+   "name": "Aerodactyl",
+   "official": {
+    "form": 0,
+    "national": 142
+   }
+  },
+  "aipom": {
+   "ability_slots": [
+    {
+     "ability": "run-away",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "pickup",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "skill-link",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 190
+   },
+   "kind": "base",
+   "name": "Aipom",
+   "official": {
+    "form": 0,
+    "national": 190
+   }
+  },
+  "alakazam": {
+   "ability_slots": [
+    {
+     "ability": "synchronize",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "magic-guard",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "trace",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 65
+   },
+   "kind": "base",
+   "name": "Alakazam",
+   "official": {
+    "form": 0,
+    "national": 65
+   }
+  },
+  "ambipom": {
+   "ability_slots": [
+    {
+     "ability": "technician",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "pickup",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "skill-link",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 254
+   },
+   "kind": "base",
+   "name": "Ambipom",
+   "official": {
+    "form": 0,
+    "national": 424
+   }
+  },
+  "ampharos": {
+   "ability_slots": [
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "mold-breaker",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 181
+   },
+   "kind": "base",
+   "name": "Ampharos",
+   "official": {
+    "form": 0,
+    "national": 181
+   }
+  },
+  "annihilape": {
+   "ability_slots": [
+    {
+     "ability": "vital-spirit",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "inner-focus",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "defiant",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 291
+   },
+   "kind": "base",
+   "name": "Annihilape",
+   "official": {
+    "form": 0,
+    "national": 979
+   }
+  },
+  "arbok-agatha-pattern": {
+   "ability_slots": [
+    {
+     "ability": "intimidate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "shed-skin",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "unnerve",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 4,
+    "species": 24
+   },
+   "kind": "cosmetic",
+   "name": "Arbok",
+   "official": {
+    "form": 0,
+    "national": 24
+   }
+  },
+  "arbok-ariana-pattern": {
+   "ability_slots": [
+    {
+     "ability": "intimidate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "shed-skin",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "unnerve",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 5,
+    "species": 24
+   },
+   "kind": "cosmetic",
+   "name": "Arbok",
+   "official": {
+    "form": 0,
+    "national": 24
+   }
+  },
+  "arbok-johto-pattern": {
+   "ability_slots": [
+    {
+     "ability": "intimidate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "shed-skin",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "unnerve",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 24
+   },
+   "kind": "cosmetic",
+   "name": "Arbok",
+   "official": {
+    "form": 0,
+    "national": 24
+   }
+  },
+  "arbok-kanto-pattern": {
+   "ability_slots": [
+    {
+     "ability": "intimidate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "shed-skin",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "unnerve",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 2,
+    "species": 24
+   },
+   "kind": "cosmetic",
+   "name": "Arbok",
+   "official": {
+    "form": 0,
+    "national": 24
+   }
+  },
+  "arbok-koga-pattern": {
+   "ability_slots": [
+    {
+     "ability": "intimidate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "shed-skin",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "unnerve",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 3,
+    "species": 24
+   },
+   "kind": "cosmetic",
+   "name": "Arbok",
+   "official": {
+    "form": 0,
+    "national": 24
+   }
+  },
+  "arcanine": {
+   "ability_slots": [
+    {
+     "ability": "intimidate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "flash-fire",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "justified",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 59
+   },
+   "kind": "base",
+   "name": "Arcanine",
+   "official": {
+    "form": 0,
+    "national": 59
+   }
+  },
+  "arcanine-hisuian": {
+   "ability_slots": [
+    {
+     "ability": "intimidate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "flash-fire",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rock-head",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 4,
+    "species": 59
+   },
+   "kind": "regional",
+   "name": "Arcanine",
+   "official": {
+    "form": 1,
+    "national": 59
+   }
+  },
+  "ariados": {
+   "ability_slots": [
+    {
+     "ability": "swarm",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "insomnia",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sniper",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 168
+   },
+   "kind": "base",
+   "name": "Ariados",
+   "official": {
+    "form": 0,
+    "national": 168
+   }
+  },
+  "articuno": {
+   "ability_slots": [
+    {
+     "ability": "pressure",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "pressure",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "snow-cloak",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 144
+   },
+   "kind": "base",
+   "name": "Articuno",
+   "official": {
+    "form": 0,
+    "national": 144
+   }
+  },
+  "articuno-galarian": {
+   "ability_slots": [
+    {
+     "ability": "competitive",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "competitive",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "competitive",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 3,
+    "species": 144
+   },
+   "kind": "regional",
+   "name": "Articuno",
+   "official": {
+    "form": 1,
+    "national": 144
+   }
+  },
+  "azumarill": {
+   "ability_slots": [
+    {
+     "ability": "thick-fat",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "huge-power",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sap-sipper",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 184
+   },
+   "kind": "base",
+   "name": "Azumarill",
+   "official": {
+    "form": 0,
+    "national": 184
+   }
+  },
+  "azurill": {
+   "ability_slots": [
+    {
+     "ability": "thick-fat",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "huge-power",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sap-sipper",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 252
+   },
+   "kind": "base",
+   "name": "Azurill",
+   "official": {
+    "form": 0,
+    "national": 298
+   }
+  },
+  "bayleef": {
+   "ability_slots": [
+    {
+     "ability": "overgrow",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "overgrow",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "leaf-guard",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 153
+   },
+   "kind": "base",
+   "name": "Bayleef",
+   "official": {
+    "form": 0,
+    "national": 153
+   }
+  },
+  "beedrill": {
+   "ability_slots": [
+    {
+     "ability": "swarm",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "sniper",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "adaptability",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 15
+   },
+   "kind": "base",
+   "name": "Beedrill",
+   "official": {
+    "form": 0,
+    "national": 15
+   }
+  },
+  "bellossom": {
+   "ability_slots": [
+    {
+     "ability": "chlorophyll",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "chlorophyll",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "chlorophyll",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 182
+   },
+   "kind": "base",
+   "name": "Bellossom",
+   "official": {
+    "form": 0,
+    "national": 182
+   }
+  },
+  "bellsprout": {
+   "ability_slots": [
+    {
+     "ability": "chlorophyll",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "chlorophyll",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "gluttony",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 69
+   },
+   "kind": "base",
+   "name": "Bellsprout",
+   "official": {
+    "form": 0,
+    "national": 69
+   }
+  },
+  "blastoise": {
+   "ability_slots": [
+    {
+     "ability": "torrent",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "rain-dish",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "mega-launcher",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 9
+   },
+   "kind": "base",
+   "name": "Blastoise",
+   "official": {
+    "form": 0,
+    "national": 9
+   }
+  },
+  "blissey": {
+   "ability_slots": [
+    {
+     "ability": "natural-cure",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "serene-grace",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "natural-cure",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 242
+   },
+   "kind": "base",
+   "name": "Blissey",
+   "official": {
+    "form": 0,
+    "national": 242
+   }
+  },
+  "bonsly": {
+   "ability_slots": [
+    {
+     "ability": "sturdy",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "rock-head",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rattled",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 259
+   },
+   "kind": "base",
+   "name": "Bonsly",
+   "official": {
+    "form": 0,
+    "national": 438
+   }
+  },
+  "bulbasaur": {
+   "ability_slots": [
+    {
+     "ability": "overgrow",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "chlorophyll",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "effect-spore",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 1
+   },
+   "kind": "base",
+   "name": "Bulbasaur",
+   "official": {
+    "form": 0,
+    "national": 1
+   }
+  },
+  "butterfree": {
+   "ability_slots": [
+    {
+     "ability": "compound-eyes",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "compound-eyes",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "tinted-lens",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 12
+   },
+   "kind": "base",
+   "name": "Butterfree",
+   "official": {
+    "form": 0,
+    "national": 12
+   }
+  },
+  "caterpie": {
+   "ability_slots": [
+    {
+     "ability": "shield-dust",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "shield-dust",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "run-away",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 10
+   },
+   "kind": "base",
+   "name": "Caterpie",
+   "official": {
+    "form": 0,
+    "national": 10
+   }
+  },
+  "celebi": {
+   "ability_slots": [
+    {
+     "ability": "natural-cure",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "natural-cure",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "natural-cure",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 251
+   },
+   "kind": "base",
+   "name": "Celebi",
+   "official": {
+    "form": 0,
+    "national": 251
+   }
+  },
+  "chansey": {
+   "ability_slots": [
+    {
+     "ability": "natural-cure",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "serene-grace",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "natural-cure",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 113
+   },
+   "kind": "base",
+   "name": "Chansey",
+   "official": {
+    "form": 0,
+    "national": 113
+   }
+  },
+  "charizard": {
+   "ability_slots": [
+    {
+     "ability": "blaze",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "solar-power",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "drought",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 6
+   },
+   "kind": "base",
+   "name": "Charizard",
+   "official": {
+    "form": 0,
+    "national": 6
+   }
+  },
+  "charmander": {
+   "ability_slots": [
+    {
+     "ability": "blaze",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "solar-power",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "flame-body",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 4
+   },
+   "kind": "base",
+   "name": "Charmander",
+   "official": {
+    "form": 0,
+    "national": 4
+   }
+  },
+  "charmeleon": {
+   "ability_slots": [
+    {
+     "ability": "blaze",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "solar-power",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "flame-body",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 5
+   },
+   "kind": "base",
+   "name": "Charmeleon",
+   "official": {
+    "form": 0,
+    "national": 5
+   }
+  },
+  "chikorita": {
+   "ability_slots": [
+    {
+     "ability": "overgrow",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "overgrow",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "leaf-guard",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 152
+   },
+   "kind": "base",
+   "name": "Chikorita",
+   "official": {
+    "form": 0,
+    "national": 152
+   }
+  },
+  "chinchou": {
+   "ability_slots": [
+    {
+     "ability": "volt-absorb",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "illuminate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "water-absorb",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 170
+   },
+   "kind": "base",
+   "name": "Chinchou",
+   "official": {
+    "form": 0,
+    "national": 170
+   }
+  },
+  "clefable": {
+   "ability_slots": [
+    {
+     "ability": "cute-charm",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "magic-guard",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "unaware",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 36
+   },
+   "kind": "base",
+   "name": "Clefable",
+   "official": {
+    "form": 0,
+    "national": 36
+   }
+  },
+  "clefairy": {
+   "ability_slots": [
+    {
+     "ability": "cute-charm",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "magic-guard",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "cute-charm",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 35
+   },
+   "kind": "base",
+   "name": "Clefairy",
+   "official": {
+    "form": 0,
+    "national": 35
+   }
+  },
+  "cleffa": {
+   "ability_slots": [
+    {
+     "ability": "cute-charm",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "magic-guard",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "cute-charm",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 173
+   },
+   "kind": "base",
+   "name": "Cleffa",
+   "official": {
+    "form": 0,
+    "national": 173
+   }
+  },
+  "clodsire": {
+   "ability_slots": [
+    {
+     "ability": "poison-point",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "water-absorb",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "unaware",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 290
+   },
+   "kind": "base",
+   "name": "Clodsire",
+   "official": {
+    "form": 0,
+    "national": 980
+   }
+  },
+  "cloyster": {
+   "ability_slots": [
+    {
+     "ability": "shell-armor",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "skill-link",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "overcoat",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 91
+   },
+   "kind": "base",
+   "name": "Cloyster",
+   "official": {
+    "form": 0,
+    "national": 91
+   }
+  },
+  "corsola": {
+   "ability_slots": [
+    {
+     "ability": "hustle",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "natural-cure",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "regenerator",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 222
+   },
+   "kind": "base",
+   "name": "Corsola",
+   "official": {
+    "form": 0,
+    "national": 222
+   }
+  },
+  "corsola-galarian": {
+   "ability_slots": [
+    {
+     "ability": "weak-armor",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "weak-armor",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "cursed-body",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 3,
+    "species": 222
+   },
+   "kind": "regional",
+   "name": "Corsola",
+   "official": {
+    "form": 1,
+    "national": 222
+   }
+  },
+  "crobat": {
+   "ability_slots": [
+    {
+     "ability": "inner-focus",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "inner-focus",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "infiltrator",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 169
+   },
+   "kind": "base",
+   "name": "Crobat",
+   "official": {
+    "form": 0,
+    "national": 169
+   }
+  },
+  "croconaw": {
+   "ability_slots": [
+    {
+     "ability": "torrent",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "torrent",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sheer-force",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 159
+   },
+   "kind": "base",
+   "name": "Croconaw",
+   "official": {
+    "form": 0,
+    "national": 159
+   }
+  },
+  "cubone": {
+   "ability_slots": [
+    {
+     "ability": "rock-head",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "lightning-rod",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "battle-armor",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 104
+   },
+   "kind": "base",
+   "name": "Cubone",
+   "official": {
+    "form": 0,
+    "national": 104
+   }
+  },
+  "cursola": {
+   "ability_slots": [
+    {
+     "ability": "weak-armor",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "weak-armor",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "perish-body",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 280
+   },
+   "kind": "base",
+   "name": "Cursola",
+   "official": {
+    "form": 0,
+    "national": 864
+   }
+  },
+  "cyndaquil": {
+   "ability_slots": [
+    {
+     "ability": "blaze",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "blaze",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "flash-fire",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 155
+   },
+   "kind": "base",
+   "name": "Cyndaquil",
+   "official": {
+    "form": 0,
+    "national": 155
+   }
+  },
+  "delibird": {
+   "ability_slots": [
+    {
+     "ability": "vital-spirit",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "hustle",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "insomnia",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 225
+   },
+   "kind": "base",
+   "name": "Delibird",
+   "official": {
+    "form": 0,
+    "national": 225
+   }
+  },
+  "dewgong": {
+   "ability_slots": [
+    {
+     "ability": "thick-fat",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "hydration",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "ice-body",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 87
+   },
+   "kind": "base",
+   "name": "Dewgong",
+   "official": {
+    "form": 0,
+    "national": 87
+   }
+  },
+  "diglett": {
+   "ability_slots": [
+    {
+     "ability": "sand-veil",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "arena-trap",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sand-force",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 50
+   },
+   "kind": "base",
+   "name": "Diglett",
+   "official": {
+    "form": 0,
+    "national": 50
+   }
+  },
+  "diglett-alolan": {
+   "ability_slots": [
+    {
+     "ability": "sand-veil",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "tangling-hair",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sand-force",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 2,
+    "species": 50
+   },
+   "kind": "regional",
+   "name": "Diglett",
+   "official": {
+    "form": 1,
+    "national": 50
+   }
+  },
+  "ditto": {
+   "ability_slots": [
+    {
+     "ability": "limber",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "limber",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "imposter",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 132
+   },
+   "kind": "base",
+   "name": "Ditto",
+   "official": {
+    "form": 0,
+    "national": 132
+   }
+  },
+  "dodrio": {
+   "ability_slots": [
+    {
+     "ability": "run-away",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "early-bird",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "tangled-feet",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 85
+   },
+   "kind": "base",
+   "name": "Dodrio",
+   "official": {
+    "form": 0,
+    "national": 85
+   }
+  },
+  "doduo": {
+   "ability_slots": [
+    {
+     "ability": "run-away",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "early-bird",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "tangled-feet",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 84
+   },
+   "kind": "base",
+   "name": "Doduo",
+   "official": {
+    "form": 0,
+    "national": 84
+   }
+  },
+  "donphan": {
+   "ability_slots": [
+    {
+     "ability": "sturdy",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "sturdy",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sand-veil",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 232
+   },
+   "kind": "base",
+   "name": "Donphan",
+   "official": {
+    "form": 0,
+    "national": 232
+   }
+  },
+  "dragonair": {
+   "ability_slots": [
+    {
+     "ability": "shed-skin",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "shed-skin",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "marvel-scale",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 148
+   },
+   "kind": "base",
+   "name": "Dragonair",
+   "official": {
+    "form": 0,
+    "national": 148
+   }
+  },
+  "dragonite": {
+   "ability_slots": [
+    {
+     "ability": "inner-focus",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "inner-focus",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "multiscale",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 149
+   },
+   "kind": "base",
+   "name": "Dragonite",
+   "official": {
+    "form": 0,
+    "national": 149
+   }
+  },
+  "dratini": {
+   "ability_slots": [
+    {
+     "ability": "shed-skin",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "shed-skin",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "marvel-scale",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 147
+   },
+   "kind": "base",
+   "name": "Dratini",
+   "official": {
+    "form": 0,
+    "national": 147
+   }
+  },
+  "drowzee": {
+   "ability_slots": [
+    {
+     "ability": "insomnia",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "forewarn",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "inner-focus",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 96
+   },
+   "kind": "base",
+   "name": "Drowzee",
+   "official": {
+    "form": 0,
+    "national": 96
+   }
+  },
+  "dudunsparc-three-segment": {
+   "ability_slots": [
+    {
+     "ability": "serene-grace",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "run-away",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rattled",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 2,
+    "species": 288
+   },
+   "kind": "official",
+   "name": "Dudunsparc",
+   "official": {
+    "form": 1,
+    "national": 982
+   }
+  },
+  "dudunsparc-two-segment": {
+   "ability_slots": [
+    {
+     "ability": "serene-grace",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "run-away",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rattled",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 288
+   },
+   "kind": "official",
+   "name": "Dudunsparc",
+   "official": {
+    "form": 0,
+    "national": 982
+   }
+  },
+  "dugtrio": {
+   "ability_slots": [
+    {
+     "ability": "sand-veil",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "arena-trap",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sand-force",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 51
+   },
+   "kind": "base",
+   "name": "Dugtrio",
+   "official": {
+    "form": 0,
+    "national": 51
+   }
+  },
+  "dugtrio-alolan": {
+   "ability_slots": [
+    {
+     "ability": "sand-veil",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "tangling-hair",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sand-force",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 2,
+    "species": 51
+   },
+   "kind": "regional",
+   "name": "Dugtrio",
+   "official": {
+    "form": 1,
+    "national": 51
+   }
+  },
+  "dunsparce": {
+   "ability_slots": [
+    {
+     "ability": "serene-grace",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "run-away",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rattled",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 206
+   },
+   "kind": "base",
+   "name": "Dunsparce",
+   "official": {
+    "form": 0,
+    "national": 206
+   }
+  },
+  "eevee": {
+   "ability_slots": [
+    {
+     "ability": "run-away",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "adaptability",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "anticipation",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 133
+   },
+   "kind": "base",
+   "name": "Eevee",
+   "official": {
+    "form": 0,
+    "national": 133
+   }
+  },
+  "ekans": {
+   "ability_slots": [
+    {
+     "ability": "intimidate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "shed-skin",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "unnerve",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 23
+   },
+   "kind": "base",
+   "name": "Ekans",
+   "official": {
+    "form": 0,
+    "national": 23
+   }
+  },
+  "electabuzz": {
+   "ability_slots": [
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "vital-spirit",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 125
+   },
+   "kind": "base",
+   "name": "Electabuzz",
+   "official": {
+    "form": 0,
+    "national": 125
+   }
+  },
+  "electivire": {
+   "ability_slots": [
+    {
+     "ability": "motor-drive",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "motor-drive",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "vital-spirit",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 269
+   },
+   "kind": "base",
+   "name": "Electivire",
+   "official": {
+    "form": 0,
+    "national": 466
+   }
+  },
+  "electrode": {
+   "ability_slots": [
+    {
+     "ability": "soundproof",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "aftermath",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 101
+   },
+   "kind": "base",
+   "name": "Electrode",
+   "official": {
+    "form": 0,
+    "national": 101
+   }
+  },
+  "electrode-hisuian": {
+   "ability_slots": [
+    {
+     "ability": "soundproof",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "aftermath",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 4,
+    "species": 101
+   },
+   "kind": "regional",
+   "name": "Electrode",
+   "official": {
+    "form": 1,
+    "national": 101
+   }
+  },
+  "elekid": {
+   "ability_slots": [
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "vital-spirit",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 239
+   },
+   "kind": "base",
+   "name": "Elekid",
+   "official": {
+    "form": 0,
+    "national": 239
+   }
+  },
+  "entei": {
+   "ability_slots": [
+    {
+     "ability": "pressure",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "pressure",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "inner-focus",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 244
+   },
+   "kind": "base",
+   "name": "Entei",
+   "official": {
+    "form": 0,
+    "national": 244
+   }
+  },
+  "espeon": {
+   "ability_slots": [
+    {
+     "ability": "synchronize",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "synchronize",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "magic-bounce",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 196
+   },
+   "kind": "base",
+   "name": "Espeon",
+   "official": {
+    "form": 0,
+    "national": 196
+   }
+  },
+  "exeggcute": {
+   "ability_slots": [
+    {
+     "ability": "chlorophyll",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "chlorophyll",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "harvest",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 102
+   },
+   "kind": "base",
+   "name": "Exeggcute",
+   "official": {
+    "form": 0,
+    "national": 102
+   }
+  },
+  "exeggutor": {
+   "ability_slots": [
+    {
+     "ability": "chlorophyll",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "chlorophyll",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "harvest",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 103
+   },
+   "kind": "base",
+   "name": "Exeggutor",
+   "official": {
+    "form": 0,
+    "national": 103
+   }
+  },
+  "exeggutor-alolan": {
+   "ability_slots": [
+    {
+     "ability": "frisk",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "frisk",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "harvest",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 2,
+    "species": 103
+   },
+   "kind": "regional",
+   "name": "Exeggutor",
+   "official": {
+    "form": 1,
+    "national": 103
+   }
+  },
+  "farfetch-d": {
+   "ability_slots": [
+    {
+     "ability": "keen-eye",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "inner-focus",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "defiant",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 83
+   },
+   "kind": "base",
+   "name": "Farfetch'd",
+   "official": {
+    "form": 0,
+    "national": 83
+   }
+  },
+  "farfetch-d-galarian": {
+   "ability_slots": [
+    {
+     "ability": "steadfast",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "steadfast",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "scrappy",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 3,
+    "species": 83
+   },
+   "kind": "regional",
+   "name": "Farfetch'd",
+   "official": {
+    "form": 1,
+    "national": 83
+   }
+  },
+  "farigiraf": {
+   "ability_slots": [
+    {
+     "ability": "cud-chew",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "armor-tail",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sap-sipper",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 289
+   },
+   "kind": "base",
+   "name": "Farigiraf",
+   "official": {
+    "form": 0,
+    "national": 981
+   }
+  },
+  "fearow": {
+   "ability_slots": [
+    {
+     "ability": "keen-eye",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "keen-eye",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sniper",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 22
+   },
+   "kind": "base",
+   "name": "Fearow",
+   "official": {
+    "form": 0,
+    "national": 22
+   }
+  },
+  "feraligatr": {
+   "ability_slots": [
+    {
+     "ability": "torrent",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "torrent",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sheer-force",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 160
+   },
+   "kind": "base",
+   "name": "Feraligatr",
+   "official": {
+    "form": 0,
+    "national": 160
+   }
+  },
+  "flaaffy": {
+   "ability_slots": [
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "static",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 180
+   },
+   "kind": "base",
+   "name": "Flaaffy",
+   "official": {
+    "form": 0,
+    "national": 180
+   }
+  },
+  "flareon": {
+   "ability_slots": [
+    {
+     "ability": "flash-fire",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "flash-fire",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "guts",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 136
+   },
+   "kind": "base",
+   "name": "Flareon",
+   "official": {
+    "form": 0,
+    "national": 136
+   }
+  },
+  "forretress": {
+   "ability_slots": [
+    {
+     "ability": "sturdy",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "sturdy",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "overcoat",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 205
+   },
+   "kind": "base",
+   "name": "Forretress",
+   "official": {
+    "form": 0,
+    "national": 205
+   }
+  },
+  "furret": {
+   "ability_slots": [
+    {
+     "ability": "run-away",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "keen-eye",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "frisk",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 162
+   },
+   "kind": "base",
+   "name": "Furret",
+   "official": {
+    "form": 0,
+    "national": 162
+   }
+  },
+  "gastly": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "levitate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 92
+   },
+   "kind": "base",
+   "name": "Gastly",
+   "official": {
+    "form": 0,
+    "national": 92
+   }
+  },
+  "gengar": {
+   "ability_slots": [
+    {
+     "ability": "cursed-body",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "cursed-body",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "shadow-tag",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 94
+   },
+   "kind": "base",
+   "name": "Gengar",
+   "official": {
+    "form": 0,
+    "national": 94
+   }
+  },
+  "geodude": {
+   "ability_slots": [
+    {
+     "ability": "rock-head",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "sturdy",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sand-veil",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 74
+   },
+   "kind": "base",
+   "name": "Geodude",
+   "official": {
+    "form": 0,
+    "national": 74
+   }
+  },
+  "geodude-alolan": {
+   "ability_slots": [
+    {
+     "ability": "magnet-pull",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "sturdy",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "galvanize",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 2,
+    "species": 74
+   },
+   "kind": "regional",
+   "name": "Geodude",
+   "official": {
+    "form": 1,
+    "national": 74
+   }
+  },
+  "girafarig": {
+   "ability_slots": [
+    {
+     "ability": "inner-focus",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "early-bird",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sap-sipper",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 203
+   },
+   "kind": "base",
+   "name": "Girafarig",
+   "official": {
+    "form": 0,
+    "national": 203
+   }
+  },
+  "glaceon": {
+   "ability_slots": [
+    {
+     "ability": "snow-cloak",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "snow-cloak",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "ice-body",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 274
+   },
+   "kind": "base",
+   "name": "Glaceon",
+   "official": {
+    "form": 0,
+    "national": 471
+   }
+  },
+  "gligar": {
+   "ability_slots": [
+    {
+     "ability": "hyper-cutter",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "sand-veil",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "immunity",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 207
+   },
+   "kind": "base",
+   "name": "Gligar",
+   "official": {
+    "form": 0,
+    "national": 207
+   }
+  },
+  "gliscor": {
+   "ability_slots": [
+    {
+     "ability": "hyper-cutter",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "sand-veil",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "poison-heal",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 275
+   },
+   "kind": "base",
+   "name": "Gliscor",
+   "official": {
+    "form": 0,
+    "national": 472
+   }
+  },
+  "gloom": {
+   "ability_slots": [
+    {
+     "ability": "chlorophyll",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "chlorophyll",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "stench",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 44
+   },
+   "kind": "base",
+   "name": "Gloom",
+   "official": {
+    "form": 0,
+    "national": 44
+   }
+  },
+  "golbat": {
+   "ability_slots": [
+    {
+     "ability": "inner-focus",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "inner-focus",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "infiltrator",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 42
+   },
+   "kind": "base",
+   "name": "Golbat",
+   "official": {
+    "form": 0,
+    "national": 42
+   }
+  },
+  "goldeen": {
+   "ability_slots": [
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "water-veil",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "lightning-rod",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 118
+   },
+   "kind": "base",
+   "name": "Goldeen",
+   "official": {
+    "form": 0,
+    "national": 118
+   }
+  },
+  "golduck": {
+   "ability_slots": [
+    {
+     "ability": "damp",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "cloud-nine",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "swift-swim",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 55
+   },
+   "kind": "base",
+   "name": "Golduck",
+   "official": {
+    "form": 0,
+    "national": 55
+   }
+  },
+  "golem": {
+   "ability_slots": [
+    {
+     "ability": "rock-head",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "sturdy",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sand-veil",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 76
+   },
+   "kind": "base",
+   "name": "Golem",
+   "official": {
+    "form": 0,
+    "national": 76
+   }
+  },
+  "golem-alolan": {
+   "ability_slots": [
+    {
+     "ability": "magnet-pull",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "sturdy",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "galvanize",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 2,
+    "species": 76
+   },
+   "kind": "regional",
+   "name": "Golem",
+   "official": {
+    "form": 1,
+    "national": 76
+   }
+  },
+  "granbull": {
+   "ability_slots": [
+    {
+     "ability": "intimidate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "quick-feet",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rattled",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 210
+   },
+   "kind": "base",
+   "name": "Granbull",
+   "official": {
+    "form": 0,
+    "national": 210
+   }
+  },
+  "graveler": {
+   "ability_slots": [
+    {
+     "ability": "rock-head",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "sturdy",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sand-veil",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 75
+   },
+   "kind": "base",
+   "name": "Graveler",
+   "official": {
+    "form": 0,
+    "national": 75
+   }
+  },
+  "graveler-alolan": {
+   "ability_slots": [
+    {
+     "ability": "magnet-pull",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "sturdy",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "galvanize",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 2,
+    "species": 75
+   },
+   "kind": "regional",
+   "name": "Graveler",
+   "official": {
+    "form": 1,
+    "national": 75
+   }
+  },
+  "grimer": {
+   "ability_slots": [
+    {
+     "ability": "stench",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "sticky-hold",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "poison-touch",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 88
+   },
+   "kind": "base",
+   "name": "Grimer",
+   "official": {
+    "form": 0,
+    "national": 88
+   }
+  },
+  "grimer-alolan": {
+   "ability_slots": [
+    {
+     "ability": "poison-touch",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "gluttony",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "corrosion",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 2,
+    "species": 88
+   },
+   "kind": "regional",
+   "name": "Grimer",
+   "official": {
+    "form": 1,
+    "national": 88
+   }
+  },
+  "growlithe": {
+   "ability_slots": [
+    {
+     "ability": "intimidate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "flash-fire",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "justified",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 58
+   },
+   "kind": "base",
+   "name": "Growlithe",
+   "official": {
+    "form": 0,
+    "national": 58
+   }
+  },
+  "growlithe-hisuian": {
+   "ability_slots": [
+    {
+     "ability": "intimidate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "flash-fire",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rock-head",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 4,
+    "species": 58
+   },
+   "kind": "regional",
+   "name": "Growlithe",
+   "official": {
+    "form": 1,
+    "national": 58
+   }
+  },
+  "gyarados": {
+   "ability_slots": [
+    {
+     "ability": "intimidate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "moxie",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "mold-breaker",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 130
+   },
+   "kind": "base",
+   "name": "Gyarados",
+   "official": {
+    "form": 0,
+    "national": 130
+   }
+  },
+  "gyarados-form-21": {
+   "ability_slots": [
+    {
+     "ability": "intimidate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "moxie",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "mold-breaker",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 21,
+    "species": 130
+   },
+   "kind": "custom",
+   "name": "Gyarados",
+   "official": {
+    "form": 0,
+    "national": 130
+   }
+  },
+  "happiny": {
+   "ability_slots": [
+    {
+     "ability": "natural-cure",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "serene-grace",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "natural-cure",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 261
+   },
+   "kind": "base",
+   "name": "Happiny",
+   "official": {
+    "form": 0,
+    "national": 440
+   }
+  },
+  "haunter": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "levitate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 93
+   },
+   "kind": "base",
+   "name": "Haunter",
+   "official": {
+    "form": 0,
+    "national": 93
+   }
+  },
+  "heracross": {
+   "ability_slots": [
+    {
+     "ability": "moxie",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "guts",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "skill-link",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 214
+   },
+   "kind": "base",
+   "name": "Heracross",
+   "official": {
+    "form": 0,
+    "national": 214
+   }
+  },
+  "hitmonchan": {
+   "ability_slots": [
+    {
+     "ability": "keen-eye",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "iron-fist",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "inner-focus",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 107
+   },
+   "kind": "base",
+   "name": "Hitmonchan",
+   "official": {
+    "form": 0,
+    "national": 107
+   }
+  },
+  "hitmonlee": {
+   "ability_slots": [
+    {
+     "ability": "limber",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "reckless",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "unburden",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 106
+   },
+   "kind": "base",
+   "name": "Hitmonlee",
+   "official": {
+    "form": 0,
+    "national": 106
+   }
+  },
+  "hitmontop": {
+   "ability_slots": [
+    {
+     "ability": "intimidate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "technician",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "steadfast",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 237
+   },
+   "kind": "base",
+   "name": "Hitmontop",
+   "official": {
+    "form": 0,
+    "national": 237
+   }
+  },
+  "ho-oh": {
+   "ability_slots": [
+    {
+     "ability": "pressure",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "pressure",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "regenerator",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 250
+   },
+   "kind": "base",
+   "name": "Ho-Oh",
+   "official": {
+    "form": 0,
+    "national": 250
+   }
+  },
+  "honchkrow": {
+   "ability_slots": [
+    {
+     "ability": "insomnia",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "super-luck",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "moxie",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 258
+   },
+   "kind": "base",
+   "name": "Honchkrow",
+   "official": {
+    "form": 0,
+    "national": 430
+   }
+  },
+  "hoothoot": {
+   "ability_slots": [
+    {
+     "ability": "insomnia",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "keen-eye",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "tinted-lens",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 163
+   },
+   "kind": "base",
+   "name": "Hoothoot",
+   "official": {
+    "form": 0,
+    "national": 163
+   }
+  },
+  "hoppip": {
+   "ability_slots": [
+    {
+     "ability": "chlorophyll",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "leaf-guard",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "infiltrator",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 187
+   },
+   "kind": "base",
+   "name": "Hoppip",
+   "official": {
+    "form": 0,
+    "national": 187
+   }
+  },
+  "horsea": {
+   "ability_slots": [
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "sniper",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "damp",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 116
+   },
+   "kind": "base",
+   "name": "Horsea",
+   "official": {
+    "form": 0,
+    "national": 116
+   }
+  },
+  "houndoom": {
+   "ability_slots": [
+    {
+     "ability": "early-bird",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "flash-fire",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "solar-power",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 229
+   },
+   "kind": "base",
+   "name": "Houndoom",
+   "official": {
+    "form": 0,
+    "national": 229
+   }
+  },
+  "houndour": {
+   "ability_slots": [
+    {
+     "ability": "early-bird",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "flash-fire",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "unnerve",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 228
+   },
+   "kind": "base",
+   "name": "Houndour",
+   "official": {
+    "form": 0,
+    "national": 228
+   }
+  },
+  "hypno": {
+   "ability_slots": [
+    {
+     "ability": "insomnia",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "forewarn",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "inner-focus",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 97
+   },
+   "kind": "base",
+   "name": "Hypno",
+   "official": {
+    "form": 0,
+    "national": 97
+   }
+  },
+  "igglybuff": {
+   "ability_slots": [
+    {
+     "ability": "cute-charm",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "competitive",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "frisk",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 174
+   },
+   "kind": "base",
+   "name": "Igglybuff",
+   "official": {
+    "form": 0,
+    "national": 174
+   }
+  },
+  "ivysaur": {
+   "ability_slots": [
+    {
+     "ability": "overgrow",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "chlorophyll",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "effect-spore",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 2
+   },
+   "kind": "base",
+   "name": "Ivysaur",
+   "official": {
+    "form": 0,
+    "national": 2
+   }
+  },
+  "jigglypuff": {
+   "ability_slots": [
+    {
+     "ability": "cute-charm",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "competitive",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "frisk",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 39
+   },
+   "kind": "base",
+   "name": "Jigglypuff",
+   "official": {
+    "form": 0,
+    "national": 39
+   }
+  },
+  "jolteon": {
+   "ability_slots": [
+    {
+     "ability": "volt-absorb",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "volt-absorb",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "quick-feet",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 135
+   },
+   "kind": "base",
+   "name": "Jolteon",
+   "official": {
+    "form": 0,
+    "national": 135
+   }
+  },
+  "jumpluff": {
+   "ability_slots": [
+    {
+     "ability": "chlorophyll",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "leaf-guard",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "infiltrator",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 189
+   },
+   "kind": "base",
+   "name": "Jumpluff",
+   "official": {
+    "form": 0,
+    "national": 189
+   }
+  },
+  "jynx": {
+   "ability_slots": [
+    {
+     "ability": "oblivious",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "forewarn",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "dry-skin",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 124
+   },
+   "kind": "base",
+   "name": "Jynx",
+   "official": {
+    "form": 0,
+    "national": 124
+   }
+  },
+  "kabuto": {
+   "ability_slots": [
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "battle-armor",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "weak-armor",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 140
+   },
+   "kind": "base",
+   "name": "Kabuto",
+   "official": {
+    "form": 0,
+    "national": 140
+   }
+  },
+  "kabutops": {
+   "ability_slots": [
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "battle-armor",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "weak-armor",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 141
+   },
+   "kind": "base",
+   "name": "Kabutops",
+   "official": {
+    "form": 0,
+    "national": 141
+   }
+  },
+  "kadabra": {
+   "ability_slots": [
+    {
+     "ability": "synchronize",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "magic-guard",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "trace",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 64
+   },
+   "kind": "base",
+   "name": "Kadabra",
+   "official": {
+    "form": 0,
+    "national": 64
+   }
+  },
+  "kakuna": {
+   "ability_slots": [
+    {
+     "ability": "shed-skin",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "shed-skin",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "shed-skin",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 14
+   },
+   "kind": "base",
+   "name": "Kakuna",
+   "official": {
+    "form": 0,
+    "national": 14
+   }
+  },
+  "kangaskhan": {
+   "ability_slots": [
+    {
+     "ability": "early-bird",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "scrappy",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "inner-focus",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 115
+   },
+   "kind": "base",
+   "name": "Kangaskhan",
+   "official": {
+    "form": 0,
+    "national": 115
+   }
+  },
+  "kingdra": {
+   "ability_slots": [
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "sniper",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "damp",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 230
+   },
+   "kind": "base",
+   "name": "Kingdra",
+   "official": {
+    "form": 0,
+    "national": 230
+   }
+  },
+  "kingler": {
+   "ability_slots": [
+    {
+     "ability": "hyper-cutter",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "shell-armor",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sheer-force",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 99
+   },
+   "kind": "base",
+   "name": "Kingler",
+   "official": {
+    "form": 0,
+    "national": 99
+   }
+  },
+  "kleavor": {
+   "ability_slots": [
+    {
+     "ability": "swarm",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "sheer-force",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sharpness",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 284
+   },
+   "kind": "base",
+   "name": "Kleavor",
+   "official": {
+    "form": 0,
+    "national": 900
+   }
+  },
+  "koffing": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "neutralizing-gas",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "stench",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 109
+   },
+   "kind": "base",
+   "name": "Koffing",
+   "official": {
+    "form": 0,
+    "national": 109
+   }
+  },
+  "krabby": {
+   "ability_slots": [
+    {
+     "ability": "hyper-cutter",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "shell-armor",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sheer-force",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 98
+   },
+   "kind": "base",
+   "name": "Krabby",
+   "official": {
+    "form": 0,
+    "national": 98
+   }
+  },
+  "lanturn": {
+   "ability_slots": [
+    {
+     "ability": "volt-absorb",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "illuminate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "water-absorb",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 171
+   },
+   "kind": "base",
+   "name": "Lanturn",
+   "official": {
+    "form": 0,
+    "national": 171
+   }
+  },
+  "lapras": {
+   "ability_slots": [
+    {
+     "ability": "water-absorb",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "shell-armor",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "hydration",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 131
+   },
+   "kind": "base",
+   "name": "Lapras",
+   "official": {
+    "form": 0,
+    "national": 131
+   }
+  },
+  "larvitar": {
+   "ability_slots": [
+    {
+     "ability": "guts",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "guts",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sand-veil",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 246
+   },
+   "kind": "base",
+   "name": "Larvitar",
+   "official": {
+    "form": 0,
+    "national": 246
+   }
+  },
+  "leafeon": {
+   "ability_slots": [
+    {
+     "ability": "leaf-guard",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "leaf-guard",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "chlorophyll",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 273
+   },
+   "kind": "base",
+   "name": "Leafeon",
+   "official": {
+    "form": 0,
+    "national": 470
+   }
+  },
+  "ledian": {
+   "ability_slots": [
+    {
+     "ability": "swarm",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "early-bird",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "iron-fist",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 166
+   },
+   "kind": "base",
+   "name": "Ledian",
+   "official": {
+    "form": 0,
+    "national": 166
+   }
+  },
+  "ledyba": {
+   "ability_slots": [
+    {
+     "ability": "swarm",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "early-bird",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rattled",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 165
+   },
+   "kind": "base",
+   "name": "Ledyba",
+   "official": {
+    "form": 0,
+    "national": 165
+   }
+  },
+  "lickilicky": {
+   "ability_slots": [
+    {
+     "ability": "own-tempo",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "oblivious",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "cloud-nine",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 266
+   },
+   "kind": "base",
+   "name": "Lickilicky",
+   "official": {
+    "form": 0,
+    "national": 463
+   }
+  },
+  "lickitung": {
+   "ability_slots": [
+    {
+     "ability": "own-tempo",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "oblivious",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "cloud-nine",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 108
+   },
+   "kind": "base",
+   "name": "Lickitung",
+   "official": {
+    "form": 0,
+    "national": 108
+   }
+  },
+  "lugia": {
+   "ability_slots": [
+    {
+     "ability": "pressure",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "pressure",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "multiscale",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 249
+   },
+   "kind": "base",
+   "name": "Lugia",
+   "official": {
+    "form": 0,
+    "national": 249
+   }
+  },
+  "machamp": {
+   "ability_slots": [
+    {
+     "ability": "guts",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "no-guard",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "steadfast",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 68
+   },
+   "kind": "base",
+   "name": "Machamp",
+   "official": {
+    "form": 0,
+    "national": 68
+   }
+  },
+  "machoke": {
+   "ability_slots": [
+    {
+     "ability": "guts",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "no-guard",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "steadfast",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 67
+   },
+   "kind": "base",
+   "name": "Machoke",
+   "official": {
+    "form": 0,
+    "national": 67
+   }
+  },
+  "machop": {
+   "ability_slots": [
+    {
+     "ability": "guts",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "no-guard",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "steadfast",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 66
+   },
+   "kind": "base",
+   "name": "Machop",
+   "official": {
+    "form": 0,
+    "national": 66
+   }
+  },
+  "magby": {
+   "ability_slots": [
+    {
+     "ability": "flame-body",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "flame-body",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "vital-spirit",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 240
+   },
+   "kind": "base",
+   "name": "Magby",
+   "official": {
+    "form": 0,
+    "national": 240
+   }
+  },
+  "magcargo": {
+   "ability_slots": [
+    {
+     "ability": "magma-armor",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "flame-body",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "weak-armor",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 219
+   },
+   "kind": "base",
+   "name": "Magcargo",
+   "official": {
+    "form": 0,
+    "national": 219
+   }
+  },
+  "magikarp": {
+   "ability_slots": [
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rattled",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 129
+   },
+   "kind": "base",
+   "name": "Magikarp",
+   "official": {
+    "form": 0,
+    "national": 129
+   }
+  },
+  "magikarp-bubbles": {
+   "ability_slots": [
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rattled",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 12,
+    "species": 129
+   },
+   "kind": "cosmetic",
+   "name": "Magikarp",
+   "official": {
+    "form": 0,
+    "national": 129
+   }
+  },
+  "magikarp-calico-1": {
+   "ability_slots": [
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rattled",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 3,
+    "species": 129
+   },
+   "kind": "cosmetic",
+   "name": "Magikarp",
+   "official": {
+    "form": 0,
+    "national": 129
+   }
+  },
+  "magikarp-calico-2": {
+   "ability_slots": [
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rattled",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 4,
+    "species": 129
+   },
+   "kind": "cosmetic",
+   "name": "Magikarp",
+   "official": {
+    "form": 0,
+    "national": 129
+   }
+  },
+  "magikarp-calico-3": {
+   "ability_slots": [
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rattled",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 5,
+    "species": 129
+   },
+   "kind": "cosmetic",
+   "name": "Magikarp",
+   "official": {
+    "form": 0,
+    "national": 129
+   }
+  },
+  "magikarp-dapples": {
+   "ability_slots": [
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rattled",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 8,
+    "species": 129
+   },
+   "kind": "cosmetic",
+   "name": "Magikarp",
+   "official": {
+    "form": 0,
+    "national": 129
+   }
+  },
+  "magikarp-diamonds": {
+   "ability_slots": [
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rattled",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 13,
+    "species": 129
+   },
+   "kind": "cosmetic",
+   "name": "Magikarp",
+   "official": {
+    "form": 0,
+    "national": 129
+   }
+  },
+  "magikarp-forehead-1": {
+   "ability_slots": [
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rattled",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 15,
+    "species": 129
+   },
+   "kind": "cosmetic",
+   "name": "Magikarp",
+   "official": {
+    "form": 0,
+    "national": 129
+   }
+  },
+  "magikarp-forehead-2": {
+   "ability_slots": [
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rattled",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 17,
+    "species": 129
+   },
+   "kind": "cosmetic",
+   "name": "Magikarp",
+   "official": {
+    "form": 0,
+    "national": 129
+   }
+  },
+  "magikarp-mask-1": {
+   "ability_slots": [
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rattled",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 16,
+    "species": 129
+   },
+   "kind": "cosmetic",
+   "name": "Magikarp",
+   "official": {
+    "form": 0,
+    "national": 129
+   }
+  },
+  "magikarp-mask-2": {
+   "ability_slots": [
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rattled",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 18,
+    "species": 129
+   },
+   "kind": "cosmetic",
+   "name": "Magikarp",
+   "official": {
+    "form": 0,
+    "national": 129
+   }
+  },
+  "magikarp-orca": {
+   "ability_slots": [
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rattled",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 7,
+    "species": 129
+   },
+   "kind": "cosmetic",
+   "name": "Magikarp",
+   "official": {
+    "form": 0,
+    "national": 129
+   }
+  },
+  "magikarp-patches": {
+   "ability_slots": [
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rattled",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 14,
+    "species": 129
+   },
+   "kind": "cosmetic",
+   "name": "Magikarp",
+   "official": {
+    "form": 0,
+    "national": 129
+   }
+  },
+  "magikarp-raindrop": {
+   "ability_slots": [
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rattled",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 20,
+    "species": 129
+   },
+   "kind": "cosmetic",
+   "name": "Magikarp",
+   "official": {
+    "form": 0,
+    "national": 129
+   }
+  },
+  "magikarp-saucy": {
+   "ability_slots": [
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rattled",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 19,
+    "species": 129
+   },
+   "kind": "cosmetic",
+   "name": "Magikarp",
+   "official": {
+    "form": 0,
+    "national": 129
+   }
+  },
+  "magikarp-skelly": {
+   "ability_slots": [
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rattled",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 2,
+    "species": 129
+   },
+   "kind": "cosmetic",
+   "name": "Magikarp",
+   "official": {
+    "form": 0,
+    "national": 129
+   }
+  },
+  "magikarp-stripe": {
+   "ability_slots": [
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rattled",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 11,
+    "species": 129
+   },
+   "kind": "cosmetic",
+   "name": "Magikarp",
+   "official": {
+    "form": 0,
+    "national": 129
+   }
+  },
+  "magikarp-tiger": {
+   "ability_slots": [
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rattled",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 9,
+    "species": 129
+   },
+   "kind": "cosmetic",
+   "name": "Magikarp",
+   "official": {
+    "form": 0,
+    "national": 129
+   }
+  },
+  "magikarp-two-tone": {
+   "ability_slots": [
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rattled",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 6,
+    "species": 129
+   },
+   "kind": "cosmetic",
+   "name": "Magikarp",
+   "official": {
+    "form": 0,
+    "national": 129
+   }
+  },
+  "magikarp-zebra": {
+   "ability_slots": [
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rattled",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 10,
+    "species": 129
+   },
+   "kind": "cosmetic",
+   "name": "Magikarp",
+   "official": {
+    "form": 0,
+    "national": 129
+   }
+  },
+  "magmar": {
+   "ability_slots": [
+    {
+     "ability": "flame-body",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "flame-body",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "vital-spirit",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 126
+   },
+   "kind": "base",
+   "name": "Magmar",
+   "official": {
+    "form": 0,
+    "national": 126
+   }
+  },
+  "magmortar": {
+   "ability_slots": [
+    {
+     "ability": "flame-body",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "flame-body",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "vital-spirit",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 270
+   },
+   "kind": "base",
+   "name": "Magmortar",
+   "official": {
+    "form": 0,
+    "national": 467
+   }
+  },
+  "magnemite": {
+   "ability_slots": [
+    {
+     "ability": "magnet-pull",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "sturdy",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "analytic",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 81
+   },
+   "kind": "base",
+   "name": "Magnemite",
+   "official": {
+    "form": 0,
+    "national": 81
+   }
+  },
+  "magneton": {
+   "ability_slots": [
+    {
+     "ability": "magnet-pull",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "sturdy",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "analytic",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 82
+   },
+   "kind": "base",
+   "name": "Magneton",
+   "official": {
+    "form": 0,
+    "national": 82
+   }
+  },
+  "magnezone": {
+   "ability_slots": [
+    {
+     "ability": "magnet-pull",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "sturdy",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "analytic",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 265
+   },
+   "kind": "base",
+   "name": "Magnezone",
+   "official": {
+    "form": 0,
+    "national": 462
+   }
+  },
+  "mamoswine": {
+   "ability_slots": [
+    {
+     "ability": "oblivious",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "snow-cloak",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "thick-fat",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 276
+   },
+   "kind": "base",
+   "name": "Mamoswine",
+   "official": {
+    "form": 0,
+    "national": 473
+   }
+  },
+  "mankey": {
+   "ability_slots": [
+    {
+     "ability": "vital-spirit",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "anger-point",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "defiant",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 56
+   },
+   "kind": "base",
+   "name": "Mankey",
+   "official": {
+    "form": 0,
+    "national": 56
+   }
+  },
+  "mantine": {
+   "ability_slots": [
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "water-absorb",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "water-veil",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 226
+   },
+   "kind": "base",
+   "name": "Mantine",
+   "official": {
+    "form": 0,
+    "national": 226
+   }
+  },
+  "mantyke": {
+   "ability_slots": [
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "water-absorb",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "water-veil",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 263
+   },
+   "kind": "base",
+   "name": "Mantyke",
+   "official": {
+    "form": 0,
+    "national": 458
+   }
+  },
+  "mareep": {
+   "ability_slots": [
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "static",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 179
+   },
+   "kind": "base",
+   "name": "Mareep",
+   "official": {
+    "form": 0,
+    "national": 179
+   }
+  },
+  "marill": {
+   "ability_slots": [
+    {
+     "ability": "thick-fat",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "huge-power",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sap-sipper",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 183
+   },
+   "kind": "base",
+   "name": "Marill",
+   "official": {
+    "form": 0,
+    "national": 183
+   }
+  },
+  "marowak": {
+   "ability_slots": [
+    {
+     "ability": "rock-head",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "lightning-rod",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "battle-armor",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 105
+   },
+   "kind": "base",
+   "name": "Marowak",
+   "official": {
+    "form": 0,
+    "national": 105
+   }
+  },
+  "marowak-alolan": {
+   "ability_slots": [
+    {
+     "ability": "cursed-body",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "lightning-rod",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rock-head",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 2,
+    "species": 105
+   },
+   "kind": "regional",
+   "name": "Marowak",
+   "official": {
+    "form": 1,
+    "national": 105
+   }
+  },
+  "meganium": {
+   "ability_slots": [
+    {
+     "ability": "overgrow",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "overgrow",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "leaf-guard",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 154
+   },
+   "kind": "base",
+   "name": "Meganium",
+   "official": {
+    "form": 0,
+    "national": 154
+   }
+  },
+  "meowth": {
+   "ability_slots": [
+    {
+     "ability": "pickup",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "technician",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "unnerve",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 52
+   },
+   "kind": "base",
+   "name": "Meowth",
+   "official": {
+    "form": 0,
+    "national": 52
+   }
+  },
+  "meowth-alolan": {
+   "ability_slots": [
+    {
+     "ability": "pickup",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "tough-claws",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rattled",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 2,
+    "species": 52
+   },
+   "kind": "regional",
+   "name": "Meowth",
+   "official": {
+    "form": 1,
+    "national": 52
+   }
+  },
+  "meowth-galarian": {
+   "ability_slots": [
+    {
+     "ability": "battle-armor",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "tough-claws",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "steely-spirit",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 3,
+    "species": 52
+   },
+   "kind": "regional",
+   "name": "Meowth",
+   "official": {
+    "form": 2,
+    "national": 52
+   }
+  },
+  "metapod": {
+   "ability_slots": [
+    {
+     "ability": "shed-skin",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "shed-skin",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "shed-skin",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 11
+   },
+   "kind": "base",
+   "name": "Metapod",
+   "official": {
+    "form": 0,
+    "national": 11
+   }
+  },
+  "mew": {
+   "ability_slots": [
+    {
+     "ability": "synchronize",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "synchronize",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "synchronize",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 151
+   },
+   "kind": "base",
+   "name": "Mew",
+   "official": {
+    "form": 0,
+    "national": 151
+   }
+  },
+  "mewtwo": {
+   "ability_slots": [
+    {
+     "ability": "pressure",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "insomnia",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "unnerve",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 150
+   },
+   "kind": "base",
+   "name": "Mewtwo",
+   "official": {
+    "form": 0,
+    "national": 150
+   }
+  },
+  "mewtwo-armored": {
+   "ability_slots": [
+    {
+     "ability": "pressure",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "insomnia",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "unnerve",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 2,
+    "species": 150
+   },
+   "kind": "cosmetic",
+   "name": "Mewtwo",
+   "official": {
+    "form": 0,
+    "national": 150
+   }
+  },
+  "miltank": {
+   "ability_slots": [
+    {
+     "ability": "thick-fat",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "scrappy",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sap-sipper",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 241
+   },
+   "kind": "base",
+   "name": "Miltank",
+   "official": {
+    "form": 0,
+    "national": 241
+   }
+  },
+  "mime-jr": {
+   "ability_slots": [
+    {
+     "ability": "soundproof",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "filter",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "technician",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 260
+   },
+   "kind": "base",
+   "name": "Mime Jr.",
+   "official": {
+    "form": 0,
+    "national": 439
+   }
+  },
+  "misdreavus": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "levitate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 200
+   },
+   "kind": "base",
+   "name": "Misdreavus",
+   "official": {
+    "form": 0,
+    "national": 200
+   }
+  },
+  "mismagius": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "levitate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 257
+   },
+   "kind": "base",
+   "name": "Mismagius",
+   "official": {
+    "form": 0,
+    "national": 429
+   }
+  },
+  "moltres": {
+   "ability_slots": [
+    {
+     "ability": "pressure",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "pressure",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "flame-body",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 146
+   },
+   "kind": "base",
+   "name": "Moltres",
+   "official": {
+    "form": 0,
+    "national": 146
+   }
+  },
+  "moltres-galarian": {
+   "ability_slots": [
+    {
+     "ability": "berserk",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "berserk",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "berserk",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 3,
+    "species": 146
+   },
+   "kind": "regional",
+   "name": "Moltres",
+   "official": {
+    "form": 1,
+    "national": 146
+   }
+  },
+  "mr-mime": {
+   "ability_slots": [
+    {
+     "ability": "soundproof",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "filter",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "technician",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 122
+   },
+   "kind": "base",
+   "name": "Mr.Mime",
+   "official": {
+    "form": 0,
+    "national": 122
+   }
+  },
+  "mr-mime-galarian": {
+   "ability_slots": [
+    {
+     "ability": "vital-spirit",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "screen-cleaner",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "ice-body",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 3,
+    "species": 122
+   },
+   "kind": "regional",
+   "name": "Mr.Mime",
+   "official": {
+    "form": 1,
+    "national": 122
+   }
+  },
+  "mr-rime": {
+   "ability_slots": [
+    {
+     "ability": "tangled-feet",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "screen-cleaner",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "ice-body",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 282
+   },
+   "kind": "base",
+   "name": "Mr.Rime",
+   "official": {
+    "form": 0,
+    "national": 866
+   }
+  },
+  "muk": {
+   "ability_slots": [
+    {
+     "ability": "stench",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "sticky-hold",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "poison-touch",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 89
+   },
+   "kind": "base",
+   "name": "Muk",
+   "official": {
+    "form": 0,
+    "national": 89
+   }
+  },
+  "muk-alolan": {
+   "ability_slots": [
+    {
+     "ability": "poison-touch",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "gluttony",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "corrosion",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 2,
+    "species": 89
+   },
+   "kind": "regional",
+   "name": "Muk",
+   "official": {
+    "form": 1,
+    "national": 89
+   }
+  },
+  "munchlax": {
+   "ability_slots": [
+    {
+     "ability": "pickup",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "thick-fat",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "gluttony",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 262
+   },
+   "kind": "base",
+   "name": "Munchlax",
+   "official": {
+    "form": 0,
+    "national": 446
+   }
+  },
+  "murkrow": {
+   "ability_slots": [
+    {
+     "ability": "insomnia",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "super-luck",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "prankster",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 198
+   },
+   "kind": "base",
+   "name": "Murkrow",
+   "official": {
+    "form": 0,
+    "national": 198
+   }
+  },
+  "natu": {
+   "ability_slots": [
+    {
+     "ability": "synchronize",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "early-bird",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "magic-bounce",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 177
+   },
+   "kind": "base",
+   "name": "Natu",
+   "official": {
+    "form": 0,
+    "national": 177
+   }
+  },
+  "nidoking": {
+   "ability_slots": [
+    {
+     "ability": "poison-point",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "rivalry",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sheer-force",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 34
+   },
+   "kind": "base",
+   "name": "Nidoking",
+   "official": {
+    "form": 0,
+    "national": 34
+   }
+  },
+  "nidoqueen": {
+   "ability_slots": [
+    {
+     "ability": "poison-point",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "rivalry",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sheer-force",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 31
+   },
+   "kind": "base",
+   "name": "Nidoqueen",
+   "official": {
+    "form": 0,
+    "national": 31
+   }
+  },
+  "nidoran-f": {
+   "ability_slots": [
+    {
+     "ability": "poison-point",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "rivalry",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "hustle",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 29
+   },
+   "kind": "base",
+   "name": "Nidoran\u2640",
+   "official": {
+    "form": 0,
+    "national": 29
+   }
+  },
+  "nidoran-m": {
+   "ability_slots": [
+    {
+     "ability": "poison-point",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "rivalry",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "hustle",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 32
+   },
+   "kind": "base",
+   "name": "Nidoran\u2642",
+   "official": {
+    "form": 0,
+    "national": 32
+   }
+  },
+  "nidorina": {
+   "ability_slots": [
+    {
+     "ability": "poison-point",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "rivalry",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "hustle",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 30
+   },
+   "kind": "base",
+   "name": "Nidorina",
+   "official": {
+    "form": 0,
+    "national": 30
+   }
+  },
+  "nidorino": {
+   "ability_slots": [
+    {
+     "ability": "poison-point",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "rivalry",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "hustle",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 33
+   },
+   "kind": "base",
+   "name": "Nidorino",
+   "official": {
+    "form": 0,
+    "national": 33
+   }
+  },
+  "ninetales": {
+   "ability_slots": [
+    {
+     "ability": "flash-fire",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "flash-fire",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "drought",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 38
+   },
+   "kind": "base",
+   "name": "Ninetales",
+   "official": {
+    "form": 0,
+    "national": 38
+   }
+  },
+  "ninetales-alolan": {
+   "ability_slots": [
+    {
+     "ability": "snow-cloak",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "snow-cloak",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "snow-warning",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 2,
+    "species": 38
+   },
+   "kind": "regional",
+   "name": "Ninetales",
+   "official": {
+    "form": 1,
+    "national": 38
+   }
+  },
+  "noctowl": {
+   "ability_slots": [
+    {
+     "ability": "insomnia",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "keen-eye",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "tinted-lens",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 164
+   },
+   "kind": "base",
+   "name": "Noctowl",
+   "official": {
+    "form": 0,
+    "national": 164
+   }
+  },
+  "octillery": {
+   "ability_slots": [
+    {
+     "ability": "suction-cups",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "sniper",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "moody",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 224
+   },
+   "kind": "base",
+   "name": "Octillery",
+   "official": {
+    "form": 0,
+    "national": 224
+   }
+  },
+  "oddish": {
+   "ability_slots": [
+    {
+     "ability": "chlorophyll",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "chlorophyll",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "run-away",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 43
+   },
+   "kind": "base",
+   "name": "Oddish",
+   "official": {
+    "form": 0,
+    "national": 43
+   }
+  },
+  "omanyte": {
+   "ability_slots": [
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "shell-armor",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "weak-armor",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 138
+   },
+   "kind": "base",
+   "name": "Omanyte",
+   "official": {
+    "form": 0,
+    "national": 138
+   }
+  },
+  "omastar": {
+   "ability_slots": [
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "shell-armor",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "weak-armor",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 139
+   },
+   "kind": "base",
+   "name": "Omastar",
+   "official": {
+    "form": 0,
+    "national": 139
+   }
+  },
+  "onix": {
+   "ability_slots": [
+    {
+     "ability": "rock-head",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "sturdy",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "weak-armor",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 95
+   },
+   "kind": "base",
+   "name": "Onix",
+   "official": {
+    "form": 0,
+    "national": 95
+   }
+  },
+  "overqwil": {
+   "ability_slots": [
+    {
+     "ability": "poison-point",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "intimidate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 287
+   },
+   "kind": "base",
+   "name": "Overqwil",
+   "official": {
+    "form": 0,
+    "national": 904
+   }
+  },
+  "paras": {
+   "ability_slots": [
+    {
+     "ability": "effect-spore",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "dry-skin",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "damp",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 46
+   },
+   "kind": "base",
+   "name": "Paras",
+   "official": {
+    "form": 0,
+    "national": 46
+   }
+  },
+  "parasect": {
+   "ability_slots": [
+    {
+     "ability": "effect-spore",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "dry-skin",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "damp",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 47
+   },
+   "kind": "base",
+   "name": "Parasect",
+   "official": {
+    "form": 0,
+    "national": 47
+   }
+  },
+  "perrserker": {
+   "ability_slots": [
+    {
+     "ability": "battle-armor",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "tough-claws",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "steely-spirit",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 279
+   },
+   "kind": "base",
+   "name": "Perrserker",
+   "official": {
+    "form": 0,
+    "national": 863
+   }
+  },
+  "persian": {
+   "ability_slots": [
+    {
+     "ability": "limber",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "technician",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "unnerve",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 53
+   },
+   "kind": "base",
+   "name": "Persian",
+   "official": {
+    "form": 0,
+    "national": 53
+   }
+  },
+  "persian-alolan": {
+   "ability_slots": [
+    {
+     "ability": "fur-coat",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "technician",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rattled",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 2,
+    "species": 53
+   },
+   "kind": "regional",
+   "name": "Persian",
+   "official": {
+    "form": 1,
+    "national": 53
+   }
+  },
+  "phanpy": {
+   "ability_slots": [
+    {
+     "ability": "pickup",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "pickup",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sand-veil",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 231
+   },
+   "kind": "base",
+   "name": "Phanpy",
+   "official": {
+    "form": 0,
+    "national": 231
+   }
+  },
+  "pichu": {
+   "ability_slots": [
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "lightning-rod",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 172
+   },
+   "kind": "base",
+   "name": "Pichu",
+   "official": {
+    "form": 0,
+    "national": 172
+   }
+  },
+  "pichu-spiky-eared": {
+   "ability_slots": [
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "lightning-rod",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 2,
+    "species": 172
+   },
+   "kind": "cosmetic",
+   "name": "Pichu",
+   "official": {
+    "form": 0,
+    "national": 172
+   }
+  },
+  "pidgeot": {
+   "ability_slots": [
+    {
+     "ability": "keen-eye",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "tangled-feet",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "no-guard",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 18
+   },
+   "kind": "base",
+   "name": "Pidgeot",
+   "official": {
+    "form": 0,
+    "national": 18
+   }
+  },
+  "pidgeotto": {
+   "ability_slots": [
+    {
+     "ability": "keen-eye",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "tangled-feet",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "big-pecks",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 17
+   },
+   "kind": "base",
+   "name": "Pidgeotto",
+   "official": {
+    "form": 0,
+    "national": 17
+   }
+  },
+  "pidgey": {
+   "ability_slots": [
+    {
+     "ability": "keen-eye",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "tangled-feet",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "big-pecks",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 16
+   },
+   "kind": "base",
+   "name": "Pidgey",
+   "official": {
+    "form": 0,
+    "national": 16
+   }
+  },
+  "pikachu": {
+   "ability_slots": [
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "lightning-rod",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 25
+   },
+   "kind": "base",
+   "name": "Pikachu",
+   "official": {
+    "form": 0,
+    "national": 25
+   }
+  },
+  "pikachu-flying": {
+   "ability_slots": [
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "lightning-rod",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 2,
+    "species": 25
+   },
+   "kind": "cosmetic",
+   "name": "Pikachu",
+   "official": {
+    "form": 0,
+    "national": 25
+   }
+  },
+  "pikachu-red": {
+   "ability_slots": [
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "lightning-rod",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 4,
+    "species": 25
+   },
+   "kind": "cosmetic",
+   "name": "Pikachu",
+   "official": {
+    "form": 0,
+    "national": 25
+   }
+  },
+  "pikachu-spark": {
+   "ability_slots": [
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "lightning-rod",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 6,
+    "species": 25
+   },
+   "kind": "cosmetic",
+   "name": "Pikachu",
+   "official": {
+    "form": 0,
+    "national": 25
+   }
+  },
+  "pikachu-surfing": {
+   "ability_slots": [
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "lightning-rod",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 3,
+    "species": 25
+   },
+   "kind": "cosmetic",
+   "name": "Pikachu",
+   "official": {
+    "form": 0,
+    "national": 25
+   }
+  },
+  "pikachu-yellow": {
+   "ability_slots": [
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "lightning-rod",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 5,
+    "species": 25
+   },
+   "kind": "cosmetic",
+   "name": "Pikachu",
+   "official": {
+    "form": 0,
+    "national": 25
+   }
+  },
+  "piloswine": {
+   "ability_slots": [
+    {
+     "ability": "oblivious",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "snow-cloak",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "thick-fat",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 221
+   },
+   "kind": "base",
+   "name": "Piloswine",
+   "official": {
+    "form": 0,
+    "national": 221
+   }
+  },
+  "pineco": {
+   "ability_slots": [
+    {
+     "ability": "sturdy",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "sturdy",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "overcoat",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 204
+   },
+   "kind": "base",
+   "name": "Pineco",
+   "official": {
+    "form": 0,
+    "national": 204
+   }
+  },
+  "pinsir": {
+   "ability_slots": [
+    {
+     "ability": "hyper-cutter",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "mold-breaker",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "moxie",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 127
+   },
+   "kind": "base",
+   "name": "Pinsir",
+   "official": {
+    "form": 0,
+    "national": 127
+   }
+  },
+  "politoed": {
+   "ability_slots": [
+    {
+     "ability": "water-absorb",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "damp",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "drizzle",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 186
+   },
+   "kind": "base",
+   "name": "Politoed",
+   "official": {
+    "form": 0,
+    "national": 186
+   }
+  },
+  "poliwag": {
+   "ability_slots": [
+    {
+     "ability": "water-absorb",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "damp",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "swift-swim",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 60
+   },
+   "kind": "base",
+   "name": "Poliwag",
+   "official": {
+    "form": 0,
+    "national": 60
+   }
+  },
+  "poliwhirl": {
+   "ability_slots": [
+    {
+     "ability": "water-absorb",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "damp",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "swift-swim",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 61
+   },
+   "kind": "base",
+   "name": "Poliwhirl",
+   "official": {
+    "form": 0,
+    "national": 61
+   }
+  },
+  "poliwrath": {
+   "ability_slots": [
+    {
+     "ability": "water-absorb",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "damp",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "swift-swim",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 62
+   },
+   "kind": "base",
+   "name": "Poliwrath",
+   "official": {
+    "form": 0,
+    "national": 62
+   }
+  },
+  "ponyta": {
+   "ability_slots": [
+    {
+     "ability": "run-away",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "flash-fire",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "flame-body",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 77
+   },
+   "kind": "base",
+   "name": "Ponyta",
+   "official": {
+    "form": 0,
+    "national": 77
+   }
+  },
+  "ponyta-galarian": {
+   "ability_slots": [
+    {
+     "ability": "run-away",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "pastel-veil",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "anticipation",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 3,
+    "species": 77
+   },
+   "kind": "regional",
+   "name": "Ponyta",
+   "official": {
+    "form": 1,
+    "national": 77
+   }
+  },
+  "porygon": {
+   "ability_slots": [
+    {
+     "ability": "trace",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "download",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "analytic",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 137
+   },
+   "kind": "base",
+   "name": "Porygon",
+   "official": {
+    "form": 0,
+    "national": 137
+   }
+  },
+  "porygon-z": {
+   "ability_slots": [
+    {
+     "ability": "adaptability",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "download",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "analytic",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 277
+   },
+   "kind": "base",
+   "name": "Porygon-Z",
+   "official": {
+    "form": 0,
+    "national": 474
+   }
+  },
+  "porygon2": {
+   "ability_slots": [
+    {
+     "ability": "trace",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "download",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "analytic",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 233
+   },
+   "kind": "base",
+   "name": "Porygon2",
+   "official": {
+    "form": 0,
+    "national": 233
+   }
+  },
+  "primeape": {
+   "ability_slots": [
+    {
+     "ability": "vital-spirit",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "anger-point",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "defiant",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 57
+   },
+   "kind": "base",
+   "name": "Primeape",
+   "official": {
+    "form": 0,
+    "national": 57
+   }
+  },
+  "psyduck": {
+   "ability_slots": [
+    {
+     "ability": "damp",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "cloud-nine",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "swift-swim",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 54
+   },
+   "kind": "base",
+   "name": "Psyduck",
+   "official": {
+    "form": 0,
+    "national": 54
+   }
+  },
+  "pupitar": {
+   "ability_slots": [
+    {
+     "ability": "shed-skin",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "shed-skin",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "shed-skin",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 247
+   },
+   "kind": "base",
+   "name": "Pupitar",
+   "official": {
+    "form": 0,
+    "national": 247
+   }
+  },
+  "quagsire": {
+   "ability_slots": [
+    {
+     "ability": "damp",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "water-absorb",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "unaware",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 195
+   },
+   "kind": "base",
+   "name": "Quagsire",
+   "official": {
+    "form": 0,
+    "national": 195
+   }
+  },
+  "quilava": {
+   "ability_slots": [
+    {
+     "ability": "blaze",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "blaze",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "flash-fire",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 156
+   },
+   "kind": "base",
+   "name": "Quilava",
+   "official": {
+    "form": 0,
+    "national": 156
+   }
+  },
+  "qwilfish": {
+   "ability_slots": [
+    {
+     "ability": "poison-point",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "intimidate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 211
+   },
+   "kind": "base",
+   "name": "Qwilfish",
+   "official": {
+    "form": 0,
+    "national": 211
+   }
+  },
+  "qwilfish-hisuian": {
+   "ability_slots": [
+    {
+     "ability": "poison-point",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "intimidate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 4,
+    "species": 211
+   },
+   "kind": "regional",
+   "name": "Qwilfish",
+   "official": {
+    "form": 1,
+    "national": 211
+   }
+  },
+  "raichu": {
+   "ability_slots": [
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "lightning-rod",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 26
+   },
+   "kind": "base",
+   "name": "Raichu",
+   "official": {
+    "form": 0,
+    "national": 26
+   }
+  },
+  "raichu-alolan": {
+   "ability_slots": [
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "motor-drive",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 2,
+    "species": 26
+   },
+   "kind": "regional",
+   "name": "Raichu",
+   "official": {
+    "form": 1,
+    "national": 26
+   }
+  },
+  "raikou": {
+   "ability_slots": [
+    {
+     "ability": "pressure",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "pressure",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "inner-focus",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 243
+   },
+   "kind": "base",
+   "name": "Raikou",
+   "official": {
+    "form": 0,
+    "national": 243
+   }
+  },
+  "rapidash": {
+   "ability_slots": [
+    {
+     "ability": "run-away",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "flash-fire",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "flame-body",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 78
+   },
+   "kind": "base",
+   "name": "Rapidash",
+   "official": {
+    "form": 0,
+    "national": 78
+   }
+  },
+  "rapidash-galarian": {
+   "ability_slots": [
+    {
+     "ability": "run-away",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "pastel-veil",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "anticipation",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 3,
+    "species": 78
+   },
+   "kind": "regional",
+   "name": "Rapidash",
+   "official": {
+    "form": 1,
+    "national": 78
+   }
+  },
+  "raticate": {
+   "ability_slots": [
+    {
+     "ability": "run-away",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "guts",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "hustle",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 20
+   },
+   "kind": "base",
+   "name": "Raticate",
+   "official": {
+    "form": 0,
+    "national": 20
+   }
+  },
+  "raticate-alolan": {
+   "ability_slots": [
+    {
+     "ability": "gluttony",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "hustle",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "thick-fat",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 2,
+    "species": 20
+   },
+   "kind": "regional",
+   "name": "Raticate",
+   "official": {
+    "form": 1,
+    "national": 20
+   }
+  },
+  "rattata": {
+   "ability_slots": [
+    {
+     "ability": "run-away",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "guts",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "hustle",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 19
+   },
+   "kind": "base",
+   "name": "Rattata",
+   "official": {
+    "form": 0,
+    "national": 19
+   }
+  },
+  "rattata-alolan": {
+   "ability_slots": [
+    {
+     "ability": "gluttony",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "hustle",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "thick-fat",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 2,
+    "species": 19
+   },
+   "kind": "regional",
+   "name": "Rattata",
+   "official": {
+    "form": 1,
+    "national": 19
+   }
+  },
+  "remoraid": {
+   "ability_slots": [
+    {
+     "ability": "hustle",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "sniper",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "moody",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 223
+   },
+   "kind": "base",
+   "name": "Remoraid",
+   "official": {
+    "form": 0,
+    "national": 223
+   }
+  },
+  "rhydon": {
+   "ability_slots": [
+    {
+     "ability": "lightning-rod",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "rock-head",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "reckless",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 112
+   },
+   "kind": "base",
+   "name": "Rhydon",
+   "official": {
+    "form": 0,
+    "national": 112
+   }
+  },
+  "rhyhorn": {
+   "ability_slots": [
+    {
+     "ability": "lightning-rod",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "rock-head",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "reckless",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 111
+   },
+   "kind": "base",
+   "name": "Rhyhorn",
+   "official": {
+    "form": 0,
+    "national": 111
+   }
+  },
+  "rhyperior": {
+   "ability_slots": [
+    {
+     "ability": "lightning-rod",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "solid-rock",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "reckless",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 267
+   },
+   "kind": "base",
+   "name": "Rhyperior",
+   "official": {
+    "form": 0,
+    "national": 464
+   }
+  },
+  "sandshrew": {
+   "ability_slots": [
+    {
+     "ability": "sand-veil",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "sand-veil",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sand-rush",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 27
+   },
+   "kind": "base",
+   "name": "Sandshrew",
+   "official": {
+    "form": 0,
+    "national": 27
+   }
+  },
+  "sandshrew-alolan": {
+   "ability_slots": [
+    {
+     "ability": "snow-cloak",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "snow-cloak",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "slush-rush",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 2,
+    "species": 27
+   },
+   "kind": "regional",
+   "name": "Sandshrew",
+   "official": {
+    "form": 1,
+    "national": 27
+   }
+  },
+  "sandslash": {
+   "ability_slots": [
+    {
+     "ability": "sand-veil",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "sand-veil",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sand-rush",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 28
+   },
+   "kind": "base",
+   "name": "Sandslash",
+   "official": {
+    "form": 0,
+    "national": 28
+   }
+  },
+  "sandslash-alolan": {
+   "ability_slots": [
+    {
+     "ability": "snow-cloak",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "snow-cloak",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "slush-rush",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 2,
+    "species": 28
+   },
+   "kind": "regional",
+   "name": "Sandslash",
+   "official": {
+    "form": 1,
+    "national": 28
+   }
+  },
+  "scizor": {
+   "ability_slots": [
+    {
+     "ability": "swarm",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "technician",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "light-metal",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 212
+   },
+   "kind": "base",
+   "name": "Scizor",
+   "official": {
+    "form": 0,
+    "national": 212
+   }
+  },
+  "scyther": {
+   "ability_slots": [
+    {
+     "ability": "swarm",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "technician",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "steadfast",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 123
+   },
+   "kind": "base",
+   "name": "Scyther",
+   "official": {
+    "form": 0,
+    "national": 123
+   }
+  },
+  "seadra": {
+   "ability_slots": [
+    {
+     "ability": "poison-point",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "sniper",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "damp",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 117
+   },
+   "kind": "base",
+   "name": "Seadra",
+   "official": {
+    "form": 0,
+    "national": 117
+   }
+  },
+  "seaking": {
+   "ability_slots": [
+    {
+     "ability": "swift-swim",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "water-veil",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "lightning-rod",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 119
+   },
+   "kind": "base",
+   "name": "Seaking",
+   "official": {
+    "form": 0,
+    "national": 119
+   }
+  },
+  "seel": {
+   "ability_slots": [
+    {
+     "ability": "thick-fat",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "hydration",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "ice-body",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 86
+   },
+   "kind": "base",
+   "name": "Seel",
+   "official": {
+    "form": 0,
+    "national": 86
+   }
+  },
+  "sentret": {
+   "ability_slots": [
+    {
+     "ability": "run-away",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "keen-eye",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "frisk",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 161
+   },
+   "kind": "base",
+   "name": "Sentret",
+   "official": {
+    "form": 0,
+    "national": 161
+   }
+  },
+  "shellder": {
+   "ability_slots": [
+    {
+     "ability": "shell-armor",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "skill-link",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "overcoat",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 90
+   },
+   "kind": "base",
+   "name": "Shellder",
+   "official": {
+    "form": 0,
+    "national": 90
+   }
+  },
+  "shuckle": {
+   "ability_slots": [
+    {
+     "ability": "sturdy",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "gluttony",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "contrary",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 213
+   },
+   "kind": "base",
+   "name": "Shuckle",
+   "official": {
+    "form": 0,
+    "national": 213
+   }
+  },
+  "sirfetch-d": {
+   "ability_slots": [
+    {
+     "ability": "steadfast",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "steadfast",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "scrappy",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 281
+   },
+   "kind": "base",
+   "name": "Sirfetch'd",
+   "official": {
+    "form": 0,
+    "national": 865
+   }
+  },
+  "skarmory": {
+   "ability_slots": [
+    {
+     "ability": "keen-eye",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "sturdy",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "weak-armor",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 227
+   },
+   "kind": "base",
+   "name": "Skarmory",
+   "official": {
+    "form": 0,
+    "national": 227
+   }
+  },
+  "skiploom": {
+   "ability_slots": [
+    {
+     "ability": "chlorophyll",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "leaf-guard",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "infiltrator",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 188
+   },
+   "kind": "base",
+   "name": "Skiploom",
+   "official": {
+    "form": 0,
+    "national": 188
+   }
+  },
+  "slowbro": {
+   "ability_slots": [
+    {
+     "ability": "oblivious",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "own-tempo",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "regenerator",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 80
+   },
+   "kind": "base",
+   "name": "Slowbro",
+   "official": {
+    "form": 0,
+    "national": 80
+   }
+  },
+  "slowbro-galarian": {
+   "ability_slots": [
+    {
+     "ability": "quick-draw",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "own-tempo",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "regenerator",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 3,
+    "species": 80
+   },
+   "kind": "regional",
+   "name": "Slowbro",
+   "official": {
+    "form": 1,
+    "national": 80
+   }
+  },
+  "slowking": {
+   "ability_slots": [
+    {
+     "ability": "oblivious",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "own-tempo",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "regenerator",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 199
+   },
+   "kind": "base",
+   "name": "Slowking",
+   "official": {
+    "form": 0,
+    "national": 199
+   }
+  },
+  "slowking-galarian": {
+   "ability_slots": [
+    {
+     "ability": "gluttony",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "own-tempo",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "regenerator",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 3,
+    "species": 199
+   },
+   "kind": "regional",
+   "name": "Slowking",
+   "official": {
+    "form": 1,
+    "national": 199
+   }
+  },
+  "slowpoke": {
+   "ability_slots": [
+    {
+     "ability": "oblivious",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "own-tempo",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "regenerator",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 79
+   },
+   "kind": "base",
+   "name": "Slowpoke",
+   "official": {
+    "form": 0,
+    "national": 79
+   }
+  },
+  "slowpoke-galarian": {
+   "ability_slots": [
+    {
+     "ability": "gluttony",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "own-tempo",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "regenerator",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 3,
+    "species": 79
+   },
+   "kind": "regional",
+   "name": "Slowpoke",
+   "official": {
+    "form": 1,
+    "national": 79
+   }
+  },
+  "slugma": {
+   "ability_slots": [
+    {
+     "ability": "magma-armor",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "flame-body",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "weak-armor",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 218
+   },
+   "kind": "base",
+   "name": "Slugma",
+   "official": {
+    "form": 0,
+    "national": 218
+   }
+  },
+  "smeargle": {
+   "ability_slots": [
+    {
+     "ability": "own-tempo",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "technician",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "moody",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 235
+   },
+   "kind": "base",
+   "name": "Smeargle",
+   "official": {
+    "form": 0,
+    "national": 235
+   }
+  },
+  "smoochum": {
+   "ability_slots": [
+    {
+     "ability": "oblivious",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "forewarn",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "hydration",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 238
+   },
+   "kind": "base",
+   "name": "Smoochum",
+   "official": {
+    "form": 0,
+    "national": 238
+   }
+  },
+  "sneasel": {
+   "ability_slots": [
+    {
+     "ability": "inner-focus",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "keen-eye",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "pickpocket",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 215
+   },
+   "kind": "base",
+   "name": "Sneasel",
+   "official": {
+    "form": 0,
+    "national": 215
+   }
+  },
+  "sneasel-hisuian": {
+   "ability_slots": [
+    {
+     "ability": "inner-focus",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "keen-eye",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "pickpocket",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 4,
+    "species": 215
+   },
+   "kind": "regional",
+   "name": "Sneasel",
+   "official": {
+    "form": 1,
+    "national": 215
+   }
+  },
+  "sneasler": {
+   "ability_slots": [
+    {
+     "ability": "pressure",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "unburden",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "poison-touch",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 286
+   },
+   "kind": "base",
+   "name": "Sneasler",
+   "official": {
+    "form": 0,
+    "national": 903
+   }
+  },
+  "snorlax": {
+   "ability_slots": [
+    {
+     "ability": "immunity",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "thick-fat",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "gluttony",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 143
+   },
+   "kind": "base",
+   "name": "Snorlax",
+   "official": {
+    "form": 0,
+    "national": 143
+   }
+  },
+  "snubbull": {
+   "ability_slots": [
+    {
+     "ability": "intimidate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "run-away",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rattled",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 209
+   },
+   "kind": "base",
+   "name": "Snubbull",
+   "official": {
+    "form": 0,
+    "national": 209
+   }
+  },
+  "spearow": {
+   "ability_slots": [
+    {
+     "ability": "keen-eye",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "keen-eye",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sniper",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 21
+   },
+   "kind": "base",
+   "name": "Spearow",
+   "official": {
+    "form": 0,
+    "national": 21
+   }
+  },
+  "spinarak": {
+   "ability_slots": [
+    {
+     "ability": "swarm",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "insomnia",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sniper",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 167
+   },
+   "kind": "base",
+   "name": "Spinarak",
+   "official": {
+    "form": 0,
+    "national": 167
+   }
+  },
+  "squirtle": {
+   "ability_slots": [
+    {
+     "ability": "torrent",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "rain-dish",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "shell-armor",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 7
+   },
+   "kind": "base",
+   "name": "Squirtle",
+   "official": {
+    "form": 0,
+    "national": 7
+   }
+  },
+  "stantler": {
+   "ability_slots": [
+    {
+     "ability": "intimidate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "frisk",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sap-sipper",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 234
+   },
+   "kind": "base",
+   "name": "Stantler",
+   "official": {
+    "form": 0,
+    "national": 234
+   }
+  },
+  "starmie": {
+   "ability_slots": [
+    {
+     "ability": "illuminate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "natural-cure",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "analytic",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 121
+   },
+   "kind": "base",
+   "name": "Starmie",
+   "official": {
+    "form": 0,
+    "national": 121
+   }
+  },
+  "staryu": {
+   "ability_slots": [
+    {
+     "ability": "illuminate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "natural-cure",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "analytic",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 120
+   },
+   "kind": "base",
+   "name": "Staryu",
+   "official": {
+    "form": 0,
+    "national": 120
+   }
+  },
+  "steelix": {
+   "ability_slots": [
+    {
+     "ability": "sheer-force",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "sturdy",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sand-force",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 208
+   },
+   "kind": "base",
+   "name": "Steelix",
+   "official": {
+    "form": 0,
+    "national": 208
+   }
+  },
+  "sudowoodo": {
+   "ability_slots": [
+    {
+     "ability": "sturdy",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "rock-head",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rattled",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 185
+   },
+   "kind": "base",
+   "name": "Sudowoodo",
+   "official": {
+    "form": 0,
+    "national": 185
+   }
+  },
+  "suicune": {
+   "ability_slots": [
+    {
+     "ability": "pressure",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "pressure",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "inner-focus",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 245
+   },
+   "kind": "base",
+   "name": "Suicune",
+   "official": {
+    "form": 0,
+    "national": 245
+   }
+  },
+  "sunflora": {
+   "ability_slots": [
+    {
+     "ability": "chlorophyll",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "solar-power",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "early-bird",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 192
+   },
+   "kind": "base",
+   "name": "Sunflora",
+   "official": {
+    "form": 0,
+    "national": 192
+   }
+  },
+  "sunkern": {
+   "ability_slots": [
+    {
+     "ability": "chlorophyll",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "solar-power",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "early-bird",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 191
+   },
+   "kind": "base",
+   "name": "Sunkern",
+   "official": {
+    "form": 0,
+    "national": 191
+   }
+  },
+  "swinub": {
+   "ability_slots": [
+    {
+     "ability": "oblivious",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "snow-cloak",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "thick-fat",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 220
+   },
+   "kind": "base",
+   "name": "Swinub",
+   "official": {
+    "form": 0,
+    "national": 220
+   }
+  },
+  "sylveon": {
+   "ability_slots": [
+    {
+     "ability": "cute-charm",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "cute-charm",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "pixilate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 278
+   },
+   "kind": "base",
+   "name": "Sylveon",
+   "official": {
+    "form": 0,
+    "national": 700
+   }
+  },
+  "tangela": {
+   "ability_slots": [
+    {
+     "ability": "chlorophyll",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "leaf-guard",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "regenerator",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 114
+   },
+   "kind": "base",
+   "name": "Tangela",
+   "official": {
+    "form": 0,
+    "national": 114
+   }
+  },
+  "tangrowth": {
+   "ability_slots": [
+    {
+     "ability": "chlorophyll",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "leaf-guard",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "regenerator",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 268
+   },
+   "kind": "base",
+   "name": "Tangrowth",
+   "official": {
+    "form": 0,
+    "national": 465
+   }
+  },
+  "tauros": {
+   "ability_slots": [
+    {
+     "ability": "intimidate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "anger-point",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sheer-force",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 128
+   },
+   "kind": "base",
+   "name": "Tauros",
+   "official": {
+    "form": 0,
+    "national": 128
+   }
+  },
+  "tauros-paldean-aqua": {
+   "ability_slots": [
+    {
+     "ability": "intimidate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "anger-point",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "cud-chew",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 3,
+    "species": 128
+   },
+   "kind": "regional",
+   "name": "Tauros",
+   "official": {
+    "form": 3,
+    "national": 128
+   }
+  },
+  "tauros-paldean-blaze": {
+   "ability_slots": [
+    {
+     "ability": "intimidate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "anger-point",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "cud-chew",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 2,
+    "species": 128
+   },
+   "kind": "regional",
+   "name": "Tauros",
+   "official": {
+    "form": 2,
+    "national": 128
+   }
+  },
+  "tauros-paldean-combat": {
+   "ability_slots": [
+    {
+     "ability": "intimidate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "anger-point",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "cud-chew",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 5,
+    "species": 128
+   },
+   "kind": "regional",
+   "name": "Tauros",
+   "official": {
+    "form": 1,
+    "national": 128
+   }
+  },
+  "teddiursa": {
+   "ability_slots": [
+    {
+     "ability": "pickup",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "quick-feet",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "honey-gather",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 216
+   },
+   "kind": "base",
+   "name": "Teddiursa",
+   "official": {
+    "form": 0,
+    "national": 216
+   }
+  },
+  "tentacool": {
+   "ability_slots": [
+    {
+     "ability": "clear-body",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "liquid-ooze",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rain-dish",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 72
+   },
+   "kind": "base",
+   "name": "Tentacool",
+   "official": {
+    "form": 0,
+    "national": 72
+   }
+  },
+  "tentacruel": {
+   "ability_slots": [
+    {
+     "ability": "clear-body",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "liquid-ooze",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "rain-dish",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 73
+   },
+   "kind": "base",
+   "name": "Tentacruel",
+   "official": {
+    "form": 0,
+    "national": 73
+   }
+  },
+  "togekiss": {
+   "ability_slots": [
+    {
+     "ability": "hustle",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "serene-grace",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "super-luck",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 271
+   },
+   "kind": "base",
+   "name": "Togekiss",
+   "official": {
+    "form": 0,
+    "national": 468
+   }
+  },
+  "togepi": {
+   "ability_slots": [
+    {
+     "ability": "hustle",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "serene-grace",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "super-luck",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 175
+   },
+   "kind": "base",
+   "name": "Togepi",
+   "official": {
+    "form": 0,
+    "national": 175
+   }
+  },
+  "togetic": {
+   "ability_slots": [
+    {
+     "ability": "hustle",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "serene-grace",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "super-luck",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 176
+   },
+   "kind": "base",
+   "name": "Togetic",
+   "official": {
+    "form": 0,
+    "national": 176
+   }
+  },
+  "totodile": {
+   "ability_slots": [
+    {
+     "ability": "torrent",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "torrent",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sheer-force",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 158
+   },
+   "kind": "base",
+   "name": "Totodile",
+   "official": {
+    "form": 0,
+    "national": 158
+   }
+  },
+  "typhlosion": {
+   "ability_slots": [
+    {
+     "ability": "blaze",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "blaze",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "flash-fire",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 157
+   },
+   "kind": "base",
+   "name": "Typhlosion",
+   "official": {
+    "form": 0,
+    "national": 157
+   }
+  },
+  "typhlosion-hisuian": {
+   "ability_slots": [
+    {
+     "ability": "blaze",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "blaze",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "frisk",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 4,
+    "species": 157
+   },
+   "kind": "regional",
+   "name": "Typhlosion",
+   "official": {
+    "form": 1,
+    "national": 157
+   }
+  },
+  "tyranitar": {
+   "ability_slots": [
+    {
+     "ability": "sand-stream",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "sand-stream",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "unnerve",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 248
+   },
+   "kind": "base",
+   "name": "Tyranitar",
+   "official": {
+    "form": 0,
+    "national": 248
+   }
+  },
+  "tyrogue": {
+   "ability_slots": [
+    {
+     "ability": "guts",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "steadfast",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "vital-spirit",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 236
+   },
+   "kind": "base",
+   "name": "Tyrogue",
+   "official": {
+    "form": 0,
+    "national": 236
+   }
+  },
+  "umbreon": {
+   "ability_slots": [
+    {
+     "ability": "synchronize",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "synchronize",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "inner-focus",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 197
+   },
+   "kind": "base",
+   "name": "Umbreon",
+   "official": {
+    "form": 0,
+    "national": 197
+   }
+  },
+  "unown-unown": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "levitate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 27,
+    "species": 201
+   },
+   "kind": "official",
+   "name": "Unown",
+   "official": {
+    "form": 26,
+    "national": 201
+   }
+  },
+  "unown-unown-2": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "levitate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 28,
+    "species": 201
+   },
+   "kind": "official",
+   "name": "Unown",
+   "official": {
+    "form": 27,
+    "national": 201
+   }
+  },
+  "unown-unown-a": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "levitate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 201
+   },
+   "kind": "official",
+   "name": "Unown",
+   "official": {
+    "form": 0,
+    "national": 201
+   }
+  },
+  "unown-unown-b": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "levitate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 2,
+    "species": 201
+   },
+   "kind": "official",
+   "name": "Unown",
+   "official": {
+    "form": 1,
+    "national": 201
+   }
+  },
+  "unown-unown-c": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "levitate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 3,
+    "species": 201
+   },
+   "kind": "official",
+   "name": "Unown",
+   "official": {
+    "form": 2,
+    "national": 201
+   }
+  },
+  "unown-unown-d": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "levitate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 4,
+    "species": 201
+   },
+   "kind": "official",
+   "name": "Unown",
+   "official": {
+    "form": 3,
+    "national": 201
+   }
+  },
+  "unown-unown-e": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "levitate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 5,
+    "species": 201
+   },
+   "kind": "official",
+   "name": "Unown",
+   "official": {
+    "form": 4,
+    "national": 201
+   }
+  },
+  "unown-unown-f": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "levitate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 6,
+    "species": 201
+   },
+   "kind": "official",
+   "name": "Unown",
+   "official": {
+    "form": 5,
+    "national": 201
+   }
+  },
+  "unown-unown-g": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "levitate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 7,
+    "species": 201
+   },
+   "kind": "official",
+   "name": "Unown",
+   "official": {
+    "form": 6,
+    "national": 201
+   }
+  },
+  "unown-unown-h": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "levitate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 8,
+    "species": 201
+   },
+   "kind": "official",
+   "name": "Unown",
+   "official": {
+    "form": 7,
+    "national": 201
+   }
+  },
+  "unown-unown-i": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "levitate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 9,
+    "species": 201
+   },
+   "kind": "official",
+   "name": "Unown",
+   "official": {
+    "form": 8,
+    "national": 201
+   }
+  },
+  "unown-unown-j": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "levitate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 10,
+    "species": 201
+   },
+   "kind": "official",
+   "name": "Unown",
+   "official": {
+    "form": 9,
+    "national": 201
+   }
+  },
+  "unown-unown-k": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "levitate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 11,
+    "species": 201
+   },
+   "kind": "official",
+   "name": "Unown",
+   "official": {
+    "form": 10,
+    "national": 201
+   }
+  },
+  "unown-unown-l": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "levitate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 12,
+    "species": 201
+   },
+   "kind": "official",
+   "name": "Unown",
+   "official": {
+    "form": 11,
+    "national": 201
+   }
+  },
+  "unown-unown-m": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "levitate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 13,
+    "species": 201
+   },
+   "kind": "official",
+   "name": "Unown",
+   "official": {
+    "form": 12,
+    "national": 201
+   }
+  },
+  "unown-unown-n": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "levitate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 14,
+    "species": 201
+   },
+   "kind": "official",
+   "name": "Unown",
+   "official": {
+    "form": 13,
+    "national": 201
+   }
+  },
+  "unown-unown-o": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "levitate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 15,
+    "species": 201
+   },
+   "kind": "official",
+   "name": "Unown",
+   "official": {
+    "form": 14,
+    "national": 201
+   }
+  },
+  "unown-unown-p": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "levitate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 16,
+    "species": 201
+   },
+   "kind": "official",
+   "name": "Unown",
+   "official": {
+    "form": 15,
+    "national": 201
+   }
+  },
+  "unown-unown-q": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "levitate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 17,
+    "species": 201
+   },
+   "kind": "official",
+   "name": "Unown",
+   "official": {
+    "form": 16,
+    "national": 201
+   }
+  },
+  "unown-unown-r": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "levitate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 18,
+    "species": 201
+   },
+   "kind": "official",
+   "name": "Unown",
+   "official": {
+    "form": 17,
+    "national": 201
+   }
+  },
+  "unown-unown-s": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "levitate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 19,
+    "species": 201
+   },
+   "kind": "official",
+   "name": "Unown",
+   "official": {
+    "form": 18,
+    "national": 201
+   }
+  },
+  "unown-unown-t": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "levitate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 20,
+    "species": 201
+   },
+   "kind": "official",
+   "name": "Unown",
+   "official": {
+    "form": 19,
+    "national": 201
+   }
+  },
+  "unown-unown-u": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "levitate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 21,
+    "species": 201
+   },
+   "kind": "official",
+   "name": "Unown",
+   "official": {
+    "form": 20,
+    "national": 201
+   }
+  },
+  "unown-unown-v": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "levitate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 22,
+    "species": 201
+   },
+   "kind": "official",
+   "name": "Unown",
+   "official": {
+    "form": 21,
+    "national": 201
+   }
+  },
+  "unown-unown-w": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "levitate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 23,
+    "species": 201
+   },
+   "kind": "official",
+   "name": "Unown",
+   "official": {
+    "form": 22,
+    "national": 201
+   }
+  },
+  "unown-unown-x": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "levitate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 24,
+    "species": 201
+   },
+   "kind": "official",
+   "name": "Unown",
+   "official": {
+    "form": 23,
+    "national": 201
+   }
+  },
+  "unown-unown-y": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "levitate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 25,
+    "species": 201
+   },
+   "kind": "official",
+   "name": "Unown",
+   "official": {
+    "form": 24,
+    "national": 201
+   }
+  },
+  "unown-unown-z": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "levitate",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 26,
+    "species": 201
+   },
+   "kind": "official",
+   "name": "Unown",
+   "official": {
+    "form": 25,
+    "national": 201
+   }
+  },
+  "ursaluna": {
+   "ability_slots": [
+    {
+     "ability": "guts",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "bulletproof",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "unnerve",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 285
+   },
+   "kind": "base",
+   "name": "Ursaluna",
+   "official": {
+    "form": 0,
+    "national": 901
+   }
+  },
+  "ursaluna-bloodmoon": {
+   "ability_slots": [
+    {
+     "ability": "mind-s-eye",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "mind-s-eye",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "mind-s-eye",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 2,
+    "species": 285
+   },
+   "kind": "official",
+   "name": "Ursaluna",
+   "official": {
+    "form": 1,
+    "national": 901
+   }
+  },
+  "ursaring": {
+   "ability_slots": [
+    {
+     "ability": "guts",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "quick-feet",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "unnerve",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 217
+   },
+   "kind": "base",
+   "name": "Ursaring",
+   "official": {
+    "form": 0,
+    "national": 217
+   }
+  },
+  "vaporeon": {
+   "ability_slots": [
+    {
+     "ability": "water-absorb",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "water-absorb",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "hydration",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 134
+   },
+   "kind": "base",
+   "name": "Vaporeon",
+   "official": {
+    "form": 0,
+    "national": 134
+   }
+  },
+  "venomoth": {
+   "ability_slots": [
+    {
+     "ability": "shield-dust",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "tinted-lens",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "wonder-skin",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 49
+   },
+   "kind": "base",
+   "name": "Venomoth",
+   "official": {
+    "form": 0,
+    "national": 49
+   }
+  },
+  "venonat": {
+   "ability_slots": [
+    {
+     "ability": "compound-eyes",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "tinted-lens",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "run-away",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 48
+   },
+   "kind": "base",
+   "name": "Venonat",
+   "official": {
+    "form": 0,
+    "national": 48
+   }
+  },
+  "venusaur": {
+   "ability_slots": [
+    {
+     "ability": "overgrow",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "chlorophyll",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "thick-fat",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 3
+   },
+   "kind": "base",
+   "name": "Venusaur",
+   "official": {
+    "form": 0,
+    "national": 3
+   }
+  },
+  "victreebel": {
+   "ability_slots": [
+    {
+     "ability": "chlorophyll",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "chlorophyll",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "gluttony",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 71
+   },
+   "kind": "base",
+   "name": "Victreebel",
+   "official": {
+    "form": 0,
+    "national": 71
+   }
+  },
+  "vileplume": {
+   "ability_slots": [
+    {
+     "ability": "chlorophyll",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "chlorophyll",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "effect-spore",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 45
+   },
+   "kind": "base",
+   "name": "Vileplume",
+   "official": {
+    "form": 0,
+    "national": 45
+   }
+  },
+  "voltorb": {
+   "ability_slots": [
+    {
+     "ability": "soundproof",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "aftermath",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 100
+   },
+   "kind": "base",
+   "name": "Voltorb",
+   "official": {
+    "form": 0,
+    "national": 100
+   }
+  },
+  "voltorb-hisuian": {
+   "ability_slots": [
+    {
+     "ability": "soundproof",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "static",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "aftermath",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 4,
+    "species": 100
+   },
+   "kind": "regional",
+   "name": "Voltorb",
+   "official": {
+    "form": 1,
+    "national": 100
+   }
+  },
+  "vulpix": {
+   "ability_slots": [
+    {
+     "ability": "flash-fire",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "flash-fire",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "drought",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 37
+   },
+   "kind": "base",
+   "name": "Vulpix",
+   "official": {
+    "form": 0,
+    "national": 37
+   }
+  },
+  "vulpix-alolan": {
+   "ability_slots": [
+    {
+     "ability": "snow-cloak",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "snow-cloak",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "snow-warning",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 2,
+    "species": 37
+   },
+   "kind": "regional",
+   "name": "Vulpix",
+   "official": {
+    "form": 1,
+    "national": 37
+   }
+  },
+  "wartortle": {
+   "ability_slots": [
+    {
+     "ability": "torrent",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "rain-dish",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "shell-armor",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 8
+   },
+   "kind": "base",
+   "name": "Wartortle",
+   "official": {
+    "form": 0,
+    "national": 8
+   }
+  },
+  "weavile": {
+   "ability_slots": [
+    {
+     "ability": "pressure",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "pressure",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "pickpocket",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 264
+   },
+   "kind": "base",
+   "name": "Weavile",
+   "official": {
+    "form": 0,
+    "national": 461
+   }
+  },
+  "weedle": {
+   "ability_slots": [
+    {
+     "ability": "shield-dust",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "shield-dust",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "run-away",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 13
+   },
+   "kind": "base",
+   "name": "Weedle",
+   "official": {
+    "form": 0,
+    "national": 13
+   }
+  },
+  "weepinbell": {
+   "ability_slots": [
+    {
+     "ability": "chlorophyll",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "chlorophyll",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "gluttony",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 70
+   },
+   "kind": "base",
+   "name": "Weepinbell",
+   "official": {
+    "form": 0,
+    "national": 70
+   }
+  },
+  "weezing": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "neutralizing-gas",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "stench",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 110
+   },
+   "kind": "base",
+   "name": "Weezing",
+   "official": {
+    "form": 0,
+    "national": 110
+   }
+  },
+  "weezing-galarian": {
+   "ability_slots": [
+    {
+     "ability": "levitate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "neutralizing-gas",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "white-smoke",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 3,
+    "species": 110
+   },
+   "kind": "regional",
+   "name": "Weezing",
+   "official": {
+    "form": 1,
+    "national": 110
+   }
+  },
+  "wigglytuff": {
+   "ability_slots": [
+    {
+     "ability": "cute-charm",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "competitive",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "frisk",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 40
+   },
+   "kind": "base",
+   "name": "Wigglytuff",
+   "official": {
+    "form": 0,
+    "national": 40
+   }
+  },
+  "wobbuffet": {
+   "ability_slots": [
+    {
+     "ability": "shadow-tag",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "shadow-tag",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "shadow-tag",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 202
+   },
+   "kind": "base",
+   "name": "Wobbuffet",
+   "official": {
+    "form": 0,
+    "national": 202
+   }
+  },
+  "wooper": {
+   "ability_slots": [
+    {
+     "ability": "damp",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "water-absorb",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "unaware",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 194
+   },
+   "kind": "base",
+   "name": "Wooper",
+   "official": {
+    "form": 0,
+    "national": 194
+   }
+  },
+  "wooper-paldean": {
+   "ability_slots": [
+    {
+     "ability": "poison-point",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "water-absorb",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "unaware",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 5,
+    "species": 194
+   },
+   "kind": "regional",
+   "name": "Wooper",
+   "official": {
+    "form": 1,
+    "national": 194
+   }
+  },
+  "wynaut": {
+   "ability_slots": [
+    {
+     "ability": "shadow-tag",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "shadow-tag",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "shadow-tag",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 253
+   },
+   "kind": "base",
+   "name": "Wynaut",
+   "official": {
+    "form": 0,
+    "national": 360
+   }
+  },
+  "wyrdeer": {
+   "ability_slots": [
+    {
+     "ability": "intimidate",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "frisk",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "sap-sipper",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 283
+   },
+   "kind": "base",
+   "name": "Wyrdeer",
+   "official": {
+    "form": 0,
+    "national": 899
+   }
+  },
+  "xatu": {
+   "ability_slots": [
+    {
+     "ability": "synchronize",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "early-bird",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "magic-bounce",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 178
+   },
+   "kind": "base",
+   "name": "Xatu",
+   "official": {
+    "form": 0,
+    "national": 178
+   }
+  },
+  "yanma": {
+   "ability_slots": [
+    {
+     "ability": "speed-boost",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "compound-eyes",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "frisk",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 193
+   },
+   "kind": "base",
+   "name": "Yanma",
+   "official": {
+    "form": 0,
+    "national": 193
+   }
+  },
+  "yanmega": {
+   "ability_slots": [
+    {
+     "ability": "speed-boost",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "tinted-lens",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "frisk",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 272
+   },
+   "kind": "base",
+   "name": "Yanmega",
+   "official": {
+    "form": 0,
+    "national": 469
+   }
+  },
+  "zapdos": {
+   "ability_slots": [
+    {
+     "ability": "pressure",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "pressure",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "static",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 145
+   },
+   "kind": "base",
+   "name": "Zapdos",
+   "official": {
+    "form": 0,
+    "national": 145
+   }
+  },
+  "zapdos-galarian": {
+   "ability_slots": [
+    {
+     "ability": "defiant",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "defiant",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "defiant",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 3,
+    "species": 145
+   },
+   "kind": "regional",
+   "name": "Zapdos",
+   "official": {
+    "form": 1,
+    "national": 145
+   }
+  },
+  "zubat": {
+   "ability_slots": [
+    {
+     "ability": "inner-focus",
+     "hidden": false,
+     "slot": 1
+    },
+    {
+     "ability": "inner-focus",
+     "hidden": false,
+     "slot": 2
+    },
+    {
+     "ability": "infiltrator",
+     "hidden": true,
+     "slot": 3
+    }
+   ],
+   "encoded": {
+    "form": 1,
+    "species": 41
+   },
+   "kind": "base",
+   "name": "Zubat",
+   "official": {
+    "form": 0,
+    "national": 41
+   }
+  }
+ },
+ "schema_version": 2
+}

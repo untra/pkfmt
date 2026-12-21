@@ -1,0 +1,38 @@
+en:
+  stored: Stored
+  party: Party
+  identity: Identity
+  nav: {formats: Formats, databases: Databases, compare: Compare, romhacks: ROM hacks, preservation: Preservation, developers: Developers, contribute: Contribute}
+  switch: Español
+  from: Source
+  to: Target
+  search: Search
+  all: All
+  field: Field
+  action: Outcome
+  draft: Draft
+  source: Evidence
+  missing: No documented route
+  error: Could not load data
+  footer: Independent community reference
+  actions: {map: Mapped, replace: Replaced, fallback: Fallback, collapse: Base form, drop: Dropped, refuse: Refused}
+  kinds: {species_forms: Species, abilities: Ability, balls: Ball, locations: Location, items: Item, moves: Move}
+es:
+  stored: Caja
+  party: Equipo
+  identity: Identidad
+  nav: {formats: Formatos, databases: Bases de datos, compare: Comparar, romhacks: ROM hacks, preservation: Preservación, developers: Desarrollo, contribute: Contribuir}
+  switch: English
+  from: Origen
+  to: Destino
+  search: Buscar
+  all: Todos
+  field: Campo
+  action: Resultado
+  draft: Borrador
+  source: Referencia
+  missing: Ruta sin documentar
+  error: No se pudieron cargar los datos
+  footer: Referencia comunitaria independiente
+  actions: {map: Correspondencia, replace: Sustituido, fallback: Alternativa, collapse: Forma base, drop: Descartado, refuse: Rechazado}
+  kinds: {species_forms: Especie, abilities: Habilidad, balls: Ball, locations: Lugar, items: Objeto, moves: Movimiento}

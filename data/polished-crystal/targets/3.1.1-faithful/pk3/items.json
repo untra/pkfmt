@@ -1,0 +1,1298 @@
+{
+ "$schema": "../../../../../schemas/romhack-v2/map-items.schema.json",
+ "entries": {
+  "ability-cap": {
+   "action": "drop",
+   "reason": "Ability Cap cannot be held in the destination"
+  },
+  "abilitypatch": {
+   "action": "drop",
+   "reason": "AbilityPatch cannot be held in the destination"
+  },
+  "air-balloon": {
+   "action": "drop",
+   "reason": "Air Balloon cannot be held in the destination"
+  },
+  "amulet-coin": {
+   "action": "map",
+   "destination": {
+    "id": 189
+   }
+  },
+  "antidote": {
+   "action": "map",
+   "destination": {
+    "id": 14
+   }
+  },
+  "apicot-berry": {
+   "action": "map",
+   "destination": {
+    "id": 172
+   }
+  },
+  "armor-suit": {
+   "action": "drop",
+   "reason": "Armor Suit cannot be held in the destination"
+  },
+  "aspear-berry": {
+   "action": "map",
+   "destination": {
+    "id": 137
+   }
+  },
+  "assault-vest": {
+   "action": "drop",
+   "reason": "Assault Vest cannot be held in the destination"
+  },
+  "awakening": {
+   "action": "map",
+   "destination": {
+    "id": 17
+   }
+  },
+  "balmmushroom": {
+   "action": "drop",
+   "reason": "BalmMushroom cannot be held in the destination"
+  },
+  "berry-juice": {
+   "action": "drop",
+   "reason": "Berry Juice cannot be held in the destination"
+  },
+  "berserk-gene": {
+   "action": "drop",
+   "reason": "Berserk Gene cannot be held in the destination"
+  },
+  "big-mushroom": {
+   "action": "map",
+   "destination": {
+    "id": 104
+   }
+  },
+  "big-nugget": {
+   "action": "drop",
+   "reason": "Big Nugget cannot be held in the destination"
+  },
+  "big-pearl": {
+   "action": "map",
+   "destination": {
+    "id": 107
+   }
+  },
+  "big-root": {
+   "action": "drop",
+   "reason": "Big Root cannot be held in the destination"
+  },
+  "binding-band": {
+   "action": "drop",
+   "reason": "Binding Band cannot be held in the destination"
+  },
+  "black-belt": {
+   "action": "map",
+   "destination": {
+    "id": 207
+   }
+  },
+  "black-sludge": {
+   "action": "drop",
+   "reason": "Black Sludge cannot be held in the destination"
+  },
+  "blackglasses": {
+   "action": "map",
+   "destination": {
+    "id": 206
+   }
+  },
+  "bluesky-mail": {
+   "action": "drop",
+   "reason": "BlueSky Mail cannot be held in the destination"
+  },
+  "blundrpolicy": {
+   "action": "drop",
+   "reason": "BlundrPolicy cannot be held in the destination"
+  },
+  "bottle-cap": {
+   "action": "drop",
+   "reason": "Bottle Cap cannot be held in the destination"
+  },
+  "brick-piece": {
+   "action": "drop",
+   "reason": "Brick Piece cannot be held in the destination"
+  },
+  "brightpowder": {
+   "action": "map",
+   "destination": {
+    "id": 179
+   }
+  },
+  "burn-heal": {
+   "action": "map",
+   "destination": {
+    "id": 15
+   }
+  },
+  "calcium": {
+   "action": "map",
+   "destination": {
+    "id": 67
+   }
+  },
+  "carbos": {
+   "action": "map",
+   "destination": {
+    "id": 66
+   }
+  },
+  "charcoal": {
+   "action": "map",
+   "destination": {
+    "id": 215
+   }
+  },
+  "cheri-berry": {
+   "action": "map",
+   "destination": {
+    "id": 133
+   }
+  },
+  "cherish-ball": {
+   "action": "drop",
+   "reason": "Cherish Ball cannot be held in the destination"
+  },
+  "chesto-berry": {
+   "action": "map",
+   "destination": {
+    "id": 134
+   }
+  },
+  "choice-band": {
+   "action": "map",
+   "destination": {
+    "id": 186
+   }
+  },
+  "choice-scarf": {
+   "action": "drop",
+   "reason": "Choice Scarf cannot be held in the destination"
+  },
+  "choice-specs": {
+   "action": "drop",
+   "reason": "Choice Specs cannot be held in the destination"
+  },
+  "cleanse-tag": {
+   "action": "map",
+   "destination": {
+    "id": 190
+   }
+  },
+  "clear-amulet": {
+   "action": "drop",
+   "reason": "Clear Amulet cannot be held in the destination"
+  },
+  "covert-cloak": {
+   "action": "drop",
+   "reason": "Covert Cloak cannot be held in the destination"
+  },
+  "custap-berry": {
+   "action": "drop",
+   "reason": "Custap Berry cannot be held in the destination"
+  },
+  "damp-rock": {
+   "action": "drop",
+   "reason": "Damp Rock cannot be held in the destination"
+  },
+  "destiny-knot": {
+   "action": "drop",
+   "reason": "Destiny Knot cannot be held in the destination"
+  },
+  "dire-hit": {
+   "action": "map",
+   "destination": {
+    "id": 74
+   }
+  },
+  "dive-ball": {
+   "action": "map",
+   "destination": {
+    "id": 7
+   }
+  },
+  "dome-fossil": {
+   "action": "drop",
+   "reason": "Dome Fossil cannot be held in the destination"
+  },
+  "dragon-fang": {
+   "action": "map",
+   "destination": {
+    "id": 216
+   }
+  },
+  "dragon-scale": {
+   "action": "map",
+   "destination": {
+    "id": 201
+   }
+  },
+  "dream-ball": {
+   "action": "drop",
+   "reason": "Dream Ball cannot be held in the destination"
+  },
+  "dubious-disc": {
+   "action": "drop",
+   "reason": "Dubious Disc cannot be held in the destination"
+  },
+  "dusk-ball": {
+   "action": "drop",
+   "reason": "Dusk Ball cannot be held in the destination"
+  },
+  "dusk-stone": {
+   "action": "drop",
+   "reason": "Dusk Stone cannot be held in the destination"
+  },
+  "eject-button": {
+   "action": "drop",
+   "reason": "Eject Button cannot be held in the destination"
+  },
+  "eject-pack": {
+   "action": "drop",
+   "reason": "Eject Pack cannot be held in the destination"
+  },
+  "electirizer": {
+   "action": "drop",
+   "reason": "Electirizer cannot be held in the destination"
+  },
+  "elixir": {
+   "action": "map",
+   "destination": {
+    "id": 36
+   }
+  },
+  "energy-root": {
+   "action": "map",
+   "destination": {
+    "id": 31
+   }
+  },
+  "energypowder": {
+   "action": "map",
+   "destination": {
+    "id": 30
+   }
+  },
+  "enigma-berry": {
+   "action": "map",
+   "destination": {
+    "id": 175
+   }
+  },
+  "eon-mail": {
+   "action": "drop",
+   "reason": "Eon Mail cannot be held in the destination"
+  },
+  "escape-rope": {
+   "action": "map",
+   "destination": {
+    "id": 85
+   }
+  },
+  "ether": {
+   "action": "map",
+   "destination": {
+    "id": 34
+   }
+  },
+  "everstone": {
+   "action": "map",
+   "destination": {
+    "id": 195
+   }
+  },
+  "eviolite": {
+   "action": "drop",
+   "reason": "Eviolite cannot be held in the destination"
+  },
+  "exp-share": {
+   "action": "map",
+   "destination": {
+    "id": 182
+   }
+  },
+  "expert-belt": {
+   "action": "drop",
+   "reason": "Expert Belt cannot be held in the destination"
+  },
+  "fast-ball": {
+   "action": "drop",
+   "reason": "Fast Ball cannot be held in the destination"
+  },
+  "figy-berry": {
+   "action": "map",
+   "destination": {
+    "id": 143
+   }
+  },
+  "fire-stone": {
+   "action": "map",
+   "destination": {
+    "id": 95
+   }
+  },
+  "flame-orb": {
+   "action": "drop",
+   "reason": "Flame Orb cannot be held in the destination"
+  },
+  "flower-mail": {
+   "action": "drop",
+   "reason": "Flower Mail cannot be held in the destination"
+  },
+  "focus-band": {
+   "action": "map",
+   "destination": {
+    "id": 196
+   }
+  },
+  "focus-sash": {
+   "action": "drop",
+   "reason": "Focus Sash cannot be held in the destination"
+  },
+  "fresh-water": {
+   "action": "map",
+   "destination": {
+    "id": 26
+   }
+  },
+  "friend-ball": {
+   "action": "drop",
+   "reason": "Friend Ball cannot be held in the destination"
+  },
+  "full-heal": {
+   "action": "map",
+   "destination": {
+    "id": 23
+   }
+  },
+  "full-restore": {
+   "action": "map",
+   "destination": {
+    "id": 19
+   }
+  },
+  "ganlon-berry": {
+   "action": "map",
+   "destination": {
+    "id": 169
+   }
+  },
+  "gold-leaf": {
+   "action": "drop",
+   "reason": "Gold Leaf cannot be held in the destination"
+  },
+  "great-ball": {
+   "action": "map",
+   "destination": {
+    "id": 3
+   }
+  },
+  "grepa-berry": {
+   "action": "map",
+   "destination": {
+    "id": 157
+   }
+  },
+  "grip-claw": {
+   "action": "drop",
+   "reason": "Grip Claw cannot be held in the destination"
+  },
+  "guard-spec": {
+   "action": "map",
+   "destination": {
+    "id": 73
+   }
+  },
+  "hard-stone": {
+   "action": "map",
+   "destination": {
+    "id": 204
+   }
+  },
+  "heal-ball": {
+   "action": "drop",
+   "reason": "Heal Ball cannot be held in the destination"
+  },
+  "heal-powder": {
+   "action": "map",
+   "destination": {
+    "id": 32
+   }
+  },
+  "heat-rock": {
+   "action": "drop",
+   "reason": "Heat Rock cannot be held in the destination"
+  },
+  "heavy-ball": {
+   "action": "drop",
+   "reason": "Heavy Ball cannot be held in the destination"
+  },
+  "heavy-boots": {
+   "action": "drop",
+   "reason": "Heavy Boots cannot be held in the destination"
+  },
+  "helix-fossil": {
+   "action": "drop",
+   "reason": "Helix Fossil cannot be held in the destination"
+  },
+  "hondew-berry": {
+   "action": "map",
+   "destination": {
+    "id": 156
+   }
+  },
+  "honey": {
+   "action": "drop",
+   "reason": "Honey cannot be held in the destination"
+  },
+  "hp-up": {
+   "action": "map",
+   "destination": {
+    "id": 63
+   }
+  },
+  "hyper-potion": {
+   "action": "map",
+   "destination": {
+    "id": 21
+   }
+  },
+  "ice-heal": {
+   "action": "map",
+   "destination": {
+    "id": 16
+   }
+  },
+  "ice-stone": {
+   "action": "drop",
+   "reason": "Ice Stone cannot be held in the destination"
+  },
+  "icy-rock": {
+   "action": "drop",
+   "reason": "Icy Rock cannot be held in the destination"
+  },
+  "iron": {
+   "action": "map",
+   "destination": {
+    "id": 65
+   }
+  },
+  "iron-ball": {
+   "action": "drop",
+   "reason": "Iron Ball cannot be held in the destination"
+  },
+  "jaboca-berry": {
+   "action": "drop",
+   "reason": "Jaboca Berry cannot be held in the destination"
+  },
+  "kee-berry": {
+   "action": "drop",
+   "reason": "Kee Berry cannot be held in the destination"
+  },
+  "kelpsy-berry": {
+   "action": "map",
+   "destination": {
+    "id": 154
+   }
+  },
+  "king-s-rock": {
+   "action": "map",
+   "destination": {
+    "id": 187
+   }
+  },
+  "lagging-tail": {
+   "action": "drop",
+   "reason": "Lagging Tail cannot be held in the destination"
+  },
+  "lansat-berry": {
+   "action": "map",
+   "destination": {
+    "id": 173
+   }
+  },
+  "leaf-stone": {
+   "action": "map",
+   "destination": {
+    "id": 98
+   }
+  },
+  "leek": {
+   "action": "drop",
+   "reason": "Leek cannot be held in the destination"
+  },
+  "leftovers": {
+   "action": "map",
+   "destination": {
+    "id": 200
+   }
+  },
+  "lemonade": {
+   "action": "map",
+   "destination": {
+    "id": 28
+   }
+  },
+  "leppa-berry": {
+   "action": "map",
+   "destination": {
+    "id": 138
+   }
+  },
+  "level-ball": {
+   "action": "drop",
+   "reason": "Level Ball cannot be held in the destination"
+  },
+  "liechi-berry": {
+   "action": "map",
+   "destination": {
+    "id": 168
+   }
+  },
+  "life-orb": {
+   "action": "drop",
+   "reason": "Life Orb cannot be held in the destination"
+  },
+  "light-ball": {
+   "action": "map",
+   "destination": {
+    "id": 202
+   }
+  },
+  "light-clay": {
+   "action": "drop",
+   "reason": "Light Clay cannot be held in the destination"
+  },
+  "linking-cord": {
+   "action": "drop",
+   "reason": "Linking Cord cannot be held in the destination"
+  },
+  "litebluemail": {
+   "action": "drop",
+   "reason": "LiteBlueMail cannot be held in the destination"
+  },
+  "loaded-dice": {
+   "action": "drop",
+   "reason": "Loaded Dice cannot be held in the destination"
+  },
+  "love-ball": {
+   "action": "drop",
+   "reason": "Love Ball cannot be held in the destination"
+  },
+  "lovely-mail": {
+   "action": "drop",
+   "reason": "Lovely Mail cannot be held in the destination"
+  },
+  "lucky-egg": {
+   "action": "map",
+   "destination": {
+    "id": 197
+   }
+  },
+  "lucky-punch": {
+   "action": "map",
+   "destination": {
+    "id": 222
+   }
+  },
+  "lum-berry": {
+   "action": "map",
+   "destination": {
+    "id": 141
+   }
+  },
+  "lure-ball": {
+   "action": "drop",
+   "reason": "Lure Ball cannot be held in the destination"
+  },
+  "luxury-ball": {
+   "action": "map",
+   "destination": {
+    "id": 11
+   }
+  },
+  "macho-brace": {
+   "action": "map",
+   "destination": {
+    "id": 181
+   }
+  },
+  "magmarizer": {
+   "action": "drop",
+   "reason": "Magmarizer cannot be held in the destination"
+  },
+  "magnet": {
+   "action": "map",
+   "destination": {
+    "id": 208
+   }
+  },
+  "marangaberry": {
+   "action": "drop",
+   "reason": "MarangaBerry cannot be held in the destination"
+  },
+  "master-ball": {
+   "action": "map",
+   "destination": {
+    "id": 1
+   }
+  },
+  "max-elixir": {
+   "action": "map",
+   "destination": {
+    "id": 37
+   }
+  },
+  "max-ether": {
+   "action": "map",
+   "destination": {
+    "id": 35
+   }
+  },
+  "max-potion": {
+   "action": "map",
+   "destination": {
+    "id": 20
+   }
+  },
+  "max-repel": {
+   "action": "map",
+   "destination": {
+    "id": 84
+   }
+  },
+  "max-revive": {
+   "action": "map",
+   "destination": {
+    "id": 25
+   }
+  },
+  "mental-herb": {
+   "action": "map",
+   "destination": {
+    "id": 185
+   }
+  },
+  "metal-coat": {
+   "action": "map",
+   "destination": {
+    "id": 199
+   }
+  },
+  "metal-powder": {
+   "action": "map",
+   "destination": {
+    "id": 223
+   }
+  },
+  "metronome": {
+   "action": "drop",
+   "reason": "Metronome cannot be held in the destination"
+  },
+  "mint-leaf": {
+   "action": "drop",
+   "reason": "Mint Leaf cannot be held in the destination"
+  },
+  "miracle-seed": {
+   "action": "map",
+   "destination": {
+    "id": 205
+   }
+  },
+  "mirage-mail": {
+   "action": "drop",
+   "reason": "Mirage Mail cannot be held in the destination"
+  },
+  "mirror-herb": {
+   "action": "drop",
+   "reason": "Mirror Herb cannot be held in the destination"
+  },
+  "moomoo-milk": {
+   "action": "map",
+   "destination": {
+    "id": 29
+   }
+  },
+  "moon-ball": {
+   "action": "drop",
+   "reason": "Moon Ball cannot be held in the destination"
+  },
+  "moon-stone": {
+   "action": "map",
+   "destination": {
+    "id": 94
+   }
+  },
+  "morph-mail": {
+   "action": "drop",
+   "reason": "Morph Mail cannot be held in the destination"
+  },
+  "mulch": {
+   "action": "drop",
+   "reason": "Mulch cannot be held in the destination"
+  },
+  "muscle-band": {
+   "action": "drop",
+   "reason": "Muscle Band cannot be held in the destination"
+  },
+  "music-mail": {
+   "action": "drop",
+   "reason": "Music Mail cannot be held in the destination"
+  },
+  "mystic-water": {
+   "action": "map",
+   "destination": {
+    "id": 209
+   }
+  },
+  "nest-ball": {
+   "action": "map",
+   "destination": {
+    "id": 8
+   }
+  },
+  "net-ball": {
+   "action": "map",
+   "destination": {
+    "id": 6
+   }
+  },
+  "nevermeltice": {
+   "action": "map",
+   "destination": {
+    "id": 212
+   }
+  },
+  "no-item": {
+   "action": "map",
+   "destination": {
+    "id": 0
+   }
+  },
+  "nugget": {
+   "action": "map",
+   "destination": {
+    "id": 110
+   }
+  },
+  "odd-souvenir": {
+   "action": "drop",
+   "reason": "Odd Souvenir cannot be held in the destination"
+  },
+  "old-amber": {
+   "action": "drop",
+   "reason": "Old Amber cannot be held in the destination"
+  },
+  "oran-berry": {
+   "action": "map",
+   "destination": {
+    "id": 139
+   }
+  },
+  "oval-stone": {
+   "action": "drop",
+   "reason": "Oval Stone cannot be held in the destination"
+  },
+  "paralyzeheal": {
+   "action": "drop",
+   "reason": "ParalyzeHeal cannot be held in the destination"
+  },
+  "pearl": {
+   "action": "map",
+   "destination": {
+    "id": 106
+   }
+  },
+  "pearl-string": {
+   "action": "drop",
+   "reason": "Pearl String cannot be held in the destination"
+  },
+  "pecha-berry": {
+   "action": "map",
+   "destination": {
+    "id": 135
+   }
+  },
+  "persim-berry": {
+   "action": "map",
+   "destination": {
+    "id": 140
+   }
+  },
+  "petaya-berry": {
+   "action": "map",
+   "destination": {
+    "id": 171
+   }
+  },
+  "pewtercrunch": {
+   "action": "drop",
+   "reason": "PewterCrunch cannot be held in the destination"
+  },
+  "pink-bow": {
+   "action": "drop",
+   "reason": "Pink Bow cannot be held in the destination"
+  },
+  "poison-barb": {
+   "action": "map",
+   "destination": {
+    "id": 211
+   }
+  },
+  "poke-ball": {
+   "action": "map",
+   "destination": {
+    "id": 4
+   }
+  },
+  "poke-doll": {
+   "action": "map",
+   "destination": {
+    "id": 80
+   }
+  },
+  "pomeg-berry": {
+   "action": "map",
+   "destination": {
+    "id": 153
+   }
+  },
+  "portraitmail": {
+   "action": "drop",
+   "reason": "PortraitMail cannot be held in the destination"
+  },
+  "potion": {
+   "action": "map",
+   "destination": {
+    "id": 13
+   }
+  },
+  "power-anklet": {
+   "action": "drop",
+   "reason": "Power Anklet cannot be held in the destination"
+  },
+  "power-band": {
+   "action": "drop",
+   "reason": "Power Band cannot be held in the destination"
+  },
+  "power-belt": {
+   "action": "drop",
+   "reason": "Power Belt cannot be held in the destination"
+  },
+  "power-bracer": {
+   "action": "drop",
+   "reason": "Power Bracer cannot be held in the destination"
+  },
+  "power-herb": {
+   "action": "drop",
+   "reason": "Power Herb cannot be held in the destination"
+  },
+  "power-lens": {
+   "action": "drop",
+   "reason": "Power Lens cannot be held in the destination"
+  },
+  "power-weight": {
+   "action": "drop",
+   "reason": "Power Weight cannot be held in the destination"
+  },
+  "pp-max": {
+   "action": "map",
+   "destination": {
+    "id": 71
+   }
+  },
+  "pp-up": {
+   "action": "map",
+   "destination": {
+    "id": 69
+   }
+  },
+  "premier-ball": {
+   "action": "map",
+   "destination": {
+    "id": 12
+   }
+  },
+  "protect-pads": {
+   "action": "drop",
+   "reason": "Protect Pads cannot be held in the destination"
+  },
+  "protector": {
+   "action": "drop",
+   "reason": "Protector cannot be held in the destination"
+  },
+  "protein": {
+   "action": "map",
+   "destination": {
+    "id": 64
+   }
+  },
+  "punchinglove": {
+   "action": "drop",
+   "reason": "PunchinGlove cannot be held in the destination"
+  },
+  "qualot-berry": {
+   "action": "map",
+   "destination": {
+    "id": 155
+   }
+  },
+  "quick-ball": {
+   "action": "drop",
+   "reason": "Quick Ball cannot be held in the destination"
+  },
+  "quick-claw": {
+   "action": "map",
+   "destination": {
+    "id": 183
+   }
+  },
+  "quick-powder": {
+   "action": "drop",
+   "reason": "Quick Powder cannot be held in the destination"
+  },
+  "ragecandybar": {
+   "action": "drop",
+   "reason": "RageCandyBar cannot be held in the destination"
+  },
+  "rare-bone": {
+   "action": "drop",
+   "reason": "Rare Bone cannot be held in the destination"
+  },
+  "rare-candy": {
+   "action": "map",
+   "destination": {
+    "id": 68
+   }
+  },
+  "rawst-berry": {
+   "action": "map",
+   "destination": {
+    "id": 136
+   }
+  },
+  "razor-claw": {
+   "action": "drop",
+   "reason": "Razor Claw cannot be held in the destination"
+  },
+  "razor-fang": {
+   "action": "drop",
+   "reason": "Razor Fang cannot be held in the destination"
+  },
+  "red-card": {
+   "action": "drop",
+   "reason": "Red Card cannot be held in the destination"
+  },
+  "repeat-ball": {
+   "action": "map",
+   "destination": {
+    "id": 9
+   }
+  },
+  "repel": {
+   "action": "map",
+   "destination": {
+    "id": 86
+   }
+  },
+  "revival-herb": {
+   "action": "map",
+   "destination": {
+    "id": 33
+   }
+  },
+  "revive": {
+   "action": "map",
+   "destination": {
+    "id": 24
+   }
+  },
+  "rocky-helmet": {
+   "action": "drop",
+   "reason": "Rocky Helmet cannot be held in the destination"
+  },
+  "room-service": {
+   "action": "drop",
+   "reason": "Room Service cannot be held in the destination"
+  },
+  "rowap-berry": {
+   "action": "drop",
+   "reason": "Rowap Berry cannot be held in the destination"
+  },
+  "sacred-ash": {
+   "action": "map",
+   "destination": {
+    "id": 45
+   }
+  },
+  "safari-ball": {
+   "action": "drop",
+   "reason": "Safari Ball cannot be held in the destination"
+  },
+  "safe-goggles": {
+   "action": "drop",
+   "reason": "Safe Goggles cannot be held in the destination"
+  },
+  "salac-berry": {
+   "action": "map",
+   "destination": {
+    "id": 170
+   }
+  },
+  "scope-lens": {
+   "action": "map",
+   "destination": {
+    "id": 198
+   }
+  },
+  "sharp-beak": {
+   "action": "map",
+   "destination": {
+    "id": 210
+   }
+  },
+  "shed-shell": {
+   "action": "drop",
+   "reason": "Shed Shell cannot be held in the destination"
+  },
+  "shell-bell": {
+   "action": "map",
+   "destination": {
+    "id": 219
+   }
+  },
+  "shiny-stone": {
+   "action": "drop",
+   "reason": "Shiny Stone cannot be held in the destination"
+  },
+  "silk-scarf": {
+   "action": "map",
+   "destination": {
+    "id": 217
+   }
+  },
+  "silver-leaf": {
+   "action": "drop",
+   "reason": "Silver Leaf cannot be held in the destination"
+  },
+  "silverpowder": {
+   "action": "map",
+   "destination": {
+    "id": 188
+   }
+  },
+  "sitrus-berry": {
+   "action": "map",
+   "destination": {
+    "id": 142
+   }
+  },
+  "slowpoketail": {
+   "action": "drop",
+   "reason": "SlowpokeTail cannot be held in the destination"
+  },
+  "smoke-ball": {
+   "action": "map",
+   "destination": {
+    "id": 194
+   }
+  },
+  "smooth-rock": {
+   "action": "drop",
+   "reason": "Smooth Rock cannot be held in the destination"
+  },
+  "soda-pop": {
+   "action": "map",
+   "destination": {
+    "id": 27
+   }
+  },
+  "soft-sand": {
+   "action": "map",
+   "destination": {
+    "id": 203
+   }
+  },
+  "soothe-bell": {
+   "action": "map",
+   "destination": {
+    "id": 184
+   }
+  },
+  "spell-tag": {
+   "action": "map",
+   "destination": {
+    "id": 213
+   }
+  },
+  "star-piece": {
+   "action": "map",
+   "destination": {
+    "id": 109
+   }
+  },
+  "stardust": {
+   "action": "map",
+   "destination": {
+    "id": 108
+   }
+  },
+  "starf-berry": {
+   "action": "map",
+   "destination": {
+    "id": 174
+   }
+  },
+  "sun-stone": {
+   "action": "map",
+   "destination": {
+    "id": 93
+   }
+  },
+  "super-potion": {
+   "action": "map",
+   "destination": {
+    "id": 22
+   }
+  },
+  "super-repel": {
+   "action": "map",
+   "destination": {
+    "id": 83
+   }
+  },
+  "surf-mail": {
+   "action": "drop",
+   "reason": "Surf Mail cannot be held in the destination"
+  },
+  "tamato-berry": {
+   "action": "map",
+   "destination": {
+    "id": 158
+   }
+  },
+  "thick-club": {
+   "action": "map",
+   "destination": {
+    "id": 224
+   }
+  },
+  "throat-spray": {
+   "action": "drop",
+   "reason": "Throat Spray cannot be held in the destination"
+  },
+  "thunderstone": {
+   "action": "map",
+   "destination": {
+    "id": 96
+   }
+  },
+  "timer-ball": {
+   "action": "map",
+   "destination": {
+    "id": 10
+   }
+  },
+  "tinymushroom": {
+   "action": "map",
+   "destination": {
+    "id": 103
+   }
+  },
+  "toxic-orb": {
+   "action": "drop",
+   "reason": "Toxic Orb cannot be held in the destination"
+  },
+  "twistedspoon": {
+   "action": "map",
+   "destination": {
+    "id": 214
+   }
+  },
+  "ultra-ball": {
+   "action": "map",
+   "destination": {
+    "id": 2
+   }
+  },
+  "up-grade": {
+   "action": "map",
+   "destination": {
+    "id": 218
+   }
+  },
+  "water-stone": {
+   "action": "map",
+   "destination": {
+    "id": 97
+   }
+  },
+  "weak-policy": {
+   "action": "drop",
+   "reason": "Weak Policy cannot be held in the destination"
+  },
+  "white-herb": {
+   "action": "map",
+   "destination": {
+    "id": 180
+   }
+  },
+  "wide-lens": {
+   "action": "drop",
+   "reason": "Wide Lens cannot be held in the destination"
+  },
+  "wise-glasses": {
+   "action": "drop",
+   "reason": "Wise Glasses cannot be held in the destination"
+  },
+  "x-accuracy": {
+   "action": "map",
+   "destination": {
+    "id": 78
+   }
+  },
+  "x-attack": {
+   "action": "map",
+   "destination": {
+    "id": 75
+   }
+  },
+  "x-defend": {
+   "action": "map",
+   "destination": {
+    "id": 76
+   }
+  },
+  "x-sp-atk": {
+   "action": "drop",
+   "reason": "X Sp.Atk cannot be held in the destination"
+  },
+  "x-sp-def": {
+   "action": "drop",
+   "reason": "X Sp.Def cannot be held in the destination"
+  },
+  "x-speed": {
+   "action": "map",
+   "destination": {
+    "id": 77
+   }
+  },
+  "zinc": {
+   "action": "map",
+   "destination": {
+    "id": 70
+   }
+  },
+  "zoom-lens": {
+   "action": "drop",
+   "reason": "Zoom Lens cannot be held in the destination"
+  }
+ },
+ "schema_version": 2
+}

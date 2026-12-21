@@ -1,0 +1,9153 @@
+{
+ "$schema": "../../../../../schemas/romhack-v2/map-abilities.schema.json",
+ "entries": {
+  "abra": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 28,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 39,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 28,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "aerodactyl": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 46,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "aipom": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 53,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "alakazam": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 28,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 39,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 28,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "ambipom": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "ampharos": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "annihilape": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "arbok-agatha-pattern": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "arbok-ariana-pattern": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "arbok-johto-pattern": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "arbok-kanto-pattern": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "arbok-koga-pattern": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "arcanine": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 18,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "arcanine-hisuian": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 18,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "ariados": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 68,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 15,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 68,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "articuno": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "articuno-galarian": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 46,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "azumarill": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 47,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 37,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 47,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "azurill": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 47,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 37,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 47,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "bayleef": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 65,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 65,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 65,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "beedrill": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 68,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 68,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 68,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "bellossom": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "bellsprout": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "blastoise": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 67,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 67,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 67,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "blissey": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 30,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 32,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 30,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "bonsly": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "bulbasaur": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 65,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 65,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 65,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "butterfree": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 14,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 14,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 14,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "caterpie": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 19,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 19,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 19,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "celebi": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 30,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 30,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 30,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "chansey": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 30,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 32,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 30,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "charizard": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 66,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 66,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 66,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "charmander": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 66,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 66,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 66,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "charmeleon": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 66,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 66,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 66,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "chikorita": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 65,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 65,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 65,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "chinchou": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 10,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 35,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 10,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "clefable": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 56,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 56,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 56,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "clefairy": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 56,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 56,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 56,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "cleffa": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 56,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 56,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 56,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "clodsire": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "cloyster": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 75,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 75,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 75,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "corsola": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 55,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 30,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 55,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "corsola-galarian": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 55,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 30,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 55,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "crobat": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 39,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 39,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 39,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "croconaw": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 67,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 67,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 67,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "cubone": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 31,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "cursola": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "cyndaquil": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 66,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 66,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 66,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "delibird": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 72,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 55,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 72,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "dewgong": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 47,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 47,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 47,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "diglett": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 8,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 71,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 8,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "diglett-alolan": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 8,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 71,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 8,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "ditto": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 7,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 7,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 7,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "dodrio": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 48,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "doduo": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 48,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "donphan": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 5,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "dragonair": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 61,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "dragonite": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 39,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 39,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 39,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "dratini": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 61,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "drowzee": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 15,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 15,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 15,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "dudunsparc-three-segment": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "dudunsparc-two-segment": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "dugtrio": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 8,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 71,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 8,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "dugtrio-alolan": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 8,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 71,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 8,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "dunsparce": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 32,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 50,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 32,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "eevee": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 50,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "ekans": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "electabuzz": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "electivire": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "electrode": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 43,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 43,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "electrode-hisuian": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 43,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 43,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "elekid": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "entei": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "espeon": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 28,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 28,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 28,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "exeggcute": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "exeggutor": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "exeggutor-alolan": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 34,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "farfetch-d": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 51,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 39,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 51,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "farfetch-d-galarian": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 51,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 39,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 51,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "farigiraf": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "fearow": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 51,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 51,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 51,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "feraligatr": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 67,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 67,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 67,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "flaaffy": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "flareon": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 18,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 18,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 18,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "forretress": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 5,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "furret": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 51,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "gastly": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "gengar": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "geodude": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "geodude-alolan": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "girafarig": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 39,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 48,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 39,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "glaceon": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "gligar": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 52,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 8,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 52,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "gliscor": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "gloom": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "golbat": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 39,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 39,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 39,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "goldeen": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 41,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "golduck": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 6,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 13,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 6,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "golem": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "golem-alolan": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "granbull": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 22,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "graveler": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "graveler-alolan": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "grimer": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 1,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 60,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 1,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "grimer-alolan": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 1,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 60,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 1,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "growlithe": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 18,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "growlithe-hisuian": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 18,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "gyarados": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 22,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "gyarados-form-21": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 22,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "happiny": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "haunter": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "heracross": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 68,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 62,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 68,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "hitmonchan": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 51,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 51,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 51,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "hitmonlee": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 7,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 7,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 7,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "hitmontop": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 22,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "ho-oh": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "honchkrow": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "hoothoot": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 15,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 51,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 15,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "hoppip": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 34,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "horsea": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 33,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "houndoom": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 48,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 18,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 48,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "houndour": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 48,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 18,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 48,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "hypno": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 15,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 15,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 15,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "igglybuff": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 56,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 56,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 56,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "ivysaur": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 65,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 65,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 65,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "jigglypuff": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 56,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 56,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 56,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "jolteon": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 10,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 10,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 10,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "jumpluff": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 34,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "jynx": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 12,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 12,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 12,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "kabuto": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 4,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "kabutops": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 4,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "kadabra": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 28,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 39,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 28,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "kakuna": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 61,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "kangaskhan": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 48,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 48,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 48,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "kingdra": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 33,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "kingler": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 52,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 75,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 52,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "kleavor": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "koffing": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "krabby": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 52,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 75,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 52,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "lanturn": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 10,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 35,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 10,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "lapras": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 11,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 75,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 11,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "larvitar": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 62,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 62,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 62,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "leafeon": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "ledian": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 68,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 48,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 68,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "ledyba": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 68,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 48,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 68,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "lickilicky": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "lickitung": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 20,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 12,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 20,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "lugia": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "machamp": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 62,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 62,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 62,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "machoke": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 62,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 62,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 62,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "machop": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 62,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 62,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 62,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "magby": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 49,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 49,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 49,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "magcargo": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 40,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 49,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 40,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "magikarp": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "magikarp-bubbles": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "magikarp-calico-1": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "magikarp-calico-2": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "magikarp-calico-3": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "magikarp-dapples": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "magikarp-diamonds": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "magikarp-forehead-1": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "magikarp-forehead-2": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "magikarp-mask-1": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "magikarp-mask-2": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "magikarp-orca": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "magikarp-patches": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "magikarp-raindrop": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "magikarp-saucy": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "magikarp-skelly": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "magikarp-stripe": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "magikarp-tiger": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "magikarp-two-tone": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "magikarp-zebra": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "magmar": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 49,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 49,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 49,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "magmortar": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "magnemite": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 42,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 42,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "magneton": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 42,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 42,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "magnezone": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "mamoswine": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "mankey": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 72,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 72,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 72,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "mantine": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 11,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "mantyke": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "mareep": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "marill": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 47,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 37,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 47,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "marowak": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 31,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "marowak-alolan": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 31,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "meganium": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 65,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 65,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 65,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "meowth": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 53,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 53,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 53,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "meowth-alolan": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 53,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 53,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 53,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "meowth-galarian": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 53,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 53,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 53,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "metapod": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 61,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "mew": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 28,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 28,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 28,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "mewtwo": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 46,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "mewtwo-armored": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 46,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "miltank": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 47,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 47,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 47,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "mime-jr": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "misdreavus": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "mismagius": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "moltres": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "moltres-galarian": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 46,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "mr-mime": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 43,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 43,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 43,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "mr-mime-galarian": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 43,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 43,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 43,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "mr-rime": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "muk": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 1,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 60,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 1,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "muk-alolan": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 1,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 60,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 1,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "munchlax": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "murkrow": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 15,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 15,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 15,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "natu": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 28,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 48,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 28,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "nidoking": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 38,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 38,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 38,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "nidoqueen": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 38,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 38,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 38,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "nidoran-f": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 38,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 38,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 38,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "nidoran-m": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 38,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 38,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 38,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "nidorina": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 38,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 38,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 38,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "nidorino": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 38,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 38,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 38,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "ninetales": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 18,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 18,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 18,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "ninetales-alolan": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 18,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 18,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 18,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "noctowl": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 15,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 51,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 15,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "octillery": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 21,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 21,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 21,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "oddish": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "omanyte": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 75,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "omastar": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 75,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "onix": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "overqwil": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "paras": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 27,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 27,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 27,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "parasect": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 27,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 27,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 27,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "perrserker": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "persian": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 7,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 7,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 7,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "persian-alolan": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 7,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 7,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 7,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "phanpy": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 53,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 53,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 53,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "pichu": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "pichu-spiky-eared": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "pidgeot": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 51,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 51,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 51,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "pidgeotto": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 51,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 51,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 51,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "pidgey": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 51,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 51,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 51,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "pikachu": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "pikachu-flying": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "pikachu-red": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "pikachu-spark": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "pikachu-surfing": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "pikachu-yellow": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "piloswine": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 12,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 12,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 12,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "pineco": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 5,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "pinsir": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 52,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 52,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 52,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "politoed": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 11,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 6,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 11,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "poliwag": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 11,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 6,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 11,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "poliwhirl": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 11,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 6,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 11,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "poliwrath": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 11,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 6,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 11,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "ponyta": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 18,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "ponyta-galarian": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 18,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "porygon": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 36,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 36,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 36,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "porygon-z": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "porygon2": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 36,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 36,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 36,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "primeape": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 72,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 72,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 72,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "psyduck": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 6,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 13,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 6,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "pupitar": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 61,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "quagsire": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 6,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 11,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 6,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "quilava": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 66,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 66,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 66,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "qwilfish": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 38,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 38,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "qwilfish-hisuian": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 38,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 38,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "raichu": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "raichu-alolan": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "raikou": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "rapidash": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 18,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "rapidash-galarian": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 18,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "raticate": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 62,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "raticate-alolan": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 62,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "rattata": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 62,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "rattata-alolan": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 62,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "remoraid": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 55,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 55,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 55,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "rhydon": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 31,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 69,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 31,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "rhyhorn": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 31,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 69,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 31,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "rhyperior": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "sandshrew": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 8,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 8,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 8,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "sandshrew-alolan": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 8,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 8,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 8,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "sandslash": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 8,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 8,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 8,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "sandslash-alolan": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 8,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 8,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 8,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "scizor": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 68,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 68,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 68,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "scyther": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 68,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 68,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 68,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "seadra": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 38,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 38,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 38,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "seaking": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 41,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "seel": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 47,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 47,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 47,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "sentret": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 51,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "shellder": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 75,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 75,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 75,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "shuckle": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 5,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 5,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "sirfetch-d": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "skarmory": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 51,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 51,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "skiploom": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 34,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "slowbro": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 12,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 20,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 12,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "slowbro-galarian": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 12,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 20,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 12,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "slowking": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 12,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 20,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 12,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "slowking-galarian": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 12,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 20,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 12,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "slowpoke": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 12,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 20,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 12,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "slowpoke-galarian": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 12,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 20,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 12,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "slugma": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 40,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 49,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 40,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "smeargle": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 20,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 20,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 20,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "smoochum": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 12,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 12,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 12,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "sneasel": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 39,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 51,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 39,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "sneasel-hisuian": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 39,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 51,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 39,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "sneasler": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "snorlax": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 17,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 47,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 17,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "snubbull": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 50,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "spearow": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 51,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 51,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 51,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "spinarak": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 68,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 15,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 68,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "squirtle": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 67,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 67,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 67,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "stantler": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 22,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "starmie": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 35,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 30,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 35,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "staryu": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 35,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 30,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 35,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "steelix": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "sudowoodo": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 69,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 5,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "suicune": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "sunflora": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 34,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "sunkern": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 34,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "swinub": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 12,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 12,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 12,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "sylveon": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "tangela": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 34,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "tangrowth": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "tauros": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 22,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "tauros-paldean-aqua": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 22,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "tauros-paldean-blaze": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 22,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "tauros-paldean-combat": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 22,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "teddiursa": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 53,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 53,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 53,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "tentacool": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 29,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 64,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 29,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "tentacruel": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 29,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 64,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 29,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "togekiss": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "togepi": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 55,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 32,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 55,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "togetic": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 55,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 32,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 55,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "totodile": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 67,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 67,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 67,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "typhlosion": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 66,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 66,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 66,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "typhlosion-hisuian": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 66,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 66,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 66,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "tyranitar": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 45,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 45,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 45,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "tyrogue": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 62,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 62,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 62,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "umbreon": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 28,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 28,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 28,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "unown-unown": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "unown-unown-2": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "unown-unown-a": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "unown-unown-b": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "unown-unown-c": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "unown-unown-d": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "unown-unown-e": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "unown-unown-f": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "unown-unown-g": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "unown-unown-h": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "unown-unown-i": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "unown-unown-j": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "unown-unown-k": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "unown-unown-l": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "unown-unown-m": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "unown-unown-n": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "unown-unown-o": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "unown-unown-p": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "unown-unown-q": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "unown-unown-r": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "unown-unown-s": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "unown-unown-t": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "unown-unown-u": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "unown-unown-v": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "unown-unown-w": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "unown-unown-x": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "unown-unown-y": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "unown-unown-z": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "ursaluna": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "ursaluna-bloodmoon": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "ursaring": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 62,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 62,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 62,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "vaporeon": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 11,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 11,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 11,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "venomoth": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 19,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 19,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 19,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "venonat": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 14,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 14,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 14,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "venusaur": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 65,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 65,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 65,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "victreebel": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "vileplume": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "voltorb": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 43,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 43,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "voltorb-hisuian": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 43,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 43,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "vulpix": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 18,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 18,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 18,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "vulpix-alolan": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 18,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 18,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 18,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "wartortle": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 67,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 67,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 67,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "weavile": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "weedle": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 19,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 19,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 19,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "weepinbell": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "weezing": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "weezing-galarian": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "wigglytuff": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 56,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 56,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 56,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "wobbuffet": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 23,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 23,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 23,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "wooper": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 6,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 11,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 6,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "wooper-paldean": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 6,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 11,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 6,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "wynaut": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 23,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 23,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 23,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "wyrdeer": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "xatu": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 28,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 48,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 28,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "yanma": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 3,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 14,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 3,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "yanmega": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "zapdos": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "zapdos-galarian": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 46,
+     "slot": 2
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  },
+  "zubat": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 39,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 39,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 39,
+     "slot": 1
+    },
+    "reason": "PK3 stores the ability derived from the species slot"
+   }
+  }
+ },
+ "schema_version": 2
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/vanilla-v1/manifest.schema.json",
+  "catalog_id": "pk4-hgss",
+  "files": {
+    "abilities.json": "f822dc58ba8d0df33847500e26eb84b749a0c6a21e88f06bfd6e0dc535f6d92b",
+    "balls.json": "03cf9d2996095ab7af3037288ffe0e2a7b00339e2a641b827f4d1a1c98d5bfef",
+    "capabilities.json": "dca8fcab4cc51f4f8d6328d58ddf58b68659e87ecafcf4dbdb97f018917b4bae",
+    "field-values.json": "c4cbd7610a328c54074eb2c2296b89bd87e19b5ff9c0d0dd6a774bb04f3cf89b",
+    "items.json": "9c49eb1689902ada2a6b9ef3faab889aac21d8d3341a3e17bc212b3f18f252f9",
+    "locations.json": "9bae56d41218998bb0b86eef307f04e090827a628f9a0fb968fea1477671357c",
+    "moves.json": "7c41214ad81cbd61053332955a5713f105f7c91c0a87a37cadffdc8c6f96730c",
+    "personal.json": "f2486a4ee72497d0b191b1efd5e5f2d7d1e6dd96479414d5eb0814e4e679dfb8",
+    "species-forms.json": "723d8120e0012ca52f84458cb8ea1fc16b7afdbfe8c6887a9cc5da87bab42eec"
+  },
+  "format": "pk4",
+  "generator_sha256": "a0eaa5a60be9e661bde7577ae7f9a19f1e7d169526b9f97dd92ca1cfe1aa3302",
+  "revision": 2,
+  "ruleset": "hgss",
+  "schema_version": 1,
+  "source": {
+    "input_tree_sha256": "dc06a32c85f5cda9eaa9eeafa748c80825cd23c548480d2f588f03fe55233fe3",
+    "license": "GPL-3.0-or-later",
+    "repository": "https://github.com/kwsch/PKHeX",
+    "revision": "74b88906e935e4a52d6d9243b8e373056409c738"
+  }
+}

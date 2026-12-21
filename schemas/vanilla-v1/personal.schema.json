@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flipper-pokemon.local/schemas/vanilla-v1/personal.schema.json",
+  "description": "Per-form personal data for one destination baseline: stats, types, gender, growth, friendship, and ability slots, including duplicate slots. This file does not certify learnsets or encounter legality.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "description": "Document contract version. Only the const is valid for this schema file.",
+      "const": 1
+    },
+    "entries": {
+      "description": "Personal rows keyed by the same national:form key as species-forms.",
+      "type": "object",
+      "propertyNames": {
+        "description": "national:form, matching species-forms.",
+        "pattern": "^[1-9][0-9]*:[0-9]+$"
+      },
+      "additionalProperties": {
+        "description": "Personal data for one form. Rows exist for forms that are not persistable.",
+        "type": "object",
+        "properties": {
+          "abilities": {
+            "description": "Ability slots from the personal table, including duplicate slots. PK3 selects one of these slots instead of storing an ability id.",
+            "type": "array",
+            "items": {
+              "description": "One personal ability slot.",
+              "type": "object",
+              "properties": {
+                "slot": {
+                  "description": "1 and 2 are the normal slots, as strings. hidden is the third slot. A baseline without hidden abilities still lists the upstream third slot when the table has one.",
+                  "enum": [
+                    "1",
+                    "2",
+                    "hidden"
+                  ]
+                },
+                "id": {
+                  "description": "Ability id in that slot. The same id may repeat.",
+                  "type": "integer",
+                  "minimum": 0
+                }
+              },
+              "required": [
+                "slot",
+                "id"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "gender_ratio": {
+            "description": "Raw personal-table gender byte. Not a female percentage.",
+            "type": "integer",
+            "minimum": 0
+          },
+          "growth_rate": {
+            "description": "Experience-curve id. The level table is field-values growth_rates for this id.",
+            "type": "integer",
+            "minimum": 0
+          },
+          "base_stats": {
+            "description": "Six base stats in PKHeX order: HP, Attack, Defense, Speed, Special Attack, Special Defense.",
+            "type": "array",
+            "items": {
+              "description": "One base stat in that order.",
+              "type": "integer",
+              "minimum": 0
+            },
+            "minItems": 6,
+            "maxItems": 6
+          },
+          "types": {
+            "description": "Two type ids in the pkhex-normalized namespace from field-values types. A single-type species repeats its type. These are not raw Generation III type constants.",
+            "type": "array",
+            "items": {
+              "description": "One normalized type id.",
+              "type": "integer",
+              "minimum": 0
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "base_friendship": {
+            "description": "Base friendship (happiness) from the personal table.",
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "abilities",
+          "gender_ratio",
+          "growth_rate",
+          "base_stats",
+          "types",
+          "base_friendship"
+        ],
+        "additionalProperties": false
+      },
+      "minProperties": 1
+    },
+    "$schema": {
+      "description": "Optional editor pointer to this schema. Use the canonical $id or a relative path ending in schemas/vanilla-v1/personal.schema.json. The validator reads the bundled file and does not fetch the URL.",
+      "anyOf": [
+        {
+          "const": "https://flipper-pokemon.local/schemas/vanilla-v1/personal.schema.json"
+        },
+        {
+          "type": "string",
+          "pattern": "(^|/)schemas/vanilla\\-v1/personal\\.schema\\.json$"
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "entries"
+  ],
+  "additionalProperties": false
+}

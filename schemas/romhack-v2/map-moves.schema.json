@@ -1,0 +1,159 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flipper-pokemon.local/schemas/romhack-v2/map-moves.schema.json",
+  "title": "map-moves",
+  "description": "Move decision for every source move key. This file does not certify learnsets or encounter legality.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "description": "Document contract version. Only the const is valid for this schema file.",
+      "const": 2
+    },
+    "entries": {
+      "description": "One outcome per source move. The empty move maps to id 0. A nonempty move uses drop rather than id 0.",
+      "type": "object",
+      "propertyNames": {
+        "description": "Source catalog key.",
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_.-]*$"
+      },
+      "additionalProperties": {
+        "description": "map, replace, or drop.",
+        "oneOf": [
+          {
+            "description": "Write this move id and its destination base PP.",
+            "type": "object",
+            "properties": {
+              "action": {
+                "description": "Use the destination as the unchanged identity. A reason is not required.",
+                "const": "map"
+              },
+              "warnings": {
+                "description": "Optional author-known mismatches. They do not change the action and cannot hide a validation error.",
+                "$ref": "common.schema.json#/$defs/warnings"
+              },
+              "destination": {
+                "description": "Destination values written for this action. id 0 is only legal for the empty source move.",
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "description": "Destination id in this target format's own numbering. It is not a source encoded id and not a National Dex number.",
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 65535
+                  },
+                  "base_pp": {
+                    "description": "Base PP of the destination move before PP Ups. The writer checks it against the vanilla move.",
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 255
+                  }
+                },
+                "required": [
+                  "id",
+                  "base_pp"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "action",
+              "destination"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "description": "Write a different move. Say what was lost.",
+            "type": "object",
+            "properties": {
+              "action": {
+                "description": "Send this entry to a different destination. A nonempty reason is required.",
+                "const": "replace"
+              },
+              "warnings": {
+                "description": "Optional author-known mismatches. They do not change the action and cannot hide a validation error.",
+                "$ref": "common.schema.json#/$defs/warnings"
+              },
+              "destination": {
+                "description": "Destination values written for this action. id 0 is only legal for the empty source move.",
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "description": "Destination id in this target format's own numbering. It is not a source encoded id and not a National Dex number.",
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 65535
+                  },
+                  "base_pp": {
+                    "description": "Base PP of the destination move before PP Ups. The writer checks it against the vanilla move.",
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 255
+                  }
+                },
+                "required": [
+                  "id",
+                  "base_pp"
+                ],
+                "additionalProperties": false
+              },
+              "reason": {
+                "description": "Nonempty explanation of this action. The assessor copies it into the conversion report.",
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "action",
+              "destination",
+              "reason"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "description": "Clear the move slot.",
+            "type": "object",
+            "properties": {
+              "action": {
+                "description": "Omit this entry from the destination. A nonempty reason is required. Do not map a nonempty move or item to id 0.",
+                "const": "drop"
+              },
+              "warnings": {
+                "description": "Optional author-known mismatches. They do not change the action and cannot hide a validation error.",
+                "$ref": "common.schema.json#/$defs/warnings"
+              },
+              "reason": {
+                "description": "Nonempty explanation of this action. The assessor copies it into the conversion report.",
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "action",
+              "reason"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "minProperties": 1
+    },
+    "$schema": {
+      "description": "Optional editor pointer to this schema. Use the canonical $id or a relative path ending in schemas/romhack-v2/map-moves.schema.json. The validator reads the bundled file and does not fetch the URL.",
+      "anyOf": [
+        {
+          "const": "https://flipper-pokemon.local/schemas/romhack-v2/map-moves.schema.json"
+        },
+        {
+          "type": "string",
+          "pattern": "(^|/)schemas/romhack\\-v2/map\\-moves\\.schema\\.json$"
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "entries"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flipper-pokemon.local/schemas/romhack-v1/source-species-forms.schema.json",
+  "title": "source-species-forms",
+  "description": "Source species and form catalog. Entry keys are pack keys, not National Dex numbers. This file does not certify learnsets or encounter legality.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "description": "Document contract version. Only the const is valid for this schema file.",
+      "const": 1
+    },
+    "entries": {
+      "description": "Source species and forms. Every key is unique, and every encoded species/form pair is unique.",
+      "type": "object",
+      "propertyNames": {
+        "description": "Stable entry key. A letter, then lowercase letters, digits, underscore, dot, or hyphen. Display names are not keys.",
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_.-]*$"
+      },
+      "additionalProperties": {
+        "description": "One source species/form.",
+        "type": "object",
+        "properties": {
+          "name": {
+            "description": "Display name from the source ROM.",
+            "type": "string",
+            "minLength": 1
+          },
+          "encoded": {
+            "description": "Species and form indexes as the source ROM stores them. Not National Dex numbers.",
+            "type": "object",
+            "properties": {
+              "species": {
+                "description": "Source species index after the decoder contract has been applied. Not a National Dex number.",
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 4294967295
+              },
+              "form": {
+                "description": "Source form byte. These values are not official form indexes.",
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 4294967295
+              }
+            },
+            "required": [
+              "species",
+              "form"
+            ],
+            "additionalProperties": false
+          },
+          "kind": {
+            "description": "How this source form relates to an official species. base: ordinary form; official.form is 0. Polished Crystal uses base for form 0 and form 1 when that form is not a separate variant. official: a distinct official form that is not a regional variant, such as an Unown letter or a Dudunsparce segment; official.form is that form's destination index. regional: Alolan, Galarian, Hisuian, or Paldean; the destination form index differs from the base form. cosmetic: pattern, costume, or palette that does not persist as its own destination form. Automatic collapse is allowed only for this kind. custom: a source form with no official form assignment. egg: an egg. Mapping must be refuse, and collapse_option is forbidden.",
+            "enum": [
+              "base",
+              "official",
+              "regional",
+              "cosmetic",
+              "custom",
+              "egg"
+            ]
+          },
+          "official": {
+            "description": "Official species this source form corresponds to, when one is known. Omitted for an egg and for a form with no national species.",
+            "type": "object",
+            "properties": {
+              "national": {
+                "description": "National Dex number. Required when official is present.",
+                "type": "integer",
+                "minimum": 1
+              },
+              "form": {
+                "description": "Official form index for that national species. base forces this to 0.",
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 4294967295
+              }
+            },
+            "required": [
+              "national",
+              "form"
+            ],
+            "additionalProperties": false
+          },
+          "ability_slots": {
+            "description": "Ability slots this form can have, in source slot order. Each ability key must exist in the ability catalog. Slot numbers are unique inside the form.",
+            "type": "array",
+            "items": {
+              "description": "One ability slot. The slot number and the hidden flag are independent.",
+              "$ref": "common.schema.json#/$defs/slot"
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "name",
+          "encoded",
+          "kind",
+          "ability_slots"
+        ],
+        "additionalProperties": false
+      },
+      "minProperties": 1
+    },
+    "$schema": {
+      "description": "Optional editor pointer to this schema. Use the canonical $id or a relative path ending in schemas/romhack-v1/source-species-forms.schema.json. The validator reads the bundled file and does not fetch the URL.",
+      "anyOf": [
+        {
+          "const": "https://flipper-pokemon.local/schemas/romhack-v1/source-species-forms.schema.json"
+        },
+        {
+          "type": "string",
+          "pattern": "(^|/)schemas/romhack\\-v1/source\\-species\\-forms\\.schema\\.json$"
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "entries"
+  ],
+  "additionalProperties": false
+}

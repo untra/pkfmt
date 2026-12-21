@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../../schemas/romhack-v2/map-items.schema.json",
+  "schema_version": 2,
+  "entries": {
+    "none": {
+      "action": "map",
+      "destination": {
+        "id": 0
+      }
+    },
+    "poke-ball": {
+      "action": "map",
+      "destination": {
+        "id": 4
+      }
+    },
+    "moon-charm": {
+      "action": "drop",
+      "reason": "Hack-only held item has no Gen IV equivalent"
+    }
+  }
+}

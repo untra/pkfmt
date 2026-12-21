@@ -1,0 +1,276 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flipper-pokemon.local/schemas/romhack-v2/map-species-forms.schema.json",
+  "title": "map-species-forms",
+  "description": "Species and form decision for every source species/form key. This file does not certify learnsets or encounter legality.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "description": "Document contract version. Only the const is valid for this schema file.",
+      "const": 2
+    },
+    "entries": {
+      "description": "One outcome per source species/form key. Coverage must be complete. null is not an outcome.",
+      "type": "object",
+      "propertyNames": {
+        "description": "Source species/form key from the source catalog.",
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_.-]*$"
+      },
+      "additionalProperties": {
+        "description": "map keeps the destination species, collapse rewrites a cosmetic form, or refuse blocks export.",
+        "oneOf": [
+          {
+            "description": "Export this form as the destination species and form.",
+            "type": "object",
+            "properties": {
+              "action": {
+                "description": "Use the destination as the unchanged identity. A reason is not required.",
+                "const": "map"
+              },
+              "warnings": {
+                "description": "Optional author-known mismatches. They do not change the action and cannot hide a validation error.",
+                "$ref": "common.schema.json#/$defs/warnings"
+              },
+              "destination": {
+                "description": "Species and form to write.",
+                "type": "object",
+                "properties": {
+                  "national": {
+                    "description": "National Dex number of the destination species. This is not the source ROM species index.",
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 65535
+                  },
+                  "form": {
+                    "description": "Destination form index for that national species. Source personality form bytes are not destination form indexes.",
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 255
+                  }
+                },
+                "required": [
+                  "national",
+                  "form"
+                ],
+                "additionalProperties": false
+              },
+              "collapse_option": {
+                "description": "Opt-in base form used only when the caller asks to collapse a refused form. Invalid on map and collapse rows, and forbidden on an egg. Every ability slot of a refused form that supplies this option must still resolve.",
+                "type": "object",
+                "properties": {
+                  "destination": {
+                    "description": "National species and form used when the caller opts in.",
+                    "type": "object",
+                    "properties": {
+                      "national": {
+                        "description": "National Dex number of the destination species. This is not the source ROM species index.",
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 65535
+                      },
+                      "form": {
+                        "description": "Destination form index for that national species. Source personality form bytes are not destination form indexes.",
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 255
+                      }
+                    },
+                    "required": [
+                      "national",
+                      "form"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "reason": {
+                    "description": "Why the opt-in destination is the right collapse.",
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "destination",
+                  "reason"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "action",
+              "destination"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "description": "Cosmetic form. Export the destination species and form instead of the source form.",
+            "type": "object",
+            "properties": {
+              "action": {
+                "description": "Cosmetic forms only. Export the named destination instead of the source form. A nonempty reason is required.",
+                "const": "collapse"
+              },
+              "warnings": {
+                "description": "Optional author-known mismatches. They do not change the action and cannot hide a validation error.",
+                "$ref": "common.schema.json#/$defs/warnings"
+              },
+              "destination": {
+                "description": "Species and form written by the automatic collapse.",
+                "type": "object",
+                "properties": {
+                  "national": {
+                    "description": "National Dex number of the destination species. This is not the source ROM species index.",
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 65535
+                  },
+                  "form": {
+                    "description": "Destination form index for that national species. Source personality form bytes are not destination form indexes.",
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 255
+                  }
+                },
+                "required": [
+                  "national",
+                  "form"
+                ],
+                "additionalProperties": false
+              },
+              "reason": {
+                "description": "Nonempty explanation of this action. The assessor copies it into the conversion report.",
+                "type": "string",
+                "minLength": 1
+              },
+              "collapse_option": {
+                "description": "Opt-in base form used only when the caller asks to collapse a refused form. Invalid on map and collapse rows, and forbidden on an egg. Every ability slot of a refused form that supplies this option must still resolve.",
+                "type": "object",
+                "properties": {
+                  "destination": {
+                    "description": "National species and form used when the caller opts in.",
+                    "type": "object",
+                    "properties": {
+                      "national": {
+                        "description": "National Dex number of the destination species. This is not the source ROM species index.",
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 65535
+                      },
+                      "form": {
+                        "description": "Destination form index for that national species. Source personality form bytes are not destination form indexes.",
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 255
+                      }
+                    },
+                    "required": [
+                      "national",
+                      "form"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "reason": {
+                    "description": "Why the opt-in destination is the right collapse.",
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "destination",
+                  "reason"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "action",
+              "destination",
+              "reason"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "description": "Do not export this form. An optional collapse_option applies only when the caller opts in.",
+            "type": "object",
+            "properties": {
+              "action": {
+                "description": "Do not export this entry. A nonempty reason is required.",
+                "const": "refuse"
+              },
+              "warnings": {
+                "description": "Optional author-known mismatches. They do not change the action and cannot hide a validation error.",
+                "$ref": "common.schema.json#/$defs/warnings"
+              },
+              "reason": {
+                "description": "Nonempty explanation of this action. The assessor copies it into the conversion report.",
+                "type": "string",
+                "minLength": 1
+              },
+              "collapse_option": {
+                "description": "Opt-in base form used only when the caller asks to collapse a refused form. Invalid on map and collapse rows, and forbidden on an egg. Every ability slot of a refused form that supplies this option must still resolve.",
+                "type": "object",
+                "properties": {
+                  "destination": {
+                    "description": "National species and form used when the caller opts in.",
+                    "type": "object",
+                    "properties": {
+                      "national": {
+                        "description": "National Dex number of the destination species. This is not the source ROM species index.",
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 65535
+                      },
+                      "form": {
+                        "description": "Destination form index for that national species. Source personality form bytes are not destination form indexes.",
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 255
+                      }
+                    },
+                    "required": [
+                      "national",
+                      "form"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "reason": {
+                    "description": "Why the opt-in destination is the right collapse.",
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "destination",
+                  "reason"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "action",
+              "reason"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "minProperties": 1
+    },
+    "$schema": {
+      "description": "Optional editor pointer to this schema. Use the canonical $id or a relative path ending in schemas/romhack-v2/map-species-forms.schema.json. The validator reads the bundled file and does not fetch the URL.",
+      "anyOf": [
+        {
+          "const": "https://flipper-pokemon.local/schemas/romhack-v2/map-species-forms.schema.json"
+        },
+        {
+          "type": "string",
+          "pattern": "(^|/)schemas/romhack\\-v2/map\\-species\\-forms\\.schema\\.json$"
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "entries"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "../../schemas/romhack-v2/manifest.schema.json",
+  "schema_version": 2,
+  "pack_id": "example-hack-1.0-standard",
+  "pack_revision": 2,
+  "source": {
+    "hack_id": "example-hack",
+    "release": "1.0",
+    "variant": "standard",
+    "decoder_id": "example-record-v1",
+    "provenance": {
+      "repository": "fictional-schema-fixture",
+      "revision": "example-1.0",
+      "license": "CC0-1.0",
+      "notes": "Fictional source IDs. Not a supported game or a cartridge fixture."
+    }
+  },
+  "catalogs": {
+    "species_forms": "source/species-forms.json",
+    "moves": "source/moves.json",
+    "items": "source/items.json",
+    "abilities": "source/abilities.json",
+    "locations": "source/locations.json"
+  },
+  "outputs": {
+    "pk4": "targets/pk4/target.json"
+  },
+  "files": {
+    "source/abilities.json": "f38ee9f61e92ce5ec5427ba0811e5d7953773db146d8d05309f6e26315291bbd",
+    "source/items.json": "88f2f04b155351520d903f3e8527913eedfa0119f845f90b0db5d41fc323d866",
+    "source/locations.json": "5bc1f28177ddef001a3d5fc5cf992a24c16cd9a204762d6fd75329e90a3e05f4",
+    "source/moves.json": "fcee83e36635f547b4bb9a09f6f2f5b721de86c570c3d33f7ce145052980f24d",
+    "source/species-forms.json": "99b9cd1b557e6b3ed706ba6b5dead4f6ef6a4dfde4167acfa43acb4d9e581240",
+    "targets/pk4/abilities.json": "d8bdfb4c778b4ba20611f0e777b3af2ef05a5754e7bc2156b4534b7d4b0e8bb8",
+    "targets/pk4/balls.json": "7efc8c8598c685b290d9aa9a412cfab9025ffbc8c7649b1a959377e3f6839c59",
+    "targets/pk4/items.json": "7d372542f83d1ee75b89a6ed269204ff8a79a333775496b9f1dbcbd310b1b9d2",
+    "targets/pk4/locations.json": "dd489389faf054113adabaff75a39c4caf042bcb5213cce0d3978a2326d01539",
+    "targets/pk4/moves.json": "4f7b77f045ac43e93942bcd1e7e2dde0be7643fd2d9de068881bedabed141510",
+    "targets/pk4/policy.json": "28940826f451862bc93222c2f1852d6f866286f4d041fa35076faaad9c9f9a77",
+    "targets/pk4/species-forms.json": "da61ba7d673301dca0ad9f962ebf2fa2d1c3d000649fcdd346703451348864fe",
+    "targets/pk4/target.json": "deeb4e8f2de461237aae41eee2709ba4531903abf2cc909e421215d7dcaab459"
+  }
+}

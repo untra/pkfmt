@@ -1,0 +1,193 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flipper-pokemon.local/schemas/romhack-v2/policy.schema.json",
+  "title": "policy",
+  "description": "Writer contracts for one export target. The assessor records these choices and does not encode a binary file.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "description": "Document contract version. Only the const is valid for this schema file.",
+      "const": 2
+    },
+    "nature": {
+      "description": "Keep the source nature unless the caller passes an override. The const is the only accepted policy.",
+      "const": "preserve-unless-overridden"
+    },
+    "unsupported_moves_items": {
+      "description": "Apply the explicit move and item maps.",
+      "const": "apply-explicit-mapping"
+    },
+    "representable_mismatches": {
+      "description": "Keep a value the destination can store, and record a warning when it is nonstandard. Do not silently rewrite it.",
+      "const": "preserve-and-warn"
+    },
+    "pp": {
+      "description": "Keep PP Ups and clamp current PP to the destination move's capacity. Dropped slots clear both. Report any change.",
+      "const": "preserve-pp-ups-clamp-current"
+    },
+    "strings": {
+      "description": "Encode nickname and trainer name in the target character set. Report replacement and truncation. Keep the source strings in the sidecar.",
+      "const": "target-encoding-replace-and-truncate"
+    },
+    "ivs": {
+      "description": "How source stat genes become destination IVs. preserve: the decoder already produced IVs. dv-times-two-plus-one: each DV becomes DV * 2 + 1. Choose the rule that matches the decoder, not a per-Pokemon preference.",
+      "enum": [
+        "preserve",
+        "dv-times-two-plus-one"
+      ]
+    },
+    "origin_game": {
+      "description": "Synthetic origin game written when the source has no destination-native origin.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "description": "Origin game id from the vanilla field-values origin_games list for this baseline.",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 65535
+        },
+        "reason": {
+          "description": "Why this origin is the synthetic default.",
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "reason"
+      ],
+      "additionalProperties": false
+    },
+    "missing_ot_gender": {
+      "description": "OT gender written when the source record has none.",
+      "type": "object",
+      "properties": {
+        "value": {
+          "description": "male or female. There is no genderless trainer value.",
+          "enum": [
+            "male",
+            "female"
+          ]
+        },
+        "reason": {
+          "description": "Why this gender is the synthetic default.",
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "value",
+        "reason"
+      ],
+      "additionalProperties": false
+    },
+    "sid": {
+      "description": "Build the secret ID so a shiny source stays shiny. The const names that method.",
+      "const": "deterministic-preserve-shiny"
+    },
+    "met_date": {
+      "description": "Leave the met date unset.",
+      "const": "unset"
+    },
+    "location_fallback": {
+      "description": "Destination location used by every mapping row whose action is fallback. The row's destination id must equal id.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "description": "Fallback location id in this target's namespace.",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 65535
+        },
+        "label": {
+          "description": "Display label that must agree with that location id. Not a universal numeric id.",
+          "type": "string",
+          "minLength": 1
+        },
+        "reason": {
+          "description": "Why this place is the fallback. Original ids, names, and region stay in the report.",
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "label",
+        "reason"
+      ],
+      "additionalProperties": false
+    },
+    "$schema": {
+      "description": "Optional editor pointer to this schema. Use the canonical $id or a relative path ending in schemas/romhack-v2/policy.schema.json. The validator reads the bundled file and does not fetch the URL.",
+      "anyOf": [
+        {
+          "const": "https://flipper-pokemon.local/schemas/romhack-v2/policy.schema.json"
+        },
+        {
+          "type": "string",
+          "pattern": "(^|/)schemas/romhack\\-v2/policy\\.schema\\.json$"
+        }
+      ]
+    },
+    "pk9": {
+      "description": "Explicit synthetic SV encoding policy; required by the PK9 writer.",
+      "type": "object",
+      "properties": {
+        "tera_original": {
+          "const": "primary-type"
+        },
+        "tera_override": {
+          "const": 19
+        },
+        "size_scalar": {
+          "const": 128
+        },
+        "handler": {
+          "const": "original-trainer"
+        },
+        "home_tracker": {
+          "const": 0
+        },
+        "affixed_ribbon": {
+          "const": -1
+        },
+        "obedience": {
+          "const": "met-level"
+        },
+        "evs": {
+          "const": "clamp-each-to-252"
+        },
+        "unrecorded_fields": {
+          "const": "zero"
+        }
+      },
+      "required": [
+        "tera_original",
+        "tera_override",
+        "size_scalar",
+        "handler",
+        "home_tracker",
+        "affixed_ribbon",
+        "obedience",
+        "evs",
+        "unrecorded_fields"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "nature",
+    "unsupported_moves_items",
+    "representable_mismatches",
+    "pp",
+    "strings",
+    "ivs",
+    "origin_game",
+    "missing_ot_gender",
+    "sid",
+    "met_date",
+    "location_fallback"
+  ],
+  "additionalProperties": false
+}

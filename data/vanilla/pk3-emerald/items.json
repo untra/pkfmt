@@ -1,0 +1,4219 @@
+{
+  "$schema": "../../../schemas/vanilla-v1/items.schema.json",
+  "entries": {
+    "0": {
+      "canonical_key": "item:0",
+      "categories": [],
+      "holdable": true,
+      "id": 0,
+      "name": "(None)",
+      "present": true,
+      "released": true
+    },
+    "1": {
+      "canonical_key": "item:1",
+      "categories": [
+        "Balls",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 1,
+      "name": "Master Ball",
+      "present": true,
+      "released": true
+    },
+    "10": {
+      "canonical_key": "item:10",
+      "categories": [
+        "Balls",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 10,
+      "name": "Timer Ball",
+      "present": true,
+      "released": true
+    },
+    "100": {
+      "canonical_key": "item:gen3:100",
+      "categories": [],
+      "holdable": false,
+      "id": 100,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "101": {
+      "canonical_key": "item:gen3:101",
+      "categories": [],
+      "holdable": false,
+      "id": 101,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "102": {
+      "canonical_key": "item:gen3:102",
+      "categories": [],
+      "holdable": false,
+      "id": 102,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "103": {
+      "canonical_key": "item:86",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 103,
+      "name": "TinyMushroom",
+      "present": true,
+      "released": true
+    },
+    "104": {
+      "canonical_key": "item:87",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 104,
+      "name": "Big Mushroom",
+      "present": true,
+      "released": true
+    },
+    "105": {
+      "canonical_key": "item:gen3:105",
+      "categories": [],
+      "holdable": false,
+      "id": 105,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "106": {
+      "canonical_key": "item:88",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 106,
+      "name": "Pearl",
+      "present": true,
+      "released": true
+    },
+    "107": {
+      "canonical_key": "item:89",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 107,
+      "name": "Big Pearl",
+      "present": true,
+      "released": true
+    },
+    "108": {
+      "canonical_key": "item:90",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 108,
+      "name": "Stardust",
+      "present": true,
+      "released": true
+    },
+    "109": {
+      "canonical_key": "item:91",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 109,
+      "name": "Star Piece",
+      "present": true,
+      "released": true
+    },
+    "11": {
+      "canonical_key": "item:11",
+      "categories": [
+        "Balls",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 11,
+      "name": "Luxury Ball",
+      "present": true,
+      "released": true
+    },
+    "110": {
+      "canonical_key": "item:92",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 110,
+      "name": "Nugget",
+      "present": true,
+      "released": true
+    },
+    "111": {
+      "canonical_key": "item:93",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 111,
+      "name": "Heart Scale",
+      "present": true,
+      "released": true
+    },
+    "112": {
+      "canonical_key": "item:gen3:112",
+      "categories": [],
+      "holdable": false,
+      "id": 112,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "113": {
+      "canonical_key": "item:gen3:113",
+      "categories": [],
+      "holdable": false,
+      "id": 113,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "114": {
+      "canonical_key": "item:gen3:114",
+      "categories": [],
+      "holdable": false,
+      "id": 114,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "115": {
+      "canonical_key": "item:gen3:115",
+      "categories": [],
+      "holdable": false,
+      "id": 115,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "116": {
+      "canonical_key": "item:gen3:116",
+      "categories": [],
+      "holdable": false,
+      "id": 116,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "117": {
+      "canonical_key": "item:gen3:117",
+      "categories": [],
+      "holdable": false,
+      "id": 117,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "118": {
+      "canonical_key": "item:gen3:118",
+      "categories": [],
+      "holdable": false,
+      "id": 118,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "119": {
+      "canonical_key": "item:gen3:119",
+      "categories": [],
+      "holdable": false,
+      "id": 119,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "12": {
+      "canonical_key": "item:12",
+      "categories": [
+        "Balls",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 12,
+      "name": "Premier Ball",
+      "present": true,
+      "released": true
+    },
+    "120": {
+      "canonical_key": "item:gen3:120",
+      "categories": [],
+      "holdable": false,
+      "id": 120,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "121": {
+      "canonical_key": "item:gen3:121",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 121,
+      "name": "Orange Mail",
+      "present": true,
+      "released": true
+    },
+    "122": {
+      "canonical_key": "item:gen3:122",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 122,
+      "name": "Harbor Mail",
+      "present": true,
+      "released": true
+    },
+    "123": {
+      "canonical_key": "item:gen3:123",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 123,
+      "name": "Glitter Mail",
+      "present": true,
+      "released": true
+    },
+    "124": {
+      "canonical_key": "item:gen3:124",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 124,
+      "name": "Mech Mail",
+      "present": true,
+      "released": true
+    },
+    "125": {
+      "canonical_key": "item:gen3:125",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 125,
+      "name": "Wood Mail",
+      "present": true,
+      "released": true
+    },
+    "126": {
+      "canonical_key": "item:gen3:126",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 126,
+      "name": "Wave Mail",
+      "present": true,
+      "released": true
+    },
+    "127": {
+      "canonical_key": "item:gen3:127",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 127,
+      "name": "Bead Mail",
+      "present": true,
+      "released": true
+    },
+    "128": {
+      "canonical_key": "item:gen3:128",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 128,
+      "name": "Shadow Mail",
+      "present": true,
+      "released": true
+    },
+    "129": {
+      "canonical_key": "item:gen3:129",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 129,
+      "name": "Tropic Mail",
+      "present": true,
+      "released": true
+    },
+    "13": {
+      "canonical_key": "item:17",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 13,
+      "name": "Potion",
+      "present": true,
+      "released": true
+    },
+    "130": {
+      "canonical_key": "item:gen3:130",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 130,
+      "name": "Dream Mail",
+      "present": true,
+      "released": true
+    },
+    "131": {
+      "canonical_key": "item:gen3:131",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 131,
+      "name": "Fab Mail",
+      "present": true,
+      "released": true
+    },
+    "132": {
+      "canonical_key": "item:gen3:132",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 132,
+      "name": "Retro Mail",
+      "present": true,
+      "released": true
+    },
+    "133": {
+      "canonical_key": "item:149",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 133,
+      "name": "Cheri Berry",
+      "present": true,
+      "released": true
+    },
+    "134": {
+      "canonical_key": "item:150",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 134,
+      "name": "Chesto Berry",
+      "present": true,
+      "released": true
+    },
+    "135": {
+      "canonical_key": "item:151",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 135,
+      "name": "Pecha Berry",
+      "present": true,
+      "released": true
+    },
+    "136": {
+      "canonical_key": "item:152",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 136,
+      "name": "Rawst Berry",
+      "present": true,
+      "released": true
+    },
+    "137": {
+      "canonical_key": "item:153",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 137,
+      "name": "Aspear Berry",
+      "present": true,
+      "released": true
+    },
+    "138": {
+      "canonical_key": "item:154",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 138,
+      "name": "Leppa Berry",
+      "present": true,
+      "released": true
+    },
+    "139": {
+      "canonical_key": "item:155",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 139,
+      "name": "Oran Berry",
+      "present": true,
+      "released": true
+    },
+    "14": {
+      "canonical_key": "item:18",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 14,
+      "name": "Antidote",
+      "present": true,
+      "released": true
+    },
+    "140": {
+      "canonical_key": "item:156",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 140,
+      "name": "Persim Berry",
+      "present": true,
+      "released": true
+    },
+    "141": {
+      "canonical_key": "item:157",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 141,
+      "name": "Lum Berry",
+      "present": true,
+      "released": true
+    },
+    "142": {
+      "canonical_key": "item:158",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 142,
+      "name": "Sitrus Berry",
+      "present": true,
+      "released": true
+    },
+    "143": {
+      "canonical_key": "item:159",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 143,
+      "name": "Figy Berry",
+      "present": true,
+      "released": true
+    },
+    "144": {
+      "canonical_key": "item:160",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 144,
+      "name": "Wiki Berry",
+      "present": true,
+      "released": true
+    },
+    "145": {
+      "canonical_key": "item:161",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 145,
+      "name": "Mago Berry",
+      "present": true,
+      "released": true
+    },
+    "146": {
+      "canonical_key": "item:162",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 146,
+      "name": "Aguav Berry",
+      "present": true,
+      "released": true
+    },
+    "147": {
+      "canonical_key": "item:163",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 147,
+      "name": "Iapapa Berry",
+      "present": true,
+      "released": true
+    },
+    "148": {
+      "canonical_key": "item:164",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 148,
+      "name": "Razz Berry",
+      "present": true,
+      "released": true
+    },
+    "149": {
+      "canonical_key": "item:165",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 149,
+      "name": "Bluk Berry",
+      "present": true,
+      "released": true
+    },
+    "15": {
+      "canonical_key": "item:19",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 15,
+      "name": "Burn Heal",
+      "present": true,
+      "released": true
+    },
+    "150": {
+      "canonical_key": "item:166",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 150,
+      "name": "Nanab Berry",
+      "present": true,
+      "released": true
+    },
+    "151": {
+      "canonical_key": "item:167",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 151,
+      "name": "Wepear Berry",
+      "present": true,
+      "released": true
+    },
+    "152": {
+      "canonical_key": "item:168",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 152,
+      "name": "Pinap Berry",
+      "present": true,
+      "released": true
+    },
+    "153": {
+      "canonical_key": "item:169",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 153,
+      "name": "Pomeg Berry",
+      "present": true,
+      "released": true
+    },
+    "154": {
+      "canonical_key": "item:170",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 154,
+      "name": "Kelpsy Berry",
+      "present": true,
+      "released": true
+    },
+    "155": {
+      "canonical_key": "item:171",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 155,
+      "name": "Qualot Berry",
+      "present": true,
+      "released": true
+    },
+    "156": {
+      "canonical_key": "item:172",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 156,
+      "name": "Hondew Berry",
+      "present": true,
+      "released": true
+    },
+    "157": {
+      "canonical_key": "item:173",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 157,
+      "name": "Grepa Berry",
+      "present": true,
+      "released": true
+    },
+    "158": {
+      "canonical_key": "item:174",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 158,
+      "name": "Tamato Berry",
+      "present": true,
+      "released": true
+    },
+    "159": {
+      "canonical_key": "item:175",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 159,
+      "name": "Cornn Berry",
+      "present": true,
+      "released": true
+    },
+    "16": {
+      "canonical_key": "item:20",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 16,
+      "name": "Ice Heal",
+      "present": true,
+      "released": true
+    },
+    "160": {
+      "canonical_key": "item:176",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 160,
+      "name": "Magost Berry",
+      "present": true,
+      "released": true
+    },
+    "161": {
+      "canonical_key": "item:177",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 161,
+      "name": "Rabuta Berry",
+      "present": true,
+      "released": true
+    },
+    "162": {
+      "canonical_key": "item:178",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 162,
+      "name": "Nomel Berry",
+      "present": true,
+      "released": true
+    },
+    "163": {
+      "canonical_key": "item:179",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 163,
+      "name": "Spelon Berry",
+      "present": true,
+      "released": true
+    },
+    "164": {
+      "canonical_key": "item:180",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 164,
+      "name": "Pamtre Berry",
+      "present": true,
+      "released": true
+    },
+    "165": {
+      "canonical_key": "item:181",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 165,
+      "name": "Watmel Berry",
+      "present": true,
+      "released": true
+    },
+    "166": {
+      "canonical_key": "item:182",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 166,
+      "name": "Durin Berry",
+      "present": true,
+      "released": true
+    },
+    "167": {
+      "canonical_key": "item:183",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 167,
+      "name": "Belue Berry",
+      "present": true,
+      "released": true
+    },
+    "168": {
+      "canonical_key": "item:201",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 168,
+      "name": "Liechi Berry",
+      "present": true,
+      "released": true
+    },
+    "169": {
+      "canonical_key": "item:202",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 169,
+      "name": "Ganlon Berry",
+      "present": true,
+      "released": true
+    },
+    "17": {
+      "canonical_key": "item:21",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 17,
+      "name": "Awakening",
+      "present": true,
+      "released": true
+    },
+    "170": {
+      "canonical_key": "item:203",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 170,
+      "name": "Salac Berry",
+      "present": true,
+      "released": true
+    },
+    "171": {
+      "canonical_key": "item:204",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 171,
+      "name": "Petaya Berry",
+      "present": true,
+      "released": true
+    },
+    "172": {
+      "canonical_key": "item:205",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 172,
+      "name": "Apicot Berry",
+      "present": true,
+      "released": true
+    },
+    "173": {
+      "canonical_key": "item:206",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 173,
+      "name": "Lansat Berry",
+      "present": true,
+      "released": true
+    },
+    "174": {
+      "canonical_key": "item:207",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 174,
+      "name": "Starf Berry",
+      "present": true,
+      "released": true
+    },
+    "175": {
+      "canonical_key": "item:208",
+      "categories": [
+        "Berries",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 175,
+      "name": "Enigma Berry",
+      "present": true,
+      "released": true
+    },
+    "176": {
+      "canonical_key": "item:gen3:176",
+      "categories": [],
+      "holdable": false,
+      "id": 176,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "177": {
+      "canonical_key": "item:gen3:177",
+      "categories": [],
+      "holdable": false,
+      "id": 177,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "178": {
+      "canonical_key": "item:gen3:178",
+      "categories": [],
+      "holdable": false,
+      "id": 178,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "179": {
+      "canonical_key": "item:213",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 179,
+      "name": "BrightPowder",
+      "present": true,
+      "released": true
+    },
+    "18": {
+      "canonical_key": "item:22",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 18,
+      "name": "Parlyz Heal",
+      "present": true,
+      "released": true
+    },
+    "180": {
+      "canonical_key": "item:214",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 180,
+      "name": "White Herb",
+      "present": true,
+      "released": true
+    },
+    "181": {
+      "canonical_key": "item:215",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 181,
+      "name": "Macho Brace",
+      "present": true,
+      "released": true
+    },
+    "182": {
+      "canonical_key": "item:216",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 182,
+      "name": "Exp. Share",
+      "present": true,
+      "released": true
+    },
+    "183": {
+      "canonical_key": "item:217",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 183,
+      "name": "Quick Claw",
+      "present": true,
+      "released": true
+    },
+    "184": {
+      "canonical_key": "item:218",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 184,
+      "name": "Soothe Bell",
+      "present": true,
+      "released": true
+    },
+    "185": {
+      "canonical_key": "item:219",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 185,
+      "name": "Mental Herb",
+      "present": true,
+      "released": true
+    },
+    "186": {
+      "canonical_key": "item:220",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 186,
+      "name": "Choice Band",
+      "present": true,
+      "released": true
+    },
+    "187": {
+      "canonical_key": "item:221",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 187,
+      "name": "King's Rock",
+      "present": true,
+      "released": true
+    },
+    "188": {
+      "canonical_key": "item:222",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 188,
+      "name": "SilverPowder",
+      "present": true,
+      "released": true
+    },
+    "189": {
+      "canonical_key": "item:223",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 189,
+      "name": "Amulet Coin",
+      "present": true,
+      "released": true
+    },
+    "19": {
+      "canonical_key": "item:23",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 19,
+      "name": "Full Restore",
+      "present": true,
+      "released": true
+    },
+    "190": {
+      "canonical_key": "item:224",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 190,
+      "name": "Cleanse Tag",
+      "present": true,
+      "released": true
+    },
+    "191": {
+      "canonical_key": "item:225",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 191,
+      "name": "Soul Dew",
+      "present": true,
+      "released": true
+    },
+    "192": {
+      "canonical_key": "item:226",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 192,
+      "name": "DeepSeaTooth",
+      "present": true,
+      "released": true
+    },
+    "193": {
+      "canonical_key": "item:227",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 193,
+      "name": "DeepSeaScale",
+      "present": true,
+      "released": true
+    },
+    "194": {
+      "canonical_key": "item:228",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 194,
+      "name": "Smoke Ball",
+      "present": true,
+      "released": true
+    },
+    "195": {
+      "canonical_key": "item:229",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 195,
+      "name": "Everstone",
+      "present": true,
+      "released": true
+    },
+    "196": {
+      "canonical_key": "item:230",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 196,
+      "name": "Focus Band",
+      "present": true,
+      "released": true
+    },
+    "197": {
+      "canonical_key": "item:231",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 197,
+      "name": "Lucky Egg",
+      "present": true,
+      "released": true
+    },
+    "198": {
+      "canonical_key": "item:232",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 198,
+      "name": "Scope Lens",
+      "present": true,
+      "released": true
+    },
+    "199": {
+      "canonical_key": "item:233",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 199,
+      "name": "Metal Coat",
+      "present": true,
+      "released": true
+    },
+    "2": {
+      "canonical_key": "item:2",
+      "categories": [
+        "Balls",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 2,
+      "name": "Ultra Ball",
+      "present": true,
+      "released": true
+    },
+    "20": {
+      "canonical_key": "item:24",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 20,
+      "name": "Max Potion",
+      "present": true,
+      "released": true
+    },
+    "200": {
+      "canonical_key": "item:234",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 200,
+      "name": "Leftovers",
+      "present": true,
+      "released": true
+    },
+    "201": {
+      "canonical_key": "item:235",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 201,
+      "name": "Dragon Scale",
+      "present": true,
+      "released": true
+    },
+    "202": {
+      "canonical_key": "item:236",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 202,
+      "name": "Light Ball",
+      "present": true,
+      "released": true
+    },
+    "203": {
+      "canonical_key": "item:237",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 203,
+      "name": "Soft Sand",
+      "present": true,
+      "released": true
+    },
+    "204": {
+      "canonical_key": "item:238",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 204,
+      "name": "Hard Stone",
+      "present": true,
+      "released": true
+    },
+    "205": {
+      "canonical_key": "item:239",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 205,
+      "name": "Miracle Seed",
+      "present": true,
+      "released": true
+    },
+    "206": {
+      "canonical_key": "item:240",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 206,
+      "name": "BlackGlasses",
+      "present": true,
+      "released": true
+    },
+    "207": {
+      "canonical_key": "item:241",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 207,
+      "name": "Black Belt",
+      "present": true,
+      "released": true
+    },
+    "208": {
+      "canonical_key": "item:242",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 208,
+      "name": "Magnet",
+      "present": true,
+      "released": true
+    },
+    "209": {
+      "canonical_key": "item:243",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 209,
+      "name": "Mystic Water",
+      "present": true,
+      "released": true
+    },
+    "21": {
+      "canonical_key": "item:25",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 21,
+      "name": "Hyper Potion",
+      "present": true,
+      "released": true
+    },
+    "210": {
+      "canonical_key": "item:244",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 210,
+      "name": "Sharp Beak",
+      "present": true,
+      "released": true
+    },
+    "211": {
+      "canonical_key": "item:245",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 211,
+      "name": "Poison Barb",
+      "present": true,
+      "released": true
+    },
+    "212": {
+      "canonical_key": "item:246",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 212,
+      "name": "NeverMeltIce",
+      "present": true,
+      "released": true
+    },
+    "213": {
+      "canonical_key": "item:247",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 213,
+      "name": "Spell Tag",
+      "present": true,
+      "released": true
+    },
+    "214": {
+      "canonical_key": "item:248",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 214,
+      "name": "TwistedSpoon",
+      "present": true,
+      "released": true
+    },
+    "215": {
+      "canonical_key": "item:249",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 215,
+      "name": "Charcoal",
+      "present": true,
+      "released": true
+    },
+    "216": {
+      "canonical_key": "item:250",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 216,
+      "name": "Dragon Fang",
+      "present": true,
+      "released": true
+    },
+    "217": {
+      "canonical_key": "item:251",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 217,
+      "name": "Silk Scarf",
+      "present": true,
+      "released": true
+    },
+    "218": {
+      "canonical_key": "item:252",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 218,
+      "name": "Up-Grade",
+      "present": true,
+      "released": true
+    },
+    "219": {
+      "canonical_key": "item:253",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 219,
+      "name": "Shell Bell",
+      "present": true,
+      "released": true
+    },
+    "22": {
+      "canonical_key": "item:26",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 22,
+      "name": "Super Potion",
+      "present": true,
+      "released": true
+    },
+    "220": {
+      "canonical_key": "item:254",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 220,
+      "name": "Sea Incense",
+      "present": true,
+      "released": true
+    },
+    "221": {
+      "canonical_key": "item:255",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 221,
+      "name": "Lax Incense",
+      "present": true,
+      "released": true
+    },
+    "222": {
+      "canonical_key": "item:256",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 222,
+      "name": "Lucky Punch",
+      "present": true,
+      "released": true
+    },
+    "223": {
+      "canonical_key": "item:257",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 223,
+      "name": "Metal Powder",
+      "present": true,
+      "released": true
+    },
+    "224": {
+      "canonical_key": "item:258",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 224,
+      "name": "Thick Club",
+      "present": true,
+      "released": true
+    },
+    "225": {
+      "canonical_key": "item:259",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 225,
+      "name": "Stick",
+      "present": true,
+      "released": true
+    },
+    "226": {
+      "canonical_key": "item:gen3:226",
+      "categories": [],
+      "holdable": false,
+      "id": 226,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "227": {
+      "canonical_key": "item:gen3:227",
+      "categories": [],
+      "holdable": false,
+      "id": 227,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "228": {
+      "canonical_key": "item:gen3:228",
+      "categories": [],
+      "holdable": false,
+      "id": 228,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "229": {
+      "canonical_key": "item:gen3:229",
+      "categories": [],
+      "holdable": false,
+      "id": 229,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "23": {
+      "canonical_key": "item:27",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 23,
+      "name": "Full Heal",
+      "present": true,
+      "released": true
+    },
+    "230": {
+      "canonical_key": "item:gen3:230",
+      "categories": [],
+      "holdable": false,
+      "id": 230,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "231": {
+      "canonical_key": "item:gen3:231",
+      "categories": [],
+      "holdable": false,
+      "id": 231,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "232": {
+      "canonical_key": "item:gen3:232",
+      "categories": [],
+      "holdable": false,
+      "id": 232,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "233": {
+      "canonical_key": "item:gen3:233",
+      "categories": [],
+      "holdable": false,
+      "id": 233,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "234": {
+      "canonical_key": "item:gen3:234",
+      "categories": [],
+      "holdable": false,
+      "id": 234,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "235": {
+      "canonical_key": "item:gen3:235",
+      "categories": [],
+      "holdable": false,
+      "id": 235,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "236": {
+      "canonical_key": "item:gen3:236",
+      "categories": [],
+      "holdable": false,
+      "id": 236,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "237": {
+      "canonical_key": "item:gen3:237",
+      "categories": [],
+      "holdable": false,
+      "id": 237,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "238": {
+      "canonical_key": "item:gen3:238",
+      "categories": [],
+      "holdable": false,
+      "id": 238,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "239": {
+      "canonical_key": "item:gen3:239",
+      "categories": [],
+      "holdable": false,
+      "id": 239,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "24": {
+      "canonical_key": "item:28",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 24,
+      "name": "Revive",
+      "present": true,
+      "released": true
+    },
+    "240": {
+      "canonical_key": "item:gen3:240",
+      "categories": [],
+      "holdable": false,
+      "id": 240,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "241": {
+      "canonical_key": "item:gen3:241",
+      "categories": [],
+      "holdable": false,
+      "id": 241,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "242": {
+      "canonical_key": "item:gen3:242",
+      "categories": [],
+      "holdable": false,
+      "id": 242,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "243": {
+      "canonical_key": "item:gen3:243",
+      "categories": [],
+      "holdable": false,
+      "id": 243,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "244": {
+      "canonical_key": "item:gen3:244",
+      "categories": [],
+      "holdable": false,
+      "id": 244,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "245": {
+      "canonical_key": "item:gen3:245",
+      "categories": [],
+      "holdable": false,
+      "id": 245,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "246": {
+      "canonical_key": "item:gen3:246",
+      "categories": [],
+      "holdable": false,
+      "id": 246,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "247": {
+      "canonical_key": "item:gen3:247",
+      "categories": [],
+      "holdable": false,
+      "id": 247,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "248": {
+      "canonical_key": "item:gen3:248",
+      "categories": [],
+      "holdable": false,
+      "id": 248,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "249": {
+      "canonical_key": "item:gen3:249",
+      "categories": [],
+      "holdable": false,
+      "id": 249,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "25": {
+      "canonical_key": "item:29",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 25,
+      "name": "Max Revive",
+      "present": true,
+      "released": true
+    },
+    "250": {
+      "canonical_key": "item:gen3:250",
+      "categories": [],
+      "holdable": false,
+      "id": 250,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "251": {
+      "canonical_key": "item:gen3:251",
+      "categories": [],
+      "holdable": false,
+      "id": 251,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "252": {
+      "canonical_key": "item:gen3:252",
+      "categories": [],
+      "holdable": false,
+      "id": 252,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "253": {
+      "canonical_key": "item:gen3:253",
+      "categories": [],
+      "holdable": false,
+      "id": 253,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "254": {
+      "canonical_key": "item:260",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 254,
+      "name": "Red Scarf",
+      "present": true,
+      "released": true
+    },
+    "255": {
+      "canonical_key": "item:261",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 255,
+      "name": "Blue Scarf",
+      "present": true,
+      "released": true
+    },
+    "256": {
+      "canonical_key": "item:262",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 256,
+      "name": "Pink Scarf",
+      "present": true,
+      "released": true
+    },
+    "257": {
+      "canonical_key": "item:263",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 257,
+      "name": "Green Scarf",
+      "present": true,
+      "released": true
+    },
+    "258": {
+      "canonical_key": "item:264",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 258,
+      "name": "Yellow Scarf",
+      "present": true,
+      "released": true
+    },
+    "259": {
+      "canonical_key": "item:gen3:259",
+      "categories": [
+        "KeyItems"
+      ],
+      "holdable": false,
+      "id": 259,
+      "name": "Mach Bike",
+      "present": true,
+      "released": true
+    },
+    "26": {
+      "canonical_key": "item:30",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 26,
+      "name": "Fresh Water",
+      "present": true,
+      "released": true
+    },
+    "260": {
+      "canonical_key": "item:gen3:260",
+      "categories": [
+        "KeyItems"
+      ],
+      "holdable": false,
+      "id": 260,
+      "name": "Coin Case",
+      "present": true,
+      "released": true
+    },
+    "261": {
+      "canonical_key": "item:gen3:261",
+      "categories": [
+        "KeyItems"
+      ],
+      "holdable": false,
+      "id": 261,
+      "name": "Itemfinder",
+      "present": true,
+      "released": true
+    },
+    "262": {
+      "canonical_key": "item:gen3:262",
+      "categories": [
+        "KeyItems"
+      ],
+      "holdable": false,
+      "id": 262,
+      "name": "Old Rod",
+      "present": true,
+      "released": true
+    },
+    "263": {
+      "canonical_key": "item:gen3:263",
+      "categories": [
+        "KeyItems"
+      ],
+      "holdable": false,
+      "id": 263,
+      "name": "Good Rod",
+      "present": true,
+      "released": true
+    },
+    "264": {
+      "canonical_key": "item:gen3:264",
+      "categories": [
+        "KeyItems"
+      ],
+      "holdable": false,
+      "id": 264,
+      "name": "Super Rod",
+      "present": true,
+      "released": true
+    },
+    "265": {
+      "canonical_key": "item:gen3:265",
+      "categories": [
+        "KeyItems"
+      ],
+      "holdable": false,
+      "id": 265,
+      "name": "S.S. Ticket",
+      "present": true,
+      "released": true
+    },
+    "266": {
+      "canonical_key": "item:gen3:266",
+      "categories": [
+        "KeyItems"
+      ],
+      "holdable": false,
+      "id": 266,
+      "name": "Contest Pass",
+      "present": true,
+      "released": true
+    },
+    "267": {
+      "canonical_key": "item:gen3:267",
+      "categories": [],
+      "holdable": false,
+      "id": 267,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "268": {
+      "canonical_key": "item:gen3:268",
+      "categories": [
+        "KeyItems"
+      ],
+      "holdable": false,
+      "id": 268,
+      "name": "Wailmer Pail",
+      "present": true,
+      "released": true
+    },
+    "269": {
+      "canonical_key": "item:gen3:269",
+      "categories": [
+        "KeyItems"
+      ],
+      "holdable": false,
+      "id": 269,
+      "name": "Devon Goods",
+      "present": true,
+      "released": true
+    },
+    "27": {
+      "canonical_key": "item:31",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 27,
+      "name": "Soda Pop",
+      "present": true,
+      "released": true
+    },
+    "270": {
+      "canonical_key": "item:gen3:270",
+      "categories": [
+        "KeyItems"
+      ],
+      "holdable": false,
+      "id": 270,
+      "name": "Soot Sack",
+      "present": true,
+      "released": true
+    },
+    "271": {
+      "canonical_key": "item:gen3:271",
+      "categories": [
+        "KeyItems"
+      ],
+      "holdable": false,
+      "id": 271,
+      "name": "Basement Key",
+      "present": true,
+      "released": true
+    },
+    "272": {
+      "canonical_key": "item:gen3:272",
+      "categories": [
+        "KeyItems"
+      ],
+      "holdable": false,
+      "id": 272,
+      "name": "Acro Bike",
+      "present": true,
+      "released": true
+    },
+    "273": {
+      "canonical_key": "item:gen3:273",
+      "categories": [
+        "KeyItems"
+      ],
+      "holdable": false,
+      "id": 273,
+      "name": "Pokéblock Case",
+      "present": true,
+      "released": true
+    },
+    "274": {
+      "canonical_key": "item:gen3:274",
+      "categories": [
+        "KeyItems"
+      ],
+      "holdable": false,
+      "id": 274,
+      "name": "Letter",
+      "present": true,
+      "released": true
+    },
+    "275": {
+      "canonical_key": "item:gen3:275",
+      "categories": [
+        "KeyItems"
+      ],
+      "holdable": false,
+      "id": 275,
+      "name": "Eon Ticket",
+      "present": true,
+      "released": true
+    },
+    "276": {
+      "canonical_key": "item:gen3:276",
+      "categories": [],
+      "holdable": false,
+      "id": 276,
+      "name": "Red Orb",
+      "present": false,
+      "released": true
+    },
+    "277": {
+      "canonical_key": "item:gen3:277",
+      "categories": [],
+      "holdable": false,
+      "id": 277,
+      "name": "Blue Orb",
+      "present": false,
+      "released": true
+    },
+    "278": {
+      "canonical_key": "item:gen3:278",
+      "categories": [
+        "KeyItems"
+      ],
+      "holdable": false,
+      "id": 278,
+      "name": "Scanner",
+      "present": true,
+      "released": true
+    },
+    "279": {
+      "canonical_key": "item:gen3:279",
+      "categories": [
+        "KeyItems"
+      ],
+      "holdable": false,
+      "id": 279,
+      "name": "Go-Goggles",
+      "present": true,
+      "released": true
+    },
+    "28": {
+      "canonical_key": "item:32",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 28,
+      "name": "Lemonade",
+      "present": true,
+      "released": true
+    },
+    "280": {
+      "canonical_key": "item:gen3:280",
+      "categories": [
+        "KeyItems"
+      ],
+      "holdable": false,
+      "id": 280,
+      "name": "Meteorite",
+      "present": true,
+      "released": true
+    },
+    "281": {
+      "canonical_key": "item:gen3:281",
+      "categories": [
+        "KeyItems"
+      ],
+      "holdable": false,
+      "id": 281,
+      "name": "Rm. 1 Key",
+      "present": true,
+      "released": true
+    },
+    "282": {
+      "canonical_key": "item:gen3:282",
+      "categories": [
+        "KeyItems"
+      ],
+      "holdable": false,
+      "id": 282,
+      "name": "Rm. 2 Key",
+      "present": true,
+      "released": true
+    },
+    "283": {
+      "canonical_key": "item:gen3:283",
+      "categories": [
+        "KeyItems"
+      ],
+      "holdable": false,
+      "id": 283,
+      "name": "Rm. 4 Key",
+      "present": true,
+      "released": true
+    },
+    "284": {
+      "canonical_key": "item:gen3:284",
+      "categories": [
+        "KeyItems"
+      ],
+      "holdable": false,
+      "id": 284,
+      "name": "Rm. 6 Key",
+      "present": true,
+      "released": true
+    },
+    "285": {
+      "canonical_key": "item:gen3:285",
+      "categories": [
+        "KeyItems"
+      ],
+      "holdable": false,
+      "id": 285,
+      "name": "Storage Key",
+      "present": true,
+      "released": true
+    },
+    "286": {
+      "canonical_key": "item:gen3:286",
+      "categories": [
+        "KeyItems"
+      ],
+      "holdable": false,
+      "id": 286,
+      "name": "Root Fossil",
+      "present": true,
+      "released": true
+    },
+    "287": {
+      "canonical_key": "item:gen3:287",
+      "categories": [
+        "KeyItems"
+      ],
+      "holdable": false,
+      "id": 287,
+      "name": "Claw Fossil",
+      "present": true,
+      "released": true
+    },
+    "288": {
+      "canonical_key": "item:gen3:288",
+      "categories": [
+        "KeyItems"
+      ],
+      "holdable": false,
+      "id": 288,
+      "name": "Devon Scope",
+      "present": true,
+      "released": true
+    },
+    "289": {
+      "canonical_key": "item:328",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 289,
+      "name": "TM01",
+      "present": true,
+      "released": true
+    },
+    "29": {
+      "canonical_key": "item:33",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 29,
+      "name": "Moomoo Milk",
+      "present": true,
+      "released": true
+    },
+    "290": {
+      "canonical_key": "item:329",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 290,
+      "name": "TM02",
+      "present": true,
+      "released": true
+    },
+    "291": {
+      "canonical_key": "item:330",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 291,
+      "name": "TM03",
+      "present": true,
+      "released": true
+    },
+    "292": {
+      "canonical_key": "item:331",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 292,
+      "name": "TM04",
+      "present": true,
+      "released": true
+    },
+    "293": {
+      "canonical_key": "item:332",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 293,
+      "name": "TM05",
+      "present": true,
+      "released": true
+    },
+    "294": {
+      "canonical_key": "item:333",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 294,
+      "name": "TM06",
+      "present": true,
+      "released": true
+    },
+    "295": {
+      "canonical_key": "item:334",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 295,
+      "name": "TM07",
+      "present": true,
+      "released": true
+    },
+    "296": {
+      "canonical_key": "item:335",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 296,
+      "name": "TM08",
+      "present": true,
+      "released": true
+    },
+    "297": {
+      "canonical_key": "item:336",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 297,
+      "name": "TM09",
+      "present": true,
+      "released": true
+    },
+    "298": {
+      "canonical_key": "item:337",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 298,
+      "name": "TM10",
+      "present": true,
+      "released": true
+    },
+    "299": {
+      "canonical_key": "item:338",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 299,
+      "name": "TM11",
+      "present": true,
+      "released": true
+    },
+    "3": {
+      "canonical_key": "item:3",
+      "categories": [
+        "Balls",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 3,
+      "name": "Great Ball",
+      "present": true,
+      "released": true
+    },
+    "30": {
+      "canonical_key": "item:34",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 30,
+      "name": "EnergyPowder",
+      "present": true,
+      "released": true
+    },
+    "300": {
+      "canonical_key": "item:339",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 300,
+      "name": "TM12",
+      "present": true,
+      "released": true
+    },
+    "301": {
+      "canonical_key": "item:340",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 301,
+      "name": "TM13",
+      "present": true,
+      "released": true
+    },
+    "302": {
+      "canonical_key": "item:341",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 302,
+      "name": "TM14",
+      "present": true,
+      "released": true
+    },
+    "303": {
+      "canonical_key": "item:342",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 303,
+      "name": "TM15",
+      "present": true,
+      "released": true
+    },
+    "304": {
+      "canonical_key": "item:343",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 304,
+      "name": "TM16",
+      "present": true,
+      "released": true
+    },
+    "305": {
+      "canonical_key": "item:344",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 305,
+      "name": "TM17",
+      "present": true,
+      "released": true
+    },
+    "306": {
+      "canonical_key": "item:345",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 306,
+      "name": "TM18",
+      "present": true,
+      "released": true
+    },
+    "307": {
+      "canonical_key": "item:346",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 307,
+      "name": "TM19",
+      "present": true,
+      "released": true
+    },
+    "308": {
+      "canonical_key": "item:347",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 308,
+      "name": "TM20",
+      "present": true,
+      "released": true
+    },
+    "309": {
+      "canonical_key": "item:348",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 309,
+      "name": "TM21",
+      "present": true,
+      "released": true
+    },
+    "31": {
+      "canonical_key": "item:35",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 31,
+      "name": "Energy Root",
+      "present": true,
+      "released": true
+    },
+    "310": {
+      "canonical_key": "item:349",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 310,
+      "name": "TM22",
+      "present": true,
+      "released": true
+    },
+    "311": {
+      "canonical_key": "item:350",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 311,
+      "name": "TM23",
+      "present": true,
+      "released": true
+    },
+    "312": {
+      "canonical_key": "item:351",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 312,
+      "name": "TM24",
+      "present": true,
+      "released": true
+    },
+    "313": {
+      "canonical_key": "item:352",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 313,
+      "name": "TM25",
+      "present": true,
+      "released": true
+    },
+    "314": {
+      "canonical_key": "item:353",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 314,
+      "name": "TM26",
+      "present": true,
+      "released": true
+    },
+    "315": {
+      "canonical_key": "item:354",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 315,
+      "name": "TM27",
+      "present": true,
+      "released": true
+    },
+    "316": {
+      "canonical_key": "item:355",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 316,
+      "name": "TM28",
+      "present": true,
+      "released": true
+    },
+    "317": {
+      "canonical_key": "item:356",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 317,
+      "name": "TM29",
+      "present": true,
+      "released": true
+    },
+    "318": {
+      "canonical_key": "item:357",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 318,
+      "name": "TM30",
+      "present": true,
+      "released": true
+    },
+    "319": {
+      "canonical_key": "item:358",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 319,
+      "name": "TM31",
+      "present": true,
+      "released": true
+    },
+    "32": {
+      "canonical_key": "item:36",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 32,
+      "name": "Heal Powder",
+      "present": true,
+      "released": true
+    },
+    "320": {
+      "canonical_key": "item:359",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 320,
+      "name": "TM32",
+      "present": true,
+      "released": true
+    },
+    "321": {
+      "canonical_key": "item:360",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 321,
+      "name": "TM33",
+      "present": true,
+      "released": true
+    },
+    "322": {
+      "canonical_key": "item:361",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 322,
+      "name": "TM34",
+      "present": true,
+      "released": true
+    },
+    "323": {
+      "canonical_key": "item:362",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 323,
+      "name": "TM35",
+      "present": true,
+      "released": true
+    },
+    "324": {
+      "canonical_key": "item:363",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 324,
+      "name": "TM36",
+      "present": true,
+      "released": true
+    },
+    "325": {
+      "canonical_key": "item:364",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 325,
+      "name": "TM37",
+      "present": true,
+      "released": true
+    },
+    "326": {
+      "canonical_key": "item:365",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 326,
+      "name": "TM38",
+      "present": true,
+      "released": true
+    },
+    "327": {
+      "canonical_key": "item:366",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 327,
+      "name": "TM39",
+      "present": true,
+      "released": true
+    },
+    "328": {
+      "canonical_key": "item:367",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 328,
+      "name": "TM40",
+      "present": true,
+      "released": true
+    },
+    "329": {
+      "canonical_key": "item:368",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 329,
+      "name": "TM41",
+      "present": true,
+      "released": true
+    },
+    "33": {
+      "canonical_key": "item:37",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 33,
+      "name": "Revival Herb",
+      "present": true,
+      "released": true
+    },
+    "330": {
+      "canonical_key": "item:369",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 330,
+      "name": "TM42",
+      "present": true,
+      "released": true
+    },
+    "331": {
+      "canonical_key": "item:370",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 331,
+      "name": "TM43",
+      "present": true,
+      "released": true
+    },
+    "332": {
+      "canonical_key": "item:371",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 332,
+      "name": "TM44",
+      "present": true,
+      "released": true
+    },
+    "333": {
+      "canonical_key": "item:372",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 333,
+      "name": "TM45",
+      "present": true,
+      "released": true
+    },
+    "334": {
+      "canonical_key": "item:373",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 334,
+      "name": "TM46",
+      "present": true,
+      "released": true
+    },
+    "335": {
+      "canonical_key": "item:374",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 335,
+      "name": "TM47",
+      "present": true,
+      "released": true
+    },
+    "336": {
+      "canonical_key": "item:375",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 336,
+      "name": "TM48",
+      "present": true,
+      "released": true
+    },
+    "337": {
+      "canonical_key": "item:376",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 337,
+      "name": "TM49",
+      "present": true,
+      "released": true
+    },
+    "338": {
+      "canonical_key": "item:377",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": true,
+      "id": 338,
+      "name": "TM50",
+      "present": true,
+      "released": true
+    },
+    "339": {
+      "canonical_key": "item:gen3:339",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": false,
+      "id": 339,
+      "name": "HM01",
+      "present": true,
+      "released": true
+    },
+    "34": {
+      "canonical_key": "item:38",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 34,
+      "name": "Ether",
+      "present": true,
+      "released": true
+    },
+    "340": {
+      "canonical_key": "item:gen3:340",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": false,
+      "id": 340,
+      "name": "HM02",
+      "present": true,
+      "released": true
+    },
+    "341": {
+      "canonical_key": "item:gen3:341",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": false,
+      "id": 341,
+      "name": "HM03",
+      "present": true,
+      "released": true
+    },
+    "342": {
+      "canonical_key": "item:gen3:342",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": false,
+      "id": 342,
+      "name": "HM04",
+      "present": true,
+      "released": true
+    },
+    "343": {
+      "canonical_key": "item:gen3:343",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": false,
+      "id": 343,
+      "name": "HM05",
+      "present": true,
+      "released": true
+    },
+    "344": {
+      "canonical_key": "item:gen3:344",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": false,
+      "id": 344,
+      "name": "HM06",
+      "present": true,
+      "released": true
+    },
+    "345": {
+      "canonical_key": "item:gen3:345",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": false,
+      "id": 345,
+      "name": "HM07",
+      "present": true,
+      "released": true
+    },
+    "346": {
+      "canonical_key": "item:gen3:346",
+      "categories": [
+        "PCItems",
+        "TMHMs"
+      ],
+      "holdable": false,
+      "id": 346,
+      "name": "HM08",
+      "present": true,
+      "released": true
+    },
+    "347": {
+      "canonical_key": "item:gen3:347",
+      "categories": [],
+      "holdable": false,
+      "id": 347,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "348": {
+      "canonical_key": "item:gen3:348",
+      "categories": [],
+      "holdable": false,
+      "id": 348,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "349": {
+      "canonical_key": "item:gen3:349",
+      "categories": [],
+      "holdable": false,
+      "id": 349,
+      "name": "Oak's Parcel",
+      "present": false,
+      "released": true
+    },
+    "35": {
+      "canonical_key": "item:39",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 35,
+      "name": "Max Ether",
+      "present": true,
+      "released": true
+    },
+    "350": {
+      "canonical_key": "item:gen3:350",
+      "categories": [],
+      "holdable": false,
+      "id": 350,
+      "name": "Poké Flute",
+      "present": false,
+      "released": true
+    },
+    "351": {
+      "canonical_key": "item:gen3:351",
+      "categories": [],
+      "holdable": false,
+      "id": 351,
+      "name": "Secret Key",
+      "present": false,
+      "released": true
+    },
+    "352": {
+      "canonical_key": "item:gen3:352",
+      "categories": [],
+      "holdable": false,
+      "id": 352,
+      "name": "Bike Voucher",
+      "present": false,
+      "released": true
+    },
+    "353": {
+      "canonical_key": "item:gen3:353",
+      "categories": [],
+      "holdable": false,
+      "id": 353,
+      "name": "Gold Teeth",
+      "present": false,
+      "released": true
+    },
+    "354": {
+      "canonical_key": "item:gen3:354",
+      "categories": [],
+      "holdable": false,
+      "id": 354,
+      "name": "Old Amber",
+      "present": false,
+      "released": true
+    },
+    "355": {
+      "canonical_key": "item:gen3:355",
+      "categories": [],
+      "holdable": false,
+      "id": 355,
+      "name": "Card Key",
+      "present": false,
+      "released": true
+    },
+    "356": {
+      "canonical_key": "item:gen3:356",
+      "categories": [],
+      "holdable": false,
+      "id": 356,
+      "name": "Lift Key",
+      "present": false,
+      "released": true
+    },
+    "357": {
+      "canonical_key": "item:gen3:357",
+      "categories": [],
+      "holdable": false,
+      "id": 357,
+      "name": "Helix Fossil",
+      "present": false,
+      "released": true
+    },
+    "358": {
+      "canonical_key": "item:gen3:358",
+      "categories": [],
+      "holdable": false,
+      "id": 358,
+      "name": "Dome Fossil",
+      "present": false,
+      "released": true
+    },
+    "359": {
+      "canonical_key": "item:gen3:359",
+      "categories": [],
+      "holdable": false,
+      "id": 359,
+      "name": "Silph Scope",
+      "present": false,
+      "released": true
+    },
+    "36": {
+      "canonical_key": "item:40",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 36,
+      "name": "Elixir",
+      "present": true,
+      "released": true
+    },
+    "360": {
+      "canonical_key": "item:gen3:360",
+      "categories": [],
+      "holdable": false,
+      "id": 360,
+      "name": "Bicycle",
+      "present": false,
+      "released": true
+    },
+    "361": {
+      "canonical_key": "item:gen3:361",
+      "categories": [],
+      "holdable": false,
+      "id": 361,
+      "name": "Town Map",
+      "present": false,
+      "released": true
+    },
+    "362": {
+      "canonical_key": "item:gen3:362",
+      "categories": [],
+      "holdable": false,
+      "id": 362,
+      "name": "Vs. Seeker",
+      "present": false,
+      "released": true
+    },
+    "363": {
+      "canonical_key": "item:gen3:363",
+      "categories": [],
+      "holdable": false,
+      "id": 363,
+      "name": "Fame Checker",
+      "present": false,
+      "released": true
+    },
+    "364": {
+      "canonical_key": "item:gen3:364",
+      "categories": [],
+      "holdable": false,
+      "id": 364,
+      "name": "TM Case",
+      "present": false,
+      "released": true
+    },
+    "365": {
+      "canonical_key": "item:gen3:365",
+      "categories": [],
+      "holdable": false,
+      "id": 365,
+      "name": "Berry Pouch",
+      "present": false,
+      "released": true
+    },
+    "366": {
+      "canonical_key": "item:gen3:366",
+      "categories": [],
+      "holdable": false,
+      "id": 366,
+      "name": "Teachy TV",
+      "present": false,
+      "released": true
+    },
+    "367": {
+      "canonical_key": "item:gen3:367",
+      "categories": [],
+      "holdable": false,
+      "id": 367,
+      "name": "Tri-Pass",
+      "present": false,
+      "released": true
+    },
+    "368": {
+      "canonical_key": "item:gen3:368",
+      "categories": [],
+      "holdable": false,
+      "id": 368,
+      "name": "Rainbow Pass",
+      "present": false,
+      "released": true
+    },
+    "369": {
+      "canonical_key": "item:gen3:369",
+      "categories": [],
+      "holdable": false,
+      "id": 369,
+      "name": "Tea",
+      "present": false,
+      "released": true
+    },
+    "37": {
+      "canonical_key": "item:41",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 37,
+      "name": "Max Elixir",
+      "present": true,
+      "released": true
+    },
+    "370": {
+      "canonical_key": "item:gen3:370",
+      "categories": [
+        "KeyItems"
+      ],
+      "holdable": false,
+      "id": 370,
+      "name": "MysticTicket",
+      "present": true,
+      "released": true
+    },
+    "371": {
+      "canonical_key": "item:gen3:371",
+      "categories": [
+        "KeyItems"
+      ],
+      "holdable": false,
+      "id": 371,
+      "name": "AuroraTicket",
+      "present": true,
+      "released": true
+    },
+    "372": {
+      "canonical_key": "item:gen3:372",
+      "categories": [
+        "KeyItems"
+      ],
+      "holdable": false,
+      "id": 372,
+      "name": "Powder Jar",
+      "present": true,
+      "released": true
+    },
+    "373": {
+      "canonical_key": "item:gen3:373",
+      "categories": [],
+      "holdable": false,
+      "id": 373,
+      "name": "Ruby",
+      "present": false,
+      "released": true
+    },
+    "374": {
+      "canonical_key": "item:gen3:374",
+      "categories": [],
+      "holdable": false,
+      "id": 374,
+      "name": "Sapphire",
+      "present": false,
+      "released": true
+    },
+    "375": {
+      "canonical_key": "item:gen3:375",
+      "categories": [
+        "KeyItems"
+      ],
+      "holdable": false,
+      "id": 375,
+      "name": "Magma Emblem",
+      "present": true,
+      "released": true
+    },
+    "376": {
+      "canonical_key": "item:gen3:376",
+      "categories": [
+        "KeyItems"
+      ],
+      "holdable": false,
+      "id": 376,
+      "name": "Old Sea Map",
+      "present": true,
+      "released": true
+    },
+    "38": {
+      "canonical_key": "item:42",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 38,
+      "name": "Lava Cookie",
+      "present": true,
+      "released": true
+    },
+    "39": {
+      "canonical_key": "item:65",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 39,
+      "name": "Blue Flute",
+      "present": true,
+      "released": true
+    },
+    "4": {
+      "canonical_key": "item:4",
+      "categories": [
+        "Balls",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 4,
+      "name": "Poké Ball",
+      "present": true,
+      "released": true
+    },
+    "40": {
+      "canonical_key": "item:66",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 40,
+      "name": "Yellow Flute",
+      "present": true,
+      "released": true
+    },
+    "41": {
+      "canonical_key": "item:67",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 41,
+      "name": "Red Flute",
+      "present": true,
+      "released": true
+    },
+    "42": {
+      "canonical_key": "item:68",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 42,
+      "name": "Black Flute",
+      "present": true,
+      "released": true
+    },
+    "43": {
+      "canonical_key": "item:69",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 43,
+      "name": "White Flute",
+      "present": true,
+      "released": true
+    },
+    "44": {
+      "canonical_key": "item:43",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 44,
+      "name": "Berry Juice",
+      "present": true,
+      "released": false
+    },
+    "45": {
+      "canonical_key": "item:44",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 45,
+      "name": "Sacred Ash",
+      "present": true,
+      "released": true
+    },
+    "46": {
+      "canonical_key": "item:70",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 46,
+      "name": "Shoal Salt",
+      "present": true,
+      "released": true
+    },
+    "47": {
+      "canonical_key": "item:71",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 47,
+      "name": "Shoal Shell",
+      "present": true,
+      "released": true
+    },
+    "48": {
+      "canonical_key": "item:72",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 48,
+      "name": "Red Shard",
+      "present": true,
+      "released": true
+    },
+    "49": {
+      "canonical_key": "item:73",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 49,
+      "name": "Blue Shard",
+      "present": true,
+      "released": true
+    },
+    "5": {
+      "canonical_key": "item:5",
+      "categories": [
+        "Balls",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 5,
+      "name": "Safari Ball",
+      "present": true,
+      "released": false
+    },
+    "50": {
+      "canonical_key": "item:74",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 50,
+      "name": "Yellow Shard",
+      "present": true,
+      "released": true
+    },
+    "51": {
+      "canonical_key": "item:75",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 51,
+      "name": "Green Shard",
+      "present": true,
+      "released": true
+    },
+    "52": {
+      "canonical_key": "item:gen3:52",
+      "categories": [],
+      "holdable": false,
+      "id": 52,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "53": {
+      "canonical_key": "item:gen3:53",
+      "categories": [],
+      "holdable": false,
+      "id": 53,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "54": {
+      "canonical_key": "item:gen3:54",
+      "categories": [],
+      "holdable": false,
+      "id": 54,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "55": {
+      "canonical_key": "item:gen3:55",
+      "categories": [],
+      "holdable": false,
+      "id": 55,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "56": {
+      "canonical_key": "item:gen3:56",
+      "categories": [],
+      "holdable": false,
+      "id": 56,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "57": {
+      "canonical_key": "item:gen3:57",
+      "categories": [],
+      "holdable": false,
+      "id": 57,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "58": {
+      "canonical_key": "item:gen3:58",
+      "categories": [],
+      "holdable": false,
+      "id": 58,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "59": {
+      "canonical_key": "item:gen3:59",
+      "categories": [],
+      "holdable": false,
+      "id": 59,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "6": {
+      "canonical_key": "item:6",
+      "categories": [
+        "Balls",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 6,
+      "name": "Net Ball",
+      "present": true,
+      "released": true
+    },
+    "60": {
+      "canonical_key": "item:gen3:60",
+      "categories": [],
+      "holdable": false,
+      "id": 60,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "61": {
+      "canonical_key": "item:gen3:61",
+      "categories": [],
+      "holdable": false,
+      "id": 61,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "62": {
+      "canonical_key": "item:gen3:62",
+      "categories": [],
+      "holdable": false,
+      "id": 62,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "63": {
+      "canonical_key": "item:45",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 63,
+      "name": "HP Up",
+      "present": true,
+      "released": true
+    },
+    "64": {
+      "canonical_key": "item:46",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 64,
+      "name": "Protein",
+      "present": true,
+      "released": true
+    },
+    "65": {
+      "canonical_key": "item:47",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 65,
+      "name": "Iron",
+      "present": true,
+      "released": true
+    },
+    "66": {
+      "canonical_key": "item:48",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 66,
+      "name": "Carbos",
+      "present": true,
+      "released": true
+    },
+    "67": {
+      "canonical_key": "item:49",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 67,
+      "name": "Calcium",
+      "present": true,
+      "released": true
+    },
+    "68": {
+      "canonical_key": "item:50",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 68,
+      "name": "Rare Candy",
+      "present": true,
+      "released": true
+    },
+    "69": {
+      "canonical_key": "item:51",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 69,
+      "name": "PP Up",
+      "present": true,
+      "released": true
+    },
+    "7": {
+      "canonical_key": "item:7",
+      "categories": [
+        "Balls",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 7,
+      "name": "Dive Ball",
+      "present": true,
+      "released": true
+    },
+    "70": {
+      "canonical_key": "item:52",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 70,
+      "name": "Zinc",
+      "present": true,
+      "released": true
+    },
+    "71": {
+      "canonical_key": "item:53",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 71,
+      "name": "PP Max",
+      "present": true,
+      "released": true
+    },
+    "72": {
+      "canonical_key": "item:gen3:72",
+      "categories": [],
+      "holdable": false,
+      "id": 72,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "73": {
+      "canonical_key": "item:55",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 73,
+      "name": "Guard Spec.",
+      "present": true,
+      "released": true
+    },
+    "74": {
+      "canonical_key": "item:56",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 74,
+      "name": "Dire Hit",
+      "present": true,
+      "released": true
+    },
+    "75": {
+      "canonical_key": "item:57",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 75,
+      "name": "X Attack",
+      "present": true,
+      "released": true
+    },
+    "76": {
+      "canonical_key": "item:58",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 76,
+      "name": "X Defend",
+      "present": true,
+      "released": true
+    },
+    "77": {
+      "canonical_key": "item:59",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 77,
+      "name": "X Speed",
+      "present": true,
+      "released": true
+    },
+    "78": {
+      "canonical_key": "item:60",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 78,
+      "name": "X Accuracy",
+      "present": true,
+      "released": true
+    },
+    "79": {
+      "canonical_key": "item:61",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 79,
+      "name": "X Special",
+      "present": true,
+      "released": true
+    },
+    "8": {
+      "canonical_key": "item:8",
+      "categories": [
+        "Balls",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 8,
+      "name": "Nest Ball",
+      "present": true,
+      "released": true
+    },
+    "80": {
+      "canonical_key": "item:63",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 80,
+      "name": "Poké Doll",
+      "present": true,
+      "released": true
+    },
+    "81": {
+      "canonical_key": "item:64",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 81,
+      "name": "Fluffy Tail",
+      "present": true,
+      "released": true
+    },
+    "82": {
+      "canonical_key": "item:gen3:82",
+      "categories": [],
+      "holdable": false,
+      "id": 82,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "83": {
+      "canonical_key": "item:76",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 83,
+      "name": "Super Repel",
+      "present": true,
+      "released": true
+    },
+    "84": {
+      "canonical_key": "item:77",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 84,
+      "name": "Max Repel",
+      "present": true,
+      "released": true
+    },
+    "85": {
+      "canonical_key": "item:78",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 85,
+      "name": "Escape Rope",
+      "present": true,
+      "released": true
+    },
+    "86": {
+      "canonical_key": "item:79",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 86,
+      "name": "Repel",
+      "present": true,
+      "released": true
+    },
+    "87": {
+      "canonical_key": "item:gen3:87",
+      "categories": [],
+      "holdable": false,
+      "id": 87,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "88": {
+      "canonical_key": "item:gen3:88",
+      "categories": [],
+      "holdable": false,
+      "id": 88,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "89": {
+      "canonical_key": "item:gen3:89",
+      "categories": [],
+      "holdable": false,
+      "id": 89,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "9": {
+      "canonical_key": "item:9",
+      "categories": [
+        "Balls",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 9,
+      "name": "Repeat Ball",
+      "present": true,
+      "released": true
+    },
+    "90": {
+      "canonical_key": "item:gen3:90",
+      "categories": [],
+      "holdable": false,
+      "id": 90,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "91": {
+      "canonical_key": "item:gen3:91",
+      "categories": [],
+      "holdable": false,
+      "id": 91,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "92": {
+      "canonical_key": "item:gen3:92",
+      "categories": [],
+      "holdable": false,
+      "id": 92,
+      "name": "???",
+      "present": false,
+      "released": true
+    },
+    "93": {
+      "canonical_key": "item:80",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 93,
+      "name": "Sun Stone",
+      "present": true,
+      "released": true
+    },
+    "94": {
+      "canonical_key": "item:81",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 94,
+      "name": "Moon Stone",
+      "present": true,
+      "released": true
+    },
+    "95": {
+      "canonical_key": "item:82",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 95,
+      "name": "Fire Stone",
+      "present": true,
+      "released": true
+    },
+    "96": {
+      "canonical_key": "item:83",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 96,
+      "name": "Thunder Stone",
+      "present": true,
+      "released": true
+    },
+    "97": {
+      "canonical_key": "item:84",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 97,
+      "name": "Water Stone",
+      "present": true,
+      "released": true
+    },
+    "98": {
+      "canonical_key": "item:85",
+      "categories": [
+        "Items",
+        "PCItems"
+      ],
+      "holdable": true,
+      "id": 98,
+      "name": "Leaf Stone",
+      "present": true,
+      "released": true
+    },
+    "99": {
+      "canonical_key": "item:gen3:99",
+      "categories": [],
+      "holdable": false,
+      "id": 99,
+      "name": "???",
+      "present": false,
+      "released": true
+    }
+  },
+  "schema_version": 1
+}

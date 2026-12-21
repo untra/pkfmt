@@ -1,0 +1,370 @@
+{
+  "history": [
+    {
+      "accepted_loss": true,
+      "converter_revision": "phase-5d-1",
+      "input_sha256": "a638171ec2b32d26fb63f8883e4c4c62eac6a3e38300eaf7bceb70f22de0d7e5",
+      "manifest_sha256": "3795f04278d2a394e33bae24f598242a7ee8bca84285af6728c9dbb56fe947d9",
+      "output": {
+        "checksum": 15555,
+        "format": "pk4",
+        "pid": 1896005628,
+        "sid": 62608,
+        "size": 136
+      },
+      "output_sha256": "232d775df1ed025998dbe19c6bb077c1597a7578e31905aa86321eff8996a673",
+      "report": {
+        "ability": {
+          "hidden": false,
+          "name": "Blaze",
+          "reason": null,
+          "source_slot": 1,
+          "status": "kept",
+          "target_id": 66,
+          "target_slot": 1
+        },
+        "accepted_loss": true,
+        "capture_sha256": "a638171ec2b32d26fb63f8883e4c4c62eac6a3e38300eaf7bceb70f22de0d7e5",
+        "caught_ball": {
+          "action": "map",
+          "name": "Net Ball",
+          "reason": null,
+          "source_id": 16,
+          "status": "kept",
+          "target_id": 6
+        },
+        "caught_location": {
+          "action": "map",
+          "name": "New Bark Town",
+          "reason": null,
+          "source_id": 1,
+          "status": "kept",
+          "target_id": 126
+        },
+        "converter_revision": "phase-5d-1",
+        "decisions": [
+          {
+            "action": "map",
+            "destination": {
+              "form": 0,
+              "national": 155
+            },
+            "field": "species_form",
+            "reason": null,
+            "source": {
+              "ability_slots": [
+                {
+                  "ability": "blaze",
+                  "hidden": false,
+                  "slot": 1
+                },
+                {
+                  "ability": "blaze",
+                  "hidden": false,
+                  "slot": 2
+                },
+                {
+                  "ability": "flash-fire",
+                  "hidden": true,
+                  "slot": 3
+                }
+              ],
+              "encoded": {
+                "form": 1,
+                "species": 155
+              },
+              "key": "cyndaquil",
+              "kind": "base",
+              "name": "Cyndaquil",
+              "official": {
+                "form": 0,
+                "national": 155
+              }
+            },
+            "warnings": []
+          },
+          {
+            "action": "map",
+            "destination": {
+              "id": 66,
+              "slot": 1
+            },
+            "field": "ability",
+            "reason": null,
+            "source": {
+              "ability": "blaze",
+              "encoded_id": 59,
+              "hidden": false,
+              "name": "Blaze",
+              "official_key": "ability:66",
+              "slot": 1
+            },
+            "warnings": []
+          },
+          {
+            "action": "map",
+            "destination": {
+              "base_pp": 35,
+              "id": 33
+            },
+            "field": "moves.0",
+            "reason": null,
+            "source": {
+              "base_pp": 35,
+              "encoded_id": 33,
+              "key": "tackle",
+              "kind": "move",
+              "name": "Tackle",
+              "official_key": "move:33"
+            },
+            "warnings": []
+          },
+          {
+            "action": "map",
+            "destination": {
+              "base_pp": 25,
+              "id": 52
+            },
+            "field": "moves.1",
+            "reason": null,
+            "source": {
+              "base_pp": 25,
+              "encoded_id": 52,
+              "key": "ember",
+              "kind": "move",
+              "name": "Ember",
+              "official_key": "move:52"
+            },
+            "warnings": []
+          },
+          {
+            "action": "map",
+            "destination": {
+              "base_pp": 0,
+              "id": 0
+            },
+            "field": "moves.2",
+            "reason": null,
+            "source": {
+              "base_pp": 0,
+              "encoded_id": 0,
+              "key": "no-move",
+              "kind": "empty",
+              "name": "No Move",
+              "official_key": "move:0"
+            },
+            "warnings": []
+          },
+          {
+            "action": "map",
+            "destination": {
+              "base_pp": 0,
+              "id": 0
+            },
+            "field": "moves.3",
+            "reason": null,
+            "source": {
+              "base_pp": 0,
+              "encoded_id": 0,
+              "key": "no-move",
+              "kind": "empty",
+              "name": "No Move",
+              "official_key": "move:0"
+            },
+            "warnings": []
+          },
+          {
+            "action": "map",
+            "destination": {
+              "id": 0
+            },
+            "field": "held_item",
+            "reason": null,
+            "source": {
+              "encoded_id": 0,
+              "key": "no-item",
+              "kind": "empty",
+              "name": "No Item",
+              "official_key": "item:0"
+            },
+            "warnings": []
+          },
+          {
+            "action": "map",
+            "destination": {
+              "id": 6
+            },
+            "field": "caught_ball",
+            "reason": null,
+            "source": {
+              "encoded_id": 16,
+              "key": "net-ball",
+              "kind": "ball",
+              "name": "Net Ball",
+              "official_key": "item:6"
+            },
+            "warnings": []
+          },
+          {
+            "action": "map",
+            "destination": {
+              "id": 126
+            },
+            "field": "caught_location",
+            "reason": null,
+            "source": {
+              "encoded_id": 1,
+              "key": "new-bark-town",
+              "name": "New Bark Town",
+              "official_key": "location:pk4:126",
+              "region": "johto"
+            },
+            "warnings": []
+          },
+          {
+            "action": "map",
+            "destination": {
+              "id": 3
+            },
+            "field": "nature",
+            "reason": null,
+            "source": {
+              "id": 3
+            },
+            "warnings": []
+          }
+        ],
+        "exportable": true,
+        "findings": [],
+        "form": {
+          "label": "Cyndaquil",
+          "source_id": 1,
+          "status": "kept",
+          "target_id": 0
+        },
+        "gender_ratio": 31,
+        "ha_kept": false,
+        "held_item": {
+          "action": "map",
+          "name": "No Item",
+          "reason": null,
+          "source_id": 0,
+          "status": "empty",
+          "target_id": 0
+        },
+        "ivs": [
+          31,
+          31,
+          31,
+          31,
+          31,
+          31
+        ],
+        "manifest_sha256": "3795f04278d2a394e33bae24f598242a7ee8bca84285af6728c9dbb56fe947d9",
+        "moves": [
+          {
+            "action": "map",
+            "name": "Tackle",
+            "reason": null,
+            "source_id": 33,
+            "status": "kept",
+            "target_id": 33
+          },
+          {
+            "action": "map",
+            "name": "Ember",
+            "reason": null,
+            "source_id": 52,
+            "status": "kept",
+            "target_id": 52
+          },
+          {
+            "action": "map",
+            "name": "No Move",
+            "reason": null,
+            "source_id": 0,
+            "status": "empty",
+            "target_id": 0
+          },
+          {
+            "action": "map",
+            "name": "No Move",
+            "reason": null,
+            "source_id": 0,
+            "status": "empty",
+            "target_id": 0
+          }
+        ],
+        "outcome": "clean",
+        "policy": {
+          "$schema": "../../../../../schemas/romhack-v2/policy.schema.json",
+          "ivs": "dv-times-two-plus-one",
+          "location_fallback": {
+            "id": 3002,
+            "label": "Faraway place",
+            "reason": "No target equivalent exists"
+          },
+          "met_date": "unset",
+          "missing_ot_gender": {
+            "reason": "Source record has no trainer gender",
+            "value": "male"
+          },
+          "nature": "preserve-unless-overridden",
+          "origin_game": {
+            "id": 7,
+            "reason": "Synthetic HeartGold origin for this conversion"
+          },
+          "pp": "preserve-pp-ups-clamp-current",
+          "representable_mismatches": "preserve-and-warn",
+          "schema_version": 2,
+          "sid": "deterministic-preserve-shiny",
+          "strings": "target-encoding-replace-and-truncate",
+          "unsupported_moves_items": "apply-explicit-mapping"
+        },
+        "reason": null,
+        "resolution": {
+          "game_id": 1,
+          "link_version": 3,
+          "minimum_link_version": 3,
+          "note": "Link 3/3 game 1 selects pinned 3.2.1 faithful. It does not prove an unpinned build.",
+          "pack_id": "polished-crystal-3.2.1-faithful",
+          "release": "3.2.1",
+          "rule": "link-pair",
+          "variant": "faithful"
+        },
+        "species": {
+          "internal_id": 155,
+          "name": "CYNDAQUIL",
+          "national": 155,
+          "reason": null,
+          "source_id": 155,
+          "status": "kept"
+        },
+        "target": "pk4",
+        "vanilla_reference": {
+          "catalog_id": "pk4-hgss",
+          "manifest_sha256": "6ee2c77f465b4f5fd7fa189e6d1425fd9d7cb650b7645ebabae0a4c1a156f35b",
+          "revision": 2
+        },
+        "writer": "pk4"
+      },
+      "target": "pk4"
+    }
+  ],
+  "source": {
+    "base64": "UEtQQwIUXgADAAMAAQAAAAEAAACbACE0AAASNAAAhwAAAAAAAP///yMBIxkAAEYAEAUBBQAAABQAFAALAAoADAANAAuRhINTAAAAAAAAAIKYjYOAUwAAAAAAzpi4ig==",
+    "format": "pkpc",
+    "profile": {
+      "game_id": 1,
+      "link_version": 3,
+      "minimum_link_version": 3,
+      "note": "Link 3/3 game 1 selects pinned 3.2.1 faithful. It does not prove an unpinned build.",
+      "pack_id": "polished-crystal-3.2.1-faithful",
+      "release": "3.2.1",
+      "rule": "link-pair",
+      "variant": "faithful"
+    },
+    "sha256": "a638171ec2b32d26fb63f8883e4c4c62eac6a3e38300eaf7bceb70f22de0d7e5"
+  },
+  "version": 1
+}

@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flipper-pokemon.local/schemas/romhack-v1/target.schema.json",
+  "title": "target",
+  "description": "One declared export target: format, ruleset, mapping files, policy, and the pinned vanilla catalog.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "description": "Document contract version. Only the const is valid for this schema file.",
+      "const": 1
+    },
+    "format": {
+      "description": "Stored-file family this target writes. pk3: Generation III. pk4: Generation IV. pk5: Generation V. pk9: Generation IX.",
+      "enum": [
+        "pk3",
+        "pk4",
+        "pk5",
+        "pk9"
+      ]
+    },
+    "ruleset": {
+      "description": "Which game's behavior this target follows, such as emerald, hgss, b2w2, or sv. Games in one generation are not interchangeable.",
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_.-]*$"
+    },
+    "official_data": {
+      "description": "Reference the author used while writing the maps. It is not downloaded and it is not a legality certificate.",
+      "type": "object",
+      "properties": {
+        "provider": {
+          "description": "Name of the reference provider. Committed packs use PKHeX.",
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "description": "Provider revision the maps were written against, such as a commit id.",
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "provider",
+        "revision"
+      ],
+      "additionalProperties": false
+    },
+    "mappings": {
+      "description": "Paths of the six mapping documents, relative to the manifest.",
+      "type": "object",
+      "properties": {
+        "species_forms": {
+          "description": "Path of the species and form map.",
+          "$ref": "common.schema.json#/$defs/path"
+        },
+        "moves": {
+          "description": "Path of the move map.",
+          "$ref": "common.schema.json#/$defs/path"
+        },
+        "items": {
+          "description": "Path of the held-item map.",
+          "$ref": "common.schema.json#/$defs/path"
+        },
+        "abilities": {
+          "description": "Path of the ability map.",
+          "$ref": "common.schema.json#/$defs/path"
+        },
+        "balls": {
+          "description": "Path of the caught-ball map.",
+          "$ref": "common.schema.json#/$defs/path"
+        },
+        "locations": {
+          "description": "Path of the location map.",
+          "$ref": "common.schema.json#/$defs/path"
+        }
+      },
+      "required": [
+        "species_forms",
+        "moves",
+        "items",
+        "abilities",
+        "balls",
+        "locations"
+      ],
+      "additionalProperties": false
+    },
+    "policy": {
+      "description": "Path of the conversion policy for this target.",
+      "$ref": "common.schema.json#/$defs/path"
+    },
+    "$schema": {
+      "description": "Optional editor pointer to this schema. Use the canonical $id or a relative path ending in schemas/romhack-v1/target.schema.json. The validator reads the bundled file and does not fetch the URL.",
+      "anyOf": [
+        {
+          "const": "https://flipper-pokemon.local/schemas/romhack-v1/target.schema.json"
+        },
+        {
+          "type": "string",
+          "pattern": "(^|/)schemas/romhack\\-v1/target\\.schema\\.json$"
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "format",
+    "ruleset",
+    "official_data",
+    "mappings",
+    "policy"
+  ],
+  "additionalProperties": false
+}

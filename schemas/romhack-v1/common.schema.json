@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flipper-pokemon.local/schemas/romhack-v1/common.schema.json",
+  "title": "common",
+  "description": "Shared value types for ROM-hack pack documents. Instance files do not use this schema as their document schema.",
+  "$defs": {
+    "key": {
+      "description": "Stable entry key. A letter, then lowercase letters, digits, underscore, dot, or hyphen. Display names are not keys.",
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_.-]*$"
+    },
+    "text": {
+      "description": "Nonempty human-readable text.",
+      "type": "string",
+      "minLength": 1
+    },
+    "uint": {
+      "description": "Unsigned 32-bit integer.",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4294967295
+    },
+    "id": {
+      "description": "Unsigned 16-bit id.",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 65535
+    },
+    "path": {
+      "description": "JSON path relative to the manifest directory. No leading slash and no .. segment.",
+      "type": "string",
+      "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))[A-Za-z0-9_.-]+(?:/[A-Za-z0-9_.-]+)*\\.json$"
+    },
+    "provenance": {
+      "description": "Where the source ROM or the author's notes came from. This is attribution, not a download instruction.",
+      "type": "object",
+      "properties": {
+        "repository": {
+          "description": "Source repository URL or name.",
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "description": "Immutable upstream revision, tag, or commit. A branch name is not a revision.",
+          "type": "string",
+          "minLength": 1
+        },
+        "license": {
+          "description": "License name that covers this source.",
+          "type": "string",
+          "minLength": 1
+        },
+        "notes": {
+          "description": "Optional author note. Not protocol evidence and not a legality claim.",
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "repository",
+        "revision",
+        "license"
+      ],
+      "additionalProperties": false
+    },
+    "warnings": {
+      "description": "Optional author-known mismatches. They do not change the action and cannot hide a validation error.",
+      "type": "array",
+      "items": {
+        "description": "One warning sentence.",
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "slot": {
+      "description": "One source ability slot. The slot number and the hidden flag are independent.",
+      "type": "object",
+      "properties": {
+        "slot": {
+          "description": "Slot number in the source ROM, from 1 upward.",
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 255
+        },
+        "ability": {
+          "description": "Key of an entry in the source ability catalog.",
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_.-]*$"
+        },
+        "hidden": {
+          "description": "True when this slot is the hidden ability. Do not infer this from the slot number.",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "slot",
+        "ability",
+        "hidden"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,3571 @@
+{
+  "schema_version": 3,
+  "profile_id": "pk1-rb",
+  "revision": 1,
+  "format": "pk1",
+  "provenance": "https://github.com/untra/pokered/tree/bf7ecb0c34cb6de46fb7c1ffc4ddd1d6cacce7d8",
+  "catalogs": {
+    "species_forms": {
+      "1": {
+        "id": 153,
+        "form": 0,
+        "name": "Bulbasaur",
+        "identity": "species:1:0",
+        "stats": [
+          45,
+          49,
+          49,
+          45,
+          65
+        ],
+        "types": [
+          "GRASS",
+          "POISON"
+        ]
+      },
+      "2": {
+        "id": 9,
+        "form": 0,
+        "name": "Ivysaur",
+        "identity": "species:2:0",
+        "stats": [
+          60,
+          62,
+          63,
+          60,
+          80
+        ],
+        "types": [
+          "GRASS",
+          "POISON"
+        ]
+      },
+      "3": {
+        "id": 154,
+        "form": 0,
+        "name": "Venusaur",
+        "identity": "species:3:0",
+        "stats": [
+          80,
+          82,
+          83,
+          80,
+          100
+        ],
+        "types": [
+          "GRASS",
+          "POISON"
+        ]
+      },
+      "4": {
+        "id": 176,
+        "form": 0,
+        "name": "Charmander",
+        "identity": "species:4:0",
+        "stats": [
+          39,
+          52,
+          43,
+          65,
+          50
+        ],
+        "types": [
+          "FIRE",
+          "FIRE"
+        ]
+      },
+      "5": {
+        "id": 178,
+        "form": 0,
+        "name": "Charmeleon",
+        "identity": "species:5:0",
+        "stats": [
+          58,
+          64,
+          58,
+          80,
+          65
+        ],
+        "types": [
+          "FIRE",
+          "FIRE"
+        ]
+      },
+      "6": {
+        "id": 180,
+        "form": 0,
+        "name": "Charizard",
+        "identity": "species:6:0",
+        "stats": [
+          78,
+          84,
+          78,
+          100,
+          85
+        ],
+        "types": [
+          "FIRE",
+          "FLYING"
+        ]
+      },
+      "7": {
+        "id": 177,
+        "form": 0,
+        "name": "Squirtle",
+        "identity": "species:7:0",
+        "stats": [
+          44,
+          48,
+          65,
+          43,
+          50
+        ],
+        "types": [
+          "WATER",
+          "WATER"
+        ]
+      },
+      "8": {
+        "id": 179,
+        "form": 0,
+        "name": "Wartortle",
+        "identity": "species:8:0",
+        "stats": [
+          59,
+          63,
+          80,
+          58,
+          65
+        ],
+        "types": [
+          "WATER",
+          "WATER"
+        ]
+      },
+      "9": {
+        "id": 28,
+        "form": 0,
+        "name": "Blastoise",
+        "identity": "species:9:0",
+        "stats": [
+          79,
+          83,
+          100,
+          78,
+          85
+        ],
+        "types": [
+          "WATER",
+          "WATER"
+        ]
+      },
+      "10": {
+        "id": 123,
+        "form": 0,
+        "name": "Caterpie",
+        "identity": "species:10:0",
+        "stats": [
+          45,
+          30,
+          35,
+          45,
+          20
+        ],
+        "types": [
+          "BUG",
+          "BUG"
+        ]
+      },
+      "11": {
+        "id": 124,
+        "form": 0,
+        "name": "Metapod",
+        "identity": "species:11:0",
+        "stats": [
+          50,
+          20,
+          55,
+          30,
+          25
+        ],
+        "types": [
+          "BUG",
+          "BUG"
+        ]
+      },
+      "12": {
+        "id": 125,
+        "form": 0,
+        "name": "Butterfree",
+        "identity": "species:12:0",
+        "stats": [
+          60,
+          45,
+          50,
+          70,
+          80
+        ],
+        "types": [
+          "BUG",
+          "FLYING"
+        ]
+      },
+      "13": {
+        "id": 112,
+        "form": 0,
+        "name": "Weedle",
+        "identity": "species:13:0",
+        "stats": [
+          40,
+          35,
+          30,
+          50,
+          20
+        ],
+        "types": [
+          "BUG",
+          "POISON"
+        ]
+      },
+      "14": {
+        "id": 113,
+        "form": 0,
+        "name": "Kakuna",
+        "identity": "species:14:0",
+        "stats": [
+          45,
+          25,
+          50,
+          35,
+          25
+        ],
+        "types": [
+          "BUG",
+          "POISON"
+        ]
+      },
+      "15": {
+        "id": 114,
+        "form": 0,
+        "name": "Beedrill",
+        "identity": "species:15:0",
+        "stats": [
+          65,
+          80,
+          40,
+          75,
+          45
+        ],
+        "types": [
+          "BUG",
+          "POISON"
+        ]
+      },
+      "16": {
+        "id": 36,
+        "form": 0,
+        "name": "Pidgey",
+        "identity": "species:16:0",
+        "stats": [
+          40,
+          45,
+          40,
+          56,
+          35
+        ],
+        "types": [
+          "NORMAL",
+          "FLYING"
+        ]
+      },
+      "17": {
+        "id": 150,
+        "form": 0,
+        "name": "Pidgeotto",
+        "identity": "species:17:0",
+        "stats": [
+          63,
+          60,
+          55,
+          71,
+          50
+        ],
+        "types": [
+          "NORMAL",
+          "FLYING"
+        ]
+      },
+      "18": {
+        "id": 151,
+        "form": 0,
+        "name": "Pidgeot",
+        "identity": "species:18:0",
+        "stats": [
+          83,
+          80,
+          75,
+          91,
+          70
+        ],
+        "types": [
+          "NORMAL",
+          "FLYING"
+        ]
+      },
+      "19": {
+        "id": 165,
+        "form": 0,
+        "name": "Rattata",
+        "identity": "species:19:0",
+        "stats": [
+          30,
+          56,
+          35,
+          72,
+          25
+        ],
+        "types": [
+          "NORMAL",
+          "NORMAL"
+        ]
+      },
+      "20": {
+        "id": 166,
+        "form": 0,
+        "name": "Raticate",
+        "identity": "species:20:0",
+        "stats": [
+          55,
+          81,
+          60,
+          97,
+          50
+        ],
+        "types": [
+          "NORMAL",
+          "NORMAL"
+        ]
+      },
+      "21": {
+        "id": 5,
+        "form": 0,
+        "name": "Spearow",
+        "identity": "species:21:0",
+        "stats": [
+          40,
+          60,
+          30,
+          70,
+          31
+        ],
+        "types": [
+          "NORMAL",
+          "FLYING"
+        ]
+      },
+      "22": {
+        "id": 35,
+        "form": 0,
+        "name": "Fearow",
+        "identity": "species:22:0",
+        "stats": [
+          65,
+          90,
+          65,
+          100,
+          61
+        ],
+        "types": [
+          "NORMAL",
+          "FLYING"
+        ]
+      },
+      "23": {
+        "id": 108,
+        "form": 0,
+        "name": "Ekans",
+        "identity": "species:23:0",
+        "stats": [
+          35,
+          60,
+          44,
+          55,
+          40
+        ],
+        "types": [
+          "POISON",
+          "POISON"
+        ]
+      },
+      "24": {
+        "id": 45,
+        "form": 0,
+        "name": "Arbok",
+        "identity": "species:24:0",
+        "stats": [
+          60,
+          85,
+          69,
+          80,
+          65
+        ],
+        "types": [
+          "POISON",
+          "POISON"
+        ]
+      },
+      "25": {
+        "id": 84,
+        "form": 0,
+        "name": "Pikachu",
+        "identity": "species:25:0",
+        "stats": [
+          35,
+          55,
+          30,
+          90,
+          50
+        ],
+        "types": [
+          "ELECTRIC",
+          "ELECTRIC"
+        ]
+      },
+      "26": {
+        "id": 85,
+        "form": 0,
+        "name": "Raichu",
+        "identity": "species:26:0",
+        "stats": [
+          60,
+          90,
+          55,
+          100,
+          90
+        ],
+        "types": [
+          "ELECTRIC",
+          "ELECTRIC"
+        ]
+      },
+      "27": {
+        "id": 96,
+        "form": 0,
+        "name": "Sandshrew",
+        "identity": "species:27:0",
+        "stats": [
+          50,
+          75,
+          85,
+          40,
+          30
+        ],
+        "types": [
+          "GROUND",
+          "GROUND"
+        ]
+      },
+      "28": {
+        "id": 97,
+        "form": 0,
+        "name": "Sandslash",
+        "identity": "species:28:0",
+        "stats": [
+          75,
+          100,
+          110,
+          65,
+          55
+        ],
+        "types": [
+          "GROUND",
+          "GROUND"
+        ]
+      },
+      "29": {
+        "id": 15,
+        "form": 0,
+        "name": "Nidoran F",
+        "identity": "species:29:0",
+        "stats": [
+          55,
+          47,
+          52,
+          41,
+          40
+        ],
+        "types": [
+          "POISON",
+          "POISON"
+        ]
+      },
+      "30": {
+        "id": 168,
+        "form": 0,
+        "name": "Nidorina",
+        "identity": "species:30:0",
+        "stats": [
+          70,
+          62,
+          67,
+          56,
+          55
+        ],
+        "types": [
+          "POISON",
+          "POISON"
+        ]
+      },
+      "31": {
+        "id": 16,
+        "form": 0,
+        "name": "Nidoqueen",
+        "identity": "species:31:0",
+        "stats": [
+          90,
+          82,
+          87,
+          76,
+          75
+        ],
+        "types": [
+          "POISON",
+          "GROUND"
+        ]
+      },
+      "32": {
+        "id": 3,
+        "form": 0,
+        "name": "Nidoran M",
+        "identity": "species:32:0",
+        "stats": [
+          46,
+          57,
+          40,
+          50,
+          40
+        ],
+        "types": [
+          "POISON",
+          "POISON"
+        ]
+      },
+      "33": {
+        "id": 167,
+        "form": 0,
+        "name": "Nidorino",
+        "identity": "species:33:0",
+        "stats": [
+          61,
+          72,
+          57,
+          65,
+          55
+        ],
+        "types": [
+          "POISON",
+          "POISON"
+        ]
+      },
+      "34": {
+        "id": 7,
+        "form": 0,
+        "name": "Nidoking",
+        "identity": "species:34:0",
+        "stats": [
+          81,
+          92,
+          77,
+          85,
+          75
+        ],
+        "types": [
+          "POISON",
+          "GROUND"
+        ]
+      },
+      "35": {
+        "id": 4,
+        "form": 0,
+        "name": "Clefairy",
+        "identity": "species:35:0",
+        "stats": [
+          70,
+          45,
+          48,
+          35,
+          60
+        ],
+        "types": [
+          "NORMAL",
+          "NORMAL"
+        ]
+      },
+      "36": {
+        "id": 142,
+        "form": 0,
+        "name": "Clefable",
+        "identity": "species:36:0",
+        "stats": [
+          95,
+          70,
+          73,
+          60,
+          85
+        ],
+        "types": [
+          "NORMAL",
+          "NORMAL"
+        ]
+      },
+      "37": {
+        "id": 82,
+        "form": 0,
+        "name": "Vulpix",
+        "identity": "species:37:0",
+        "stats": [
+          38,
+          41,
+          40,
+          65,
+          65
+        ],
+        "types": [
+          "FIRE",
+          "FIRE"
+        ]
+      },
+      "38": {
+        "id": 83,
+        "form": 0,
+        "name": "Ninetales",
+        "identity": "species:38:0",
+        "stats": [
+          73,
+          76,
+          75,
+          100,
+          100
+        ],
+        "types": [
+          "FIRE",
+          "FIRE"
+        ]
+      },
+      "39": {
+        "id": 100,
+        "form": 0,
+        "name": "Jigglypuff",
+        "identity": "species:39:0",
+        "stats": [
+          115,
+          45,
+          20,
+          20,
+          25
+        ],
+        "types": [
+          "NORMAL",
+          "NORMAL"
+        ]
+      },
+      "40": {
+        "id": 101,
+        "form": 0,
+        "name": "Wigglytuff",
+        "identity": "species:40:0",
+        "stats": [
+          140,
+          70,
+          45,
+          45,
+          50
+        ],
+        "types": [
+          "NORMAL",
+          "NORMAL"
+        ]
+      },
+      "41": {
+        "id": 107,
+        "form": 0,
+        "name": "Zubat",
+        "identity": "species:41:0",
+        "stats": [
+          40,
+          45,
+          35,
+          55,
+          40
+        ],
+        "types": [
+          "POISON",
+          "FLYING"
+        ]
+      },
+      "42": {
+        "id": 130,
+        "form": 0,
+        "name": "Golbat",
+        "identity": "species:42:0",
+        "stats": [
+          75,
+          80,
+          70,
+          90,
+          75
+        ],
+        "types": [
+          "POISON",
+          "FLYING"
+        ]
+      },
+      "43": {
+        "id": 185,
+        "form": 0,
+        "name": "Oddish",
+        "identity": "species:43:0",
+        "stats": [
+          45,
+          50,
+          55,
+          30,
+          75
+        ],
+        "types": [
+          "GRASS",
+          "POISON"
+        ]
+      },
+      "44": {
+        "id": 186,
+        "form": 0,
+        "name": "Gloom",
+        "identity": "species:44:0",
+        "stats": [
+          60,
+          65,
+          70,
+          40,
+          85
+        ],
+        "types": [
+          "GRASS",
+          "POISON"
+        ]
+      },
+      "45": {
+        "id": 187,
+        "form": 0,
+        "name": "Vileplume",
+        "identity": "species:45:0",
+        "stats": [
+          75,
+          80,
+          85,
+          50,
+          100
+        ],
+        "types": [
+          "GRASS",
+          "POISON"
+        ]
+      },
+      "46": {
+        "id": 109,
+        "form": 0,
+        "name": "Paras",
+        "identity": "species:46:0",
+        "stats": [
+          35,
+          70,
+          55,
+          25,
+          55
+        ],
+        "types": [
+          "BUG",
+          "GRASS"
+        ]
+      },
+      "47": {
+        "id": 46,
+        "form": 0,
+        "name": "Parasect",
+        "identity": "species:47:0",
+        "stats": [
+          60,
+          95,
+          80,
+          30,
+          80
+        ],
+        "types": [
+          "BUG",
+          "GRASS"
+        ]
+      },
+      "48": {
+        "id": 65,
+        "form": 0,
+        "name": "Venonat",
+        "identity": "species:48:0",
+        "stats": [
+          60,
+          55,
+          50,
+          45,
+          40
+        ],
+        "types": [
+          "BUG",
+          "POISON"
+        ]
+      },
+      "49": {
+        "id": 119,
+        "form": 0,
+        "name": "Venomoth",
+        "identity": "species:49:0",
+        "stats": [
+          70,
+          65,
+          60,
+          90,
+          90
+        ],
+        "types": [
+          "BUG",
+          "POISON"
+        ]
+      },
+      "50": {
+        "id": 59,
+        "form": 0,
+        "name": "Diglett",
+        "identity": "species:50:0",
+        "stats": [
+          10,
+          55,
+          25,
+          95,
+          45
+        ],
+        "types": [
+          "GROUND",
+          "GROUND"
+        ]
+      },
+      "51": {
+        "id": 118,
+        "form": 0,
+        "name": "Dugtrio",
+        "identity": "species:51:0",
+        "stats": [
+          35,
+          80,
+          50,
+          120,
+          70
+        ],
+        "types": [
+          "GROUND",
+          "GROUND"
+        ]
+      },
+      "52": {
+        "id": 77,
+        "form": 0,
+        "name": "Meowth",
+        "identity": "species:52:0",
+        "stats": [
+          40,
+          45,
+          35,
+          90,
+          40
+        ],
+        "types": [
+          "NORMAL",
+          "NORMAL"
+        ]
+      },
+      "53": {
+        "id": 144,
+        "form": 0,
+        "name": "Persian",
+        "identity": "species:53:0",
+        "stats": [
+          65,
+          70,
+          60,
+          115,
+          65
+        ],
+        "types": [
+          "NORMAL",
+          "NORMAL"
+        ]
+      },
+      "54": {
+        "id": 47,
+        "form": 0,
+        "name": "Psyduck",
+        "identity": "species:54:0",
+        "stats": [
+          50,
+          52,
+          48,
+          55,
+          50
+        ],
+        "types": [
+          "WATER",
+          "WATER"
+        ]
+      },
+      "55": {
+        "id": 128,
+        "form": 0,
+        "name": "Golduck",
+        "identity": "species:55:0",
+        "stats": [
+          80,
+          82,
+          78,
+          85,
+          80
+        ],
+        "types": [
+          "WATER",
+          "WATER"
+        ]
+      },
+      "56": {
+        "id": 57,
+        "form": 0,
+        "name": "Mankey",
+        "identity": "species:56:0",
+        "stats": [
+          40,
+          80,
+          35,
+          70,
+          35
+        ],
+        "types": [
+          "FIGHTING",
+          "FIGHTING"
+        ]
+      },
+      "57": {
+        "id": 117,
+        "form": 0,
+        "name": "Primeape",
+        "identity": "species:57:0",
+        "stats": [
+          65,
+          105,
+          60,
+          95,
+          60
+        ],
+        "types": [
+          "FIGHTING",
+          "FIGHTING"
+        ]
+      },
+      "58": {
+        "id": 33,
+        "form": 0,
+        "name": "Growlithe",
+        "identity": "species:58:0",
+        "stats": [
+          55,
+          70,
+          45,
+          60,
+          50
+        ],
+        "types": [
+          "FIRE",
+          "FIRE"
+        ]
+      },
+      "59": {
+        "id": 20,
+        "form": 0,
+        "name": "Arcanine",
+        "identity": "species:59:0",
+        "stats": [
+          90,
+          110,
+          80,
+          95,
+          80
+        ],
+        "types": [
+          "FIRE",
+          "FIRE"
+        ]
+      },
+      "60": {
+        "id": 71,
+        "form": 0,
+        "name": "Poliwag",
+        "identity": "species:60:0",
+        "stats": [
+          40,
+          50,
+          40,
+          90,
+          40
+        ],
+        "types": [
+          "WATER",
+          "WATER"
+        ]
+      },
+      "61": {
+        "id": 110,
+        "form": 0,
+        "name": "Poliwhirl",
+        "identity": "species:61:0",
+        "stats": [
+          65,
+          65,
+          65,
+          90,
+          50
+        ],
+        "types": [
+          "WATER",
+          "WATER"
+        ]
+      },
+      "62": {
+        "id": 111,
+        "form": 0,
+        "name": "Poliwrath",
+        "identity": "species:62:0",
+        "stats": [
+          90,
+          85,
+          95,
+          70,
+          70
+        ],
+        "types": [
+          "WATER",
+          "FIGHTING"
+        ]
+      },
+      "63": {
+        "id": 148,
+        "form": 0,
+        "name": "Abra",
+        "identity": "species:63:0",
+        "stats": [
+          25,
+          20,
+          15,
+          90,
+          105
+        ],
+        "types": [
+          "PSYCHIC_TYPE",
+          "PSYCHIC_TYPE"
+        ]
+      },
+      "64": {
+        "id": 38,
+        "form": 0,
+        "name": "Kadabra",
+        "identity": "species:64:0",
+        "stats": [
+          40,
+          35,
+          30,
+          105,
+          120
+        ],
+        "types": [
+          "PSYCHIC_TYPE",
+          "PSYCHIC_TYPE"
+        ]
+      },
+      "65": {
+        "id": 149,
+        "form": 0,
+        "name": "Alakazam",
+        "identity": "species:65:0",
+        "stats": [
+          55,
+          50,
+          45,
+          120,
+          135
+        ],
+        "types": [
+          "PSYCHIC_TYPE",
+          "PSYCHIC_TYPE"
+        ]
+      },
+      "66": {
+        "id": 106,
+        "form": 0,
+        "name": "Machop",
+        "identity": "species:66:0",
+        "stats": [
+          70,
+          80,
+          50,
+          35,
+          35
+        ],
+        "types": [
+          "FIGHTING",
+          "FIGHTING"
+        ]
+      },
+      "67": {
+        "id": 41,
+        "form": 0,
+        "name": "Machoke",
+        "identity": "species:67:0",
+        "stats": [
+          80,
+          100,
+          70,
+          45,
+          50
+        ],
+        "types": [
+          "FIGHTING",
+          "FIGHTING"
+        ]
+      },
+      "68": {
+        "id": 126,
+        "form": 0,
+        "name": "Machamp",
+        "identity": "species:68:0",
+        "stats": [
+          90,
+          130,
+          80,
+          55,
+          65
+        ],
+        "types": [
+          "FIGHTING",
+          "FIGHTING"
+        ]
+      },
+      "69": {
+        "id": 188,
+        "form": 0,
+        "name": "Bellsprout",
+        "identity": "species:69:0",
+        "stats": [
+          50,
+          75,
+          35,
+          40,
+          70
+        ],
+        "types": [
+          "GRASS",
+          "POISON"
+        ]
+      },
+      "70": {
+        "id": 189,
+        "form": 0,
+        "name": "Weepinbell",
+        "identity": "species:70:0",
+        "stats": [
+          65,
+          90,
+          50,
+          55,
+          85
+        ],
+        "types": [
+          "GRASS",
+          "POISON"
+        ]
+      },
+      "71": {
+        "id": 190,
+        "form": 0,
+        "name": "Victreebel",
+        "identity": "species:71:0",
+        "stats": [
+          80,
+          105,
+          65,
+          70,
+          100
+        ],
+        "types": [
+          "GRASS",
+          "POISON"
+        ]
+      },
+      "72": {
+        "id": 24,
+        "form": 0,
+        "name": "Tentacool",
+        "identity": "species:72:0",
+        "stats": [
+          40,
+          40,
+          35,
+          70,
+          100
+        ],
+        "types": [
+          "WATER",
+          "POISON"
+        ]
+      },
+      "73": {
+        "id": 155,
+        "form": 0,
+        "name": "Tentacruel",
+        "identity": "species:73:0",
+        "stats": [
+          80,
+          70,
+          65,
+          100,
+          120
+        ],
+        "types": [
+          "WATER",
+          "POISON"
+        ]
+      },
+      "74": {
+        "id": 169,
+        "form": 0,
+        "name": "Geodude",
+        "identity": "species:74:0",
+        "stats": [
+          40,
+          80,
+          100,
+          20,
+          30
+        ],
+        "types": [
+          "ROCK",
+          "GROUND"
+        ]
+      },
+      "75": {
+        "id": 39,
+        "form": 0,
+        "name": "Graveler",
+        "identity": "species:75:0",
+        "stats": [
+          55,
+          95,
+          115,
+          35,
+          45
+        ],
+        "types": [
+          "ROCK",
+          "GROUND"
+        ]
+      },
+      "76": {
+        "id": 49,
+        "form": 0,
+        "name": "Golem",
+        "identity": "species:76:0",
+        "stats": [
+          80,
+          110,
+          130,
+          45,
+          55
+        ],
+        "types": [
+          "ROCK",
+          "GROUND"
+        ]
+      },
+      "77": {
+        "id": 163,
+        "form": 0,
+        "name": "Ponyta",
+        "identity": "species:77:0",
+        "stats": [
+          50,
+          85,
+          55,
+          90,
+          65
+        ],
+        "types": [
+          "FIRE",
+          "FIRE"
+        ]
+      },
+      "78": {
+        "id": 164,
+        "form": 0,
+        "name": "Rapidash",
+        "identity": "species:78:0",
+        "stats": [
+          65,
+          100,
+          70,
+          105,
+          80
+        ],
+        "types": [
+          "FIRE",
+          "FIRE"
+        ]
+      },
+      "79": {
+        "id": 37,
+        "form": 0,
+        "name": "Slowpoke",
+        "identity": "species:79:0",
+        "stats": [
+          90,
+          65,
+          65,
+          15,
+          40
+        ],
+        "types": [
+          "WATER",
+          "PSYCHIC_TYPE"
+        ]
+      },
+      "80": {
+        "id": 8,
+        "form": 0,
+        "name": "Slowbro",
+        "identity": "species:80:0",
+        "stats": [
+          95,
+          75,
+          110,
+          30,
+          80
+        ],
+        "types": [
+          "WATER",
+          "PSYCHIC_TYPE"
+        ]
+      },
+      "81": {
+        "id": 173,
+        "form": 0,
+        "name": "Magnemite",
+        "identity": "species:81:0",
+        "stats": [
+          25,
+          35,
+          70,
+          45,
+          95
+        ],
+        "types": [
+          "ELECTRIC",
+          "ELECTRIC"
+        ]
+      },
+      "82": {
+        "id": 54,
+        "form": 0,
+        "name": "Magneton",
+        "identity": "species:82:0",
+        "stats": [
+          50,
+          60,
+          95,
+          70,
+          120
+        ],
+        "types": [
+          "ELECTRIC",
+          "ELECTRIC"
+        ]
+      },
+      "83": {
+        "id": 64,
+        "form": 0,
+        "name": "Farfetchd",
+        "identity": "species:83:0",
+        "stats": [
+          52,
+          65,
+          55,
+          60,
+          58
+        ],
+        "types": [
+          "NORMAL",
+          "FLYING"
+        ]
+      },
+      "84": {
+        "id": 70,
+        "form": 0,
+        "name": "Doduo",
+        "identity": "species:84:0",
+        "stats": [
+          35,
+          85,
+          45,
+          75,
+          35
+        ],
+        "types": [
+          "NORMAL",
+          "FLYING"
+        ]
+      },
+      "85": {
+        "id": 116,
+        "form": 0,
+        "name": "Dodrio",
+        "identity": "species:85:0",
+        "stats": [
+          60,
+          110,
+          70,
+          100,
+          60
+        ],
+        "types": [
+          "NORMAL",
+          "FLYING"
+        ]
+      },
+      "86": {
+        "id": 58,
+        "form": 0,
+        "name": "Seel",
+        "identity": "species:86:0",
+        "stats": [
+          65,
+          45,
+          55,
+          45,
+          70
+        ],
+        "types": [
+          "WATER",
+          "WATER"
+        ]
+      },
+      "87": {
+        "id": 120,
+        "form": 0,
+        "name": "Dewgong",
+        "identity": "species:87:0",
+        "stats": [
+          90,
+          70,
+          80,
+          70,
+          95
+        ],
+        "types": [
+          "WATER",
+          "ICE"
+        ]
+      },
+      "88": {
+        "id": 13,
+        "form": 0,
+        "name": "Grimer",
+        "identity": "species:88:0",
+        "stats": [
+          80,
+          80,
+          50,
+          25,
+          40
+        ],
+        "types": [
+          "POISON",
+          "POISON"
+        ]
+      },
+      "89": {
+        "id": 136,
+        "form": 0,
+        "name": "Muk",
+        "identity": "species:89:0",
+        "stats": [
+          105,
+          105,
+          75,
+          50,
+          65
+        ],
+        "types": [
+          "POISON",
+          "POISON"
+        ]
+      },
+      "90": {
+        "id": 23,
+        "form": 0,
+        "name": "Shellder",
+        "identity": "species:90:0",
+        "stats": [
+          30,
+          65,
+          100,
+          40,
+          45
+        ],
+        "types": [
+          "WATER",
+          "WATER"
+        ]
+      },
+      "91": {
+        "id": 139,
+        "form": 0,
+        "name": "Cloyster",
+        "identity": "species:91:0",
+        "stats": [
+          50,
+          95,
+          180,
+          70,
+          85
+        ],
+        "types": [
+          "WATER",
+          "ICE"
+        ]
+      },
+      "92": {
+        "id": 25,
+        "form": 0,
+        "name": "Gastly",
+        "identity": "species:92:0",
+        "stats": [
+          30,
+          35,
+          30,
+          80,
+          100
+        ],
+        "types": [
+          "GHOST",
+          "POISON"
+        ]
+      },
+      "93": {
+        "id": 147,
+        "form": 0,
+        "name": "Haunter",
+        "identity": "species:93:0",
+        "stats": [
+          45,
+          50,
+          45,
+          95,
+          115
+        ],
+        "types": [
+          "GHOST",
+          "POISON"
+        ]
+      },
+      "94": {
+        "id": 14,
+        "form": 0,
+        "name": "Gengar",
+        "identity": "species:94:0",
+        "stats": [
+          60,
+          65,
+          60,
+          110,
+          130
+        ],
+        "types": [
+          "GHOST",
+          "POISON"
+        ]
+      },
+      "95": {
+        "id": 34,
+        "form": 0,
+        "name": "Onix",
+        "identity": "species:95:0",
+        "stats": [
+          35,
+          45,
+          160,
+          70,
+          30
+        ],
+        "types": [
+          "ROCK",
+          "GROUND"
+        ]
+      },
+      "96": {
+        "id": 48,
+        "form": 0,
+        "name": "Drowzee",
+        "identity": "species:96:0",
+        "stats": [
+          60,
+          48,
+          45,
+          42,
+          90
+        ],
+        "types": [
+          "PSYCHIC_TYPE",
+          "PSYCHIC_TYPE"
+        ]
+      },
+      "97": {
+        "id": 129,
+        "form": 0,
+        "name": "Hypno",
+        "identity": "species:97:0",
+        "stats": [
+          85,
+          73,
+          70,
+          67,
+          115
+        ],
+        "types": [
+          "PSYCHIC_TYPE",
+          "PSYCHIC_TYPE"
+        ]
+      },
+      "98": {
+        "id": 78,
+        "form": 0,
+        "name": "Krabby",
+        "identity": "species:98:0",
+        "stats": [
+          30,
+          105,
+          90,
+          50,
+          25
+        ],
+        "types": [
+          "WATER",
+          "WATER"
+        ]
+      },
+      "99": {
+        "id": 138,
+        "form": 0,
+        "name": "Kingler",
+        "identity": "species:99:0",
+        "stats": [
+          55,
+          130,
+          115,
+          75,
+          50
+        ],
+        "types": [
+          "WATER",
+          "WATER"
+        ]
+      },
+      "100": {
+        "id": 6,
+        "form": 0,
+        "name": "Voltorb",
+        "identity": "species:100:0",
+        "stats": [
+          40,
+          30,
+          50,
+          100,
+          55
+        ],
+        "types": [
+          "ELECTRIC",
+          "ELECTRIC"
+        ]
+      },
+      "101": {
+        "id": 141,
+        "form": 0,
+        "name": "Electrode",
+        "identity": "species:101:0",
+        "stats": [
+          60,
+          50,
+          70,
+          140,
+          80
+        ],
+        "types": [
+          "ELECTRIC",
+          "ELECTRIC"
+        ]
+      },
+      "102": {
+        "id": 12,
+        "form": 0,
+        "name": "Exeggcute",
+        "identity": "species:102:0",
+        "stats": [
+          60,
+          40,
+          80,
+          40,
+          60
+        ],
+        "types": [
+          "GRASS",
+          "PSYCHIC_TYPE"
+        ]
+      },
+      "103": {
+        "id": 10,
+        "form": 0,
+        "name": "Exeggutor",
+        "identity": "species:103:0",
+        "stats": [
+          95,
+          95,
+          85,
+          55,
+          125
+        ],
+        "types": [
+          "GRASS",
+          "PSYCHIC_TYPE"
+        ]
+      },
+      "104": {
+        "id": 17,
+        "form": 0,
+        "name": "Cubone",
+        "identity": "species:104:0",
+        "stats": [
+          50,
+          50,
+          95,
+          35,
+          40
+        ],
+        "types": [
+          "GROUND",
+          "GROUND"
+        ]
+      },
+      "105": {
+        "id": 145,
+        "form": 0,
+        "name": "Marowak",
+        "identity": "species:105:0",
+        "stats": [
+          60,
+          80,
+          110,
+          45,
+          50
+        ],
+        "types": [
+          "GROUND",
+          "GROUND"
+        ]
+      },
+      "106": {
+        "id": 43,
+        "form": 0,
+        "name": "Hitmonlee",
+        "identity": "species:106:0",
+        "stats": [
+          50,
+          120,
+          53,
+          87,
+          35
+        ],
+        "types": [
+          "FIGHTING",
+          "FIGHTING"
+        ]
+      },
+      "107": {
+        "id": 44,
+        "form": 0,
+        "name": "Hitmonchan",
+        "identity": "species:107:0",
+        "stats": [
+          50,
+          105,
+          79,
+          76,
+          35
+        ],
+        "types": [
+          "FIGHTING",
+          "FIGHTING"
+        ]
+      },
+      "108": {
+        "id": 11,
+        "form": 0,
+        "name": "Lickitung",
+        "identity": "species:108:0",
+        "stats": [
+          90,
+          55,
+          75,
+          30,
+          60
+        ],
+        "types": [
+          "NORMAL",
+          "NORMAL"
+        ]
+      },
+      "109": {
+        "id": 55,
+        "form": 0,
+        "name": "Koffing",
+        "identity": "species:109:0",
+        "stats": [
+          40,
+          65,
+          95,
+          35,
+          60
+        ],
+        "types": [
+          "POISON",
+          "POISON"
+        ]
+      },
+      "110": {
+        "id": 143,
+        "form": 0,
+        "name": "Weezing",
+        "identity": "species:110:0",
+        "stats": [
+          65,
+          90,
+          120,
+          60,
+          85
+        ],
+        "types": [
+          "POISON",
+          "POISON"
+        ]
+      },
+      "111": {
+        "id": 18,
+        "form": 0,
+        "name": "Rhyhorn",
+        "identity": "species:111:0",
+        "stats": [
+          80,
+          85,
+          95,
+          25,
+          30
+        ],
+        "types": [
+          "GROUND",
+          "ROCK"
+        ]
+      },
+      "112": {
+        "id": 1,
+        "form": 0,
+        "name": "Rhydon",
+        "identity": "species:112:0",
+        "stats": [
+          105,
+          130,
+          120,
+          40,
+          45
+        ],
+        "types": [
+          "GROUND",
+          "ROCK"
+        ]
+      },
+      "113": {
+        "id": 40,
+        "form": 0,
+        "name": "Chansey",
+        "identity": "species:113:0",
+        "stats": [
+          250,
+          5,
+          5,
+          50,
+          105
+        ],
+        "types": [
+          "NORMAL",
+          "NORMAL"
+        ]
+      },
+      "114": {
+        "id": 30,
+        "form": 0,
+        "name": "Tangela",
+        "identity": "species:114:0",
+        "stats": [
+          65,
+          55,
+          115,
+          60,
+          100
+        ],
+        "types": [
+          "GRASS",
+          "GRASS"
+        ]
+      },
+      "115": {
+        "id": 2,
+        "form": 0,
+        "name": "Kangaskhan",
+        "identity": "species:115:0",
+        "stats": [
+          105,
+          95,
+          80,
+          90,
+          40
+        ],
+        "types": [
+          "NORMAL",
+          "NORMAL"
+        ]
+      },
+      "116": {
+        "id": 92,
+        "form": 0,
+        "name": "Horsea",
+        "identity": "species:116:0",
+        "stats": [
+          30,
+          40,
+          70,
+          60,
+          70
+        ],
+        "types": [
+          "WATER",
+          "WATER"
+        ]
+      },
+      "117": {
+        "id": 93,
+        "form": 0,
+        "name": "Seadra",
+        "identity": "species:117:0",
+        "stats": [
+          55,
+          65,
+          95,
+          85,
+          95
+        ],
+        "types": [
+          "WATER",
+          "WATER"
+        ]
+      },
+      "118": {
+        "id": 157,
+        "form": 0,
+        "name": "Goldeen",
+        "identity": "species:118:0",
+        "stats": [
+          45,
+          67,
+          60,
+          63,
+          50
+        ],
+        "types": [
+          "WATER",
+          "WATER"
+        ]
+      },
+      "119": {
+        "id": 158,
+        "form": 0,
+        "name": "Seaking",
+        "identity": "species:119:0",
+        "stats": [
+          80,
+          92,
+          65,
+          68,
+          80
+        ],
+        "types": [
+          "WATER",
+          "WATER"
+        ]
+      },
+      "120": {
+        "id": 27,
+        "form": 0,
+        "name": "Staryu",
+        "identity": "species:120:0",
+        "stats": [
+          30,
+          45,
+          55,
+          85,
+          70
+        ],
+        "types": [
+          "WATER",
+          "WATER"
+        ]
+      },
+      "121": {
+        "id": 152,
+        "form": 0,
+        "name": "Starmie",
+        "identity": "species:121:0",
+        "stats": [
+          60,
+          75,
+          85,
+          115,
+          100
+        ],
+        "types": [
+          "WATER",
+          "PSYCHIC_TYPE"
+        ]
+      },
+      "122": {
+        "id": 42,
+        "form": 0,
+        "name": "Mr Mime",
+        "identity": "species:122:0",
+        "stats": [
+          40,
+          45,
+          65,
+          90,
+          100
+        ],
+        "types": [
+          "PSYCHIC_TYPE",
+          "PSYCHIC_TYPE"
+        ]
+      },
+      "123": {
+        "id": 26,
+        "form": 0,
+        "name": "Scyther",
+        "identity": "species:123:0",
+        "stats": [
+          70,
+          110,
+          80,
+          105,
+          55
+        ],
+        "types": [
+          "BUG",
+          "FLYING"
+        ]
+      },
+      "124": {
+        "id": 72,
+        "form": 0,
+        "name": "Jynx",
+        "identity": "species:124:0",
+        "stats": [
+          65,
+          50,
+          35,
+          95,
+          95
+        ],
+        "types": [
+          "ICE",
+          "PSYCHIC_TYPE"
+        ]
+      },
+      "125": {
+        "id": 53,
+        "form": 0,
+        "name": "Electabuzz",
+        "identity": "species:125:0",
+        "stats": [
+          65,
+          83,
+          57,
+          105,
+          85
+        ],
+        "types": [
+          "ELECTRIC",
+          "ELECTRIC"
+        ]
+      },
+      "126": {
+        "id": 51,
+        "form": 0,
+        "name": "Magmar",
+        "identity": "species:126:0",
+        "stats": [
+          65,
+          95,
+          57,
+          93,
+          85
+        ],
+        "types": [
+          "FIRE",
+          "FIRE"
+        ]
+      },
+      "127": {
+        "id": 29,
+        "form": 0,
+        "name": "Pinsir",
+        "identity": "species:127:0",
+        "stats": [
+          65,
+          125,
+          100,
+          85,
+          55
+        ],
+        "types": [
+          "BUG",
+          "BUG"
+        ]
+      },
+      "128": {
+        "id": 60,
+        "form": 0,
+        "name": "Tauros",
+        "identity": "species:128:0",
+        "stats": [
+          75,
+          100,
+          95,
+          110,
+          70
+        ],
+        "types": [
+          "NORMAL",
+          "NORMAL"
+        ]
+      },
+      "129": {
+        "id": 133,
+        "form": 0,
+        "name": "Magikarp",
+        "identity": "species:129:0",
+        "stats": [
+          20,
+          10,
+          55,
+          80,
+          20
+        ],
+        "types": [
+          "WATER",
+          "WATER"
+        ]
+      },
+      "130": {
+        "id": 22,
+        "form": 0,
+        "name": "Gyarados",
+        "identity": "species:130:0",
+        "stats": [
+          95,
+          125,
+          79,
+          81,
+          100
+        ],
+        "types": [
+          "WATER",
+          "FLYING"
+        ]
+      },
+      "131": {
+        "id": 19,
+        "form": 0,
+        "name": "Lapras",
+        "identity": "species:131:0",
+        "stats": [
+          130,
+          85,
+          80,
+          60,
+          95
+        ],
+        "types": [
+          "WATER",
+          "ICE"
+        ]
+      },
+      "132": {
+        "id": 76,
+        "form": 0,
+        "name": "Ditto",
+        "identity": "species:132:0",
+        "stats": [
+          48,
+          48,
+          48,
+          48,
+          48
+        ],
+        "types": [
+          "NORMAL",
+          "NORMAL"
+        ]
+      },
+      "133": {
+        "id": 102,
+        "form": 0,
+        "name": "Eevee",
+        "identity": "species:133:0",
+        "stats": [
+          55,
+          55,
+          50,
+          55,
+          65
+        ],
+        "types": [
+          "NORMAL",
+          "NORMAL"
+        ]
+      },
+      "134": {
+        "id": 105,
+        "form": 0,
+        "name": "Vaporeon",
+        "identity": "species:134:0",
+        "stats": [
+          130,
+          65,
+          60,
+          65,
+          110
+        ],
+        "types": [
+          "WATER",
+          "WATER"
+        ]
+      },
+      "135": {
+        "id": 104,
+        "form": 0,
+        "name": "Jolteon",
+        "identity": "species:135:0",
+        "stats": [
+          65,
+          65,
+          60,
+          130,
+          110
+        ],
+        "types": [
+          "ELECTRIC",
+          "ELECTRIC"
+        ]
+      },
+      "136": {
+        "id": 103,
+        "form": 0,
+        "name": "Flareon",
+        "identity": "species:136:0",
+        "stats": [
+          65,
+          130,
+          60,
+          65,
+          110
+        ],
+        "types": [
+          "FIRE",
+          "FIRE"
+        ]
+      },
+      "137": {
+        "id": 170,
+        "form": 0,
+        "name": "Porygon",
+        "identity": "species:137:0",
+        "stats": [
+          65,
+          60,
+          70,
+          40,
+          75
+        ],
+        "types": [
+          "NORMAL",
+          "NORMAL"
+        ]
+      },
+      "138": {
+        "id": 98,
+        "form": 0,
+        "name": "Omanyte",
+        "identity": "species:138:0",
+        "stats": [
+          35,
+          40,
+          100,
+          35,
+          90
+        ],
+        "types": [
+          "ROCK",
+          "WATER"
+        ]
+      },
+      "139": {
+        "id": 99,
+        "form": 0,
+        "name": "Omastar",
+        "identity": "species:139:0",
+        "stats": [
+          70,
+          60,
+          125,
+          55,
+          115
+        ],
+        "types": [
+          "ROCK",
+          "WATER"
+        ]
+      },
+      "140": {
+        "id": 90,
+        "form": 0,
+        "name": "Kabuto",
+        "identity": "species:140:0",
+        "stats": [
+          30,
+          80,
+          90,
+          55,
+          45
+        ],
+        "types": [
+          "ROCK",
+          "WATER"
+        ]
+      },
+      "141": {
+        "id": 91,
+        "form": 0,
+        "name": "Kabutops",
+        "identity": "species:141:0",
+        "stats": [
+          60,
+          115,
+          105,
+          80,
+          70
+        ],
+        "types": [
+          "ROCK",
+          "WATER"
+        ]
+      },
+      "142": {
+        "id": 171,
+        "form": 0,
+        "name": "Aerodactyl",
+        "identity": "species:142:0",
+        "stats": [
+          80,
+          105,
+          65,
+          130,
+          60
+        ],
+        "types": [
+          "ROCK",
+          "FLYING"
+        ]
+      },
+      "143": {
+        "id": 132,
+        "form": 0,
+        "name": "Snorlax",
+        "identity": "species:143:0",
+        "stats": [
+          160,
+          110,
+          65,
+          30,
+          65
+        ],
+        "types": [
+          "NORMAL",
+          "NORMAL"
+        ]
+      },
+      "144": {
+        "id": 74,
+        "form": 0,
+        "name": "Articuno",
+        "identity": "species:144:0",
+        "stats": [
+          90,
+          85,
+          100,
+          85,
+          125
+        ],
+        "types": [
+          "ICE",
+          "FLYING"
+        ]
+      },
+      "145": {
+        "id": 75,
+        "form": 0,
+        "name": "Zapdos",
+        "identity": "species:145:0",
+        "stats": [
+          90,
+          90,
+          85,
+          100,
+          125
+        ],
+        "types": [
+          "ELECTRIC",
+          "FLYING"
+        ]
+      },
+      "146": {
+        "id": 73,
+        "form": 0,
+        "name": "Moltres",
+        "identity": "species:146:0",
+        "stats": [
+          90,
+          100,
+          90,
+          90,
+          125
+        ],
+        "types": [
+          "FIRE",
+          "FLYING"
+        ]
+      },
+      "147": {
+        "id": 88,
+        "form": 0,
+        "name": "Dratini",
+        "identity": "species:147:0",
+        "stats": [
+          41,
+          64,
+          45,
+          50,
+          50
+        ],
+        "types": [
+          "DRAGON",
+          "DRAGON"
+        ]
+      },
+      "148": {
+        "id": 89,
+        "form": 0,
+        "name": "Dragonair",
+        "identity": "species:148:0",
+        "stats": [
+          61,
+          84,
+          65,
+          70,
+          70
+        ],
+        "types": [
+          "DRAGON",
+          "DRAGON"
+        ]
+      },
+      "149": {
+        "id": 66,
+        "form": 0,
+        "name": "Dragonite",
+        "identity": "species:149:0",
+        "stats": [
+          91,
+          134,
+          95,
+          80,
+          100
+        ],
+        "types": [
+          "DRAGON",
+          "FLYING"
+        ]
+      },
+      "150": {
+        "id": 131,
+        "form": 0,
+        "name": "Mewtwo",
+        "identity": "species:150:0",
+        "stats": [
+          106,
+          110,
+          90,
+          130,
+          154
+        ],
+        "types": [
+          "PSYCHIC_TYPE",
+          "PSYCHIC_TYPE"
+        ]
+      },
+      "151": {
+        "id": 21,
+        "form": 0,
+        "name": "Mew",
+        "identity": "species:151:0",
+        "stats": [
+          100,
+          100,
+          100,
+          100,
+          100
+        ],
+        "types": [
+          "PSYCHIC_TYPE",
+          "PSYCHIC_TYPE"
+        ]
+      }
+    },
+    "moves": {
+      "1": {
+        "id": 1,
+        "name": "POUND",
+        "base_pp": 35,
+        "identity": "move:1"
+      },
+      "2": {
+        "id": 2,
+        "name": "KARATE_CHOP",
+        "base_pp": 25,
+        "identity": "move:2"
+      },
+      "3": {
+        "id": 3,
+        "name": "DOUBLESLAP",
+        "base_pp": 10,
+        "identity": "move:3"
+      },
+      "4": {
+        "id": 4,
+        "name": "COMET_PUNCH",
+        "base_pp": 15,
+        "identity": "move:4"
+      },
+      "5": {
+        "id": 5,
+        "name": "MEGA_PUNCH",
+        "base_pp": 20,
+        "identity": "move:5"
+      },
+      "6": {
+        "id": 6,
+        "name": "PAY_DAY",
+        "base_pp": 20,
+        "identity": "move:6"
+      },
+      "7": {
+        "id": 7,
+        "name": "FIRE_PUNCH",
+        "base_pp": 15,
+        "identity": "move:7"
+      },
+      "8": {
+        "id": 8,
+        "name": "ICE_PUNCH",
+        "base_pp": 15,
+        "identity": "move:8"
+      },
+      "9": {
+        "id": 9,
+        "name": "THUNDERPUNCH",
+        "base_pp": 15,
+        "identity": "move:9"
+      },
+      "10": {
+        "id": 10,
+        "name": "SCRATCH",
+        "base_pp": 35,
+        "identity": "move:10"
+      },
+      "11": {
+        "id": 11,
+        "name": "VICEGRIP",
+        "base_pp": 30,
+        "identity": "move:11"
+      },
+      "12": {
+        "id": 12,
+        "name": "GUILLOTINE",
+        "base_pp": 5,
+        "identity": "move:12"
+      },
+      "13": {
+        "id": 13,
+        "name": "RAZOR_WIND",
+        "base_pp": 10,
+        "identity": "move:13"
+      },
+      "14": {
+        "id": 14,
+        "name": "SWORDS_DANCE",
+        "base_pp": 30,
+        "identity": "move:14"
+      },
+      "15": {
+        "id": 15,
+        "name": "CUT",
+        "base_pp": 30,
+        "identity": "move:15"
+      },
+      "16": {
+        "id": 16,
+        "name": "GUST",
+        "base_pp": 35,
+        "identity": "move:16"
+      },
+      "17": {
+        "id": 17,
+        "name": "WING_ATTACK",
+        "base_pp": 35,
+        "identity": "move:17"
+      },
+      "18": {
+        "id": 18,
+        "name": "WHIRLWIND",
+        "base_pp": 20,
+        "identity": "move:18"
+      },
+      "19": {
+        "id": 19,
+        "name": "FLY",
+        "base_pp": 15,
+        "identity": "move:19"
+      },
+      "20": {
+        "id": 20,
+        "name": "BIND",
+        "base_pp": 20,
+        "identity": "move:20"
+      },
+      "21": {
+        "id": 21,
+        "name": "SLAM",
+        "base_pp": 20,
+        "identity": "move:21"
+      },
+      "22": {
+        "id": 22,
+        "name": "VINE_WHIP",
+        "base_pp": 10,
+        "identity": "move:22"
+      },
+      "23": {
+        "id": 23,
+        "name": "STOMP",
+        "base_pp": 20,
+        "identity": "move:23"
+      },
+      "24": {
+        "id": 24,
+        "name": "DOUBLE_KICK",
+        "base_pp": 30,
+        "identity": "move:24"
+      },
+      "25": {
+        "id": 25,
+        "name": "MEGA_KICK",
+        "base_pp": 5,
+        "identity": "move:25"
+      },
+      "26": {
+        "id": 26,
+        "name": "JUMP_KICK",
+        "base_pp": 25,
+        "identity": "move:26"
+      },
+      "27": {
+        "id": 27,
+        "name": "ROLLING_KICK",
+        "base_pp": 15,
+        "identity": "move:27"
+      },
+      "28": {
+        "id": 28,
+        "name": "SAND_ATTACK",
+        "base_pp": 15,
+        "identity": "move:28"
+      },
+      "29": {
+        "id": 29,
+        "name": "HEADBUTT",
+        "base_pp": 15,
+        "identity": "move:29"
+      },
+      "30": {
+        "id": 30,
+        "name": "HORN_ATTACK",
+        "base_pp": 25,
+        "identity": "move:30"
+      },
+      "31": {
+        "id": 31,
+        "name": "FURY_ATTACK",
+        "base_pp": 20,
+        "identity": "move:31"
+      },
+      "32": {
+        "id": 32,
+        "name": "HORN_DRILL",
+        "base_pp": 5,
+        "identity": "move:32"
+      },
+      "33": {
+        "id": 33,
+        "name": "TACKLE",
+        "base_pp": 35,
+        "identity": "move:33"
+      },
+      "34": {
+        "id": 34,
+        "name": "BODY_SLAM",
+        "base_pp": 15,
+        "identity": "move:34"
+      },
+      "35": {
+        "id": 35,
+        "name": "WRAP",
+        "base_pp": 20,
+        "identity": "move:35"
+      },
+      "36": {
+        "id": 36,
+        "name": "TAKE_DOWN",
+        "base_pp": 20,
+        "identity": "move:36"
+      },
+      "37": {
+        "id": 37,
+        "name": "THRASH",
+        "base_pp": 20,
+        "identity": "move:37"
+      },
+      "38": {
+        "id": 38,
+        "name": "DOUBLE_EDGE",
+        "base_pp": 15,
+        "identity": "move:38"
+      },
+      "39": {
+        "id": 39,
+        "name": "TAIL_WHIP",
+        "base_pp": 30,
+        "identity": "move:39"
+      },
+      "40": {
+        "id": 40,
+        "name": "POISON_STING",
+        "base_pp": 35,
+        "identity": "move:40"
+      },
+      "41": {
+        "id": 41,
+        "name": "TWINEEDLE",
+        "base_pp": 20,
+        "identity": "move:41"
+      },
+      "42": {
+        "id": 42,
+        "name": "PIN_MISSILE",
+        "base_pp": 20,
+        "identity": "move:42"
+      },
+      "43": {
+        "id": 43,
+        "name": "LEER",
+        "base_pp": 30,
+        "identity": "move:43"
+      },
+      "44": {
+        "id": 44,
+        "name": "BITE",
+        "base_pp": 25,
+        "identity": "move:44"
+      },
+      "45": {
+        "id": 45,
+        "name": "GROWL",
+        "base_pp": 40,
+        "identity": "move:45"
+      },
+      "46": {
+        "id": 46,
+        "name": "ROAR",
+        "base_pp": 20,
+        "identity": "move:46"
+      },
+      "47": {
+        "id": 47,
+        "name": "SING",
+        "base_pp": 15,
+        "identity": "move:47"
+      },
+      "48": {
+        "id": 48,
+        "name": "SUPERSONIC",
+        "base_pp": 20,
+        "identity": "move:48"
+      },
+      "49": {
+        "id": 49,
+        "name": "SONICBOOM",
+        "base_pp": 20,
+        "identity": "move:49"
+      },
+      "50": {
+        "id": 50,
+        "name": "DISABLE",
+        "base_pp": 20,
+        "identity": "move:50"
+      },
+      "51": {
+        "id": 51,
+        "name": "ACID",
+        "base_pp": 30,
+        "identity": "move:51"
+      },
+      "52": {
+        "id": 52,
+        "name": "EMBER",
+        "base_pp": 25,
+        "identity": "move:52"
+      },
+      "53": {
+        "id": 53,
+        "name": "FLAMETHROWER",
+        "base_pp": 15,
+        "identity": "move:53"
+      },
+      "54": {
+        "id": 54,
+        "name": "MIST",
+        "base_pp": 30,
+        "identity": "move:54"
+      },
+      "55": {
+        "id": 55,
+        "name": "WATER_GUN",
+        "base_pp": 25,
+        "identity": "move:55"
+      },
+      "56": {
+        "id": 56,
+        "name": "HYDRO_PUMP",
+        "base_pp": 5,
+        "identity": "move:56"
+      },
+      "57": {
+        "id": 57,
+        "name": "SURF",
+        "base_pp": 15,
+        "identity": "move:57"
+      },
+      "58": {
+        "id": 58,
+        "name": "ICE_BEAM",
+        "base_pp": 10,
+        "identity": "move:58"
+      },
+      "59": {
+        "id": 59,
+        "name": "BLIZZARD",
+        "base_pp": 5,
+        "identity": "move:59"
+      },
+      "60": {
+        "id": 60,
+        "name": "PSYBEAM",
+        "base_pp": 20,
+        "identity": "move:60"
+      },
+      "61": {
+        "id": 61,
+        "name": "BUBBLEBEAM",
+        "base_pp": 20,
+        "identity": "move:61"
+      },
+      "62": {
+        "id": 62,
+        "name": "AURORA_BEAM",
+        "base_pp": 20,
+        "identity": "move:62"
+      },
+      "63": {
+        "id": 63,
+        "name": "HYPER_BEAM",
+        "base_pp": 5,
+        "identity": "move:63"
+      },
+      "64": {
+        "id": 64,
+        "name": "PECK",
+        "base_pp": 35,
+        "identity": "move:64"
+      },
+      "65": {
+        "id": 65,
+        "name": "DRILL_PECK",
+        "base_pp": 20,
+        "identity": "move:65"
+      },
+      "66": {
+        "id": 66,
+        "name": "SUBMISSION",
+        "base_pp": 25,
+        "identity": "move:66"
+      },
+      "67": {
+        "id": 67,
+        "name": "LOW_KICK",
+        "base_pp": 20,
+        "identity": "move:67"
+      },
+      "68": {
+        "id": 68,
+        "name": "COUNTER",
+        "base_pp": 20,
+        "identity": "move:68"
+      },
+      "69": {
+        "id": 69,
+        "name": "SEISMIC_TOSS",
+        "base_pp": 20,
+        "identity": "move:69"
+      },
+      "70": {
+        "id": 70,
+        "name": "STRENGTH",
+        "base_pp": 15,
+        "identity": "move:70"
+      },
+      "71": {
+        "id": 71,
+        "name": "ABSORB",
+        "base_pp": 20,
+        "identity": "move:71"
+      },
+      "72": {
+        "id": 72,
+        "name": "MEGA_DRAIN",
+        "base_pp": 10,
+        "identity": "move:72"
+      },
+      "73": {
+        "id": 73,
+        "name": "LEECH_SEED",
+        "base_pp": 10,
+        "identity": "move:73"
+      },
+      "74": {
+        "id": 74,
+        "name": "GROWTH",
+        "base_pp": 40,
+        "identity": "move:74"
+      },
+      "75": {
+        "id": 75,
+        "name": "RAZOR_LEAF",
+        "base_pp": 25,
+        "identity": "move:75"
+      },
+      "76": {
+        "id": 76,
+        "name": "SOLARBEAM",
+        "base_pp": 10,
+        "identity": "move:76"
+      },
+      "77": {
+        "id": 77,
+        "name": "POISONPOWDER",
+        "base_pp": 35,
+        "identity": "move:77"
+      },
+      "78": {
+        "id": 78,
+        "name": "STUN_SPORE",
+        "base_pp": 30,
+        "identity": "move:78"
+      },
+      "79": {
+        "id": 79,
+        "name": "SLEEP_POWDER",
+        "base_pp": 15,
+        "identity": "move:79"
+      },
+      "80": {
+        "id": 80,
+        "name": "PETAL_DANCE",
+        "base_pp": 20,
+        "identity": "move:80"
+      },
+      "81": {
+        "id": 81,
+        "name": "STRING_SHOT",
+        "base_pp": 40,
+        "identity": "move:81"
+      },
+      "82": {
+        "id": 82,
+        "name": "DRAGON_RAGE",
+        "base_pp": 10,
+        "identity": "move:82"
+      },
+      "83": {
+        "id": 83,
+        "name": "FIRE_SPIN",
+        "base_pp": 15,
+        "identity": "move:83"
+      },
+      "84": {
+        "id": 84,
+        "name": "THUNDERSHOCK",
+        "base_pp": 30,
+        "identity": "move:84"
+      },
+      "85": {
+        "id": 85,
+        "name": "THUNDERBOLT",
+        "base_pp": 15,
+        "identity": "move:85"
+      },
+      "86": {
+        "id": 86,
+        "name": "THUNDER_WAVE",
+        "base_pp": 20,
+        "identity": "move:86"
+      },
+      "87": {
+        "id": 87,
+        "name": "THUNDER",
+        "base_pp": 10,
+        "identity": "move:87"
+      },
+      "88": {
+        "id": 88,
+        "name": "ROCK_THROW",
+        "base_pp": 15,
+        "identity": "move:88"
+      },
+      "89": {
+        "id": 89,
+        "name": "EARTHQUAKE",
+        "base_pp": 10,
+        "identity": "move:89"
+      },
+      "90": {
+        "id": 90,
+        "name": "FISSURE",
+        "base_pp": 5,
+        "identity": "move:90"
+      },
+      "91": {
+        "id": 91,
+        "name": "DIG",
+        "base_pp": 10,
+        "identity": "move:91"
+      },
+      "92": {
+        "id": 92,
+        "name": "TOXIC",
+        "base_pp": 10,
+        "identity": "move:92"
+      },
+      "93": {
+        "id": 93,
+        "name": "CONFUSION",
+        "base_pp": 25,
+        "identity": "move:93"
+      },
+      "94": {
+        "id": 94,
+        "name": "PSYCHIC_M",
+        "base_pp": 10,
+        "identity": "move:94"
+      },
+      "95": {
+        "id": 95,
+        "name": "HYPNOSIS",
+        "base_pp": 20,
+        "identity": "move:95"
+      },
+      "96": {
+        "id": 96,
+        "name": "MEDITATE",
+        "base_pp": 40,
+        "identity": "move:96"
+      },
+      "97": {
+        "id": 97,
+        "name": "AGILITY",
+        "base_pp": 30,
+        "identity": "move:97"
+      },
+      "98": {
+        "id": 98,
+        "name": "QUICK_ATTACK",
+        "base_pp": 30,
+        "identity": "move:98"
+      },
+      "99": {
+        "id": 99,
+        "name": "RAGE",
+        "base_pp": 20,
+        "identity": "move:99"
+      },
+      "100": {
+        "id": 100,
+        "name": "TELEPORT",
+        "base_pp": 20,
+        "identity": "move:100"
+      },
+      "101": {
+        "id": 101,
+        "name": "NIGHT_SHADE",
+        "base_pp": 15,
+        "identity": "move:101"
+      },
+      "102": {
+        "id": 102,
+        "name": "MIMIC",
+        "base_pp": 10,
+        "identity": "move:102"
+      },
+      "103": {
+        "id": 103,
+        "name": "SCREECH",
+        "base_pp": 40,
+        "identity": "move:103"
+      },
+      "104": {
+        "id": 104,
+        "name": "DOUBLE_TEAM",
+        "base_pp": 15,
+        "identity": "move:104"
+      },
+      "105": {
+        "id": 105,
+        "name": "RECOVER",
+        "base_pp": 20,
+        "identity": "move:105"
+      },
+      "106": {
+        "id": 106,
+        "name": "HARDEN",
+        "base_pp": 30,
+        "identity": "move:106"
+      },
+      "107": {
+        "id": 107,
+        "name": "MINIMIZE",
+        "base_pp": 20,
+        "identity": "move:107"
+      },
+      "108": {
+        "id": 108,
+        "name": "SMOKESCREEN",
+        "base_pp": 20,
+        "identity": "move:108"
+      },
+      "109": {
+        "id": 109,
+        "name": "CONFUSE_RAY",
+        "base_pp": 10,
+        "identity": "move:109"
+      },
+      "110": {
+        "id": 110,
+        "name": "WITHDRAW",
+        "base_pp": 40,
+        "identity": "move:110"
+      },
+      "111": {
+        "id": 111,
+        "name": "DEFENSE_CURL",
+        "base_pp": 40,
+        "identity": "move:111"
+      },
+      "112": {
+        "id": 112,
+        "name": "BARRIER",
+        "base_pp": 30,
+        "identity": "move:112"
+      },
+      "113": {
+        "id": 113,
+        "name": "LIGHT_SCREEN",
+        "base_pp": 30,
+        "identity": "move:113"
+      },
+      "114": {
+        "id": 114,
+        "name": "HAZE",
+        "base_pp": 30,
+        "identity": "move:114"
+      },
+      "115": {
+        "id": 115,
+        "name": "REFLECT",
+        "base_pp": 20,
+        "identity": "move:115"
+      },
+      "116": {
+        "id": 116,
+        "name": "FOCUS_ENERGY",
+        "base_pp": 30,
+        "identity": "move:116"
+      },
+      "117": {
+        "id": 117,
+        "name": "BIDE",
+        "base_pp": 10,
+        "identity": "move:117"
+      },
+      "118": {
+        "id": 118,
+        "name": "METRONOME",
+        "base_pp": 10,
+        "identity": "move:118"
+      },
+      "119": {
+        "id": 119,
+        "name": "MIRROR_MOVE",
+        "base_pp": 20,
+        "identity": "move:119"
+      },
+      "120": {
+        "id": 120,
+        "name": "SELFDESTRUCT",
+        "base_pp": 5,
+        "identity": "move:120"
+      },
+      "121": {
+        "id": 121,
+        "name": "EGG_BOMB",
+        "base_pp": 10,
+        "identity": "move:121"
+      },
+      "122": {
+        "id": 122,
+        "name": "LICK",
+        "base_pp": 30,
+        "identity": "move:122"
+      },
+      "123": {
+        "id": 123,
+        "name": "SMOG",
+        "base_pp": 20,
+        "identity": "move:123"
+      },
+      "124": {
+        "id": 124,
+        "name": "SLUDGE",
+        "base_pp": 20,
+        "identity": "move:124"
+      },
+      "125": {
+        "id": 125,
+        "name": "BONE_CLUB",
+        "base_pp": 20,
+        "identity": "move:125"
+      },
+      "126": {
+        "id": 126,
+        "name": "FIRE_BLAST",
+        "base_pp": 5,
+        "identity": "move:126"
+      },
+      "127": {
+        "id": 127,
+        "name": "WATERFALL",
+        "base_pp": 15,
+        "identity": "move:127"
+      },
+      "128": {
+        "id": 128,
+        "name": "CLAMP",
+        "base_pp": 10,
+        "identity": "move:128"
+      },
+      "129": {
+        "id": 129,
+        "name": "SWIFT",
+        "base_pp": 20,
+        "identity": "move:129"
+      },
+      "130": {
+        "id": 130,
+        "name": "SKULL_BASH",
+        "base_pp": 15,
+        "identity": "move:130"
+      },
+      "131": {
+        "id": 131,
+        "name": "SPIKE_CANNON",
+        "base_pp": 15,
+        "identity": "move:131"
+      },
+      "132": {
+        "id": 132,
+        "name": "CONSTRICT",
+        "base_pp": 35,
+        "identity": "move:132"
+      },
+      "133": {
+        "id": 133,
+        "name": "AMNESIA",
+        "base_pp": 20,
+        "identity": "move:133"
+      },
+      "134": {
+        "id": 134,
+        "name": "KINESIS",
+        "base_pp": 15,
+        "identity": "move:134"
+      },
+      "135": {
+        "id": 135,
+        "name": "SOFTBOILED",
+        "base_pp": 10,
+        "identity": "move:135"
+      },
+      "136": {
+        "id": 136,
+        "name": "HI_JUMP_KICK",
+        "base_pp": 20,
+        "identity": "move:136"
+      },
+      "137": {
+        "id": 137,
+        "name": "GLARE",
+        "base_pp": 30,
+        "identity": "move:137"
+      },
+      "138": {
+        "id": 138,
+        "name": "DREAM_EATER",
+        "base_pp": 15,
+        "identity": "move:138"
+      },
+      "139": {
+        "id": 139,
+        "name": "POISON_GAS",
+        "base_pp": 40,
+        "identity": "move:139"
+      },
+      "140": {
+        "id": 140,
+        "name": "BARRAGE",
+        "base_pp": 20,
+        "identity": "move:140"
+      },
+      "141": {
+        "id": 141,
+        "name": "LEECH_LIFE",
+        "base_pp": 15,
+        "identity": "move:141"
+      },
+      "142": {
+        "id": 142,
+        "name": "LOVELY_KISS",
+        "base_pp": 10,
+        "identity": "move:142"
+      },
+      "143": {
+        "id": 143,
+        "name": "SKY_ATTACK",
+        "base_pp": 5,
+        "identity": "move:143"
+      },
+      "144": {
+        "id": 144,
+        "name": "TRANSFORM",
+        "base_pp": 10,
+        "identity": "move:144"
+      },
+      "145": {
+        "id": 145,
+        "name": "BUBBLE",
+        "base_pp": 30,
+        "identity": "move:145"
+      },
+      "146": {
+        "id": 146,
+        "name": "DIZZY_PUNCH",
+        "base_pp": 10,
+        "identity": "move:146"
+      },
+      "147": {
+        "id": 147,
+        "name": "SPORE",
+        "base_pp": 15,
+        "identity": "move:147"
+      },
+      "148": {
+        "id": 148,
+        "name": "FLASH",
+        "base_pp": 20,
+        "identity": "move:148"
+      },
+      "149": {
+        "id": 149,
+        "name": "PSYWAVE",
+        "base_pp": 15,
+        "identity": "move:149"
+      },
+      "150": {
+        "id": 150,
+        "name": "SPLASH",
+        "base_pp": 40,
+        "identity": "move:150"
+      },
+      "151": {
+        "id": 151,
+        "name": "ACID_ARMOR",
+        "base_pp": 40,
+        "identity": "move:151"
+      },
+      "152": {
+        "id": 152,
+        "name": "CRABHAMMER",
+        "base_pp": 10,
+        "identity": "move:152"
+      },
+      "153": {
+        "id": 153,
+        "name": "EXPLOSION",
+        "base_pp": 5,
+        "identity": "move:153"
+      },
+      "154": {
+        "id": 154,
+        "name": "FURY_SWIPES",
+        "base_pp": 15,
+        "identity": "move:154"
+      },
+      "155": {
+        "id": 155,
+        "name": "BONEMERANG",
+        "base_pp": 10,
+        "identity": "move:155"
+      },
+      "156": {
+        "id": 156,
+        "name": "REST",
+        "base_pp": 10,
+        "identity": "move:156"
+      },
+      "157": {
+        "id": 157,
+        "name": "ROCK_SLIDE",
+        "base_pp": 10,
+        "identity": "move:157"
+      },
+      "158": {
+        "id": 158,
+        "name": "HYPER_FANG",
+        "base_pp": 15,
+        "identity": "move:158"
+      },
+      "159": {
+        "id": 159,
+        "name": "SHARPEN",
+        "base_pp": 30,
+        "identity": "move:159"
+      },
+      "160": {
+        "id": 160,
+        "name": "CONVERSION",
+        "base_pp": 30,
+        "identity": "move:160"
+      },
+      "161": {
+        "id": 161,
+        "name": "TRI_ATTACK",
+        "base_pp": 10,
+        "identity": "move:161"
+      },
+      "162": {
+        "id": 162,
+        "name": "SUPER_FANG",
+        "base_pp": 10,
+        "identity": "move:162"
+      },
+      "163": {
+        "id": 163,
+        "name": "SLASH",
+        "base_pp": 20,
+        "identity": "move:163"
+      },
+      "164": {
+        "id": 164,
+        "name": "SUBSTITUTE",
+        "base_pp": 10,
+        "identity": "move:164"
+      },
+      "165": {
+        "id": 165,
+        "name": "STRUGGLE",
+        "base_pp": 10,
+        "identity": "move:165"
+      }
+    }
+  },
+  "translations": {}
+}

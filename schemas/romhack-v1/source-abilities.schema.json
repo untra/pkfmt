@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flipper-pokemon.local/schemas/romhack-v1/source-abilities.schema.json",
+  "title": "source-abilities",
+  "description": "Source ability catalog. A slot-based ROM may omit encoded_id. This file does not certify learnsets or encounter legality.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "description": "Document contract version. Only the const is valid for this schema file.",
+      "const": 1
+    },
+    "entries": {
+      "description": "Source abilities. Keys are what species slots reference.",
+      "type": "object",
+      "propertyNames": {
+        "description": "Stable entry key. A letter, then lowercase letters, digits, underscore, dot, or hyphen. Display names are not keys.",
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_.-]*$"
+      },
+      "additionalProperties": {
+        "description": "One source ability.",
+        "type": "object",
+        "properties": {
+          "name": {
+            "description": "Display name from the source ROM.",
+            "type": "string",
+            "minLength": 1
+          },
+          "encoded_id": {
+            "description": "Ability id in the source ROM, when the ROM stores one. Omit it for a slot-based game that has no ability id on the Pokemon.",
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 4294967295
+          }
+        },
+        "required": [
+          "name"
+        ],
+        "additionalProperties": false
+      },
+      "minProperties": 1
+    },
+    "$schema": {
+      "description": "Optional editor pointer to this schema. Use the canonical $id or a relative path ending in schemas/romhack-v1/source-abilities.schema.json. The validator reads the bundled file and does not fetch the URL.",
+      "anyOf": [
+        {
+          "const": "https://flipper-pokemon.local/schemas/romhack-v1/source-abilities.schema.json"
+        },
+        {
+          "type": "string",
+          "pattern": "(^|/)schemas/romhack\\-v1/source\\-abilities\\.schema\\.json$"
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "entries"
+  ],
+  "additionalProperties": false
+}

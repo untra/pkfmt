@@ -1,0 +1,65 @@
+{
+  "schema_version": 3,
+  "profile_id": "example-river",
+  "revision": 1,
+  "format": "pk3",
+  "provenance": "Synthetic example, CC0",
+  "base": {
+    "profile_id": "pk3-emerald",
+    "sha256": "889a51f8c57e53add5f66f61377342b8f3d9580b8bd1767c87176fed3f2536f7"
+  },
+  "catalogs": {
+    "species_forms": {
+      "1:0": {
+        "available": true,
+        "canonical_key": "species:1:0",
+        "form": 0,
+        "form_name": "",
+        "fused": false,
+        "id": 7,
+        "identity": "species:1:0",
+        "internal_id": 7,
+        "name": "Bulbasaur",
+        "national": 1,
+        "persistable": true,
+        "present": true,
+        "representation": "stored",
+        "slots": {
+          "1": "65",
+          "2": "65"
+        }
+      },
+      "7:0": {
+        "available": true,
+        "canonical_key": "species:7:0",
+        "form": 0,
+        "form_name": "",
+        "fused": false,
+        "id": 1,
+        "identity": "species:7:0",
+        "internal_id": 1,
+        "name": "Squirtle",
+        "national": 7,
+        "persistable": true,
+        "present": true,
+        "representation": "stored",
+        "slots": {
+          "1": "67",
+          "2": "67"
+        }
+      }
+    }
+  },
+  "translations": {
+    "example-leaf": {
+      "identity": true,
+      "target_sha256": "b4fbe2018bbf1fcaa7f4c177dc0b0bd759ec4ebbd6f5d72971e7f1ebfb029cb4",
+      "rules": {}
+    },
+    "pk3-emerald": {
+      "identity": true,
+      "target_sha256": "617b8363c5ca0ef7797ef46cd07a14d9f6611206e0f0c54aaa5a7a3910d07e96",
+      "rules": {}
+    }
+  }
+}

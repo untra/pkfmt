@@ -1,0 +1,191 @@
+{
+ "$schema": "../../../../../schemas/romhack-v2/map-balls.schema.json",
+ "entries": {
+  "cherish-ball": {
+   "action": "replace",
+   "destination": {
+    "id": 4
+   },
+   "reason": "Cherish Ball has no caught-ball id in the destination"
+  },
+  "dive-ball": {
+   "action": "map",
+   "destination": {
+    "id": 7
+   }
+  },
+  "dream-ball": {
+   "action": "replace",
+   "destination": {
+    "id": 4
+   },
+   "reason": "Dream Ball has no caught-ball id in the destination"
+  },
+  "dusk-ball": {
+   "action": "replace",
+   "destination": {
+    "id": 4
+   },
+   "reason": "Dusk Ball has no caught-ball id in the destination"
+  },
+  "fast-ball": {
+   "action": "replace",
+   "destination": {
+    "id": 4
+   },
+   "reason": "Fast Ball has no caught-ball id in the destination"
+  },
+  "friend-ball": {
+   "action": "replace",
+   "destination": {
+    "id": 4
+   },
+   "reason": "Friend Ball has no caught-ball id in the destination"
+  },
+  "great-ball": {
+   "action": "map",
+   "destination": {
+    "id": 3
+   }
+  },
+  "heal-ball": {
+   "action": "replace",
+   "destination": {
+    "id": 4
+   },
+   "reason": "Heal Ball has no caught-ball id in the destination"
+  },
+  "heavy-ball": {
+   "action": "replace",
+   "destination": {
+    "id": 4
+   },
+   "reason": "Heavy Ball has no caught-ball id in the destination"
+  },
+  "iron-ball": {
+   "action": "replace",
+   "destination": {
+    "id": 4
+   },
+   "reason": "Iron Ball has no caught-ball id in the destination"
+  },
+  "level-ball": {
+   "action": "replace",
+   "destination": {
+    "id": 4
+   },
+   "reason": "Level Ball has no caught-ball id in the destination"
+  },
+  "light-ball": {
+   "action": "replace",
+   "destination": {
+    "id": 4
+   },
+   "reason": "Light Ball has no caught-ball id in the destination"
+  },
+  "love-ball": {
+   "action": "replace",
+   "destination": {
+    "id": 4
+   },
+   "reason": "Love Ball has no caught-ball id in the destination"
+  },
+  "lure-ball": {
+   "action": "replace",
+   "destination": {
+    "id": 4
+   },
+   "reason": "Lure Ball has no caught-ball id in the destination"
+  },
+  "luxury-ball": {
+   "action": "map",
+   "destination": {
+    "id": 11
+   }
+  },
+  "master-ball": {
+   "action": "map",
+   "destination": {
+    "id": 1
+   }
+  },
+  "moon-ball": {
+   "action": "replace",
+   "destination": {
+    "id": 4
+   },
+   "reason": "Moon Ball has no caught-ball id in the destination"
+  },
+  "nest-ball": {
+   "action": "map",
+   "destination": {
+    "id": 8
+   }
+  },
+  "net-ball": {
+   "action": "map",
+   "destination": {
+    "id": 6
+   }
+  },
+  "poke-ball": {
+   "action": "map",
+   "destination": {
+    "id": 4
+   }
+  },
+  "potion": {
+   "action": "replace",
+   "destination": {
+    "id": 4
+   },
+   "reason": "Potion has no caught-ball id in the destination"
+  },
+  "premier-ball": {
+   "action": "map",
+   "destination": {
+    "id": 12
+   }
+  },
+  "quick-ball": {
+   "action": "replace",
+   "destination": {
+    "id": 4
+   },
+   "reason": "Quick Ball has no caught-ball id in the destination"
+  },
+  "repeat-ball": {
+   "action": "map",
+   "destination": {
+    "id": 9
+   }
+  },
+  "safari-ball": {
+   "action": "replace",
+   "destination": {
+    "id": 4
+   },
+   "reason": "Safari Ball has no caught-ball id in the destination"
+  },
+  "smoke-ball": {
+   "action": "replace",
+   "destination": {
+    "id": 4
+   },
+   "reason": "Smoke Ball has no caught-ball id in the destination"
+  },
+  "timer-ball": {
+   "action": "map",
+   "destination": {
+    "id": 10
+   }
+  },
+  "ultra-ball": {
+   "action": "map",
+   "destination": {
+    "id": 2
+   }
+  }
+ },
+ "schema_version": 2
+}

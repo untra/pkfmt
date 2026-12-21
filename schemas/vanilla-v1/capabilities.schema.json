@@ -1,0 +1,159 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flipper-pokemon.local/schemas/vanilla-v1/capabilities.schema.json",
+  "description": "What one destination baseline can store. Maximums are field ceilings, not membership tests. This file does not certify learnsets or encounter legality.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "description": "Document contract version. Only the const is valid for this schema file.",
+      "const": 1
+    },
+    "entries": {
+      "description": "The one capabilities record for this baseline.",
+      "type": "object",
+      "properties": {
+        "format": {
+          "description": "Stored-file family. pk3: Generation III. pk4: Generation IV. pk5: Generation V. pk9: Generation IX.",
+          "enum": [
+            "pk3",
+            "pk4",
+            "pk5",
+            "pk9"
+          ]
+        },
+        "ruleset": {
+          "description": "Game ruleset id, such as hgss.",
+          "type": "string",
+          "minLength": 1
+        },
+        "generation": {
+          "description": "Generation number used by the upstream accessors. PK9 is 9.",
+          "type": "integer",
+          "minimum": 0
+        },
+        "stored_size": {
+          "description": "Stored Pokemon size in bytes, such as 136 for PK4 and PK5.",
+          "type": "integer",
+          "minimum": 0
+        },
+        "hidden_ability": {
+          "description": "True when this format can store a hidden ability. False for PK3 and PK4.",
+          "type": "boolean"
+        },
+        "ability_encoding": {
+          "description": "personal-slot: PK3. The ability is chosen from the personal table and is not stored as an id. explicit-id: the file stores an ability id.",
+          "enum": [
+            "personal-slot",
+            "explicit-id"
+          ]
+        },
+        "nature_encoding": {
+          "description": "pid: nature comes from the personality id (through Generation IV). explicit: the file stores a nature.",
+          "enum": [
+            "pid",
+            "explicit"
+          ]
+        },
+        "gender_encoding": {
+          "description": "pid: gender comes from the personality id (Generation III). explicit: the file stores gender.",
+          "enum": [
+            "pid",
+            "explicit"
+          ]
+        },
+        "maximums": {
+          "description": "Highest legal id or stat value for this baseline. A value at or below the maximum can still be absent, unusable, or not persistable.",
+          "type": "object",
+          "properties": {
+            "species": {
+              "description": "Highest species id.",
+              "type": "integer",
+              "minimum": 0
+            },
+            "move": {
+              "description": "Highest move id.",
+              "type": "integer",
+              "minimum": 0
+            },
+            "item": {
+              "description": "Highest item id.",
+              "type": "integer",
+              "minimum": 0
+            },
+            "ability": {
+              "description": "Highest ability id.",
+              "type": "integer",
+              "minimum": 0
+            },
+            "ball": {
+              "description": "Highest caught-ball id.",
+              "type": "integer",
+              "minimum": 0
+            },
+            "iv": {
+              "description": "Highest IV in one stat.",
+              "type": "integer",
+              "minimum": 0
+            },
+            "ev": {
+              "description": "Highest EV in one stat.",
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "species",
+            "move",
+            "item",
+            "ability",
+            "ball",
+            "iv",
+            "ev"
+          ],
+          "additionalProperties": false
+        },
+        "nickname_length": {
+          "description": "Maximum nickname length in characters for this baseline.",
+          "type": "integer",
+          "minimum": 0
+        },
+        "trainer_name_length": {
+          "description": "Maximum trainer-name length in characters for this baseline.",
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "format",
+        "ruleset",
+        "generation",
+        "stored_size",
+        "hidden_ability",
+        "ability_encoding",
+        "nature_encoding",
+        "gender_encoding",
+        "maximums",
+        "nickname_length",
+        "trainer_name_length"
+      ],
+      "additionalProperties": false
+    },
+    "$schema": {
+      "description": "Optional editor pointer to this schema. Use the canonical $id or a relative path ending in schemas/vanilla-v1/capabilities.schema.json. The validator reads the bundled file and does not fetch the URL.",
+      "anyOf": [
+        {
+          "const": "https://flipper-pokemon.local/schemas/vanilla-v1/capabilities.schema.json"
+        },
+        {
+          "type": "string",
+          "pattern": "(^|/)schemas/vanilla\\-v1/capabilities\\.schema\\.json$"
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "entries"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../../schemas/romhack-v2/map-species-forms.schema.json",
+  "schema_version": 2,
+  "entries": {
+    "cyndaquil": {
+      "action": "map",
+      "destination": {
+        "national": 155,
+        "form": 0
+      }
+    },
+    "grimer-alola": {
+      "action": "refuse",
+      "reason": "Regional form unavailable in Gen IV",
+      "collapse_option": {
+        "destination": {
+          "national": 88,
+          "form": 0
+        },
+        "reason": "Explicit opt-in changes Alolan Grimer to ordinary Grimer"
+      }
+    },
+    "annihilape": {
+      "action": "refuse",
+      "reason": "Species unavailable in Gen IV"
+    }
+  }
+}

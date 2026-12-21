@@ -1,0 +1,5606 @@
+{
+  "$schema": "../../../schemas/vanilla-v1/moves.schema.json",
+  "entries": {
+    "0": {
+      "base_pp": 0,
+      "canonical_key": "move:0",
+      "dummied": false,
+      "id": 0,
+      "knowable": false,
+      "name": "(None)",
+      "pp_ups": false,
+      "usable": false
+    },
+    "1": {
+      "base_pp": 35,
+      "canonical_key": "move:1",
+      "dummied": false,
+      "id": 1,
+      "knowable": true,
+      "name": "Pound",
+      "pp_ups": true,
+      "usable": true
+    },
+    "10": {
+      "base_pp": 35,
+      "canonical_key": "move:10",
+      "dummied": false,
+      "id": 10,
+      "knowable": true,
+      "name": "Scratch",
+      "pp_ups": true,
+      "usable": true
+    },
+    "100": {
+      "base_pp": 20,
+      "canonical_key": "move:100",
+      "dummied": false,
+      "id": 100,
+      "knowable": true,
+      "name": "Teleport",
+      "pp_ups": true,
+      "usable": true
+    },
+    "101": {
+      "base_pp": 15,
+      "canonical_key": "move:101",
+      "dummied": false,
+      "id": 101,
+      "knowable": true,
+      "name": "Night Shade",
+      "pp_ups": true,
+      "usable": true
+    },
+    "102": {
+      "base_pp": 10,
+      "canonical_key": "move:102",
+      "dummied": false,
+      "id": 102,
+      "knowable": true,
+      "name": "Mimic",
+      "pp_ups": true,
+      "usable": true
+    },
+    "103": {
+      "base_pp": 40,
+      "canonical_key": "move:103",
+      "dummied": false,
+      "id": 103,
+      "knowable": true,
+      "name": "Screech",
+      "pp_ups": true,
+      "usable": true
+    },
+    "104": {
+      "base_pp": 15,
+      "canonical_key": "move:104",
+      "dummied": false,
+      "id": 104,
+      "knowable": true,
+      "name": "Double Team",
+      "pp_ups": true,
+      "usable": true
+    },
+    "105": {
+      "base_pp": 10,
+      "canonical_key": "move:105",
+      "dummied": false,
+      "id": 105,
+      "knowable": true,
+      "name": "Recover",
+      "pp_ups": true,
+      "usable": true
+    },
+    "106": {
+      "base_pp": 30,
+      "canonical_key": "move:106",
+      "dummied": false,
+      "id": 106,
+      "knowable": true,
+      "name": "Harden",
+      "pp_ups": true,
+      "usable": true
+    },
+    "107": {
+      "base_pp": 20,
+      "canonical_key": "move:107",
+      "dummied": false,
+      "id": 107,
+      "knowable": true,
+      "name": "Minimize",
+      "pp_ups": true,
+      "usable": true
+    },
+    "108": {
+      "base_pp": 20,
+      "canonical_key": "move:108",
+      "dummied": false,
+      "id": 108,
+      "knowable": true,
+      "name": "Smokescreen",
+      "pp_ups": true,
+      "usable": true
+    },
+    "109": {
+      "base_pp": 10,
+      "canonical_key": "move:109",
+      "dummied": false,
+      "id": 109,
+      "knowable": true,
+      "name": "Confuse Ray",
+      "pp_ups": true,
+      "usable": true
+    },
+    "11": {
+      "base_pp": 30,
+      "canonical_key": "move:11",
+      "dummied": false,
+      "id": 11,
+      "knowable": true,
+      "name": "Vise Grip",
+      "pp_ups": true,
+      "usable": true
+    },
+    "110": {
+      "base_pp": 40,
+      "canonical_key": "move:110",
+      "dummied": false,
+      "id": 110,
+      "knowable": true,
+      "name": "Withdraw",
+      "pp_ups": true,
+      "usable": true
+    },
+    "111": {
+      "base_pp": 40,
+      "canonical_key": "move:111",
+      "dummied": false,
+      "id": 111,
+      "knowable": true,
+      "name": "Defense Curl",
+      "pp_ups": true,
+      "usable": true
+    },
+    "112": {
+      "base_pp": 30,
+      "canonical_key": "move:112",
+      "dummied": false,
+      "id": 112,
+      "knowable": true,
+      "name": "Barrier",
+      "pp_ups": true,
+      "usable": true
+    },
+    "113": {
+      "base_pp": 30,
+      "canonical_key": "move:113",
+      "dummied": false,
+      "id": 113,
+      "knowable": true,
+      "name": "Light Screen",
+      "pp_ups": true,
+      "usable": true
+    },
+    "114": {
+      "base_pp": 30,
+      "canonical_key": "move:114",
+      "dummied": false,
+      "id": 114,
+      "knowable": true,
+      "name": "Haze",
+      "pp_ups": true,
+      "usable": true
+    },
+    "115": {
+      "base_pp": 20,
+      "canonical_key": "move:115",
+      "dummied": false,
+      "id": 115,
+      "knowable": true,
+      "name": "Reflect",
+      "pp_ups": true,
+      "usable": true
+    },
+    "116": {
+      "base_pp": 30,
+      "canonical_key": "move:116",
+      "dummied": false,
+      "id": 116,
+      "knowable": true,
+      "name": "Focus Energy",
+      "pp_ups": true,
+      "usable": true
+    },
+    "117": {
+      "base_pp": 10,
+      "canonical_key": "move:117",
+      "dummied": false,
+      "id": 117,
+      "knowable": true,
+      "name": "Bide",
+      "pp_ups": true,
+      "usable": true
+    },
+    "118": {
+      "base_pp": 10,
+      "canonical_key": "move:118",
+      "dummied": false,
+      "id": 118,
+      "knowable": true,
+      "name": "Metronome",
+      "pp_ups": true,
+      "usable": true
+    },
+    "119": {
+      "base_pp": 20,
+      "canonical_key": "move:119",
+      "dummied": false,
+      "id": 119,
+      "knowable": true,
+      "name": "Mirror Move",
+      "pp_ups": true,
+      "usable": true
+    },
+    "12": {
+      "base_pp": 5,
+      "canonical_key": "move:12",
+      "dummied": false,
+      "id": 12,
+      "knowable": true,
+      "name": "Guillotine",
+      "pp_ups": true,
+      "usable": true
+    },
+    "120": {
+      "base_pp": 5,
+      "canonical_key": "move:120",
+      "dummied": false,
+      "id": 120,
+      "knowable": true,
+      "name": "Self-Destruct",
+      "pp_ups": true,
+      "usable": true
+    },
+    "121": {
+      "base_pp": 10,
+      "canonical_key": "move:121",
+      "dummied": false,
+      "id": 121,
+      "knowable": true,
+      "name": "Egg Bomb",
+      "pp_ups": true,
+      "usable": true
+    },
+    "122": {
+      "base_pp": 30,
+      "canonical_key": "move:122",
+      "dummied": false,
+      "id": 122,
+      "knowable": true,
+      "name": "Lick",
+      "pp_ups": true,
+      "usable": true
+    },
+    "123": {
+      "base_pp": 20,
+      "canonical_key": "move:123",
+      "dummied": false,
+      "id": 123,
+      "knowable": true,
+      "name": "Smog",
+      "pp_ups": true,
+      "usable": true
+    },
+    "124": {
+      "base_pp": 20,
+      "canonical_key": "move:124",
+      "dummied": false,
+      "id": 124,
+      "knowable": true,
+      "name": "Sludge",
+      "pp_ups": true,
+      "usable": true
+    },
+    "125": {
+      "base_pp": 20,
+      "canonical_key": "move:125",
+      "dummied": false,
+      "id": 125,
+      "knowable": true,
+      "name": "Bone Club",
+      "pp_ups": true,
+      "usable": true
+    },
+    "126": {
+      "base_pp": 5,
+      "canonical_key": "move:126",
+      "dummied": false,
+      "id": 126,
+      "knowable": true,
+      "name": "Fire Blast",
+      "pp_ups": true,
+      "usable": true
+    },
+    "127": {
+      "base_pp": 15,
+      "canonical_key": "move:127",
+      "dummied": false,
+      "id": 127,
+      "knowable": true,
+      "name": "Waterfall",
+      "pp_ups": true,
+      "usable": true
+    },
+    "128": {
+      "base_pp": 15,
+      "canonical_key": "move:128",
+      "dummied": false,
+      "id": 128,
+      "knowable": true,
+      "name": "Clamp",
+      "pp_ups": true,
+      "usable": true
+    },
+    "129": {
+      "base_pp": 20,
+      "canonical_key": "move:129",
+      "dummied": false,
+      "id": 129,
+      "knowable": true,
+      "name": "Swift",
+      "pp_ups": true,
+      "usable": true
+    },
+    "13": {
+      "base_pp": 10,
+      "canonical_key": "move:13",
+      "dummied": false,
+      "id": 13,
+      "knowable": true,
+      "name": "Razor Wind",
+      "pp_ups": true,
+      "usable": true
+    },
+    "130": {
+      "base_pp": 15,
+      "canonical_key": "move:130",
+      "dummied": false,
+      "id": 130,
+      "knowable": true,
+      "name": "Skull Bash",
+      "pp_ups": true,
+      "usable": true
+    },
+    "131": {
+      "base_pp": 15,
+      "canonical_key": "move:131",
+      "dummied": false,
+      "id": 131,
+      "knowable": true,
+      "name": "Spike Cannon",
+      "pp_ups": true,
+      "usable": true
+    },
+    "132": {
+      "base_pp": 35,
+      "canonical_key": "move:132",
+      "dummied": false,
+      "id": 132,
+      "knowable": true,
+      "name": "Constrict",
+      "pp_ups": true,
+      "usable": true
+    },
+    "133": {
+      "base_pp": 20,
+      "canonical_key": "move:133",
+      "dummied": false,
+      "id": 133,
+      "knowable": true,
+      "name": "Amnesia",
+      "pp_ups": true,
+      "usable": true
+    },
+    "134": {
+      "base_pp": 15,
+      "canonical_key": "move:134",
+      "dummied": false,
+      "id": 134,
+      "knowable": true,
+      "name": "Kinesis",
+      "pp_ups": true,
+      "usable": true
+    },
+    "135": {
+      "base_pp": 10,
+      "canonical_key": "move:135",
+      "dummied": false,
+      "id": 135,
+      "knowable": true,
+      "name": "Soft-Boiled",
+      "pp_ups": true,
+      "usable": true
+    },
+    "136": {
+      "base_pp": 10,
+      "canonical_key": "move:136",
+      "dummied": false,
+      "id": 136,
+      "knowable": true,
+      "name": "High Jump Kick",
+      "pp_ups": true,
+      "usable": true
+    },
+    "137": {
+      "base_pp": 30,
+      "canonical_key": "move:137",
+      "dummied": false,
+      "id": 137,
+      "knowable": true,
+      "name": "Glare",
+      "pp_ups": true,
+      "usable": true
+    },
+    "138": {
+      "base_pp": 15,
+      "canonical_key": "move:138",
+      "dummied": false,
+      "id": 138,
+      "knowable": true,
+      "name": "Dream Eater",
+      "pp_ups": true,
+      "usable": true
+    },
+    "139": {
+      "base_pp": 40,
+      "canonical_key": "move:139",
+      "dummied": false,
+      "id": 139,
+      "knowable": true,
+      "name": "Poison Gas",
+      "pp_ups": true,
+      "usable": true
+    },
+    "14": {
+      "base_pp": 30,
+      "canonical_key": "move:14",
+      "dummied": false,
+      "id": 14,
+      "knowable": true,
+      "name": "Swords Dance",
+      "pp_ups": true,
+      "usable": true
+    },
+    "140": {
+      "base_pp": 20,
+      "canonical_key": "move:140",
+      "dummied": false,
+      "id": 140,
+      "knowable": true,
+      "name": "Barrage",
+      "pp_ups": true,
+      "usable": true
+    },
+    "141": {
+      "base_pp": 15,
+      "canonical_key": "move:141",
+      "dummied": false,
+      "id": 141,
+      "knowable": true,
+      "name": "Leech Life",
+      "pp_ups": true,
+      "usable": true
+    },
+    "142": {
+      "base_pp": 10,
+      "canonical_key": "move:142",
+      "dummied": false,
+      "id": 142,
+      "knowable": true,
+      "name": "Lovely Kiss",
+      "pp_ups": true,
+      "usable": true
+    },
+    "143": {
+      "base_pp": 5,
+      "canonical_key": "move:143",
+      "dummied": false,
+      "id": 143,
+      "knowable": true,
+      "name": "Sky Attack",
+      "pp_ups": true,
+      "usable": true
+    },
+    "144": {
+      "base_pp": 10,
+      "canonical_key": "move:144",
+      "dummied": false,
+      "id": 144,
+      "knowable": true,
+      "name": "Transform",
+      "pp_ups": true,
+      "usable": true
+    },
+    "145": {
+      "base_pp": 30,
+      "canonical_key": "move:145",
+      "dummied": false,
+      "id": 145,
+      "knowable": true,
+      "name": "Bubble",
+      "pp_ups": true,
+      "usable": true
+    },
+    "146": {
+      "base_pp": 10,
+      "canonical_key": "move:146",
+      "dummied": false,
+      "id": 146,
+      "knowable": true,
+      "name": "Dizzy Punch",
+      "pp_ups": true,
+      "usable": true
+    },
+    "147": {
+      "base_pp": 15,
+      "canonical_key": "move:147",
+      "dummied": false,
+      "id": 147,
+      "knowable": true,
+      "name": "Spore",
+      "pp_ups": true,
+      "usable": true
+    },
+    "148": {
+      "base_pp": 20,
+      "canonical_key": "move:148",
+      "dummied": false,
+      "id": 148,
+      "knowable": true,
+      "name": "Flash",
+      "pp_ups": true,
+      "usable": true
+    },
+    "149": {
+      "base_pp": 15,
+      "canonical_key": "move:149",
+      "dummied": false,
+      "id": 149,
+      "knowable": true,
+      "name": "Psywave",
+      "pp_ups": true,
+      "usable": true
+    },
+    "15": {
+      "base_pp": 30,
+      "canonical_key": "move:15",
+      "dummied": false,
+      "id": 15,
+      "knowable": true,
+      "name": "Cut",
+      "pp_ups": true,
+      "usable": true
+    },
+    "150": {
+      "base_pp": 40,
+      "canonical_key": "move:150",
+      "dummied": false,
+      "id": 150,
+      "knowable": true,
+      "name": "Splash",
+      "pp_ups": true,
+      "usable": true
+    },
+    "151": {
+      "base_pp": 40,
+      "canonical_key": "move:151",
+      "dummied": false,
+      "id": 151,
+      "knowable": true,
+      "name": "Acid Armor",
+      "pp_ups": true,
+      "usable": true
+    },
+    "152": {
+      "base_pp": 10,
+      "canonical_key": "move:152",
+      "dummied": false,
+      "id": 152,
+      "knowable": true,
+      "name": "Crabhammer",
+      "pp_ups": true,
+      "usable": true
+    },
+    "153": {
+      "base_pp": 5,
+      "canonical_key": "move:153",
+      "dummied": false,
+      "id": 153,
+      "knowable": true,
+      "name": "Explosion",
+      "pp_ups": true,
+      "usable": true
+    },
+    "154": {
+      "base_pp": 15,
+      "canonical_key": "move:154",
+      "dummied": false,
+      "id": 154,
+      "knowable": true,
+      "name": "Fury Swipes",
+      "pp_ups": true,
+      "usable": true
+    },
+    "155": {
+      "base_pp": 10,
+      "canonical_key": "move:155",
+      "dummied": false,
+      "id": 155,
+      "knowable": true,
+      "name": "Bonemerang",
+      "pp_ups": true,
+      "usable": true
+    },
+    "156": {
+      "base_pp": 10,
+      "canonical_key": "move:156",
+      "dummied": false,
+      "id": 156,
+      "knowable": true,
+      "name": "Rest",
+      "pp_ups": true,
+      "usable": true
+    },
+    "157": {
+      "base_pp": 10,
+      "canonical_key": "move:157",
+      "dummied": false,
+      "id": 157,
+      "knowable": true,
+      "name": "Rock Slide",
+      "pp_ups": true,
+      "usable": true
+    },
+    "158": {
+      "base_pp": 15,
+      "canonical_key": "move:158",
+      "dummied": false,
+      "id": 158,
+      "knowable": true,
+      "name": "Hyper Fang",
+      "pp_ups": true,
+      "usable": true
+    },
+    "159": {
+      "base_pp": 30,
+      "canonical_key": "move:159",
+      "dummied": false,
+      "id": 159,
+      "knowable": true,
+      "name": "Sharpen",
+      "pp_ups": true,
+      "usable": true
+    },
+    "16": {
+      "base_pp": 35,
+      "canonical_key": "move:16",
+      "dummied": false,
+      "id": 16,
+      "knowable": true,
+      "name": "Gust",
+      "pp_ups": true,
+      "usable": true
+    },
+    "160": {
+      "base_pp": 30,
+      "canonical_key": "move:160",
+      "dummied": false,
+      "id": 160,
+      "knowable": true,
+      "name": "Conversion",
+      "pp_ups": true,
+      "usable": true
+    },
+    "161": {
+      "base_pp": 10,
+      "canonical_key": "move:161",
+      "dummied": false,
+      "id": 161,
+      "knowable": true,
+      "name": "Tri Attack",
+      "pp_ups": true,
+      "usable": true
+    },
+    "162": {
+      "base_pp": 10,
+      "canonical_key": "move:162",
+      "dummied": false,
+      "id": 162,
+      "knowable": true,
+      "name": "Super Fang",
+      "pp_ups": true,
+      "usable": true
+    },
+    "163": {
+      "base_pp": 20,
+      "canonical_key": "move:163",
+      "dummied": false,
+      "id": 163,
+      "knowable": true,
+      "name": "Slash",
+      "pp_ups": true,
+      "usable": true
+    },
+    "164": {
+      "base_pp": 10,
+      "canonical_key": "move:164",
+      "dummied": false,
+      "id": 164,
+      "knowable": true,
+      "name": "Substitute",
+      "pp_ups": true,
+      "usable": true
+    },
+    "165": {
+      "base_pp": 1,
+      "canonical_key": "move:165",
+      "dummied": false,
+      "id": 165,
+      "knowable": true,
+      "name": "Struggle",
+      "pp_ups": true,
+      "usable": true
+    },
+    "166": {
+      "base_pp": 1,
+      "canonical_key": "move:166",
+      "dummied": false,
+      "id": 166,
+      "knowable": true,
+      "name": "Sketch",
+      "pp_ups": false,
+      "usable": true
+    },
+    "167": {
+      "base_pp": 10,
+      "canonical_key": "move:167",
+      "dummied": false,
+      "id": 167,
+      "knowable": true,
+      "name": "Triple Kick",
+      "pp_ups": true,
+      "usable": true
+    },
+    "168": {
+      "base_pp": 10,
+      "canonical_key": "move:168",
+      "dummied": false,
+      "id": 168,
+      "knowable": true,
+      "name": "Thief",
+      "pp_ups": true,
+      "usable": true
+    },
+    "169": {
+      "base_pp": 10,
+      "canonical_key": "move:169",
+      "dummied": false,
+      "id": 169,
+      "knowable": true,
+      "name": "Spider Web",
+      "pp_ups": true,
+      "usable": true
+    },
+    "17": {
+      "base_pp": 35,
+      "canonical_key": "move:17",
+      "dummied": false,
+      "id": 17,
+      "knowable": true,
+      "name": "Wing Attack",
+      "pp_ups": true,
+      "usable": true
+    },
+    "170": {
+      "base_pp": 5,
+      "canonical_key": "move:170",
+      "dummied": false,
+      "id": 170,
+      "knowable": true,
+      "name": "Mind Reader",
+      "pp_ups": true,
+      "usable": true
+    },
+    "171": {
+      "base_pp": 15,
+      "canonical_key": "move:171",
+      "dummied": false,
+      "id": 171,
+      "knowable": true,
+      "name": "Nightmare",
+      "pp_ups": true,
+      "usable": true
+    },
+    "172": {
+      "base_pp": 25,
+      "canonical_key": "move:172",
+      "dummied": false,
+      "id": 172,
+      "knowable": true,
+      "name": "Flame Wheel",
+      "pp_ups": true,
+      "usable": true
+    },
+    "173": {
+      "base_pp": 15,
+      "canonical_key": "move:173",
+      "dummied": false,
+      "id": 173,
+      "knowable": true,
+      "name": "Snore",
+      "pp_ups": true,
+      "usable": true
+    },
+    "174": {
+      "base_pp": 10,
+      "canonical_key": "move:174",
+      "dummied": false,
+      "id": 174,
+      "knowable": true,
+      "name": "Curse",
+      "pp_ups": true,
+      "usable": true
+    },
+    "175": {
+      "base_pp": 15,
+      "canonical_key": "move:175",
+      "dummied": false,
+      "id": 175,
+      "knowable": true,
+      "name": "Flail",
+      "pp_ups": true,
+      "usable": true
+    },
+    "176": {
+      "base_pp": 30,
+      "canonical_key": "move:176",
+      "dummied": false,
+      "id": 176,
+      "knowable": true,
+      "name": "Conversion 2",
+      "pp_ups": true,
+      "usable": true
+    },
+    "177": {
+      "base_pp": 5,
+      "canonical_key": "move:177",
+      "dummied": false,
+      "id": 177,
+      "knowable": true,
+      "name": "Aeroblast",
+      "pp_ups": true,
+      "usable": true
+    },
+    "178": {
+      "base_pp": 40,
+      "canonical_key": "move:178",
+      "dummied": false,
+      "id": 178,
+      "knowable": true,
+      "name": "Cotton Spore",
+      "pp_ups": true,
+      "usable": true
+    },
+    "179": {
+      "base_pp": 15,
+      "canonical_key": "move:179",
+      "dummied": false,
+      "id": 179,
+      "knowable": true,
+      "name": "Reversal",
+      "pp_ups": true,
+      "usable": true
+    },
+    "18": {
+      "base_pp": 20,
+      "canonical_key": "move:18",
+      "dummied": false,
+      "id": 18,
+      "knowable": true,
+      "name": "Whirlwind",
+      "pp_ups": true,
+      "usable": true
+    },
+    "180": {
+      "base_pp": 10,
+      "canonical_key": "move:180",
+      "dummied": false,
+      "id": 180,
+      "knowable": true,
+      "name": "Spite",
+      "pp_ups": true,
+      "usable": true
+    },
+    "181": {
+      "base_pp": 25,
+      "canonical_key": "move:181",
+      "dummied": false,
+      "id": 181,
+      "knowable": true,
+      "name": "Powder Snow",
+      "pp_ups": true,
+      "usable": true
+    },
+    "182": {
+      "base_pp": 10,
+      "canonical_key": "move:182",
+      "dummied": false,
+      "id": 182,
+      "knowable": true,
+      "name": "Protect",
+      "pp_ups": true,
+      "usable": true
+    },
+    "183": {
+      "base_pp": 30,
+      "canonical_key": "move:183",
+      "dummied": false,
+      "id": 183,
+      "knowable": true,
+      "name": "Mach Punch",
+      "pp_ups": true,
+      "usable": true
+    },
+    "184": {
+      "base_pp": 10,
+      "canonical_key": "move:184",
+      "dummied": false,
+      "id": 184,
+      "knowable": true,
+      "name": "Scary Face",
+      "pp_ups": true,
+      "usable": true
+    },
+    "185": {
+      "base_pp": 20,
+      "canonical_key": "move:185",
+      "dummied": false,
+      "id": 185,
+      "knowable": true,
+      "name": "Feint Attack",
+      "pp_ups": true,
+      "usable": true
+    },
+    "186": {
+      "base_pp": 10,
+      "canonical_key": "move:186",
+      "dummied": false,
+      "id": 186,
+      "knowable": true,
+      "name": "Sweet Kiss",
+      "pp_ups": true,
+      "usable": true
+    },
+    "187": {
+      "base_pp": 10,
+      "canonical_key": "move:187",
+      "dummied": false,
+      "id": 187,
+      "knowable": true,
+      "name": "Belly Drum",
+      "pp_ups": true,
+      "usable": true
+    },
+    "188": {
+      "base_pp": 10,
+      "canonical_key": "move:188",
+      "dummied": false,
+      "id": 188,
+      "knowable": true,
+      "name": "Sludge Bomb",
+      "pp_ups": true,
+      "usable": true
+    },
+    "189": {
+      "base_pp": 10,
+      "canonical_key": "move:189",
+      "dummied": false,
+      "id": 189,
+      "knowable": true,
+      "name": "Mud-Slap",
+      "pp_ups": true,
+      "usable": true
+    },
+    "19": {
+      "base_pp": 15,
+      "canonical_key": "move:19",
+      "dummied": false,
+      "id": 19,
+      "knowable": true,
+      "name": "Fly",
+      "pp_ups": true,
+      "usable": true
+    },
+    "190": {
+      "base_pp": 10,
+      "canonical_key": "move:190",
+      "dummied": false,
+      "id": 190,
+      "knowable": true,
+      "name": "Octazooka",
+      "pp_ups": true,
+      "usable": true
+    },
+    "191": {
+      "base_pp": 20,
+      "canonical_key": "move:191",
+      "dummied": false,
+      "id": 191,
+      "knowable": true,
+      "name": "Spikes",
+      "pp_ups": true,
+      "usable": true
+    },
+    "192": {
+      "base_pp": 5,
+      "canonical_key": "move:192",
+      "dummied": false,
+      "id": 192,
+      "knowable": true,
+      "name": "Zap Cannon",
+      "pp_ups": true,
+      "usable": true
+    },
+    "193": {
+      "base_pp": 40,
+      "canonical_key": "move:193",
+      "dummied": false,
+      "id": 193,
+      "knowable": true,
+      "name": "Foresight",
+      "pp_ups": true,
+      "usable": true
+    },
+    "194": {
+      "base_pp": 5,
+      "canonical_key": "move:194",
+      "dummied": false,
+      "id": 194,
+      "knowable": true,
+      "name": "Destiny Bond",
+      "pp_ups": true,
+      "usable": true
+    },
+    "195": {
+      "base_pp": 5,
+      "canonical_key": "move:195",
+      "dummied": false,
+      "id": 195,
+      "knowable": true,
+      "name": "Perish Song",
+      "pp_ups": true,
+      "usable": true
+    },
+    "196": {
+      "base_pp": 15,
+      "canonical_key": "move:196",
+      "dummied": false,
+      "id": 196,
+      "knowable": true,
+      "name": "Icy Wind",
+      "pp_ups": true,
+      "usable": true
+    },
+    "197": {
+      "base_pp": 5,
+      "canonical_key": "move:197",
+      "dummied": false,
+      "id": 197,
+      "knowable": true,
+      "name": "Detect",
+      "pp_ups": true,
+      "usable": true
+    },
+    "198": {
+      "base_pp": 10,
+      "canonical_key": "move:198",
+      "dummied": false,
+      "id": 198,
+      "knowable": true,
+      "name": "Bone Rush",
+      "pp_ups": true,
+      "usable": true
+    },
+    "199": {
+      "base_pp": 5,
+      "canonical_key": "move:199",
+      "dummied": false,
+      "id": 199,
+      "knowable": true,
+      "name": "Lock-On",
+      "pp_ups": true,
+      "usable": true
+    },
+    "2": {
+      "base_pp": 25,
+      "canonical_key": "move:2",
+      "dummied": false,
+      "id": 2,
+      "knowable": true,
+      "name": "Karate Chop",
+      "pp_ups": true,
+      "usable": true
+    },
+    "20": {
+      "base_pp": 20,
+      "canonical_key": "move:20",
+      "dummied": false,
+      "id": 20,
+      "knowable": true,
+      "name": "Bind",
+      "pp_ups": true,
+      "usable": true
+    },
+    "200": {
+      "base_pp": 10,
+      "canonical_key": "move:200",
+      "dummied": false,
+      "id": 200,
+      "knowable": true,
+      "name": "Outrage",
+      "pp_ups": true,
+      "usable": true
+    },
+    "201": {
+      "base_pp": 10,
+      "canonical_key": "move:201",
+      "dummied": false,
+      "id": 201,
+      "knowable": true,
+      "name": "Sandstorm",
+      "pp_ups": true,
+      "usable": true
+    },
+    "202": {
+      "base_pp": 10,
+      "canonical_key": "move:202",
+      "dummied": false,
+      "id": 202,
+      "knowable": true,
+      "name": "Giga Drain",
+      "pp_ups": true,
+      "usable": true
+    },
+    "203": {
+      "base_pp": 10,
+      "canonical_key": "move:203",
+      "dummied": false,
+      "id": 203,
+      "knowable": true,
+      "name": "Endure",
+      "pp_ups": true,
+      "usable": true
+    },
+    "204": {
+      "base_pp": 20,
+      "canonical_key": "move:204",
+      "dummied": false,
+      "id": 204,
+      "knowable": true,
+      "name": "Charm",
+      "pp_ups": true,
+      "usable": true
+    },
+    "205": {
+      "base_pp": 20,
+      "canonical_key": "move:205",
+      "dummied": false,
+      "id": 205,
+      "knowable": true,
+      "name": "Rollout",
+      "pp_ups": true,
+      "usable": true
+    },
+    "206": {
+      "base_pp": 40,
+      "canonical_key": "move:206",
+      "dummied": false,
+      "id": 206,
+      "knowable": true,
+      "name": "False Swipe",
+      "pp_ups": true,
+      "usable": true
+    },
+    "207": {
+      "base_pp": 15,
+      "canonical_key": "move:207",
+      "dummied": false,
+      "id": 207,
+      "knowable": true,
+      "name": "Swagger",
+      "pp_ups": true,
+      "usable": true
+    },
+    "208": {
+      "base_pp": 10,
+      "canonical_key": "move:208",
+      "dummied": false,
+      "id": 208,
+      "knowable": true,
+      "name": "Milk Drink",
+      "pp_ups": true,
+      "usable": true
+    },
+    "209": {
+      "base_pp": 20,
+      "canonical_key": "move:209",
+      "dummied": false,
+      "id": 209,
+      "knowable": true,
+      "name": "Spark",
+      "pp_ups": true,
+      "usable": true
+    },
+    "21": {
+      "base_pp": 20,
+      "canonical_key": "move:21",
+      "dummied": false,
+      "id": 21,
+      "knowable": true,
+      "name": "Slam",
+      "pp_ups": true,
+      "usable": true
+    },
+    "210": {
+      "base_pp": 20,
+      "canonical_key": "move:210",
+      "dummied": false,
+      "id": 210,
+      "knowable": true,
+      "name": "Fury Cutter",
+      "pp_ups": true,
+      "usable": true
+    },
+    "211": {
+      "base_pp": 25,
+      "canonical_key": "move:211",
+      "dummied": false,
+      "id": 211,
+      "knowable": true,
+      "name": "Steel Wing",
+      "pp_ups": true,
+      "usable": true
+    },
+    "212": {
+      "base_pp": 5,
+      "canonical_key": "move:212",
+      "dummied": false,
+      "id": 212,
+      "knowable": true,
+      "name": "Mean Look",
+      "pp_ups": true,
+      "usable": true
+    },
+    "213": {
+      "base_pp": 15,
+      "canonical_key": "move:213",
+      "dummied": false,
+      "id": 213,
+      "knowable": true,
+      "name": "Attract",
+      "pp_ups": true,
+      "usable": true
+    },
+    "214": {
+      "base_pp": 10,
+      "canonical_key": "move:214",
+      "dummied": false,
+      "id": 214,
+      "knowable": true,
+      "name": "Sleep Talk",
+      "pp_ups": true,
+      "usable": true
+    },
+    "215": {
+      "base_pp": 5,
+      "canonical_key": "move:215",
+      "dummied": false,
+      "id": 215,
+      "knowable": true,
+      "name": "Heal Bell",
+      "pp_ups": true,
+      "usable": true
+    },
+    "216": {
+      "base_pp": 20,
+      "canonical_key": "move:216",
+      "dummied": false,
+      "id": 216,
+      "knowable": true,
+      "name": "Return",
+      "pp_ups": true,
+      "usable": true
+    },
+    "217": {
+      "base_pp": 15,
+      "canonical_key": "move:217",
+      "dummied": false,
+      "id": 217,
+      "knowable": true,
+      "name": "Present",
+      "pp_ups": true,
+      "usable": true
+    },
+    "218": {
+      "base_pp": 20,
+      "canonical_key": "move:218",
+      "dummied": false,
+      "id": 218,
+      "knowable": true,
+      "name": "Frustration",
+      "pp_ups": true,
+      "usable": true
+    },
+    "219": {
+      "base_pp": 25,
+      "canonical_key": "move:219",
+      "dummied": false,
+      "id": 219,
+      "knowable": true,
+      "name": "Safeguard",
+      "pp_ups": true,
+      "usable": true
+    },
+    "22": {
+      "base_pp": 15,
+      "canonical_key": "move:22",
+      "dummied": false,
+      "id": 22,
+      "knowable": true,
+      "name": "Vine Whip",
+      "pp_ups": true,
+      "usable": true
+    },
+    "220": {
+      "base_pp": 20,
+      "canonical_key": "move:220",
+      "dummied": false,
+      "id": 220,
+      "knowable": true,
+      "name": "Pain Split",
+      "pp_ups": true,
+      "usable": true
+    },
+    "221": {
+      "base_pp": 5,
+      "canonical_key": "move:221",
+      "dummied": false,
+      "id": 221,
+      "knowable": true,
+      "name": "Sacred Fire",
+      "pp_ups": true,
+      "usable": true
+    },
+    "222": {
+      "base_pp": 30,
+      "canonical_key": "move:222",
+      "dummied": false,
+      "id": 222,
+      "knowable": true,
+      "name": "Magnitude",
+      "pp_ups": true,
+      "usable": true
+    },
+    "223": {
+      "base_pp": 5,
+      "canonical_key": "move:223",
+      "dummied": false,
+      "id": 223,
+      "knowable": true,
+      "name": "Dynamic Punch",
+      "pp_ups": true,
+      "usable": true
+    },
+    "224": {
+      "base_pp": 10,
+      "canonical_key": "move:224",
+      "dummied": false,
+      "id": 224,
+      "knowable": true,
+      "name": "Megahorn",
+      "pp_ups": true,
+      "usable": true
+    },
+    "225": {
+      "base_pp": 20,
+      "canonical_key": "move:225",
+      "dummied": false,
+      "id": 225,
+      "knowable": true,
+      "name": "Dragon Breath",
+      "pp_ups": true,
+      "usable": true
+    },
+    "226": {
+      "base_pp": 40,
+      "canonical_key": "move:226",
+      "dummied": false,
+      "id": 226,
+      "knowable": true,
+      "name": "Baton Pass",
+      "pp_ups": true,
+      "usable": true
+    },
+    "227": {
+      "base_pp": 5,
+      "canonical_key": "move:227",
+      "dummied": false,
+      "id": 227,
+      "knowable": true,
+      "name": "Encore",
+      "pp_ups": true,
+      "usable": true
+    },
+    "228": {
+      "base_pp": 20,
+      "canonical_key": "move:228",
+      "dummied": false,
+      "id": 228,
+      "knowable": true,
+      "name": "Pursuit",
+      "pp_ups": true,
+      "usable": true
+    },
+    "229": {
+      "base_pp": 40,
+      "canonical_key": "move:229",
+      "dummied": false,
+      "id": 229,
+      "knowable": true,
+      "name": "Rapid Spin",
+      "pp_ups": true,
+      "usable": true
+    },
+    "23": {
+      "base_pp": 20,
+      "canonical_key": "move:23",
+      "dummied": false,
+      "id": 23,
+      "knowable": true,
+      "name": "Stomp",
+      "pp_ups": true,
+      "usable": true
+    },
+    "230": {
+      "base_pp": 20,
+      "canonical_key": "move:230",
+      "dummied": false,
+      "id": 230,
+      "knowable": true,
+      "name": "Sweet Scent",
+      "pp_ups": true,
+      "usable": true
+    },
+    "231": {
+      "base_pp": 15,
+      "canonical_key": "move:231",
+      "dummied": false,
+      "id": 231,
+      "knowable": true,
+      "name": "Iron Tail",
+      "pp_ups": true,
+      "usable": true
+    },
+    "232": {
+      "base_pp": 35,
+      "canonical_key": "move:232",
+      "dummied": false,
+      "id": 232,
+      "knowable": true,
+      "name": "Metal Claw",
+      "pp_ups": true,
+      "usable": true
+    },
+    "233": {
+      "base_pp": 10,
+      "canonical_key": "move:233",
+      "dummied": false,
+      "id": 233,
+      "knowable": true,
+      "name": "Vital Throw",
+      "pp_ups": true,
+      "usable": true
+    },
+    "234": {
+      "base_pp": 5,
+      "canonical_key": "move:234",
+      "dummied": false,
+      "id": 234,
+      "knowable": true,
+      "name": "Morning Sun",
+      "pp_ups": true,
+      "usable": true
+    },
+    "235": {
+      "base_pp": 5,
+      "canonical_key": "move:235",
+      "dummied": false,
+      "id": 235,
+      "knowable": true,
+      "name": "Synthesis",
+      "pp_ups": true,
+      "usable": true
+    },
+    "236": {
+      "base_pp": 5,
+      "canonical_key": "move:236",
+      "dummied": false,
+      "id": 236,
+      "knowable": true,
+      "name": "Moonlight",
+      "pp_ups": true,
+      "usable": true
+    },
+    "237": {
+      "base_pp": 15,
+      "canonical_key": "move:237",
+      "dummied": false,
+      "id": 237,
+      "knowable": true,
+      "name": "Hidden Power",
+      "pp_ups": true,
+      "usable": true
+    },
+    "238": {
+      "base_pp": 5,
+      "canonical_key": "move:238",
+      "dummied": false,
+      "id": 238,
+      "knowable": true,
+      "name": "Cross Chop",
+      "pp_ups": true,
+      "usable": true
+    },
+    "239": {
+      "base_pp": 20,
+      "canonical_key": "move:239",
+      "dummied": false,
+      "id": 239,
+      "knowable": true,
+      "name": "Twister",
+      "pp_ups": true,
+      "usable": true
+    },
+    "24": {
+      "base_pp": 30,
+      "canonical_key": "move:24",
+      "dummied": false,
+      "id": 24,
+      "knowable": true,
+      "name": "Double Kick",
+      "pp_ups": true,
+      "usable": true
+    },
+    "240": {
+      "base_pp": 5,
+      "canonical_key": "move:240",
+      "dummied": false,
+      "id": 240,
+      "knowable": true,
+      "name": "Rain Dance",
+      "pp_ups": true,
+      "usable": true
+    },
+    "241": {
+      "base_pp": 5,
+      "canonical_key": "move:241",
+      "dummied": false,
+      "id": 241,
+      "knowable": true,
+      "name": "Sunny Day",
+      "pp_ups": true,
+      "usable": true
+    },
+    "242": {
+      "base_pp": 15,
+      "canonical_key": "move:242",
+      "dummied": false,
+      "id": 242,
+      "knowable": true,
+      "name": "Crunch",
+      "pp_ups": true,
+      "usable": true
+    },
+    "243": {
+      "base_pp": 20,
+      "canonical_key": "move:243",
+      "dummied": false,
+      "id": 243,
+      "knowable": true,
+      "name": "Mirror Coat",
+      "pp_ups": true,
+      "usable": true
+    },
+    "244": {
+      "base_pp": 10,
+      "canonical_key": "move:244",
+      "dummied": false,
+      "id": 244,
+      "knowable": true,
+      "name": "Psych Up",
+      "pp_ups": true,
+      "usable": true
+    },
+    "245": {
+      "base_pp": 5,
+      "canonical_key": "move:245",
+      "dummied": false,
+      "id": 245,
+      "knowable": true,
+      "name": "Extreme Speed",
+      "pp_ups": true,
+      "usable": true
+    },
+    "246": {
+      "base_pp": 5,
+      "canonical_key": "move:246",
+      "dummied": false,
+      "id": 246,
+      "knowable": true,
+      "name": "Ancient Power",
+      "pp_ups": true,
+      "usable": true
+    },
+    "247": {
+      "base_pp": 15,
+      "canonical_key": "move:247",
+      "dummied": false,
+      "id": 247,
+      "knowable": true,
+      "name": "Shadow Ball",
+      "pp_ups": true,
+      "usable": true
+    },
+    "248": {
+      "base_pp": 10,
+      "canonical_key": "move:248",
+      "dummied": false,
+      "id": 248,
+      "knowable": true,
+      "name": "Future Sight",
+      "pp_ups": true,
+      "usable": true
+    },
+    "249": {
+      "base_pp": 15,
+      "canonical_key": "move:249",
+      "dummied": false,
+      "id": 249,
+      "knowable": true,
+      "name": "Rock Smash",
+      "pp_ups": true,
+      "usable": true
+    },
+    "25": {
+      "base_pp": 5,
+      "canonical_key": "move:25",
+      "dummied": false,
+      "id": 25,
+      "knowable": true,
+      "name": "Mega Kick",
+      "pp_ups": true,
+      "usable": true
+    },
+    "250": {
+      "base_pp": 15,
+      "canonical_key": "move:250",
+      "dummied": false,
+      "id": 250,
+      "knowable": true,
+      "name": "Whirlpool",
+      "pp_ups": true,
+      "usable": true
+    },
+    "251": {
+      "base_pp": 10,
+      "canonical_key": "move:251",
+      "dummied": false,
+      "id": 251,
+      "knowable": true,
+      "name": "Beat Up",
+      "pp_ups": true,
+      "usable": true
+    },
+    "252": {
+      "base_pp": 10,
+      "canonical_key": "move:252",
+      "dummied": false,
+      "id": 252,
+      "knowable": true,
+      "name": "Fake Out",
+      "pp_ups": true,
+      "usable": true
+    },
+    "253": {
+      "base_pp": 10,
+      "canonical_key": "move:253",
+      "dummied": false,
+      "id": 253,
+      "knowable": true,
+      "name": "Uproar",
+      "pp_ups": true,
+      "usable": true
+    },
+    "254": {
+      "base_pp": 20,
+      "canonical_key": "move:254",
+      "dummied": false,
+      "id": 254,
+      "knowable": true,
+      "name": "Stockpile",
+      "pp_ups": true,
+      "usable": true
+    },
+    "255": {
+      "base_pp": 10,
+      "canonical_key": "move:255",
+      "dummied": false,
+      "id": 255,
+      "knowable": true,
+      "name": "Spit Up",
+      "pp_ups": true,
+      "usable": true
+    },
+    "256": {
+      "base_pp": 10,
+      "canonical_key": "move:256",
+      "dummied": false,
+      "id": 256,
+      "knowable": true,
+      "name": "Swallow",
+      "pp_ups": true,
+      "usable": true
+    },
+    "257": {
+      "base_pp": 10,
+      "canonical_key": "move:257",
+      "dummied": false,
+      "id": 257,
+      "knowable": true,
+      "name": "Heat Wave",
+      "pp_ups": true,
+      "usable": true
+    },
+    "258": {
+      "base_pp": 10,
+      "canonical_key": "move:258",
+      "dummied": false,
+      "id": 258,
+      "knowable": true,
+      "name": "Hail",
+      "pp_ups": true,
+      "usable": true
+    },
+    "259": {
+      "base_pp": 15,
+      "canonical_key": "move:259",
+      "dummied": false,
+      "id": 259,
+      "knowable": true,
+      "name": "Torment",
+      "pp_ups": true,
+      "usable": true
+    },
+    "26": {
+      "base_pp": 10,
+      "canonical_key": "move:26",
+      "dummied": false,
+      "id": 26,
+      "knowable": true,
+      "name": "Jump Kick",
+      "pp_ups": true,
+      "usable": true
+    },
+    "260": {
+      "base_pp": 15,
+      "canonical_key": "move:260",
+      "dummied": false,
+      "id": 260,
+      "knowable": true,
+      "name": "Flatter",
+      "pp_ups": true,
+      "usable": true
+    },
+    "261": {
+      "base_pp": 15,
+      "canonical_key": "move:261",
+      "dummied": false,
+      "id": 261,
+      "knowable": true,
+      "name": "Will-O-Wisp",
+      "pp_ups": true,
+      "usable": true
+    },
+    "262": {
+      "base_pp": 10,
+      "canonical_key": "move:262",
+      "dummied": false,
+      "id": 262,
+      "knowable": true,
+      "name": "Memento",
+      "pp_ups": true,
+      "usable": true
+    },
+    "263": {
+      "base_pp": 20,
+      "canonical_key": "move:263",
+      "dummied": false,
+      "id": 263,
+      "knowable": true,
+      "name": "Facade",
+      "pp_ups": true,
+      "usable": true
+    },
+    "264": {
+      "base_pp": 20,
+      "canonical_key": "move:264",
+      "dummied": false,
+      "id": 264,
+      "knowable": true,
+      "name": "Focus Punch",
+      "pp_ups": true,
+      "usable": true
+    },
+    "265": {
+      "base_pp": 10,
+      "canonical_key": "move:265",
+      "dummied": false,
+      "id": 265,
+      "knowable": true,
+      "name": "Smelling Salts",
+      "pp_ups": true,
+      "usable": true
+    },
+    "266": {
+      "base_pp": 20,
+      "canonical_key": "move:266",
+      "dummied": false,
+      "id": 266,
+      "knowable": true,
+      "name": "Follow Me",
+      "pp_ups": true,
+      "usable": true
+    },
+    "267": {
+      "base_pp": 20,
+      "canonical_key": "move:267",
+      "dummied": false,
+      "id": 267,
+      "knowable": true,
+      "name": "Nature Power",
+      "pp_ups": true,
+      "usable": true
+    },
+    "268": {
+      "base_pp": 20,
+      "canonical_key": "move:268",
+      "dummied": false,
+      "id": 268,
+      "knowable": true,
+      "name": "Charge",
+      "pp_ups": true,
+      "usable": true
+    },
+    "269": {
+      "base_pp": 20,
+      "canonical_key": "move:269",
+      "dummied": false,
+      "id": 269,
+      "knowable": true,
+      "name": "Taunt",
+      "pp_ups": true,
+      "usable": true
+    },
+    "27": {
+      "base_pp": 15,
+      "canonical_key": "move:27",
+      "dummied": false,
+      "id": 27,
+      "knowable": true,
+      "name": "Rolling Kick",
+      "pp_ups": true,
+      "usable": true
+    },
+    "270": {
+      "base_pp": 20,
+      "canonical_key": "move:270",
+      "dummied": false,
+      "id": 270,
+      "knowable": true,
+      "name": "Helping Hand",
+      "pp_ups": true,
+      "usable": true
+    },
+    "271": {
+      "base_pp": 10,
+      "canonical_key": "move:271",
+      "dummied": false,
+      "id": 271,
+      "knowable": true,
+      "name": "Trick",
+      "pp_ups": true,
+      "usable": true
+    },
+    "272": {
+      "base_pp": 10,
+      "canonical_key": "move:272",
+      "dummied": false,
+      "id": 272,
+      "knowable": true,
+      "name": "Role Play",
+      "pp_ups": true,
+      "usable": true
+    },
+    "273": {
+      "base_pp": 10,
+      "canonical_key": "move:273",
+      "dummied": false,
+      "id": 273,
+      "knowable": true,
+      "name": "Wish",
+      "pp_ups": true,
+      "usable": true
+    },
+    "274": {
+      "base_pp": 20,
+      "canonical_key": "move:274",
+      "dummied": false,
+      "id": 274,
+      "knowable": true,
+      "name": "Assist",
+      "pp_ups": true,
+      "usable": true
+    },
+    "275": {
+      "base_pp": 20,
+      "canonical_key": "move:275",
+      "dummied": false,
+      "id": 275,
+      "knowable": true,
+      "name": "Ingrain",
+      "pp_ups": true,
+      "usable": true
+    },
+    "276": {
+      "base_pp": 5,
+      "canonical_key": "move:276",
+      "dummied": false,
+      "id": 276,
+      "knowable": true,
+      "name": "Superpower",
+      "pp_ups": true,
+      "usable": true
+    },
+    "277": {
+      "base_pp": 15,
+      "canonical_key": "move:277",
+      "dummied": false,
+      "id": 277,
+      "knowable": true,
+      "name": "Magic Coat",
+      "pp_ups": true,
+      "usable": true
+    },
+    "278": {
+      "base_pp": 10,
+      "canonical_key": "move:278",
+      "dummied": false,
+      "id": 278,
+      "knowable": true,
+      "name": "Recycle",
+      "pp_ups": true,
+      "usable": true
+    },
+    "279": {
+      "base_pp": 10,
+      "canonical_key": "move:279",
+      "dummied": false,
+      "id": 279,
+      "knowable": true,
+      "name": "Revenge",
+      "pp_ups": true,
+      "usable": true
+    },
+    "28": {
+      "base_pp": 15,
+      "canonical_key": "move:28",
+      "dummied": false,
+      "id": 28,
+      "knowable": true,
+      "name": "Sand Attack",
+      "pp_ups": true,
+      "usable": true
+    },
+    "280": {
+      "base_pp": 15,
+      "canonical_key": "move:280",
+      "dummied": false,
+      "id": 280,
+      "knowable": true,
+      "name": "Brick Break",
+      "pp_ups": true,
+      "usable": true
+    },
+    "281": {
+      "base_pp": 10,
+      "canonical_key": "move:281",
+      "dummied": false,
+      "id": 281,
+      "knowable": true,
+      "name": "Yawn",
+      "pp_ups": true,
+      "usable": true
+    },
+    "282": {
+      "base_pp": 20,
+      "canonical_key": "move:282",
+      "dummied": false,
+      "id": 282,
+      "knowable": true,
+      "name": "Knock Off",
+      "pp_ups": true,
+      "usable": true
+    },
+    "283": {
+      "base_pp": 5,
+      "canonical_key": "move:283",
+      "dummied": false,
+      "id": 283,
+      "knowable": true,
+      "name": "Endeavor",
+      "pp_ups": true,
+      "usable": true
+    },
+    "284": {
+      "base_pp": 5,
+      "canonical_key": "move:284",
+      "dummied": false,
+      "id": 284,
+      "knowable": true,
+      "name": "Eruption",
+      "pp_ups": true,
+      "usable": true
+    },
+    "285": {
+      "base_pp": 10,
+      "canonical_key": "move:285",
+      "dummied": false,
+      "id": 285,
+      "knowable": true,
+      "name": "Skill Swap",
+      "pp_ups": true,
+      "usable": true
+    },
+    "286": {
+      "base_pp": 10,
+      "canonical_key": "move:286",
+      "dummied": false,
+      "id": 286,
+      "knowable": true,
+      "name": "Imprison",
+      "pp_ups": true,
+      "usable": true
+    },
+    "287": {
+      "base_pp": 20,
+      "canonical_key": "move:287",
+      "dummied": false,
+      "id": 287,
+      "knowable": true,
+      "name": "Refresh",
+      "pp_ups": true,
+      "usable": true
+    },
+    "288": {
+      "base_pp": 5,
+      "canonical_key": "move:288",
+      "dummied": false,
+      "id": 288,
+      "knowable": true,
+      "name": "Grudge",
+      "pp_ups": true,
+      "usable": true
+    },
+    "289": {
+      "base_pp": 10,
+      "canonical_key": "move:289",
+      "dummied": false,
+      "id": 289,
+      "knowable": true,
+      "name": "Snatch",
+      "pp_ups": true,
+      "usable": true
+    },
+    "29": {
+      "base_pp": 15,
+      "canonical_key": "move:29",
+      "dummied": false,
+      "id": 29,
+      "knowable": true,
+      "name": "Headbutt",
+      "pp_ups": true,
+      "usable": true
+    },
+    "290": {
+      "base_pp": 20,
+      "canonical_key": "move:290",
+      "dummied": false,
+      "id": 290,
+      "knowable": true,
+      "name": "Secret Power",
+      "pp_ups": true,
+      "usable": true
+    },
+    "291": {
+      "base_pp": 10,
+      "canonical_key": "move:291",
+      "dummied": false,
+      "id": 291,
+      "knowable": true,
+      "name": "Dive",
+      "pp_ups": true,
+      "usable": true
+    },
+    "292": {
+      "base_pp": 20,
+      "canonical_key": "move:292",
+      "dummied": false,
+      "id": 292,
+      "knowable": true,
+      "name": "Arm Thrust",
+      "pp_ups": true,
+      "usable": true
+    },
+    "293": {
+      "base_pp": 20,
+      "canonical_key": "move:293",
+      "dummied": false,
+      "id": 293,
+      "knowable": true,
+      "name": "Camouflage",
+      "pp_ups": true,
+      "usable": true
+    },
+    "294": {
+      "base_pp": 20,
+      "canonical_key": "move:294",
+      "dummied": false,
+      "id": 294,
+      "knowable": true,
+      "name": "Tail Glow",
+      "pp_ups": true,
+      "usable": true
+    },
+    "295": {
+      "base_pp": 5,
+      "canonical_key": "move:295",
+      "dummied": false,
+      "id": 295,
+      "knowable": true,
+      "name": "Luster Purge",
+      "pp_ups": true,
+      "usable": true
+    },
+    "296": {
+      "base_pp": 5,
+      "canonical_key": "move:296",
+      "dummied": false,
+      "id": 296,
+      "knowable": true,
+      "name": "Mist Ball",
+      "pp_ups": true,
+      "usable": true
+    },
+    "297": {
+      "base_pp": 15,
+      "canonical_key": "move:297",
+      "dummied": false,
+      "id": 297,
+      "knowable": true,
+      "name": "Feather Dance",
+      "pp_ups": true,
+      "usable": true
+    },
+    "298": {
+      "base_pp": 20,
+      "canonical_key": "move:298",
+      "dummied": false,
+      "id": 298,
+      "knowable": true,
+      "name": "Teeter Dance",
+      "pp_ups": true,
+      "usable": true
+    },
+    "299": {
+      "base_pp": 10,
+      "canonical_key": "move:299",
+      "dummied": false,
+      "id": 299,
+      "knowable": true,
+      "name": "Blaze Kick",
+      "pp_ups": true,
+      "usable": true
+    },
+    "3": {
+      "base_pp": 10,
+      "canonical_key": "move:3",
+      "dummied": false,
+      "id": 3,
+      "knowable": true,
+      "name": "Double Slap",
+      "pp_ups": true,
+      "usable": true
+    },
+    "30": {
+      "base_pp": 25,
+      "canonical_key": "move:30",
+      "dummied": false,
+      "id": 30,
+      "knowable": true,
+      "name": "Horn Attack",
+      "pp_ups": true,
+      "usable": true
+    },
+    "300": {
+      "base_pp": 15,
+      "canonical_key": "move:300",
+      "dummied": false,
+      "id": 300,
+      "knowable": true,
+      "name": "Mud Sport",
+      "pp_ups": true,
+      "usable": true
+    },
+    "301": {
+      "base_pp": 20,
+      "canonical_key": "move:301",
+      "dummied": false,
+      "id": 301,
+      "knowable": true,
+      "name": "Ice Ball",
+      "pp_ups": true,
+      "usable": true
+    },
+    "302": {
+      "base_pp": 15,
+      "canonical_key": "move:302",
+      "dummied": false,
+      "id": 302,
+      "knowable": true,
+      "name": "Needle Arm",
+      "pp_ups": true,
+      "usable": true
+    },
+    "303": {
+      "base_pp": 10,
+      "canonical_key": "move:303",
+      "dummied": false,
+      "id": 303,
+      "knowable": true,
+      "name": "Slack Off",
+      "pp_ups": true,
+      "usable": true
+    },
+    "304": {
+      "base_pp": 10,
+      "canonical_key": "move:304",
+      "dummied": false,
+      "id": 304,
+      "knowable": true,
+      "name": "Hyper Voice",
+      "pp_ups": true,
+      "usable": true
+    },
+    "305": {
+      "base_pp": 15,
+      "canonical_key": "move:305",
+      "dummied": false,
+      "id": 305,
+      "knowable": true,
+      "name": "Poison Fang",
+      "pp_ups": true,
+      "usable": true
+    },
+    "306": {
+      "base_pp": 10,
+      "canonical_key": "move:306",
+      "dummied": false,
+      "id": 306,
+      "knowable": true,
+      "name": "Crush Claw",
+      "pp_ups": true,
+      "usable": true
+    },
+    "307": {
+      "base_pp": 5,
+      "canonical_key": "move:307",
+      "dummied": false,
+      "id": 307,
+      "knowable": true,
+      "name": "Blast Burn",
+      "pp_ups": true,
+      "usable": true
+    },
+    "308": {
+      "base_pp": 5,
+      "canonical_key": "move:308",
+      "dummied": false,
+      "id": 308,
+      "knowable": true,
+      "name": "Hydro Cannon",
+      "pp_ups": true,
+      "usable": true
+    },
+    "309": {
+      "base_pp": 10,
+      "canonical_key": "move:309",
+      "dummied": false,
+      "id": 309,
+      "knowable": true,
+      "name": "Meteor Mash",
+      "pp_ups": true,
+      "usable": true
+    },
+    "31": {
+      "base_pp": 20,
+      "canonical_key": "move:31",
+      "dummied": false,
+      "id": 31,
+      "knowable": true,
+      "name": "Fury Attack",
+      "pp_ups": true,
+      "usable": true
+    },
+    "310": {
+      "base_pp": 15,
+      "canonical_key": "move:310",
+      "dummied": false,
+      "id": 310,
+      "knowable": true,
+      "name": "Astonish",
+      "pp_ups": true,
+      "usable": true
+    },
+    "311": {
+      "base_pp": 10,
+      "canonical_key": "move:311",
+      "dummied": false,
+      "id": 311,
+      "knowable": true,
+      "name": "Weather Ball",
+      "pp_ups": true,
+      "usable": true
+    },
+    "312": {
+      "base_pp": 5,
+      "canonical_key": "move:312",
+      "dummied": false,
+      "id": 312,
+      "knowable": true,
+      "name": "Aromatherapy",
+      "pp_ups": true,
+      "usable": true
+    },
+    "313": {
+      "base_pp": 20,
+      "canonical_key": "move:313",
+      "dummied": false,
+      "id": 313,
+      "knowable": true,
+      "name": "Fake Tears",
+      "pp_ups": true,
+      "usable": true
+    },
+    "314": {
+      "base_pp": 25,
+      "canonical_key": "move:314",
+      "dummied": false,
+      "id": 314,
+      "knowable": true,
+      "name": "Air Cutter",
+      "pp_ups": true,
+      "usable": true
+    },
+    "315": {
+      "base_pp": 5,
+      "canonical_key": "move:315",
+      "dummied": false,
+      "id": 315,
+      "knowable": true,
+      "name": "Overheat",
+      "pp_ups": true,
+      "usable": true
+    },
+    "316": {
+      "base_pp": 40,
+      "canonical_key": "move:316",
+      "dummied": false,
+      "id": 316,
+      "knowable": true,
+      "name": "Odor Sleuth",
+      "pp_ups": true,
+      "usable": true
+    },
+    "317": {
+      "base_pp": 10,
+      "canonical_key": "move:317",
+      "dummied": false,
+      "id": 317,
+      "knowable": true,
+      "name": "Rock Tomb",
+      "pp_ups": true,
+      "usable": true
+    },
+    "318": {
+      "base_pp": 5,
+      "canonical_key": "move:318",
+      "dummied": false,
+      "id": 318,
+      "knowable": true,
+      "name": "Silver Wind",
+      "pp_ups": true,
+      "usable": true
+    },
+    "319": {
+      "base_pp": 40,
+      "canonical_key": "move:319",
+      "dummied": false,
+      "id": 319,
+      "knowable": true,
+      "name": "Metal Sound",
+      "pp_ups": true,
+      "usable": true
+    },
+    "32": {
+      "base_pp": 5,
+      "canonical_key": "move:32",
+      "dummied": false,
+      "id": 32,
+      "knowable": true,
+      "name": "Horn Drill",
+      "pp_ups": true,
+      "usable": true
+    },
+    "320": {
+      "base_pp": 15,
+      "canonical_key": "move:320",
+      "dummied": false,
+      "id": 320,
+      "knowable": true,
+      "name": "Grass Whistle",
+      "pp_ups": true,
+      "usable": true
+    },
+    "321": {
+      "base_pp": 20,
+      "canonical_key": "move:321",
+      "dummied": false,
+      "id": 321,
+      "knowable": true,
+      "name": "Tickle",
+      "pp_ups": true,
+      "usable": true
+    },
+    "322": {
+      "base_pp": 20,
+      "canonical_key": "move:322",
+      "dummied": false,
+      "id": 322,
+      "knowable": true,
+      "name": "Cosmic Power",
+      "pp_ups": true,
+      "usable": true
+    },
+    "323": {
+      "base_pp": 5,
+      "canonical_key": "move:323",
+      "dummied": false,
+      "id": 323,
+      "knowable": true,
+      "name": "Water Spout",
+      "pp_ups": true,
+      "usable": true
+    },
+    "324": {
+      "base_pp": 15,
+      "canonical_key": "move:324",
+      "dummied": false,
+      "id": 324,
+      "knowable": true,
+      "name": "Signal Beam",
+      "pp_ups": true,
+      "usable": true
+    },
+    "325": {
+      "base_pp": 20,
+      "canonical_key": "move:325",
+      "dummied": false,
+      "id": 325,
+      "knowable": true,
+      "name": "Shadow Punch",
+      "pp_ups": true,
+      "usable": true
+    },
+    "326": {
+      "base_pp": 30,
+      "canonical_key": "move:326",
+      "dummied": false,
+      "id": 326,
+      "knowable": true,
+      "name": "Extrasensory",
+      "pp_ups": true,
+      "usable": true
+    },
+    "327": {
+      "base_pp": 15,
+      "canonical_key": "move:327",
+      "dummied": false,
+      "id": 327,
+      "knowable": true,
+      "name": "Sky Uppercut",
+      "pp_ups": true,
+      "usable": true
+    },
+    "328": {
+      "base_pp": 15,
+      "canonical_key": "move:328",
+      "dummied": false,
+      "id": 328,
+      "knowable": true,
+      "name": "Sand Tomb",
+      "pp_ups": true,
+      "usable": true
+    },
+    "329": {
+      "base_pp": 5,
+      "canonical_key": "move:329",
+      "dummied": false,
+      "id": 329,
+      "knowable": true,
+      "name": "Sheer Cold",
+      "pp_ups": true,
+      "usable": true
+    },
+    "33": {
+      "base_pp": 35,
+      "canonical_key": "move:33",
+      "dummied": false,
+      "id": 33,
+      "knowable": true,
+      "name": "Tackle",
+      "pp_ups": true,
+      "usable": true
+    },
+    "330": {
+      "base_pp": 10,
+      "canonical_key": "move:330",
+      "dummied": false,
+      "id": 330,
+      "knowable": true,
+      "name": "Muddy Water",
+      "pp_ups": true,
+      "usable": true
+    },
+    "331": {
+      "base_pp": 30,
+      "canonical_key": "move:331",
+      "dummied": false,
+      "id": 331,
+      "knowable": true,
+      "name": "Bullet Seed",
+      "pp_ups": true,
+      "usable": true
+    },
+    "332": {
+      "base_pp": 20,
+      "canonical_key": "move:332",
+      "dummied": false,
+      "id": 332,
+      "knowable": true,
+      "name": "Aerial Ace",
+      "pp_ups": true,
+      "usable": true
+    },
+    "333": {
+      "base_pp": 30,
+      "canonical_key": "move:333",
+      "dummied": false,
+      "id": 333,
+      "knowable": true,
+      "name": "Icicle Spear",
+      "pp_ups": true,
+      "usable": true
+    },
+    "334": {
+      "base_pp": 15,
+      "canonical_key": "move:334",
+      "dummied": false,
+      "id": 334,
+      "knowable": true,
+      "name": "Iron Defense",
+      "pp_ups": true,
+      "usable": true
+    },
+    "335": {
+      "base_pp": 5,
+      "canonical_key": "move:335",
+      "dummied": false,
+      "id": 335,
+      "knowable": true,
+      "name": "Block",
+      "pp_ups": true,
+      "usable": true
+    },
+    "336": {
+      "base_pp": 40,
+      "canonical_key": "move:336",
+      "dummied": false,
+      "id": 336,
+      "knowable": true,
+      "name": "Howl",
+      "pp_ups": true,
+      "usable": true
+    },
+    "337": {
+      "base_pp": 15,
+      "canonical_key": "move:337",
+      "dummied": false,
+      "id": 337,
+      "knowable": true,
+      "name": "Dragon Claw",
+      "pp_ups": true,
+      "usable": true
+    },
+    "338": {
+      "base_pp": 5,
+      "canonical_key": "move:338",
+      "dummied": false,
+      "id": 338,
+      "knowable": true,
+      "name": "Frenzy Plant",
+      "pp_ups": true,
+      "usable": true
+    },
+    "339": {
+      "base_pp": 20,
+      "canonical_key": "move:339",
+      "dummied": false,
+      "id": 339,
+      "knowable": true,
+      "name": "Bulk Up",
+      "pp_ups": true,
+      "usable": true
+    },
+    "34": {
+      "base_pp": 15,
+      "canonical_key": "move:34",
+      "dummied": false,
+      "id": 34,
+      "knowable": true,
+      "name": "Body Slam",
+      "pp_ups": true,
+      "usable": true
+    },
+    "340": {
+      "base_pp": 5,
+      "canonical_key": "move:340",
+      "dummied": false,
+      "id": 340,
+      "knowable": true,
+      "name": "Bounce",
+      "pp_ups": true,
+      "usable": true
+    },
+    "341": {
+      "base_pp": 15,
+      "canonical_key": "move:341",
+      "dummied": false,
+      "id": 341,
+      "knowable": true,
+      "name": "Mud Shot",
+      "pp_ups": true,
+      "usable": true
+    },
+    "342": {
+      "base_pp": 25,
+      "canonical_key": "move:342",
+      "dummied": false,
+      "id": 342,
+      "knowable": true,
+      "name": "Poison Tail",
+      "pp_ups": true,
+      "usable": true
+    },
+    "343": {
+      "base_pp": 40,
+      "canonical_key": "move:343",
+      "dummied": false,
+      "id": 343,
+      "knowable": true,
+      "name": "Covet",
+      "pp_ups": true,
+      "usable": true
+    },
+    "344": {
+      "base_pp": 15,
+      "canonical_key": "move:344",
+      "dummied": false,
+      "id": 344,
+      "knowable": true,
+      "name": "Volt Tackle",
+      "pp_ups": true,
+      "usable": true
+    },
+    "345": {
+      "base_pp": 20,
+      "canonical_key": "move:345",
+      "dummied": false,
+      "id": 345,
+      "knowable": true,
+      "name": "Magical Leaf",
+      "pp_ups": true,
+      "usable": true
+    },
+    "346": {
+      "base_pp": 15,
+      "canonical_key": "move:346",
+      "dummied": false,
+      "id": 346,
+      "knowable": true,
+      "name": "Water Sport",
+      "pp_ups": true,
+      "usable": true
+    },
+    "347": {
+      "base_pp": 20,
+      "canonical_key": "move:347",
+      "dummied": false,
+      "id": 347,
+      "knowable": true,
+      "name": "Calm Mind",
+      "pp_ups": true,
+      "usable": true
+    },
+    "348": {
+      "base_pp": 15,
+      "canonical_key": "move:348",
+      "dummied": false,
+      "id": 348,
+      "knowable": true,
+      "name": "Leaf Blade",
+      "pp_ups": true,
+      "usable": true
+    },
+    "349": {
+      "base_pp": 20,
+      "canonical_key": "move:349",
+      "dummied": false,
+      "id": 349,
+      "knowable": true,
+      "name": "Dragon Dance",
+      "pp_ups": true,
+      "usable": true
+    },
+    "35": {
+      "base_pp": 20,
+      "canonical_key": "move:35",
+      "dummied": false,
+      "id": 35,
+      "knowable": true,
+      "name": "Wrap",
+      "pp_ups": true,
+      "usable": true
+    },
+    "350": {
+      "base_pp": 10,
+      "canonical_key": "move:350",
+      "dummied": false,
+      "id": 350,
+      "knowable": true,
+      "name": "Rock Blast",
+      "pp_ups": true,
+      "usable": true
+    },
+    "351": {
+      "base_pp": 20,
+      "canonical_key": "move:351",
+      "dummied": false,
+      "id": 351,
+      "knowable": true,
+      "name": "Shock Wave",
+      "pp_ups": true,
+      "usable": true
+    },
+    "352": {
+      "base_pp": 20,
+      "canonical_key": "move:352",
+      "dummied": false,
+      "id": 352,
+      "knowable": true,
+      "name": "Water Pulse",
+      "pp_ups": true,
+      "usable": true
+    },
+    "353": {
+      "base_pp": 5,
+      "canonical_key": "move:353",
+      "dummied": false,
+      "id": 353,
+      "knowable": true,
+      "name": "Doom Desire",
+      "pp_ups": true,
+      "usable": true
+    },
+    "354": {
+      "base_pp": 5,
+      "canonical_key": "move:354",
+      "dummied": false,
+      "id": 354,
+      "knowable": true,
+      "name": "Psycho Boost",
+      "pp_ups": true,
+      "usable": true
+    },
+    "355": {
+      "base_pp": 10,
+      "canonical_key": "move:355",
+      "dummied": false,
+      "id": 355,
+      "knowable": true,
+      "name": "Roost",
+      "pp_ups": true,
+      "usable": true
+    },
+    "356": {
+      "base_pp": 5,
+      "canonical_key": "move:356",
+      "dummied": false,
+      "id": 356,
+      "knowable": true,
+      "name": "Gravity",
+      "pp_ups": true,
+      "usable": true
+    },
+    "357": {
+      "base_pp": 40,
+      "canonical_key": "move:357",
+      "dummied": false,
+      "id": 357,
+      "knowable": true,
+      "name": "Miracle Eye",
+      "pp_ups": true,
+      "usable": true
+    },
+    "358": {
+      "base_pp": 10,
+      "canonical_key": "move:358",
+      "dummied": false,
+      "id": 358,
+      "knowable": true,
+      "name": "Wake-Up Slap",
+      "pp_ups": true,
+      "usable": true
+    },
+    "359": {
+      "base_pp": 10,
+      "canonical_key": "move:359",
+      "dummied": false,
+      "id": 359,
+      "knowable": true,
+      "name": "Hammer Arm",
+      "pp_ups": true,
+      "usable": true
+    },
+    "36": {
+      "base_pp": 20,
+      "canonical_key": "move:36",
+      "dummied": false,
+      "id": 36,
+      "knowable": true,
+      "name": "Take Down",
+      "pp_ups": true,
+      "usable": true
+    },
+    "360": {
+      "base_pp": 5,
+      "canonical_key": "move:360",
+      "dummied": false,
+      "id": 360,
+      "knowable": true,
+      "name": "Gyro Ball",
+      "pp_ups": true,
+      "usable": true
+    },
+    "361": {
+      "base_pp": 10,
+      "canonical_key": "move:361",
+      "dummied": false,
+      "id": 361,
+      "knowable": true,
+      "name": "Healing Wish",
+      "pp_ups": true,
+      "usable": true
+    },
+    "362": {
+      "base_pp": 10,
+      "canonical_key": "move:362",
+      "dummied": false,
+      "id": 362,
+      "knowable": true,
+      "name": "Brine",
+      "pp_ups": true,
+      "usable": true
+    },
+    "363": {
+      "base_pp": 15,
+      "canonical_key": "move:363",
+      "dummied": false,
+      "id": 363,
+      "knowable": true,
+      "name": "Natural Gift",
+      "pp_ups": true,
+      "usable": true
+    },
+    "364": {
+      "base_pp": 10,
+      "canonical_key": "move:364",
+      "dummied": false,
+      "id": 364,
+      "knowable": true,
+      "name": "Feint",
+      "pp_ups": true,
+      "usable": true
+    },
+    "365": {
+      "base_pp": 20,
+      "canonical_key": "move:365",
+      "dummied": false,
+      "id": 365,
+      "knowable": true,
+      "name": "Pluck",
+      "pp_ups": true,
+      "usable": true
+    },
+    "366": {
+      "base_pp": 30,
+      "canonical_key": "move:366",
+      "dummied": false,
+      "id": 366,
+      "knowable": true,
+      "name": "Tailwind",
+      "pp_ups": true,
+      "usable": true
+    },
+    "367": {
+      "base_pp": 30,
+      "canonical_key": "move:367",
+      "dummied": false,
+      "id": 367,
+      "knowable": true,
+      "name": "Acupressure",
+      "pp_ups": true,
+      "usable": true
+    },
+    "368": {
+      "base_pp": 10,
+      "canonical_key": "move:368",
+      "dummied": false,
+      "id": 368,
+      "knowable": true,
+      "name": "Metal Burst",
+      "pp_ups": true,
+      "usable": true
+    },
+    "369": {
+      "base_pp": 20,
+      "canonical_key": "move:369",
+      "dummied": false,
+      "id": 369,
+      "knowable": true,
+      "name": "U-turn",
+      "pp_ups": true,
+      "usable": true
+    },
+    "37": {
+      "base_pp": 10,
+      "canonical_key": "move:37",
+      "dummied": false,
+      "id": 37,
+      "knowable": true,
+      "name": "Thrash",
+      "pp_ups": true,
+      "usable": true
+    },
+    "370": {
+      "base_pp": 5,
+      "canonical_key": "move:370",
+      "dummied": false,
+      "id": 370,
+      "knowable": true,
+      "name": "Close Combat",
+      "pp_ups": true,
+      "usable": true
+    },
+    "371": {
+      "base_pp": 10,
+      "canonical_key": "move:371",
+      "dummied": false,
+      "id": 371,
+      "knowable": true,
+      "name": "Payback",
+      "pp_ups": true,
+      "usable": true
+    },
+    "372": {
+      "base_pp": 10,
+      "canonical_key": "move:372",
+      "dummied": false,
+      "id": 372,
+      "knowable": true,
+      "name": "Assurance",
+      "pp_ups": true,
+      "usable": true
+    },
+    "373": {
+      "base_pp": 15,
+      "canonical_key": "move:373",
+      "dummied": false,
+      "id": 373,
+      "knowable": true,
+      "name": "Embargo",
+      "pp_ups": true,
+      "usable": true
+    },
+    "374": {
+      "base_pp": 10,
+      "canonical_key": "move:374",
+      "dummied": false,
+      "id": 374,
+      "knowable": true,
+      "name": "Fling",
+      "pp_ups": true,
+      "usable": true
+    },
+    "375": {
+      "base_pp": 10,
+      "canonical_key": "move:375",
+      "dummied": false,
+      "id": 375,
+      "knowable": true,
+      "name": "Psycho Shift",
+      "pp_ups": true,
+      "usable": true
+    },
+    "376": {
+      "base_pp": 5,
+      "canonical_key": "move:376",
+      "dummied": false,
+      "id": 376,
+      "knowable": true,
+      "name": "Trump Card",
+      "pp_ups": true,
+      "usable": true
+    },
+    "377": {
+      "base_pp": 15,
+      "canonical_key": "move:377",
+      "dummied": false,
+      "id": 377,
+      "knowable": true,
+      "name": "Heal Block",
+      "pp_ups": true,
+      "usable": true
+    },
+    "378": {
+      "base_pp": 5,
+      "canonical_key": "move:378",
+      "dummied": false,
+      "id": 378,
+      "knowable": true,
+      "name": "Wring Out",
+      "pp_ups": true,
+      "usable": true
+    },
+    "379": {
+      "base_pp": 10,
+      "canonical_key": "move:379",
+      "dummied": false,
+      "id": 379,
+      "knowable": true,
+      "name": "Power Trick",
+      "pp_ups": true,
+      "usable": true
+    },
+    "38": {
+      "base_pp": 15,
+      "canonical_key": "move:38",
+      "dummied": false,
+      "id": 38,
+      "knowable": true,
+      "name": "Double-Edge",
+      "pp_ups": true,
+      "usable": true
+    },
+    "380": {
+      "base_pp": 10,
+      "canonical_key": "move:380",
+      "dummied": false,
+      "id": 380,
+      "knowable": true,
+      "name": "Gastro Acid",
+      "pp_ups": true,
+      "usable": true
+    },
+    "381": {
+      "base_pp": 30,
+      "canonical_key": "move:381",
+      "dummied": false,
+      "id": 381,
+      "knowable": true,
+      "name": "Lucky Chant",
+      "pp_ups": true,
+      "usable": true
+    },
+    "382": {
+      "base_pp": 20,
+      "canonical_key": "move:382",
+      "dummied": false,
+      "id": 382,
+      "knowable": true,
+      "name": "Me First",
+      "pp_ups": true,
+      "usable": true
+    },
+    "383": {
+      "base_pp": 20,
+      "canonical_key": "move:383",
+      "dummied": false,
+      "id": 383,
+      "knowable": true,
+      "name": "Copycat",
+      "pp_ups": true,
+      "usable": true
+    },
+    "384": {
+      "base_pp": 10,
+      "canonical_key": "move:384",
+      "dummied": false,
+      "id": 384,
+      "knowable": true,
+      "name": "Power Swap",
+      "pp_ups": true,
+      "usable": true
+    },
+    "385": {
+      "base_pp": 10,
+      "canonical_key": "move:385",
+      "dummied": false,
+      "id": 385,
+      "knowable": true,
+      "name": "Guard Swap",
+      "pp_ups": true,
+      "usable": true
+    },
+    "386": {
+      "base_pp": 5,
+      "canonical_key": "move:386",
+      "dummied": false,
+      "id": 386,
+      "knowable": true,
+      "name": "Punishment",
+      "pp_ups": true,
+      "usable": true
+    },
+    "387": {
+      "base_pp": 5,
+      "canonical_key": "move:387",
+      "dummied": false,
+      "id": 387,
+      "knowable": true,
+      "name": "Last Resort",
+      "pp_ups": true,
+      "usable": true
+    },
+    "388": {
+      "base_pp": 10,
+      "canonical_key": "move:388",
+      "dummied": false,
+      "id": 388,
+      "knowable": true,
+      "name": "Worry Seed",
+      "pp_ups": true,
+      "usable": true
+    },
+    "389": {
+      "base_pp": 5,
+      "canonical_key": "move:389",
+      "dummied": false,
+      "id": 389,
+      "knowable": true,
+      "name": "Sucker Punch",
+      "pp_ups": true,
+      "usable": true
+    },
+    "39": {
+      "base_pp": 30,
+      "canonical_key": "move:39",
+      "dummied": false,
+      "id": 39,
+      "knowable": true,
+      "name": "Tail Whip",
+      "pp_ups": true,
+      "usable": true
+    },
+    "390": {
+      "base_pp": 20,
+      "canonical_key": "move:390",
+      "dummied": false,
+      "id": 390,
+      "knowable": true,
+      "name": "Toxic Spikes",
+      "pp_ups": true,
+      "usable": true
+    },
+    "391": {
+      "base_pp": 10,
+      "canonical_key": "move:391",
+      "dummied": false,
+      "id": 391,
+      "knowable": true,
+      "name": "Heart Swap",
+      "pp_ups": true,
+      "usable": true
+    },
+    "392": {
+      "base_pp": 20,
+      "canonical_key": "move:392",
+      "dummied": false,
+      "id": 392,
+      "knowable": true,
+      "name": "Aqua Ring",
+      "pp_ups": true,
+      "usable": true
+    },
+    "393": {
+      "base_pp": 10,
+      "canonical_key": "move:393",
+      "dummied": false,
+      "id": 393,
+      "knowable": true,
+      "name": "Magnet Rise",
+      "pp_ups": true,
+      "usable": true
+    },
+    "394": {
+      "base_pp": 15,
+      "canonical_key": "move:394",
+      "dummied": false,
+      "id": 394,
+      "knowable": true,
+      "name": "Flare Blitz",
+      "pp_ups": true,
+      "usable": true
+    },
+    "395": {
+      "base_pp": 10,
+      "canonical_key": "move:395",
+      "dummied": false,
+      "id": 395,
+      "knowable": true,
+      "name": "Force Palm",
+      "pp_ups": true,
+      "usable": true
+    },
+    "396": {
+      "base_pp": 20,
+      "canonical_key": "move:396",
+      "dummied": false,
+      "id": 396,
+      "knowable": true,
+      "name": "Aura Sphere",
+      "pp_ups": true,
+      "usable": true
+    },
+    "397": {
+      "base_pp": 20,
+      "canonical_key": "move:397",
+      "dummied": false,
+      "id": 397,
+      "knowable": true,
+      "name": "Rock Polish",
+      "pp_ups": true,
+      "usable": true
+    },
+    "398": {
+      "base_pp": 20,
+      "canonical_key": "move:398",
+      "dummied": false,
+      "id": 398,
+      "knowable": true,
+      "name": "Poison Jab",
+      "pp_ups": true,
+      "usable": true
+    },
+    "399": {
+      "base_pp": 15,
+      "canonical_key": "move:399",
+      "dummied": false,
+      "id": 399,
+      "knowable": true,
+      "name": "Dark Pulse",
+      "pp_ups": true,
+      "usable": true
+    },
+    "4": {
+      "base_pp": 15,
+      "canonical_key": "move:4",
+      "dummied": false,
+      "id": 4,
+      "knowable": true,
+      "name": "Comet Punch",
+      "pp_ups": true,
+      "usable": true
+    },
+    "40": {
+      "base_pp": 35,
+      "canonical_key": "move:40",
+      "dummied": false,
+      "id": 40,
+      "knowable": true,
+      "name": "Poison Sting",
+      "pp_ups": true,
+      "usable": true
+    },
+    "400": {
+      "base_pp": 15,
+      "canonical_key": "move:400",
+      "dummied": false,
+      "id": 400,
+      "knowable": true,
+      "name": "Night Slash",
+      "pp_ups": true,
+      "usable": true
+    },
+    "401": {
+      "base_pp": 10,
+      "canonical_key": "move:401",
+      "dummied": false,
+      "id": 401,
+      "knowable": true,
+      "name": "Aqua Tail",
+      "pp_ups": true,
+      "usable": true
+    },
+    "402": {
+      "base_pp": 15,
+      "canonical_key": "move:402",
+      "dummied": false,
+      "id": 402,
+      "knowable": true,
+      "name": "Seed Bomb",
+      "pp_ups": true,
+      "usable": true
+    },
+    "403": {
+      "base_pp": 20,
+      "canonical_key": "move:403",
+      "dummied": false,
+      "id": 403,
+      "knowable": true,
+      "name": "Air Slash",
+      "pp_ups": true,
+      "usable": true
+    },
+    "404": {
+      "base_pp": 15,
+      "canonical_key": "move:404",
+      "dummied": false,
+      "id": 404,
+      "knowable": true,
+      "name": "X-Scissor",
+      "pp_ups": true,
+      "usable": true
+    },
+    "405": {
+      "base_pp": 10,
+      "canonical_key": "move:405",
+      "dummied": false,
+      "id": 405,
+      "knowable": true,
+      "name": "Bug Buzz",
+      "pp_ups": true,
+      "usable": true
+    },
+    "406": {
+      "base_pp": 10,
+      "canonical_key": "move:406",
+      "dummied": false,
+      "id": 406,
+      "knowable": true,
+      "name": "Dragon Pulse",
+      "pp_ups": true,
+      "usable": true
+    },
+    "407": {
+      "base_pp": 10,
+      "canonical_key": "move:407",
+      "dummied": false,
+      "id": 407,
+      "knowable": true,
+      "name": "Dragon Rush",
+      "pp_ups": true,
+      "usable": true
+    },
+    "408": {
+      "base_pp": 20,
+      "canonical_key": "move:408",
+      "dummied": false,
+      "id": 408,
+      "knowable": true,
+      "name": "Power Gem",
+      "pp_ups": true,
+      "usable": true
+    },
+    "409": {
+      "base_pp": 10,
+      "canonical_key": "move:409",
+      "dummied": false,
+      "id": 409,
+      "knowable": true,
+      "name": "Drain Punch",
+      "pp_ups": true,
+      "usable": true
+    },
+    "41": {
+      "base_pp": 20,
+      "canonical_key": "move:41",
+      "dummied": false,
+      "id": 41,
+      "knowable": true,
+      "name": "Twineedle",
+      "pp_ups": true,
+      "usable": true
+    },
+    "410": {
+      "base_pp": 30,
+      "canonical_key": "move:410",
+      "dummied": false,
+      "id": 410,
+      "knowable": true,
+      "name": "Vacuum Wave",
+      "pp_ups": true,
+      "usable": true
+    },
+    "411": {
+      "base_pp": 5,
+      "canonical_key": "move:411",
+      "dummied": false,
+      "id": 411,
+      "knowable": true,
+      "name": "Focus Blast",
+      "pp_ups": true,
+      "usable": true
+    },
+    "412": {
+      "base_pp": 10,
+      "canonical_key": "move:412",
+      "dummied": false,
+      "id": 412,
+      "knowable": true,
+      "name": "Energy Ball",
+      "pp_ups": true,
+      "usable": true
+    },
+    "413": {
+      "base_pp": 15,
+      "canonical_key": "move:413",
+      "dummied": false,
+      "id": 413,
+      "knowable": true,
+      "name": "Brave Bird",
+      "pp_ups": true,
+      "usable": true
+    },
+    "414": {
+      "base_pp": 10,
+      "canonical_key": "move:414",
+      "dummied": false,
+      "id": 414,
+      "knowable": true,
+      "name": "Earth Power",
+      "pp_ups": true,
+      "usable": true
+    },
+    "415": {
+      "base_pp": 10,
+      "canonical_key": "move:415",
+      "dummied": false,
+      "id": 415,
+      "knowable": true,
+      "name": "Switcheroo",
+      "pp_ups": true,
+      "usable": true
+    },
+    "416": {
+      "base_pp": 5,
+      "canonical_key": "move:416",
+      "dummied": false,
+      "id": 416,
+      "knowable": true,
+      "name": "Giga Impact",
+      "pp_ups": true,
+      "usable": true
+    },
+    "417": {
+      "base_pp": 20,
+      "canonical_key": "move:417",
+      "dummied": false,
+      "id": 417,
+      "knowable": true,
+      "name": "Nasty Plot",
+      "pp_ups": true,
+      "usable": true
+    },
+    "418": {
+      "base_pp": 30,
+      "canonical_key": "move:418",
+      "dummied": false,
+      "id": 418,
+      "knowable": true,
+      "name": "Bullet Punch",
+      "pp_ups": true,
+      "usable": true
+    },
+    "419": {
+      "base_pp": 10,
+      "canonical_key": "move:419",
+      "dummied": false,
+      "id": 419,
+      "knowable": true,
+      "name": "Avalanche",
+      "pp_ups": true,
+      "usable": true
+    },
+    "42": {
+      "base_pp": 20,
+      "canonical_key": "move:42",
+      "dummied": false,
+      "id": 42,
+      "knowable": true,
+      "name": "Pin Missile",
+      "pp_ups": true,
+      "usable": true
+    },
+    "420": {
+      "base_pp": 30,
+      "canonical_key": "move:420",
+      "dummied": false,
+      "id": 420,
+      "knowable": true,
+      "name": "Ice Shard",
+      "pp_ups": true,
+      "usable": true
+    },
+    "421": {
+      "base_pp": 15,
+      "canonical_key": "move:421",
+      "dummied": false,
+      "id": 421,
+      "knowable": true,
+      "name": "Shadow Claw",
+      "pp_ups": true,
+      "usable": true
+    },
+    "422": {
+      "base_pp": 15,
+      "canonical_key": "move:422",
+      "dummied": false,
+      "id": 422,
+      "knowable": true,
+      "name": "Thunder Fang",
+      "pp_ups": true,
+      "usable": true
+    },
+    "423": {
+      "base_pp": 15,
+      "canonical_key": "move:423",
+      "dummied": false,
+      "id": 423,
+      "knowable": true,
+      "name": "Ice Fang",
+      "pp_ups": true,
+      "usable": true
+    },
+    "424": {
+      "base_pp": 15,
+      "canonical_key": "move:424",
+      "dummied": false,
+      "id": 424,
+      "knowable": true,
+      "name": "Fire Fang",
+      "pp_ups": true,
+      "usable": true
+    },
+    "425": {
+      "base_pp": 30,
+      "canonical_key": "move:425",
+      "dummied": false,
+      "id": 425,
+      "knowable": true,
+      "name": "Shadow Sneak",
+      "pp_ups": true,
+      "usable": true
+    },
+    "426": {
+      "base_pp": 10,
+      "canonical_key": "move:426",
+      "dummied": false,
+      "id": 426,
+      "knowable": true,
+      "name": "Mud Bomb",
+      "pp_ups": true,
+      "usable": true
+    },
+    "427": {
+      "base_pp": 20,
+      "canonical_key": "move:427",
+      "dummied": false,
+      "id": 427,
+      "knowable": true,
+      "name": "Psycho Cut",
+      "pp_ups": true,
+      "usable": true
+    },
+    "428": {
+      "base_pp": 15,
+      "canonical_key": "move:428",
+      "dummied": false,
+      "id": 428,
+      "knowable": true,
+      "name": "Zen Headbutt",
+      "pp_ups": true,
+      "usable": true
+    },
+    "429": {
+      "base_pp": 10,
+      "canonical_key": "move:429",
+      "dummied": false,
+      "id": 429,
+      "knowable": true,
+      "name": "Mirror Shot",
+      "pp_ups": true,
+      "usable": true
+    },
+    "43": {
+      "base_pp": 30,
+      "canonical_key": "move:43",
+      "dummied": false,
+      "id": 43,
+      "knowable": true,
+      "name": "Leer",
+      "pp_ups": true,
+      "usable": true
+    },
+    "430": {
+      "base_pp": 10,
+      "canonical_key": "move:430",
+      "dummied": false,
+      "id": 430,
+      "knowable": true,
+      "name": "Flash Cannon",
+      "pp_ups": true,
+      "usable": true
+    },
+    "431": {
+      "base_pp": 20,
+      "canonical_key": "move:431",
+      "dummied": false,
+      "id": 431,
+      "knowable": true,
+      "name": "Rock Climb",
+      "pp_ups": true,
+      "usable": true
+    },
+    "432": {
+      "base_pp": 15,
+      "canonical_key": "move:432",
+      "dummied": false,
+      "id": 432,
+      "knowable": true,
+      "name": "Defog",
+      "pp_ups": true,
+      "usable": true
+    },
+    "433": {
+      "base_pp": 5,
+      "canonical_key": "move:433",
+      "dummied": false,
+      "id": 433,
+      "knowable": true,
+      "name": "Trick Room",
+      "pp_ups": true,
+      "usable": true
+    },
+    "434": {
+      "base_pp": 5,
+      "canonical_key": "move:434",
+      "dummied": false,
+      "id": 434,
+      "knowable": true,
+      "name": "Draco Meteor",
+      "pp_ups": true,
+      "usable": true
+    },
+    "435": {
+      "base_pp": 15,
+      "canonical_key": "move:435",
+      "dummied": false,
+      "id": 435,
+      "knowable": true,
+      "name": "Discharge",
+      "pp_ups": true,
+      "usable": true
+    },
+    "436": {
+      "base_pp": 15,
+      "canonical_key": "move:436",
+      "dummied": false,
+      "id": 436,
+      "knowable": true,
+      "name": "Lava Plume",
+      "pp_ups": true,
+      "usable": true
+    },
+    "437": {
+      "base_pp": 5,
+      "canonical_key": "move:437",
+      "dummied": false,
+      "id": 437,
+      "knowable": true,
+      "name": "Leaf Storm",
+      "pp_ups": true,
+      "usable": true
+    },
+    "438": {
+      "base_pp": 10,
+      "canonical_key": "move:438",
+      "dummied": false,
+      "id": 438,
+      "knowable": true,
+      "name": "Power Whip",
+      "pp_ups": true,
+      "usable": true
+    },
+    "439": {
+      "base_pp": 5,
+      "canonical_key": "move:439",
+      "dummied": false,
+      "id": 439,
+      "knowable": true,
+      "name": "Rock Wrecker",
+      "pp_ups": true,
+      "usable": true
+    },
+    "44": {
+      "base_pp": 25,
+      "canonical_key": "move:44",
+      "dummied": false,
+      "id": 44,
+      "knowable": true,
+      "name": "Bite",
+      "pp_ups": true,
+      "usable": true
+    },
+    "440": {
+      "base_pp": 20,
+      "canonical_key": "move:440",
+      "dummied": false,
+      "id": 440,
+      "knowable": true,
+      "name": "Cross Poison",
+      "pp_ups": true,
+      "usable": true
+    },
+    "441": {
+      "base_pp": 5,
+      "canonical_key": "move:441",
+      "dummied": false,
+      "id": 441,
+      "knowable": true,
+      "name": "Gunk Shot",
+      "pp_ups": true,
+      "usable": true
+    },
+    "442": {
+      "base_pp": 15,
+      "canonical_key": "move:442",
+      "dummied": false,
+      "id": 442,
+      "knowable": true,
+      "name": "Iron Head",
+      "pp_ups": true,
+      "usable": true
+    },
+    "443": {
+      "base_pp": 20,
+      "canonical_key": "move:443",
+      "dummied": false,
+      "id": 443,
+      "knowable": true,
+      "name": "Magnet Bomb",
+      "pp_ups": true,
+      "usable": true
+    },
+    "444": {
+      "base_pp": 5,
+      "canonical_key": "move:444",
+      "dummied": false,
+      "id": 444,
+      "knowable": true,
+      "name": "Stone Edge",
+      "pp_ups": true,
+      "usable": true
+    },
+    "445": {
+      "base_pp": 20,
+      "canonical_key": "move:445",
+      "dummied": false,
+      "id": 445,
+      "knowable": true,
+      "name": "Captivate",
+      "pp_ups": true,
+      "usable": true
+    },
+    "446": {
+      "base_pp": 20,
+      "canonical_key": "move:446",
+      "dummied": false,
+      "id": 446,
+      "knowable": true,
+      "name": "Stealth Rock",
+      "pp_ups": true,
+      "usable": true
+    },
+    "447": {
+      "base_pp": 20,
+      "canonical_key": "move:447",
+      "dummied": false,
+      "id": 447,
+      "knowable": true,
+      "name": "Grass Knot",
+      "pp_ups": true,
+      "usable": true
+    },
+    "448": {
+      "base_pp": 20,
+      "canonical_key": "move:448",
+      "dummied": false,
+      "id": 448,
+      "knowable": true,
+      "name": "Chatter",
+      "pp_ups": true,
+      "usable": true
+    },
+    "449": {
+      "base_pp": 10,
+      "canonical_key": "move:449",
+      "dummied": false,
+      "id": 449,
+      "knowable": true,
+      "name": "Judgment",
+      "pp_ups": true,
+      "usable": true
+    },
+    "45": {
+      "base_pp": 40,
+      "canonical_key": "move:45",
+      "dummied": false,
+      "id": 45,
+      "knowable": true,
+      "name": "Growl",
+      "pp_ups": true,
+      "usable": true
+    },
+    "450": {
+      "base_pp": 20,
+      "canonical_key": "move:450",
+      "dummied": false,
+      "id": 450,
+      "knowable": true,
+      "name": "Bug Bite",
+      "pp_ups": true,
+      "usable": true
+    },
+    "451": {
+      "base_pp": 10,
+      "canonical_key": "move:451",
+      "dummied": false,
+      "id": 451,
+      "knowable": true,
+      "name": "Charge Beam",
+      "pp_ups": true,
+      "usable": true
+    },
+    "452": {
+      "base_pp": 15,
+      "canonical_key": "move:452",
+      "dummied": false,
+      "id": 452,
+      "knowable": true,
+      "name": "Wood Hammer",
+      "pp_ups": true,
+      "usable": true
+    },
+    "453": {
+      "base_pp": 20,
+      "canonical_key": "move:453",
+      "dummied": false,
+      "id": 453,
+      "knowable": true,
+      "name": "Aqua Jet",
+      "pp_ups": true,
+      "usable": true
+    },
+    "454": {
+      "base_pp": 15,
+      "canonical_key": "move:454",
+      "dummied": false,
+      "id": 454,
+      "knowable": true,
+      "name": "Attack Order",
+      "pp_ups": true,
+      "usable": true
+    },
+    "455": {
+      "base_pp": 10,
+      "canonical_key": "move:455",
+      "dummied": false,
+      "id": 455,
+      "knowable": true,
+      "name": "Defend Order",
+      "pp_ups": true,
+      "usable": true
+    },
+    "456": {
+      "base_pp": 10,
+      "canonical_key": "move:456",
+      "dummied": false,
+      "id": 456,
+      "knowable": true,
+      "name": "Heal Order",
+      "pp_ups": true,
+      "usable": true
+    },
+    "457": {
+      "base_pp": 5,
+      "canonical_key": "move:457",
+      "dummied": false,
+      "id": 457,
+      "knowable": true,
+      "name": "Head Smash",
+      "pp_ups": true,
+      "usable": true
+    },
+    "458": {
+      "base_pp": 10,
+      "canonical_key": "move:458",
+      "dummied": false,
+      "id": 458,
+      "knowable": true,
+      "name": "Double Hit",
+      "pp_ups": true,
+      "usable": true
+    },
+    "459": {
+      "base_pp": 5,
+      "canonical_key": "move:459",
+      "dummied": false,
+      "id": 459,
+      "knowable": true,
+      "name": "Roar of Time",
+      "pp_ups": true,
+      "usable": true
+    },
+    "46": {
+      "base_pp": 20,
+      "canonical_key": "move:46",
+      "dummied": false,
+      "id": 46,
+      "knowable": true,
+      "name": "Roar",
+      "pp_ups": true,
+      "usable": true
+    },
+    "460": {
+      "base_pp": 5,
+      "canonical_key": "move:460",
+      "dummied": false,
+      "id": 460,
+      "knowable": true,
+      "name": "Spacial Rend",
+      "pp_ups": true,
+      "usable": true
+    },
+    "461": {
+      "base_pp": 10,
+      "canonical_key": "move:461",
+      "dummied": false,
+      "id": 461,
+      "knowable": true,
+      "name": "Lunar Dance",
+      "pp_ups": true,
+      "usable": true
+    },
+    "462": {
+      "base_pp": 5,
+      "canonical_key": "move:462",
+      "dummied": false,
+      "id": 462,
+      "knowable": true,
+      "name": "Crush Grip",
+      "pp_ups": true,
+      "usable": true
+    },
+    "463": {
+      "base_pp": 5,
+      "canonical_key": "move:463",
+      "dummied": false,
+      "id": 463,
+      "knowable": true,
+      "name": "Magma Storm",
+      "pp_ups": true,
+      "usable": true
+    },
+    "464": {
+      "base_pp": 10,
+      "canonical_key": "move:464",
+      "dummied": false,
+      "id": 464,
+      "knowable": true,
+      "name": "Dark Void",
+      "pp_ups": true,
+      "usable": true
+    },
+    "465": {
+      "base_pp": 5,
+      "canonical_key": "move:465",
+      "dummied": false,
+      "id": 465,
+      "knowable": true,
+      "name": "Seed Flare",
+      "pp_ups": true,
+      "usable": true
+    },
+    "466": {
+      "base_pp": 5,
+      "canonical_key": "move:466",
+      "dummied": false,
+      "id": 466,
+      "knowable": true,
+      "name": "Ominous Wind",
+      "pp_ups": true,
+      "usable": true
+    },
+    "467": {
+      "base_pp": 5,
+      "canonical_key": "move:467",
+      "dummied": false,
+      "id": 467,
+      "knowable": true,
+      "name": "Shadow Force",
+      "pp_ups": true,
+      "usable": true
+    },
+    "468": {
+      "base_pp": 15,
+      "canonical_key": "move:468",
+      "dummied": false,
+      "id": 468,
+      "knowable": true,
+      "name": "Hone Claws",
+      "pp_ups": true,
+      "usable": true
+    },
+    "469": {
+      "base_pp": 10,
+      "canonical_key": "move:469",
+      "dummied": false,
+      "id": 469,
+      "knowable": true,
+      "name": "Wide Guard",
+      "pp_ups": true,
+      "usable": true
+    },
+    "47": {
+      "base_pp": 15,
+      "canonical_key": "move:47",
+      "dummied": false,
+      "id": 47,
+      "knowable": true,
+      "name": "Sing",
+      "pp_ups": true,
+      "usable": true
+    },
+    "470": {
+      "base_pp": 10,
+      "canonical_key": "move:470",
+      "dummied": false,
+      "id": 470,
+      "knowable": true,
+      "name": "Guard Split",
+      "pp_ups": true,
+      "usable": true
+    },
+    "471": {
+      "base_pp": 10,
+      "canonical_key": "move:471",
+      "dummied": false,
+      "id": 471,
+      "knowable": true,
+      "name": "Power Split",
+      "pp_ups": true,
+      "usable": true
+    },
+    "472": {
+      "base_pp": 10,
+      "canonical_key": "move:472",
+      "dummied": false,
+      "id": 472,
+      "knowable": true,
+      "name": "Wonder Room",
+      "pp_ups": true,
+      "usable": true
+    },
+    "473": {
+      "base_pp": 10,
+      "canonical_key": "move:473",
+      "dummied": false,
+      "id": 473,
+      "knowable": true,
+      "name": "Psyshock",
+      "pp_ups": true,
+      "usable": true
+    },
+    "474": {
+      "base_pp": 10,
+      "canonical_key": "move:474",
+      "dummied": false,
+      "id": 474,
+      "knowable": true,
+      "name": "Venoshock",
+      "pp_ups": true,
+      "usable": true
+    },
+    "475": {
+      "base_pp": 15,
+      "canonical_key": "move:475",
+      "dummied": false,
+      "id": 475,
+      "knowable": true,
+      "name": "Autotomize",
+      "pp_ups": true,
+      "usable": true
+    },
+    "476": {
+      "base_pp": 20,
+      "canonical_key": "move:476",
+      "dummied": false,
+      "id": 476,
+      "knowable": true,
+      "name": "Rage Powder",
+      "pp_ups": true,
+      "usable": true
+    },
+    "477": {
+      "base_pp": 15,
+      "canonical_key": "move:477",
+      "dummied": false,
+      "id": 477,
+      "knowable": true,
+      "name": "Telekinesis",
+      "pp_ups": true,
+      "usable": true
+    },
+    "478": {
+      "base_pp": 10,
+      "canonical_key": "move:478",
+      "dummied": false,
+      "id": 478,
+      "knowable": true,
+      "name": "Magic Room",
+      "pp_ups": true,
+      "usable": true
+    },
+    "479": {
+      "base_pp": 15,
+      "canonical_key": "move:479",
+      "dummied": false,
+      "id": 479,
+      "knowable": true,
+      "name": "Smack Down",
+      "pp_ups": true,
+      "usable": true
+    },
+    "48": {
+      "base_pp": 20,
+      "canonical_key": "move:48",
+      "dummied": false,
+      "id": 48,
+      "knowable": true,
+      "name": "Supersonic",
+      "pp_ups": true,
+      "usable": true
+    },
+    "480": {
+      "base_pp": 10,
+      "canonical_key": "move:480",
+      "dummied": false,
+      "id": 480,
+      "knowable": true,
+      "name": "Storm Throw",
+      "pp_ups": true,
+      "usable": true
+    },
+    "481": {
+      "base_pp": 15,
+      "canonical_key": "move:481",
+      "dummied": false,
+      "id": 481,
+      "knowable": true,
+      "name": "Flame Burst",
+      "pp_ups": true,
+      "usable": true
+    },
+    "482": {
+      "base_pp": 10,
+      "canonical_key": "move:482",
+      "dummied": false,
+      "id": 482,
+      "knowable": true,
+      "name": "Sludge Wave",
+      "pp_ups": true,
+      "usable": true
+    },
+    "483": {
+      "base_pp": 20,
+      "canonical_key": "move:483",
+      "dummied": false,
+      "id": 483,
+      "knowable": true,
+      "name": "Quiver Dance",
+      "pp_ups": true,
+      "usable": true
+    },
+    "484": {
+      "base_pp": 10,
+      "canonical_key": "move:484",
+      "dummied": false,
+      "id": 484,
+      "knowable": true,
+      "name": "Heavy Slam",
+      "pp_ups": true,
+      "usable": true
+    },
+    "485": {
+      "base_pp": 15,
+      "canonical_key": "move:485",
+      "dummied": false,
+      "id": 485,
+      "knowable": true,
+      "name": "Synchronoise",
+      "pp_ups": true,
+      "usable": true
+    },
+    "486": {
+      "base_pp": 10,
+      "canonical_key": "move:486",
+      "dummied": false,
+      "id": 486,
+      "knowable": true,
+      "name": "Electro Ball",
+      "pp_ups": true,
+      "usable": true
+    },
+    "487": {
+      "base_pp": 20,
+      "canonical_key": "move:487",
+      "dummied": false,
+      "id": 487,
+      "knowable": true,
+      "name": "Soak",
+      "pp_ups": true,
+      "usable": true
+    },
+    "488": {
+      "base_pp": 20,
+      "canonical_key": "move:488",
+      "dummied": false,
+      "id": 488,
+      "knowable": true,
+      "name": "Flame Charge",
+      "pp_ups": true,
+      "usable": true
+    },
+    "489": {
+      "base_pp": 20,
+      "canonical_key": "move:489",
+      "dummied": false,
+      "id": 489,
+      "knowable": true,
+      "name": "Coil",
+      "pp_ups": true,
+      "usable": true
+    },
+    "49": {
+      "base_pp": 20,
+      "canonical_key": "move:49",
+      "dummied": false,
+      "id": 49,
+      "knowable": true,
+      "name": "Sonic Boom",
+      "pp_ups": true,
+      "usable": true
+    },
+    "490": {
+      "base_pp": 20,
+      "canonical_key": "move:490",
+      "dummied": false,
+      "id": 490,
+      "knowable": true,
+      "name": "Low Sweep",
+      "pp_ups": true,
+      "usable": true
+    },
+    "491": {
+      "base_pp": 20,
+      "canonical_key": "move:491",
+      "dummied": false,
+      "id": 491,
+      "knowable": true,
+      "name": "Acid Spray",
+      "pp_ups": true,
+      "usable": true
+    },
+    "492": {
+      "base_pp": 15,
+      "canonical_key": "move:492",
+      "dummied": false,
+      "id": 492,
+      "knowable": true,
+      "name": "Foul Play",
+      "pp_ups": true,
+      "usable": true
+    },
+    "493": {
+      "base_pp": 15,
+      "canonical_key": "move:493",
+      "dummied": false,
+      "id": 493,
+      "knowable": true,
+      "name": "Simple Beam",
+      "pp_ups": true,
+      "usable": true
+    },
+    "494": {
+      "base_pp": 15,
+      "canonical_key": "move:494",
+      "dummied": false,
+      "id": 494,
+      "knowable": true,
+      "name": "Entrainment",
+      "pp_ups": true,
+      "usable": true
+    },
+    "495": {
+      "base_pp": 15,
+      "canonical_key": "move:495",
+      "dummied": false,
+      "id": 495,
+      "knowable": true,
+      "name": "After You",
+      "pp_ups": true,
+      "usable": true
+    },
+    "496": {
+      "base_pp": 15,
+      "canonical_key": "move:496",
+      "dummied": false,
+      "id": 496,
+      "knowable": true,
+      "name": "Round",
+      "pp_ups": true,
+      "usable": true
+    },
+    "497": {
+      "base_pp": 15,
+      "canonical_key": "move:497",
+      "dummied": false,
+      "id": 497,
+      "knowable": true,
+      "name": "Echoed Voice",
+      "pp_ups": true,
+      "usable": true
+    },
+    "498": {
+      "base_pp": 20,
+      "canonical_key": "move:498",
+      "dummied": false,
+      "id": 498,
+      "knowable": true,
+      "name": "Chip Away",
+      "pp_ups": true,
+      "usable": true
+    },
+    "499": {
+      "base_pp": 15,
+      "canonical_key": "move:499",
+      "dummied": false,
+      "id": 499,
+      "knowable": true,
+      "name": "Clear Smog",
+      "pp_ups": true,
+      "usable": true
+    },
+    "5": {
+      "base_pp": 20,
+      "canonical_key": "move:5",
+      "dummied": false,
+      "id": 5,
+      "knowable": true,
+      "name": "Mega Punch",
+      "pp_ups": true,
+      "usable": true
+    },
+    "50": {
+      "base_pp": 20,
+      "canonical_key": "move:50",
+      "dummied": false,
+      "id": 50,
+      "knowable": true,
+      "name": "Disable",
+      "pp_ups": true,
+      "usable": true
+    },
+    "500": {
+      "base_pp": 10,
+      "canonical_key": "move:500",
+      "dummied": false,
+      "id": 500,
+      "knowable": true,
+      "name": "Stored Power",
+      "pp_ups": true,
+      "usable": true
+    },
+    "501": {
+      "base_pp": 15,
+      "canonical_key": "move:501",
+      "dummied": false,
+      "id": 501,
+      "knowable": true,
+      "name": "Quick Guard",
+      "pp_ups": true,
+      "usable": true
+    },
+    "502": {
+      "base_pp": 15,
+      "canonical_key": "move:502",
+      "dummied": false,
+      "id": 502,
+      "knowable": true,
+      "name": "Ally Switch",
+      "pp_ups": true,
+      "usable": true
+    },
+    "503": {
+      "base_pp": 15,
+      "canonical_key": "move:503",
+      "dummied": false,
+      "id": 503,
+      "knowable": true,
+      "name": "Scald",
+      "pp_ups": true,
+      "usable": true
+    },
+    "504": {
+      "base_pp": 15,
+      "canonical_key": "move:504",
+      "dummied": false,
+      "id": 504,
+      "knowable": true,
+      "name": "Shell Smash",
+      "pp_ups": true,
+      "usable": true
+    },
+    "505": {
+      "base_pp": 10,
+      "canonical_key": "move:505",
+      "dummied": false,
+      "id": 505,
+      "knowable": true,
+      "name": "Heal Pulse",
+      "pp_ups": true,
+      "usable": true
+    },
+    "506": {
+      "base_pp": 10,
+      "canonical_key": "move:506",
+      "dummied": false,
+      "id": 506,
+      "knowable": true,
+      "name": "Hex",
+      "pp_ups": true,
+      "usable": true
+    },
+    "507": {
+      "base_pp": 10,
+      "canonical_key": "move:507",
+      "dummied": false,
+      "id": 507,
+      "knowable": true,
+      "name": "Sky Drop",
+      "pp_ups": true,
+      "usable": true
+    },
+    "508": {
+      "base_pp": 10,
+      "canonical_key": "move:508",
+      "dummied": false,
+      "id": 508,
+      "knowable": true,
+      "name": "Shift Gear",
+      "pp_ups": true,
+      "usable": true
+    },
+    "509": {
+      "base_pp": 10,
+      "canonical_key": "move:509",
+      "dummied": false,
+      "id": 509,
+      "knowable": true,
+      "name": "Circle Throw",
+      "pp_ups": true,
+      "usable": true
+    },
+    "51": {
+      "base_pp": 30,
+      "canonical_key": "move:51",
+      "dummied": false,
+      "id": 51,
+      "knowable": true,
+      "name": "Acid",
+      "pp_ups": true,
+      "usable": true
+    },
+    "510": {
+      "base_pp": 15,
+      "canonical_key": "move:510",
+      "dummied": false,
+      "id": 510,
+      "knowable": true,
+      "name": "Incinerate",
+      "pp_ups": true,
+      "usable": true
+    },
+    "511": {
+      "base_pp": 15,
+      "canonical_key": "move:511",
+      "dummied": false,
+      "id": 511,
+      "knowable": true,
+      "name": "Quash",
+      "pp_ups": true,
+      "usable": true
+    },
+    "512": {
+      "base_pp": 15,
+      "canonical_key": "move:512",
+      "dummied": false,
+      "id": 512,
+      "knowable": true,
+      "name": "Acrobatics",
+      "pp_ups": true,
+      "usable": true
+    },
+    "513": {
+      "base_pp": 15,
+      "canonical_key": "move:513",
+      "dummied": false,
+      "id": 513,
+      "knowable": true,
+      "name": "Reflect Type",
+      "pp_ups": true,
+      "usable": true
+    },
+    "514": {
+      "base_pp": 5,
+      "canonical_key": "move:514",
+      "dummied": false,
+      "id": 514,
+      "knowable": true,
+      "name": "Retaliate",
+      "pp_ups": true,
+      "usable": true
+    },
+    "515": {
+      "base_pp": 5,
+      "canonical_key": "move:515",
+      "dummied": false,
+      "id": 515,
+      "knowable": true,
+      "name": "Final Gambit",
+      "pp_ups": true,
+      "usable": true
+    },
+    "516": {
+      "base_pp": 15,
+      "canonical_key": "move:516",
+      "dummied": false,
+      "id": 516,
+      "knowable": true,
+      "name": "Bestow",
+      "pp_ups": true,
+      "usable": true
+    },
+    "517": {
+      "base_pp": 5,
+      "canonical_key": "move:517",
+      "dummied": false,
+      "id": 517,
+      "knowable": true,
+      "name": "Inferno",
+      "pp_ups": true,
+      "usable": true
+    },
+    "518": {
+      "base_pp": 10,
+      "canonical_key": "move:518",
+      "dummied": false,
+      "id": 518,
+      "knowable": true,
+      "name": "Water Pledge",
+      "pp_ups": true,
+      "usable": true
+    },
+    "519": {
+      "base_pp": 10,
+      "canonical_key": "move:519",
+      "dummied": false,
+      "id": 519,
+      "knowable": true,
+      "name": "Fire Pledge",
+      "pp_ups": true,
+      "usable": true
+    },
+    "52": {
+      "base_pp": 25,
+      "canonical_key": "move:52",
+      "dummied": false,
+      "id": 52,
+      "knowable": true,
+      "name": "Ember",
+      "pp_ups": true,
+      "usable": true
+    },
+    "520": {
+      "base_pp": 10,
+      "canonical_key": "move:520",
+      "dummied": false,
+      "id": 520,
+      "knowable": true,
+      "name": "Grass Pledge",
+      "pp_ups": true,
+      "usable": true
+    },
+    "521": {
+      "base_pp": 20,
+      "canonical_key": "move:521",
+      "dummied": false,
+      "id": 521,
+      "knowable": true,
+      "name": "Volt Switch",
+      "pp_ups": true,
+      "usable": true
+    },
+    "522": {
+      "base_pp": 20,
+      "canonical_key": "move:522",
+      "dummied": false,
+      "id": 522,
+      "knowable": true,
+      "name": "Struggle Bug",
+      "pp_ups": true,
+      "usable": true
+    },
+    "523": {
+      "base_pp": 20,
+      "canonical_key": "move:523",
+      "dummied": false,
+      "id": 523,
+      "knowable": true,
+      "name": "Bulldoze",
+      "pp_ups": true,
+      "usable": true
+    },
+    "524": {
+      "base_pp": 10,
+      "canonical_key": "move:524",
+      "dummied": false,
+      "id": 524,
+      "knowable": true,
+      "name": "Frost Breath",
+      "pp_ups": true,
+      "usable": true
+    },
+    "525": {
+      "base_pp": 10,
+      "canonical_key": "move:525",
+      "dummied": false,
+      "id": 525,
+      "knowable": true,
+      "name": "Dragon Tail",
+      "pp_ups": true,
+      "usable": true
+    },
+    "526": {
+      "base_pp": 30,
+      "canonical_key": "move:526",
+      "dummied": false,
+      "id": 526,
+      "knowable": true,
+      "name": "Work Up",
+      "pp_ups": true,
+      "usable": true
+    },
+    "527": {
+      "base_pp": 15,
+      "canonical_key": "move:527",
+      "dummied": false,
+      "id": 527,
+      "knowable": true,
+      "name": "Electroweb",
+      "pp_ups": true,
+      "usable": true
+    },
+    "528": {
+      "base_pp": 15,
+      "canonical_key": "move:528",
+      "dummied": false,
+      "id": 528,
+      "knowable": true,
+      "name": "Wild Charge",
+      "pp_ups": true,
+      "usable": true
+    },
+    "529": {
+      "base_pp": 10,
+      "canonical_key": "move:529",
+      "dummied": false,
+      "id": 529,
+      "knowable": true,
+      "name": "Drill Run",
+      "pp_ups": true,
+      "usable": true
+    },
+    "53": {
+      "base_pp": 15,
+      "canonical_key": "move:53",
+      "dummied": false,
+      "id": 53,
+      "knowable": true,
+      "name": "Flamethrower",
+      "pp_ups": true,
+      "usable": true
+    },
+    "530": {
+      "base_pp": 15,
+      "canonical_key": "move:530",
+      "dummied": false,
+      "id": 530,
+      "knowable": true,
+      "name": "Dual Chop",
+      "pp_ups": true,
+      "usable": true
+    },
+    "531": {
+      "base_pp": 25,
+      "canonical_key": "move:531",
+      "dummied": false,
+      "id": 531,
+      "knowable": true,
+      "name": "Heart Stamp",
+      "pp_ups": true,
+      "usable": true
+    },
+    "532": {
+      "base_pp": 10,
+      "canonical_key": "move:532",
+      "dummied": false,
+      "id": 532,
+      "knowable": true,
+      "name": "Horn Leech",
+      "pp_ups": true,
+      "usable": true
+    },
+    "533": {
+      "base_pp": 20,
+      "canonical_key": "move:533",
+      "dummied": false,
+      "id": 533,
+      "knowable": true,
+      "name": "Sacred Sword",
+      "pp_ups": true,
+      "usable": true
+    },
+    "534": {
+      "base_pp": 10,
+      "canonical_key": "move:534",
+      "dummied": false,
+      "id": 534,
+      "knowable": true,
+      "name": "Razor Shell",
+      "pp_ups": true,
+      "usable": true
+    },
+    "535": {
+      "base_pp": 10,
+      "canonical_key": "move:535",
+      "dummied": false,
+      "id": 535,
+      "knowable": true,
+      "name": "Heat Crash",
+      "pp_ups": true,
+      "usable": true
+    },
+    "536": {
+      "base_pp": 10,
+      "canonical_key": "move:536",
+      "dummied": false,
+      "id": 536,
+      "knowable": true,
+      "name": "Leaf Tornado",
+      "pp_ups": true,
+      "usable": true
+    },
+    "537": {
+      "base_pp": 20,
+      "canonical_key": "move:537",
+      "dummied": false,
+      "id": 537,
+      "knowable": true,
+      "name": "Steamroller",
+      "pp_ups": true,
+      "usable": true
+    },
+    "538": {
+      "base_pp": 10,
+      "canonical_key": "move:538",
+      "dummied": false,
+      "id": 538,
+      "knowable": true,
+      "name": "Cotton Guard",
+      "pp_ups": true,
+      "usable": true
+    },
+    "539": {
+      "base_pp": 10,
+      "canonical_key": "move:539",
+      "dummied": false,
+      "id": 539,
+      "knowable": true,
+      "name": "Night Daze",
+      "pp_ups": true,
+      "usable": true
+    },
+    "54": {
+      "base_pp": 30,
+      "canonical_key": "move:54",
+      "dummied": false,
+      "id": 54,
+      "knowable": true,
+      "name": "Mist",
+      "pp_ups": true,
+      "usable": true
+    },
+    "540": {
+      "base_pp": 10,
+      "canonical_key": "move:540",
+      "dummied": false,
+      "id": 540,
+      "knowable": true,
+      "name": "Psystrike",
+      "pp_ups": true,
+      "usable": true
+    },
+    "541": {
+      "base_pp": 10,
+      "canonical_key": "move:541",
+      "dummied": false,
+      "id": 541,
+      "knowable": true,
+      "name": "Tail Slap",
+      "pp_ups": true,
+      "usable": true
+    },
+    "542": {
+      "base_pp": 10,
+      "canonical_key": "move:542",
+      "dummied": false,
+      "id": 542,
+      "knowable": true,
+      "name": "Hurricane",
+      "pp_ups": true,
+      "usable": true
+    },
+    "543": {
+      "base_pp": 15,
+      "canonical_key": "move:543",
+      "dummied": false,
+      "id": 543,
+      "knowable": true,
+      "name": "Head Charge",
+      "pp_ups": true,
+      "usable": true
+    },
+    "544": {
+      "base_pp": 15,
+      "canonical_key": "move:544",
+      "dummied": false,
+      "id": 544,
+      "knowable": true,
+      "name": "Gear Grind",
+      "pp_ups": true,
+      "usable": true
+    },
+    "545": {
+      "base_pp": 5,
+      "canonical_key": "move:545",
+      "dummied": false,
+      "id": 545,
+      "knowable": true,
+      "name": "Searing Shot",
+      "pp_ups": true,
+      "usable": true
+    },
+    "546": {
+      "base_pp": 5,
+      "canonical_key": "move:546",
+      "dummied": false,
+      "id": 546,
+      "knowable": true,
+      "name": "Techno Blast",
+      "pp_ups": true,
+      "usable": true
+    },
+    "547": {
+      "base_pp": 10,
+      "canonical_key": "move:547",
+      "dummied": false,
+      "id": 547,
+      "knowable": true,
+      "name": "Relic Song",
+      "pp_ups": true,
+      "usable": true
+    },
+    "548": {
+      "base_pp": 10,
+      "canonical_key": "move:548",
+      "dummied": false,
+      "id": 548,
+      "knowable": true,
+      "name": "Secret Sword",
+      "pp_ups": true,
+      "usable": true
+    },
+    "549": {
+      "base_pp": 10,
+      "canonical_key": "move:549",
+      "dummied": false,
+      "id": 549,
+      "knowable": true,
+      "name": "Glaciate",
+      "pp_ups": true,
+      "usable": true
+    },
+    "55": {
+      "base_pp": 25,
+      "canonical_key": "move:55",
+      "dummied": false,
+      "id": 55,
+      "knowable": true,
+      "name": "Water Gun",
+      "pp_ups": true,
+      "usable": true
+    },
+    "550": {
+      "base_pp": 5,
+      "canonical_key": "move:550",
+      "dummied": false,
+      "id": 550,
+      "knowable": true,
+      "name": "Bolt Strike",
+      "pp_ups": true,
+      "usable": true
+    },
+    "551": {
+      "base_pp": 5,
+      "canonical_key": "move:551",
+      "dummied": false,
+      "id": 551,
+      "knowable": true,
+      "name": "Blue Flare",
+      "pp_ups": true,
+      "usable": true
+    },
+    "552": {
+      "base_pp": 10,
+      "canonical_key": "move:552",
+      "dummied": false,
+      "id": 552,
+      "knowable": true,
+      "name": "Fiery Dance",
+      "pp_ups": true,
+      "usable": true
+    },
+    "553": {
+      "base_pp": 5,
+      "canonical_key": "move:553",
+      "dummied": false,
+      "id": 553,
+      "knowable": true,
+      "name": "Freeze Shock",
+      "pp_ups": true,
+      "usable": true
+    },
+    "554": {
+      "base_pp": 5,
+      "canonical_key": "move:554",
+      "dummied": false,
+      "id": 554,
+      "knowable": true,
+      "name": "Ice Burn",
+      "pp_ups": true,
+      "usable": true
+    },
+    "555": {
+      "base_pp": 15,
+      "canonical_key": "move:555",
+      "dummied": false,
+      "id": 555,
+      "knowable": true,
+      "name": "Snarl",
+      "pp_ups": true,
+      "usable": true
+    },
+    "556": {
+      "base_pp": 10,
+      "canonical_key": "move:556",
+      "dummied": false,
+      "id": 556,
+      "knowable": true,
+      "name": "Icicle Crash",
+      "pp_ups": true,
+      "usable": true
+    },
+    "557": {
+      "base_pp": 5,
+      "canonical_key": "move:557",
+      "dummied": false,
+      "id": 557,
+      "knowable": true,
+      "name": "V-create",
+      "pp_ups": true,
+      "usable": true
+    },
+    "558": {
+      "base_pp": 5,
+      "canonical_key": "move:558",
+      "dummied": false,
+      "id": 558,
+      "knowable": true,
+      "name": "Fusion Flare",
+      "pp_ups": true,
+      "usable": true
+    },
+    "559": {
+      "base_pp": 5,
+      "canonical_key": "move:559",
+      "dummied": false,
+      "id": 559,
+      "knowable": true,
+      "name": "Fusion Bolt",
+      "pp_ups": true,
+      "usable": true
+    },
+    "56": {
+      "base_pp": 5,
+      "canonical_key": "move:56",
+      "dummied": false,
+      "id": 56,
+      "knowable": true,
+      "name": "Hydro Pump",
+      "pp_ups": true,
+      "usable": true
+    },
+    "57": {
+      "base_pp": 15,
+      "canonical_key": "move:57",
+      "dummied": false,
+      "id": 57,
+      "knowable": true,
+      "name": "Surf",
+      "pp_ups": true,
+      "usable": true
+    },
+    "58": {
+      "base_pp": 10,
+      "canonical_key": "move:58",
+      "dummied": false,
+      "id": 58,
+      "knowable": true,
+      "name": "Ice Beam",
+      "pp_ups": true,
+      "usable": true
+    },
+    "59": {
+      "base_pp": 5,
+      "canonical_key": "move:59",
+      "dummied": false,
+      "id": 59,
+      "knowable": true,
+      "name": "Blizzard",
+      "pp_ups": true,
+      "usable": true
+    },
+    "6": {
+      "base_pp": 20,
+      "canonical_key": "move:6",
+      "dummied": false,
+      "id": 6,
+      "knowable": true,
+      "name": "Pay Day",
+      "pp_ups": true,
+      "usable": true
+    },
+    "60": {
+      "base_pp": 20,
+      "canonical_key": "move:60",
+      "dummied": false,
+      "id": 60,
+      "knowable": true,
+      "name": "Psybeam",
+      "pp_ups": true,
+      "usable": true
+    },
+    "61": {
+      "base_pp": 20,
+      "canonical_key": "move:61",
+      "dummied": false,
+      "id": 61,
+      "knowable": true,
+      "name": "Bubble Beam",
+      "pp_ups": true,
+      "usable": true
+    },
+    "62": {
+      "base_pp": 20,
+      "canonical_key": "move:62",
+      "dummied": false,
+      "id": 62,
+      "knowable": true,
+      "name": "Aurora Beam",
+      "pp_ups": true,
+      "usable": true
+    },
+    "63": {
+      "base_pp": 5,
+      "canonical_key": "move:63",
+      "dummied": false,
+      "id": 63,
+      "knowable": true,
+      "name": "Hyper Beam",
+      "pp_ups": true,
+      "usable": true
+    },
+    "64": {
+      "base_pp": 35,
+      "canonical_key": "move:64",
+      "dummied": false,
+      "id": 64,
+      "knowable": true,
+      "name": "Peck",
+      "pp_ups": true,
+      "usable": true
+    },
+    "65": {
+      "base_pp": 20,
+      "canonical_key": "move:65",
+      "dummied": false,
+      "id": 65,
+      "knowable": true,
+      "name": "Drill Peck",
+      "pp_ups": true,
+      "usable": true
+    },
+    "66": {
+      "base_pp": 25,
+      "canonical_key": "move:66",
+      "dummied": false,
+      "id": 66,
+      "knowable": true,
+      "name": "Submission",
+      "pp_ups": true,
+      "usable": true
+    },
+    "67": {
+      "base_pp": 20,
+      "canonical_key": "move:67",
+      "dummied": false,
+      "id": 67,
+      "knowable": true,
+      "name": "Low Kick",
+      "pp_ups": true,
+      "usable": true
+    },
+    "68": {
+      "base_pp": 20,
+      "canonical_key": "move:68",
+      "dummied": false,
+      "id": 68,
+      "knowable": true,
+      "name": "Counter",
+      "pp_ups": true,
+      "usable": true
+    },
+    "69": {
+      "base_pp": 20,
+      "canonical_key": "move:69",
+      "dummied": false,
+      "id": 69,
+      "knowable": true,
+      "name": "Seismic Toss",
+      "pp_ups": true,
+      "usable": true
+    },
+    "7": {
+      "base_pp": 15,
+      "canonical_key": "move:7",
+      "dummied": false,
+      "id": 7,
+      "knowable": true,
+      "name": "Fire Punch",
+      "pp_ups": true,
+      "usable": true
+    },
+    "70": {
+      "base_pp": 15,
+      "canonical_key": "move:70",
+      "dummied": false,
+      "id": 70,
+      "knowable": true,
+      "name": "Strength",
+      "pp_ups": true,
+      "usable": true
+    },
+    "71": {
+      "base_pp": 25,
+      "canonical_key": "move:71",
+      "dummied": false,
+      "id": 71,
+      "knowable": true,
+      "name": "Absorb",
+      "pp_ups": true,
+      "usable": true
+    },
+    "72": {
+      "base_pp": 15,
+      "canonical_key": "move:72",
+      "dummied": false,
+      "id": 72,
+      "knowable": true,
+      "name": "Mega Drain",
+      "pp_ups": true,
+      "usable": true
+    },
+    "73": {
+      "base_pp": 10,
+      "canonical_key": "move:73",
+      "dummied": false,
+      "id": 73,
+      "knowable": true,
+      "name": "Leech Seed",
+      "pp_ups": true,
+      "usable": true
+    },
+    "74": {
+      "base_pp": 40,
+      "canonical_key": "move:74",
+      "dummied": false,
+      "id": 74,
+      "knowable": true,
+      "name": "Growth",
+      "pp_ups": true,
+      "usable": true
+    },
+    "75": {
+      "base_pp": 25,
+      "canonical_key": "move:75",
+      "dummied": false,
+      "id": 75,
+      "knowable": true,
+      "name": "Razor Leaf",
+      "pp_ups": true,
+      "usable": true
+    },
+    "76": {
+      "base_pp": 10,
+      "canonical_key": "move:76",
+      "dummied": false,
+      "id": 76,
+      "knowable": true,
+      "name": "Solar Beam",
+      "pp_ups": true,
+      "usable": true
+    },
+    "77": {
+      "base_pp": 35,
+      "canonical_key": "move:77",
+      "dummied": false,
+      "id": 77,
+      "knowable": true,
+      "name": "Poison Powder",
+      "pp_ups": true,
+      "usable": true
+    },
+    "78": {
+      "base_pp": 30,
+      "canonical_key": "move:78",
+      "dummied": false,
+      "id": 78,
+      "knowable": true,
+      "name": "Stun Spore",
+      "pp_ups": true,
+      "usable": true
+    },
+    "79": {
+      "base_pp": 15,
+      "canonical_key": "move:79",
+      "dummied": false,
+      "id": 79,
+      "knowable": true,
+      "name": "Sleep Powder",
+      "pp_ups": true,
+      "usable": true
+    },
+    "8": {
+      "base_pp": 15,
+      "canonical_key": "move:8",
+      "dummied": false,
+      "id": 8,
+      "knowable": true,
+      "name": "Ice Punch",
+      "pp_ups": true,
+      "usable": true
+    },
+    "80": {
+      "base_pp": 10,
+      "canonical_key": "move:80",
+      "dummied": false,
+      "id": 80,
+      "knowable": true,
+      "name": "Petal Dance",
+      "pp_ups": true,
+      "usable": true
+    },
+    "81": {
+      "base_pp": 40,
+      "canonical_key": "move:81",
+      "dummied": false,
+      "id": 81,
+      "knowable": true,
+      "name": "String Shot",
+      "pp_ups": true,
+      "usable": true
+    },
+    "82": {
+      "base_pp": 10,
+      "canonical_key": "move:82",
+      "dummied": false,
+      "id": 82,
+      "knowable": true,
+      "name": "Dragon Rage",
+      "pp_ups": true,
+      "usable": true
+    },
+    "83": {
+      "base_pp": 15,
+      "canonical_key": "move:83",
+      "dummied": false,
+      "id": 83,
+      "knowable": true,
+      "name": "Fire Spin",
+      "pp_ups": true,
+      "usable": true
+    },
+    "84": {
+      "base_pp": 30,
+      "canonical_key": "move:84",
+      "dummied": false,
+      "id": 84,
+      "knowable": true,
+      "name": "Thunder Shock",
+      "pp_ups": true,
+      "usable": true
+    },
+    "85": {
+      "base_pp": 15,
+      "canonical_key": "move:85",
+      "dummied": false,
+      "id": 85,
+      "knowable": true,
+      "name": "Thunderbolt",
+      "pp_ups": true,
+      "usable": true
+    },
+    "86": {
+      "base_pp": 20,
+      "canonical_key": "move:86",
+      "dummied": false,
+      "id": 86,
+      "knowable": true,
+      "name": "Thunder Wave",
+      "pp_ups": true,
+      "usable": true
+    },
+    "87": {
+      "base_pp": 10,
+      "canonical_key": "move:87",
+      "dummied": false,
+      "id": 87,
+      "knowable": true,
+      "name": "Thunder",
+      "pp_ups": true,
+      "usable": true
+    },
+    "88": {
+      "base_pp": 15,
+      "canonical_key": "move:88",
+      "dummied": false,
+      "id": 88,
+      "knowable": true,
+      "name": "Rock Throw",
+      "pp_ups": true,
+      "usable": true
+    },
+    "89": {
+      "base_pp": 10,
+      "canonical_key": "move:89",
+      "dummied": false,
+      "id": 89,
+      "knowable": true,
+      "name": "Earthquake",
+      "pp_ups": true,
+      "usable": true
+    },
+    "9": {
+      "base_pp": 15,
+      "canonical_key": "move:9",
+      "dummied": false,
+      "id": 9,
+      "knowable": true,
+      "name": "Thunder Punch",
+      "pp_ups": true,
+      "usable": true
+    },
+    "90": {
+      "base_pp": 5,
+      "canonical_key": "move:90",
+      "dummied": false,
+      "id": 90,
+      "knowable": true,
+      "name": "Fissure",
+      "pp_ups": true,
+      "usable": true
+    },
+    "91": {
+      "base_pp": 10,
+      "canonical_key": "move:91",
+      "dummied": false,
+      "id": 91,
+      "knowable": true,
+      "name": "Dig",
+      "pp_ups": true,
+      "usable": true
+    },
+    "92": {
+      "base_pp": 10,
+      "canonical_key": "move:92",
+      "dummied": false,
+      "id": 92,
+      "knowable": true,
+      "name": "Toxic",
+      "pp_ups": true,
+      "usable": true
+    },
+    "93": {
+      "base_pp": 25,
+      "canonical_key": "move:93",
+      "dummied": false,
+      "id": 93,
+      "knowable": true,
+      "name": "Confusion",
+      "pp_ups": true,
+      "usable": true
+    },
+    "94": {
+      "base_pp": 10,
+      "canonical_key": "move:94",
+      "dummied": false,
+      "id": 94,
+      "knowable": true,
+      "name": "Psychic",
+      "pp_ups": true,
+      "usable": true
+    },
+    "95": {
+      "base_pp": 20,
+      "canonical_key": "move:95",
+      "dummied": false,
+      "id": 95,
+      "knowable": true,
+      "name": "Hypnosis",
+      "pp_ups": true,
+      "usable": true
+    },
+    "96": {
+      "base_pp": 40,
+      "canonical_key": "move:96",
+      "dummied": false,
+      "id": 96,
+      "knowable": true,
+      "name": "Meditate",
+      "pp_ups": true,
+      "usable": true
+    },
+    "97": {
+      "base_pp": 30,
+      "canonical_key": "move:97",
+      "dummied": false,
+      "id": 97,
+      "knowable": true,
+      "name": "Agility",
+      "pp_ups": true,
+      "usable": true
+    },
+    "98": {
+      "base_pp": 30,
+      "canonical_key": "move:98",
+      "dummied": false,
+      "id": 98,
+      "knowable": true,
+      "name": "Quick Attack",
+      "pp_ups": true,
+      "usable": true
+    },
+    "99": {
+      "base_pp": 20,
+      "canonical_key": "move:99",
+      "dummied": false,
+      "id": 99,
+      "knowable": true,
+      "name": "Rage",
+      "pp_ups": true,
+      "usable": true
+    }
+  },
+  "schema_version": 1
+}

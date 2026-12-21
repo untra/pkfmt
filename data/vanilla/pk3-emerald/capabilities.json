@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../schemas/vanilla-v1/capabilities.schema.json",
+  "entries": {
+    "ability_encoding": "personal-slot",
+    "format": "pk3",
+    "gender_encoding": "pid",
+    "generation": 3,
+    "hidden_ability": false,
+    "maximums": {
+      "ability": 77,
+      "ball": 12,
+      "ev": 255,
+      "item": 376,
+      "iv": 31,
+      "move": 354,
+      "species": 386
+    },
+    "nature_encoding": "pid",
+    "nickname_length": 10,
+    "ruleset": "emerald",
+    "stored_size": 80,
+    "trainer_name_length": 7
+  },
+  "schema_version": 1
+}

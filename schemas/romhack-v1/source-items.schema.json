@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flipper-pokemon.local/schemas/romhack-v1/source-items.schema.json",
+  "title": "source-items",
+  "description": "Source item catalog, including the single empty item. Ball rows are also covered by the ball map. This file does not certify learnsets or encounter legality.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "description": "Document contract version. Only the const is valid for this schema file.",
+      "const": 1
+    },
+    "entries": {
+      "description": "Source items. Encoded ids are unique. Exactly one entry has kind empty.",
+      "type": "object",
+      "propertyNames": {
+        "description": "Stable entry key. A letter, then lowercase letters, digits, underscore, dot, or hyphen. Display names are not keys.",
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_.-]*$"
+      },
+      "additionalProperties": {
+        "description": "One source item.",
+        "type": "object",
+        "properties": {
+          "name": {
+            "description": "Display name from the source ROM.",
+            "type": "string",
+            "minLength": 1
+          },
+          "encoded_id": {
+            "description": "Item id in the source ROM.",
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 4294967295
+          },
+          "kind": {
+            "description": "item: an item that is not a ball, mail, or key item. ball: a caught-ball item; it must also appear in the ball map. Caught-ball identity is separate from the held-item id. mail: mail. Holding mail blocks the link from starting. key: a key item. empty: the single empty item, encoded id 0.",
+            "enum": [
+              "item",
+              "ball",
+              "mail",
+              "key",
+              "empty"
+            ]
+          }
+        },
+        "required": [
+          "name",
+          "encoded_id",
+          "kind"
+        ],
+        "additionalProperties": false
+      },
+      "minProperties": 1
+    },
+    "$schema": {
+      "description": "Optional editor pointer to this schema. Use the canonical $id or a relative path ending in schemas/romhack-v1/source-items.schema.json. The validator reads the bundled file and does not fetch the URL.",
+      "anyOf": [
+        {
+          "const": "https://flipper-pokemon.local/schemas/romhack-v1/source-items.schema.json"
+        },
+        {
+          "type": "string",
+          "pattern": "(^|/)schemas/romhack\\-v1/source\\-items\\.schema\\.json$"
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "entries"
+  ],
+  "additionalProperties": false
+}

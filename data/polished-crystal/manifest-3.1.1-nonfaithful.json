@@ -1,0 +1,66 @@
+{
+ "$schema": "../../schemas/romhack-v2/manifest.schema.json",
+ "catalogs": {
+  "abilities": "source/3.1.1-faithful/abilities.json",
+  "items": "source/3.1.1-nonfaithful/items.json",
+  "locations": "source/3.1.1-faithful/locations.json",
+  "moves": "source/3.1.1-nonfaithful/moves.json",
+  "species_forms": "source/3.1.1-nonfaithful/species-forms.json"
+ },
+ "files": {
+  "source/3.1.1-faithful/abilities.json": "57084762c225e6b225cc1f522d55f5212d2c643112fb26922c76d393a05c3410",
+  "source/3.1.1-faithful/locations.json": "bf420049c4529e1b5e6f5d367a3dbc2599c1386e886c10d85a6307914c77f157",
+  "source/3.1.1-nonfaithful/items.json": "0e54597db0183ccd1096e5f76d02a046ed5992725db5e48f1eeb02596e6157c9",
+  "source/3.1.1-nonfaithful/moves.json": "0fcae849434eed4b75a7ad68e9c0e04a1273794c884e59f1a25e8a24063b42e1",
+  "source/3.1.1-nonfaithful/species-forms.json": "0e23e8137a9b1bb8b59fb62ddcb3f7da08e636cdbc391de59409745174edcc62",
+  "targets/3.1.1-faithful/pk3/balls.json": "ea618470ade9c7d2178e8bce9011a4e630cab841310c69a2460e30398a85853b",
+  "targets/3.1.1-faithful/pk3/locations.json": "e892cbd7eb6d30eb459a7154585c58ba4da4508387b10809796ced6dca484cee",
+  "targets/3.1.1-faithful/pk3/policy.json": "47bc207cc4185ba0375afcfc5e5f448d6cd4ef6143da534644770d4995b84d6a",
+  "targets/3.1.1-faithful/pk3/species-forms.json": "c0575dff5452b5b4dad9e348b4fb9e6115c35f7f084f22866a9fb881fe6d7249",
+  "targets/3.1.1-faithful/pk4/balls.json": "1d786580571f3c1e6e770ef01128a64bb8883408a37be6d1481675f59850c5f7",
+  "targets/3.1.1-faithful/pk4/locations.json": "cfe8821171670b9cbc7b7f4cee355085cde47e7eb9bcf50c8fa5c5f5b7ac0930",
+  "targets/3.1.1-faithful/pk4/policy.json": "83f400b382a200dc5465e6f186bc536a937b5e027fb83ba49b9b62d8958be0d2",
+  "targets/3.1.1-faithful/pk4/species-forms.json": "c6e9fb7bfcddc9c0228a2452c30ce23f3e68b7c096b62093fced61ca2e8aaa24",
+  "targets/3.1.1-faithful/pk5/locations.json": "e1e8665349c93eecfdff6ab330ea2db6d6dd44415325f132b8cc6a5d5ca1f1a8",
+  "targets/3.1.1-faithful/pk5/policy.json": "403b8333f0bd11a21d90f8cf311b5dad963157ebc10ee5610abbc9314a0dc081",
+  "targets/3.1.1-nonfaithful/pk3/abilities.json": "90590249a80b763ef50f566eb04643e47763b6b073d6bdf399cabc20d0ec00ee",
+  "targets/3.1.1-nonfaithful/pk3/items.json": "f78226a6d888aabe4a9dd9a5ffb9e903290bd285a543803f1a0c2b34bedc2ab9",
+  "targets/3.1.1-nonfaithful/pk3/moves.json": "aa0e2195d645ed7d7b590c9723dd2925216efec1bdd7d7fce3c757c9254af446",
+  "targets/3.1.1-nonfaithful/pk3/target.json": "515dd46285107d187a045a2146dca07014eb1e7ac4a36ca4bf5ce748950078d9",
+  "targets/3.1.1-nonfaithful/pk4/abilities.json": "9750194076c71f121976154571d4d6b4fec861fa3c06d99d93c8ea6d775c1363",
+  "targets/3.1.1-nonfaithful/pk4/items.json": "adeb4dcc837af6ba6fa6c5c0b7586a423bd7454b8078878365a4e925333450ee",
+  "targets/3.1.1-nonfaithful/pk4/moves.json": "ceed75b65f2aad94693b66503c60accc823990f3eb63e665436430da25c4ea3e",
+  "targets/3.1.1-nonfaithful/pk4/target.json": "afa29f1922d41a3d05c07e50feca784c16fe96c2c811948db34b7fcc78d3b676",
+  "targets/3.1.1-nonfaithful/pk5/abilities.json": "3f892a64155fd4ebd37e92b443696f044b2871281622604cda3845d857e51c4f",
+  "targets/3.1.1-nonfaithful/pk5/items.json": "fbc91009b5d6bee3e87bfc7f9d132311611504c5b0a65065546c547869263c06",
+  "targets/3.1.1-nonfaithful/pk5/moves.json": "4e7f13d820967243ec3922b55fea7c5223d74a4c99341e770c8b665bee62336c",
+  "targets/3.1.1-nonfaithful/pk5/target.json": "113cf063348e503f91943eb611312ba1f7e9f05bfe21c924d2b313c30cbfc67e"
+ },
+ "outputs": {
+  "pk3": "targets/3.1.1-nonfaithful/pk3/target.json",
+  "pk4": "targets/3.1.1-nonfaithful/pk4/target.json",
+  "pk5": "targets/3.1.1-nonfaithful/pk5/target.json"
+ },
+ "pack_id": "polished-crystal-3.1.1-nonfaithful",
+ "pack_revision": 2,
+ "schema_version": 2,
+ "source": {
+  "compatibility": [
+   {
+    "game_id": 2,
+    "link_version": 2,
+    "minimum_link_version": 2
+   }
+  ],
+  "decoder_id": "pkpc-party-v1",
+  "hack_id": "polished-crystal",
+  "provenance": {
+   "license": "Polished Crystal license; see the upstream repository",
+   "notes": "Pinned tag. A link pair selects this representative and does not prove an unpinned build.",
+   "repository": "https://github.com/Rangi42/polishedcrystal",
+   "revision": "77da69ffb3c6e952bba65435862709f65b26ed58"
+  },
+  "release": "3.1.1",
+  "variant": "nonfaithful"
+ }
+}

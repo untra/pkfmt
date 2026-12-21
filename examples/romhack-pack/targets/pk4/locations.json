@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../../schemas/romhack-v2/map-locations.schema.json",
+  "schema_version": 2,
+  "entries": {
+    "new-bark": {
+      "action": "map",
+      "destination": {
+        "id": 126
+      }
+    },
+    "moon-grove": {
+      "action": "fallback",
+      "destination": {
+        "id": 3002
+      },
+      "reason": "Hack-only location; use Faraway place"
+    }
+  }
+}

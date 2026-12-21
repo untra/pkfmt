@@ -1,0 +1,189 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flipper-pokemon.local/schemas/romhack-v1/manifest.schema.json",
+  "title": "manifest",
+  "description": "Pack manifest for one ROM-hack release and variant. It names the source catalogs, the declared export targets, and the SHA-256 of every referenced file. The manifest hash is not listed inside the file.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "description": "Document contract version. Only the const is valid for this schema file.",
+      "const": 1
+    },
+    "pack_id": {
+      "description": "Stable lowercase id for this release and variant. It is not the ROM hack's display name.",
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_.-]*$"
+    },
+    "pack_revision": {
+      "description": "Positive integer the author increments when this pack's documents change. Separate from the ROM release and from schema_version.",
+      "type": "integer",
+      "minimum": 1
+    },
+    "source": {
+      "description": "Which ROM release and decoder this pack describes.",
+      "type": "object",
+      "properties": {
+        "hack_id": {
+          "description": "Stable lowercase id of the ROM hack, shared by its releases and variants.",
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_.-]*$"
+        },
+        "release": {
+          "description": "ROM release label, such as 3.2.1. Not a pack revision.",
+          "type": "string",
+          "minLength": 1
+        },
+        "variant": {
+          "description": "Build variant, such as faithful or nonfaithful.",
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_.-]*$"
+        },
+        "decoder_id": {
+          "description": "Packed-record contract the host decoder implements, such as pkpc-party-v1. A JSON pack cannot define a new layout.",
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_.-]*$"
+        },
+        "compatibility": {
+          "description": "Optional link-protocol tuples this pack was checked against. Evidence about the link, not proof of an unlisted ROM build.",
+          "type": "array",
+          "items": {
+            "description": "One verified link tuple.",
+            "type": "object",
+            "properties": {
+              "link_version": {
+                "description": "Link version this ROM advertises.",
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 65535
+              },
+              "minimum_link_version": {
+                "description": "Oldest peer link version this ROM still accepts.",
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 65535
+              },
+              "game_id": {
+                "description": "Link game id for this variant.",
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 65535
+              }
+            },
+            "required": [
+              "link_version",
+              "minimum_link_version",
+              "game_id"
+            ],
+            "additionalProperties": false
+          },
+          "uniqueItems": true
+        },
+        "provenance": {
+          "description": "Attribution for the ROM sources used to author the pack.",
+          "$ref": "common.schema.json#/$defs/provenance"
+        }
+      },
+      "required": [
+        "hack_id",
+        "release",
+        "variant",
+        "decoder_id",
+        "provenance"
+      ],
+      "additionalProperties": false
+    },
+    "catalogs": {
+      "description": "Paths of the five source catalogs, relative to this manifest.",
+      "type": "object",
+      "properties": {
+        "species_forms": {
+          "description": "Path of the source species and form catalog.",
+          "$ref": "common.schema.json#/$defs/path"
+        },
+        "moves": {
+          "description": "Path of the source move catalog.",
+          "$ref": "common.schema.json#/$defs/path"
+        },
+        "items": {
+          "description": "Path of the source item catalog.",
+          "$ref": "common.schema.json#/$defs/path"
+        },
+        "abilities": {
+          "description": "Path of the source ability catalog.",
+          "$ref": "common.schema.json#/$defs/path"
+        },
+        "locations": {
+          "description": "Path of the source location catalog.",
+          "$ref": "common.schema.json#/$defs/path"
+        }
+      },
+      "required": [
+        "species_forms",
+        "moves",
+        "items",
+        "abilities",
+        "locations"
+      ],
+      "additionalProperties": false
+    },
+    "outputs": {
+      "description": "Declared export targets only. At least one of pk3, pk4, pk5, or pk9. Undeclared targets are not inferred.",
+      "type": "object",
+      "properties": {
+        "pk3": {
+          "description": "Path of the PK3 target descriptor, when PK3 is supported.",
+          "$ref": "common.schema.json#/$defs/path"
+        },
+        "pk4": {
+          "description": "Path of the PK4 target descriptor, when PK4 is supported.",
+          "$ref": "common.schema.json#/$defs/path"
+        },
+        "pk5": {
+          "description": "Path of the PK5 target descriptor, when PK5 is supported.",
+          "$ref": "common.schema.json#/$defs/path"
+        },
+        "pk9": {
+          "description": "Path of the PK9 target descriptor, when PK9 is supported.",
+          "$ref": "common.schema.json#/$defs/path"
+        }
+      },
+      "additionalProperties": false,
+      "minProperties": 1
+    },
+    "files": {
+      "description": "SHA-256 of every file this manifest references, keyed by path relative to the manifest. The manifest itself is omitted. Unreferenced files must not be listed.",
+      "type": "object",
+      "propertyNames": {
+        "$ref": "common.schema.json#/$defs/path"
+      },
+      "additionalProperties": {
+        "description": "Lowercase hex SHA-256 of the file bytes.",
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      },
+      "minProperties": 1
+    },
+    "$schema": {
+      "description": "Optional editor pointer to this schema. Use the canonical $id or a relative path ending in schemas/romhack-v1/manifest.schema.json. The validator reads the bundled file and does not fetch the URL.",
+      "anyOf": [
+        {
+          "const": "https://flipper-pokemon.local/schemas/romhack-v1/manifest.schema.json"
+        },
+        {
+          "type": "string",
+          "pattern": "(^|/)schemas/romhack\\-v1/manifest\\.schema\\.json$"
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "pack_id",
+    "pack_revision",
+    "source",
+    "catalogs",
+    "outputs",
+    "files"
+  ],
+  "additionalProperties": false
+}

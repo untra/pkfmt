@@ -1,0 +1,271 @@
+{
+  "name": "Emerald",
+  "stored": 80,
+  "party": 100,
+  "evidence": "https://github.com/pret/pokeemerald/blob/master/include/pokemon.h",
+  "revision": 2,
+  "status": "draft",
+  "storage": {
+    "en": "Little endian. Use the newest complete valid 14-sector save. Party starts at section 1 + 0x238. Concatenate PC sections 5–13 without footers and skip four bytes. PID selects block order. Sum the decoded 16-bit words modulo 65536. Offsets below use the decoded, unshuffled block order.",
+    "es": "Orden little endian. Usa el guardado válido completo más reciente de 14 sectores. Equipo en sección 1 + 0x238. Une las secciones 5–13 sin los pies y omite cuatro bytes. El PID determina el orden. Suma las palabras de 16 bits descodificadas módulo 65536. Los desplazamientos corresponden a los bloques descodificados en su orden original."
+  },
+  "fields": [
+    {
+      "size": 4,
+      "offset": 0,
+      "label": {
+        "en": "PID",
+        "es": "PID"
+      },
+      "id": "pid",
+      "type": "uint"
+    },
+    {
+      "size": 4,
+      "offset": 4,
+      "label": {
+        "en": "Trainer IDs",
+        "es": "ID de entrenador"
+      },
+      "id": "trainer_ids",
+      "type": "uint"
+    },
+    {
+      "size": 10,
+      "offset": 8,
+      "label": {
+        "en": "Nickname",
+        "es": "Mote"
+      },
+      "id": "nickname",
+      "type": "text",
+      "encoding": "pk3"
+    },
+    {
+      "size": 2,
+      "offset": 18,
+      "label": {
+        "en": "Language and flags",
+        "es": "Idioma e indicadores"
+      },
+      "id": "language_and_flags",
+      "type": "uint"
+    },
+    {
+      "size": 7,
+      "offset": 20,
+      "label": {
+        "en": "OT",
+        "es": "EO"
+      },
+      "id": "trainer_name",
+      "type": "text",
+      "encoding": "pk3"
+    },
+    {
+      "size": 1,
+      "offset": 27,
+      "label": {
+        "en": "Markings",
+        "es": "Marcas"
+      },
+      "id": "markings",
+      "type": "uint"
+    },
+    {
+      "size": 2,
+      "offset": 28,
+      "label": {
+        "en": "Checksum",
+        "es": "Suma de control"
+      },
+      "id": "checksum",
+      "type": "uint"
+    },
+    {
+      "size": 2,
+      "offset": 30,
+      "label": {
+        "en": "Reserved",
+        "es": "Reservado"
+      },
+      "id": "reserved",
+      "type": "bytes"
+    },
+    {
+      "size": 2,
+      "offset": 32,
+      "label": {
+        "en": "Species",
+        "es": "Especie"
+      },
+      "id": "species",
+      "type": "uint",
+      "catalog": "species_forms"
+    },
+    {
+      "size": 2,
+      "offset": 34,
+      "label": {
+        "en": "Item",
+        "es": "Objeto"
+      },
+      "id": "held_item",
+      "type": "uint",
+      "catalog": "items"
+    },
+    {
+      "size": 4,
+      "offset": 36,
+      "label": {
+        "en": "Experience",
+        "es": "Experiencia"
+      },
+      "id": "experience",
+      "type": "uint"
+    },
+    {
+      "size": 1,
+      "offset": 40,
+      "label": {
+        "en": "PP Ups",
+        "es": "Aumentos de PP"
+      },
+      "id": "pp_ups",
+      "type": "uint",
+      "count": 1
+    },
+    {
+      "size": 1,
+      "offset": 41,
+      "label": {
+        "en": "Friendship",
+        "es": "Amistad"
+      },
+      "id": "friendship",
+      "type": "uint"
+    },
+    {
+      "size": 2,
+      "offset": 42,
+      "label": {
+        "en": "Reserved",
+        "es": "Reservado"
+      },
+      "id": "reserved_42",
+      "type": "bytes"
+    },
+    {
+      "size": 8,
+      "offset": 44,
+      "label": {
+        "en": "Moves",
+        "es": "Movimientos"
+      },
+      "id": "moves",
+      "type": "uint",
+      "count": 4,
+      "catalog": "moves"
+    },
+    {
+      "size": 4,
+      "offset": 52,
+      "label": {
+        "en": "PP",
+        "es": "PP"
+      },
+      "id": "pp",
+      "type": "uint",
+      "count": 4
+    },
+    {
+      "size": 6,
+      "offset": 56,
+      "label": {
+        "en": "EVs",
+        "es": "PE"
+      },
+      "id": "evs",
+      "type": "uint",
+      "count": 6
+    },
+    {
+      "size": 6,
+      "offset": 62,
+      "label": {
+        "en": "Contest stats",
+        "es": "Concurso"
+      },
+      "id": "contest_stats",
+      "type": "uint",
+      "count": 6
+    },
+    {
+      "size": 1,
+      "offset": 68,
+      "label": {
+        "en": "Pokérus",
+        "es": "Pokérus"
+      },
+      "id": "pok_rus",
+      "type": "uint"
+    },
+    {
+      "size": 1,
+      "offset": 69,
+      "label": {
+        "en": "Location",
+        "es": "Lugar"
+      },
+      "id": "location",
+      "type": "uint",
+      "catalog": "locations"
+    },
+    {
+      "size": 2,
+      "offset": 70,
+      "label": {
+        "en": "Origins",
+        "es": "Origen"
+      },
+      "id": "origins",
+      "type": "uint"
+    },
+    {
+      "size": 4,
+      "offset": 72,
+      "label": {
+        "en": "IVs and flags",
+        "es": "IV e indicadores"
+      },
+      "id": "ivs_and_flags",
+      "type": "uint"
+    },
+    {
+      "size": 4,
+      "offset": 76,
+      "label": {
+        "en": "Ribbons and flags",
+        "es": "Cintas e indicadores"
+      },
+      "id": "ribbons_and_flags",
+      "type": "bytes"
+    },
+    {
+      "size": 20,
+      "offset": 80,
+      "label": {
+        "en": "Party data",
+        "es": "Datos de equipo"
+      },
+      "id": "party_data",
+      "type": "bytes"
+    }
+  ],
+  "schema_version": 2,
+  "format_id": "pk3",
+  "byte_order": "little",
+  "codec": "pk3-v1",
+  "offset_basis": "decoded",
+  "segments": {}
+}

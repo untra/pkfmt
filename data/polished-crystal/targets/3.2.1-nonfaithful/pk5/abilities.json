@@ -1,0 +1,8892 @@
+{
+ "$schema": "../../../../../schemas/romhack-v2/map-abilities.schema.json",
+ "entries": {
+  "abra": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 28,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 98,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 36,
+     "slot": "hidden"
+    }
+   }
+  },
+  "aerodactyl": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 127,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    },
+    "reason": "Tough Claws is absent from the destination"
+   }
+  },
+  "aipom": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 53,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 92,
+     "slot": "hidden"
+    }
+   }
+  },
+  "alakazam": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 28,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 98,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 36,
+     "slot": "hidden"
+    }
+   }
+  },
+  "ambipom": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 101,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 53,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 92,
+     "slot": "hidden"
+    }
+   }
+  },
+  "ampharos": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 104,
+     "slot": "hidden"
+    }
+   }
+  },
+  "annihilape": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "arbok-agatha-pattern": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 127,
+     "slot": "hidden"
+    }
+   }
+  },
+  "arbok-ariana-pattern": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 127,
+     "slot": "hidden"
+    }
+   }
+  },
+  "arbok-johto-pattern": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 127,
+     "slot": "hidden"
+    }
+   }
+  },
+  "arbok-kanto-pattern": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 127,
+     "slot": "hidden"
+    }
+   }
+  },
+  "arbok-koga-pattern": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 127,
+     "slot": "hidden"
+    }
+   }
+  },
+  "arcanine": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 18,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 154,
+     "slot": "hidden"
+    }
+   }
+  },
+  "arcanine-hisuian": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 18,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 69,
+     "slot": "hidden"
+    }
+   }
+  },
+  "ariados": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 68,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 15,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 97,
+     "slot": "hidden"
+    }
+   }
+  },
+  "articuno": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 117,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 81,
+     "slot": "hidden"
+    }
+   }
+  },
+  "articuno-galarian": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    },
+    "reason": "Competitive is absent from the destination"
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 46,
+     "slot": 2
+    },
+    "reason": "Competitive is absent from the destination"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    },
+    "reason": "Competitive is absent from the destination"
+   }
+  },
+  "azumarill": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 47,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 37,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 157,
+     "slot": "hidden"
+    }
+   }
+  },
+  "azurill": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 47,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 37,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 157,
+     "slot": "hidden"
+    }
+   }
+  },
+  "bayleef": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 65,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 30,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 102,
+     "slot": "hidden"
+    }
+   }
+  },
+  "beedrill": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 68,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 97,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 91,
+     "slot": "hidden"
+    }
+   }
+  },
+  "bellossom": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 20,
+     "slot": "hidden"
+    }
+   }
+  },
+  "bellsprout": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 82,
+     "slot": "hidden"
+    }
+   }
+  },
+  "blastoise": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 67,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 44,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 67,
+     "slot": 1
+    },
+    "reason": "Mega Launcher is absent from the destination"
+   }
+  },
+  "blissey": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 30,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 32,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 30,
+     "slot": "hidden"
+    }
+   }
+  },
+  "bonsly": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 69,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 155,
+     "slot": "hidden"
+    }
+   }
+  },
+  "bulbasaur": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 65,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 27,
+     "slot": "hidden"
+    }
+   }
+  },
+  "butterfree": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 14,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 110,
+     "slot": "hidden"
+    }
+   }
+  },
+  "caterpie": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 19,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 19,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 50,
+     "slot": "hidden"
+    }
+   }
+  },
+  "celebi": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 30,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 30,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 98,
+     "slot": "hidden"
+    }
+   }
+  },
+  "chansey": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 30,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 32,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 30,
+     "slot": "hidden"
+    }
+   }
+  },
+  "charizard": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 66,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 94,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 66,
+     "slot": 1
+    },
+    "reason": "Tough Claws is absent from the destination"
+   }
+  },
+  "charmander": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 66,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 94,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 49,
+     "slot": "hidden"
+    }
+   }
+  },
+  "charmeleon": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 66,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 94,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 49,
+     "slot": "hidden"
+    }
+   }
+  },
+  "chikorita": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 65,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 30,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 102,
+     "slot": "hidden"
+    }
+   }
+  },
+  "chinchou": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 10,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 35,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 11,
+     "slot": "hidden"
+    }
+   }
+  },
+  "clefable": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 56,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 98,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 109,
+     "slot": "hidden"
+    }
+   }
+  },
+  "clefairy": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 56,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 98,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 56,
+     "slot": "hidden"
+    }
+   }
+  },
+  "cleffa": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 56,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 98,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 56,
+     "slot": "hidden"
+    }
+   }
+  },
+  "clodsire": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "cloyster": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 75,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 92,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 142,
+     "slot": "hidden"
+    }
+   }
+  },
+  "corsola": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 55,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 30,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 144,
+     "slot": "hidden"
+    }
+   }
+  },
+  "corsola-galarian": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 133,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 133,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 130,
+     "slot": "hidden"
+    }
+   }
+  },
+  "crobat": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 39,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 107,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 151,
+     "slot": "hidden"
+    }
+   }
+  },
+  "croconaw": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 67,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 62,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 125,
+     "slot": "hidden"
+    }
+   }
+  },
+  "cubone": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 130,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 4,
+     "slot": "hidden"
+    }
+   }
+  },
+  "cursola": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "cyndaquil": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 66,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 49,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 18,
+     "slot": "hidden"
+    }
+   }
+  },
+  "delibird": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 72,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 55,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 15,
+     "slot": "hidden"
+    }
+   }
+  },
+  "dewgong": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 47,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 93,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 115,
+     "slot": "hidden"
+    }
+   }
+  },
+  "diglett": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 8,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 71,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 159,
+     "slot": "hidden"
+    }
+   }
+  },
+  "diglett-alolan": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 8,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 71,
+     "slot": 2
+    },
+    "reason": "Tangling Hair is absent from the destination"
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 159,
+     "slot": "hidden"
+    }
+   }
+  },
+  "ditto": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 7,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 7,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 150,
+     "slot": "hidden"
+    }
+   }
+  },
+  "dodrio": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 48,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 77,
+     "slot": "hidden"
+    }
+   }
+  },
+  "doduo": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 48,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 77,
+     "slot": "hidden"
+    }
+   }
+  },
+  "donphan": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 8,
+     "slot": "hidden"
+    }
+   }
+  },
+  "dragonair": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 63,
+     "slot": "hidden"
+    }
+   }
+  },
+  "dragonite": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 39,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 63,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 136,
+     "slot": "hidden"
+    }
+   }
+  },
+  "dratini": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 63,
+     "slot": "hidden"
+    }
+   }
+  },
+  "drowzee": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 15,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 108,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 39,
+     "slot": "hidden"
+    }
+   }
+  },
+  "dudunsparc-three-segment": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "dudunsparc-two-segment": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "dugtrio": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 8,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 71,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 159,
+     "slot": "hidden"
+    }
+   }
+  },
+  "dugtrio-alolan": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 8,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 71,
+     "slot": 2
+    },
+    "reason": "Tangling Hair is absent from the destination"
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 159,
+     "slot": "hidden"
+    }
+   }
+  },
+  "dunsparce": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 32,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 50,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 45,
+     "slot": "hidden"
+    }
+   }
+  },
+  "eevee": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 91,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 107,
+     "slot": "hidden"
+    }
+   }
+  },
+  "ekans": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 127,
+     "slot": "hidden"
+    }
+   }
+  },
+  "electabuzz": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 72,
+     "slot": "hidden"
+    }
+   }
+  },
+  "electivire": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 78,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 78,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 72,
+     "slot": "hidden"
+    }
+   }
+  },
+  "electrode": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 43,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 106,
+     "slot": "hidden"
+    }
+   }
+  },
+  "electrode-hisuian": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 43,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 106,
+     "slot": "hidden"
+    }
+   }
+  },
+  "elekid": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 72,
+     "slot": "hidden"
+    }
+   }
+  },
+  "entei": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 39,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 18,
+     "slot": "hidden"
+    }
+   }
+  },
+  "espeon": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 28,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 98,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 156,
+     "slot": "hidden"
+    }
+   }
+  },
+  "exeggcute": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 139,
+     "slot": "hidden"
+    }
+   }
+  },
+  "exeggutor": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 139,
+     "slot": "hidden"
+    }
+   }
+  },
+  "exeggutor-alolan": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 119,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 119,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 139,
+     "slot": "hidden"
+    }
+   }
+  },
+  "farfetch-d": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 51,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 39,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 128,
+     "slot": "hidden"
+    }
+   }
+  },
+  "farfetch-d-galarian": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 80,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 80,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 113,
+     "slot": "hidden"
+    }
+   }
+  },
+  "farigiraf": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "fearow": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 51,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 51,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 97,
+     "slot": "hidden"
+    }
+   }
+  },
+  "feraligatr": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 67,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 125,
+     "slot": "hidden"
+    }
+   }
+  },
+  "flaaffy": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 78,
+     "slot": "hidden"
+    }
+   }
+  },
+  "flareon": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 18,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 70,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 62,
+     "slot": "hidden"
+    }
+   }
+  },
+  "forretress": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 142,
+     "slot": "hidden"
+    }
+   }
+  },
+  "furret": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 51,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 119,
+     "slot": "hidden"
+    }
+   }
+  },
+  "gastly": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "gengar": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 130,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 23,
+     "slot": "hidden"
+    }
+   }
+  },
+  "geodude": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 8,
+     "slot": "hidden"
+    }
+   }
+  },
+  "geodude-alolan": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 42,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    },
+    "reason": "Galvanize is absent from the destination"
+   }
+  },
+  "girafarig": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 39,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 48,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 157,
+     "slot": "hidden"
+    }
+   }
+  },
+  "glaceon": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 81,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 117,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 115,
+     "slot": "hidden"
+    }
+   }
+  },
+  "gligar": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 52,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 8,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 17,
+     "slot": "hidden"
+    }
+   }
+  },
+  "gliscor": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 52,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 8,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 90,
+     "slot": "hidden"
+    }
+   }
+  },
+  "gloom": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 1,
+     "slot": "hidden"
+    }
+   }
+  },
+  "golbat": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 39,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 107,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 151,
+     "slot": "hidden"
+    }
+   }
+  },
+  "goldeen": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 41,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 31,
+     "slot": "hidden"
+    }
+   }
+  },
+  "golduck": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 6,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 13,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": "hidden"
+    }
+   }
+  },
+  "golem": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 8,
+     "slot": "hidden"
+    }
+   }
+  },
+  "golem-alolan": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 42,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    },
+    "reason": "Galvanize is absent from the destination"
+   }
+  },
+  "granbull": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 95,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 155,
+     "slot": "hidden"
+    }
+   }
+  },
+  "graveler": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 8,
+     "slot": "hidden"
+    }
+   }
+  },
+  "graveler-alolan": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 42,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    },
+    "reason": "Galvanize is absent from the destination"
+   }
+  },
+  "grimer": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 1,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 60,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 143,
+     "slot": "hidden"
+    }
+   }
+  },
+  "grimer-alolan": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 143,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 82,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 1,
+     "slot": 1
+    },
+    "reason": "Corrosion is absent from the destination"
+   }
+  },
+  "growlithe": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 18,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 154,
+     "slot": "hidden"
+    }
+   }
+  },
+  "growlithe-hisuian": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 18,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 69,
+     "slot": "hidden"
+    }
+   }
+  },
+  "gyarados": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 153,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 104,
+     "slot": "hidden"
+    }
+   }
+  },
+  "gyarados-form-21": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 153,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 104,
+     "slot": "hidden"
+    }
+   }
+  },
+  "happiny": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 30,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 32,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 30,
+     "slot": "hidden"
+    }
+   }
+  },
+  "haunter": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "heracross": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 153,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 62,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 92,
+     "slot": "hidden"
+    }
+   }
+  },
+  "hitmonchan": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 51,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 89,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 39,
+     "slot": "hidden"
+    }
+   }
+  },
+  "hitmonlee": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 7,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 120,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 84,
+     "slot": "hidden"
+    }
+   }
+  },
+  "hitmontop": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 101,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 80,
+     "slot": "hidden"
+    }
+   }
+  },
+  "ho-oh": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 70,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 144,
+     "slot": "hidden"
+    }
+   }
+  },
+  "honchkrow": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 15,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 105,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 153,
+     "slot": "hidden"
+    }
+   }
+  },
+  "hoothoot": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 15,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 51,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 110,
+     "slot": "hidden"
+    }
+   }
+  },
+  "hoppip": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 102,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 151,
+     "slot": "hidden"
+    }
+   }
+  },
+  "horsea": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 97,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 6,
+     "slot": "hidden"
+    }
+   }
+  },
+  "houndoom": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 48,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 18,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 94,
+     "slot": "hidden"
+    }
+   }
+  },
+  "houndour": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 48,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 18,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 127,
+     "slot": "hidden"
+    }
+   }
+  },
+  "hypno": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 15,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 108,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 39,
+     "slot": "hidden"
+    }
+   }
+  },
+  "igglybuff": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 56,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 56,
+     "slot": 2
+    },
+    "reason": "Competitive is absent from the destination"
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 43,
+     "slot": "hidden"
+    }
+   }
+  },
+  "ivysaur": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 65,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 27,
+     "slot": "hidden"
+    }
+   }
+  },
+  "jigglypuff": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 56,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 56,
+     "slot": 2
+    },
+    "reason": "Competitive is absent from the destination"
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 43,
+     "slot": "hidden"
+    }
+   }
+  },
+  "jolteon": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 10,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 95,
+     "slot": "hidden"
+    }
+   }
+  },
+  "jumpluff": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 102,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 151,
+     "slot": "hidden"
+    }
+   }
+  },
+  "jynx": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 12,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 111,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 87,
+     "slot": "hidden"
+    }
+   }
+  },
+  "kabuto": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 4,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 133,
+     "slot": "hidden"
+    }
+   }
+  },
+  "kabutops": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 4,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 133,
+     "slot": "hidden"
+    }
+   }
+  },
+  "kadabra": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 28,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 98,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 36,
+     "slot": "hidden"
+    }
+   }
+  },
+  "kakuna": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": "hidden"
+    }
+   }
+  },
+  "kangaskhan": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 48,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 113,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 48,
+     "slot": 1
+    },
+    "reason": "Parental Bond is absent from the destination"
+   }
+  },
+  "kingdra": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 97,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 6,
+     "slot": "hidden"
+    }
+   }
+  },
+  "kingler": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 52,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 75,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 125,
+     "slot": "hidden"
+    }
+   }
+  },
+  "kleavor": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "koffing": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    },
+    "reason": "Neutralizing Gas is absent from the destination"
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 1,
+     "slot": "hidden"
+    }
+   }
+  },
+  "krabby": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 52,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 75,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 125,
+     "slot": "hidden"
+    }
+   }
+  },
+  "lanturn": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 10,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 35,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 11,
+     "slot": "hidden"
+    }
+   }
+  },
+  "lapras": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 11,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 75,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 93,
+     "slot": "hidden"
+    }
+   }
+  },
+  "larvitar": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 62,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 4,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 8,
+     "slot": "hidden"
+    }
+   }
+  },
+  "leafeon": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 102,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 30,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": "hidden"
+    }
+   }
+  },
+  "ledian": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 68,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 48,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 89,
+     "slot": "hidden"
+    }
+   }
+  },
+  "ledyba": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 68,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 48,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 155,
+     "slot": "hidden"
+    }
+   }
+  },
+  "lickilicky": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 20,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 12,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 13,
+     "slot": "hidden"
+    }
+   }
+  },
+  "lickitung": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 20,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 12,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 13,
+     "slot": "hidden"
+    }
+   }
+  },
+  "lugia": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 2,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 136,
+     "slot": "hidden"
+    }
+   }
+  },
+  "machamp": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 62,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 99,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 80,
+     "slot": "hidden"
+    }
+   }
+  },
+  "machoke": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 62,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 99,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 80,
+     "slot": "hidden"
+    }
+   }
+  },
+  "machop": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 62,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 99,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 80,
+     "slot": "hidden"
+    }
+   }
+  },
+  "magby": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 49,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 49,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 72,
+     "slot": "hidden"
+    }
+   }
+  },
+  "magcargo": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 40,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 49,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 133,
+     "slot": "hidden"
+    }
+   }
+  },
+  "magikarp": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 155,
+     "slot": "hidden"
+    }
+   }
+  },
+  "magikarp-bubbles": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 155,
+     "slot": "hidden"
+    }
+   }
+  },
+  "magikarp-calico-1": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 155,
+     "slot": "hidden"
+    }
+   }
+  },
+  "magikarp-calico-2": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 155,
+     "slot": "hidden"
+    }
+   }
+  },
+  "magikarp-calico-3": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 155,
+     "slot": "hidden"
+    }
+   }
+  },
+  "magikarp-dapples": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 155,
+     "slot": "hidden"
+    }
+   }
+  },
+  "magikarp-diamonds": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 155,
+     "slot": "hidden"
+    }
+   }
+  },
+  "magikarp-forehead-1": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 155,
+     "slot": "hidden"
+    }
+   }
+  },
+  "magikarp-forehead-2": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 155,
+     "slot": "hidden"
+    }
+   }
+  },
+  "magikarp-mask-1": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 155,
+     "slot": "hidden"
+    }
+   }
+  },
+  "magikarp-mask-2": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 155,
+     "slot": "hidden"
+    }
+   }
+  },
+  "magikarp-orca": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 155,
+     "slot": "hidden"
+    }
+   }
+  },
+  "magikarp-patches": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 155,
+     "slot": "hidden"
+    }
+   }
+  },
+  "magikarp-raindrop": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 155,
+     "slot": "hidden"
+    }
+   }
+  },
+  "magikarp-saucy": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 155,
+     "slot": "hidden"
+    }
+   }
+  },
+  "magikarp-skelly": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 155,
+     "slot": "hidden"
+    }
+   }
+  },
+  "magikarp-stripe": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 155,
+     "slot": "hidden"
+    }
+   }
+  },
+  "magikarp-tiger": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 155,
+     "slot": "hidden"
+    }
+   }
+  },
+  "magikarp-two-tone": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 155,
+     "slot": "hidden"
+    }
+   }
+  },
+  "magikarp-zebra": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 155,
+     "slot": "hidden"
+    }
+   }
+  },
+  "magmar": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 49,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 49,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 72,
+     "slot": "hidden"
+    }
+   }
+  },
+  "magmortar": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 49,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 49,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 72,
+     "slot": "hidden"
+    }
+   }
+  },
+  "magnemite": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 42,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 148,
+     "slot": "hidden"
+    }
+   }
+  },
+  "magneton": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 42,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 148,
+     "slot": "hidden"
+    }
+   }
+  },
+  "magnezone": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 42,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 148,
+     "slot": "hidden"
+    }
+   }
+  },
+  "mamoswine": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 12,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 81,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 47,
+     "slot": "hidden"
+    }
+   }
+  },
+  "mankey": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 72,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 83,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 128,
+     "slot": "hidden"
+    }
+   }
+  },
+  "mantine": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 11,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 41,
+     "slot": "hidden"
+    }
+   }
+  },
+  "mantyke": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 11,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 41,
+     "slot": "hidden"
+    }
+   }
+  },
+  "mareep": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 78,
+     "slot": "hidden"
+    }
+   }
+  },
+  "marill": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 47,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 37,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 157,
+     "slot": "hidden"
+    }
+   }
+  },
+  "marowak": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 31,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 4,
+     "slot": "hidden"
+    }
+   }
+  },
+  "marowak-alolan": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 130,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 31,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 69,
+     "slot": "hidden"
+    }
+   }
+  },
+  "meganium": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 65,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 30,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 102,
+     "slot": "hidden"
+    }
+   }
+  },
+  "meowth": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 53,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 101,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 127,
+     "slot": "hidden"
+    }
+   }
+  },
+  "meowth-alolan": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 53,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 101,
+     "slot": 2
+    },
+    "reason": "Tough Claws is absent from the destination"
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 155,
+     "slot": "hidden"
+    }
+   }
+  },
+  "meowth-galarian": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 4,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 101,
+     "slot": 2
+    },
+    "reason": "Tough Claws is absent from the destination"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 53,
+     "slot": 1
+    },
+    "reason": "Steely Spirit is absent from the destination"
+   }
+  },
+  "metapod": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": "hidden"
+    }
+   }
+  },
+  "mew": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 28,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 28,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 98,
+     "slot": "hidden"
+    }
+   }
+  },
+  "mewtwo": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 15,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 127,
+     "slot": "hidden"
+    }
+   }
+  },
+  "mewtwo-armored": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 15,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 127,
+     "slot": "hidden"
+    }
+   }
+  },
+  "miltank": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 47,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 113,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 157,
+     "slot": "hidden"
+    }
+   }
+  },
+  "mime-jr": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 43,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 111,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 101,
+     "slot": "hidden"
+    }
+   }
+  },
+  "misdreavus": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "mismagius": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "moltres": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 70,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 49,
+     "slot": "hidden"
+    }
+   }
+  },
+  "moltres-galarian": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    },
+    "reason": "Berserk is absent from the destination"
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 46,
+     "slot": 2
+    },
+    "reason": "Berserk is absent from the destination"
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    },
+    "reason": "Berserk is absent from the destination"
+   }
+  },
+  "mr-mime": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 43,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 111,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 101,
+     "slot": "hidden"
+    }
+   }
+  },
+  "mr-mime-galarian": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 72,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 111,
+     "slot": 2
+    },
+    "reason": "Screen Cleaner is absent from the destination"
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 115,
+     "slot": "hidden"
+    }
+   }
+  },
+  "mr-rime": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "muk": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 1,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 60,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 143,
+     "slot": "hidden"
+    }
+   }
+  },
+  "muk-alolan": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 143,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 82,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 1,
+     "slot": 1
+    },
+    "reason": "Corrosion is absent from the destination"
+   }
+  },
+  "munchlax": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 53,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 47,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 82,
+     "slot": "hidden"
+    }
+   }
+  },
+  "murkrow": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 15,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 105,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 158,
+     "slot": "hidden"
+    }
+   }
+  },
+  "natu": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 28,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 48,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 156,
+     "slot": "hidden"
+    }
+   }
+  },
+  "nidoking": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 38,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 79,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 125,
+     "slot": "hidden"
+    }
+   }
+  },
+  "nidoqueen": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 38,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 79,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 125,
+     "slot": "hidden"
+    }
+   }
+  },
+  "nidoran-f": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 38,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 79,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 55,
+     "slot": "hidden"
+    }
+   }
+  },
+  "nidoran-m": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 38,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 79,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 55,
+     "slot": "hidden"
+    }
+   }
+  },
+  "nidorina": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 38,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 79,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 55,
+     "slot": "hidden"
+    }
+   }
+  },
+  "nidorino": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 38,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 79,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 55,
+     "slot": "hidden"
+    }
+   }
+  },
+  "ninetales": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 18,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 108,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 70,
+     "slot": "hidden"
+    }
+   }
+  },
+  "ninetales-alolan": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 81,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 81,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 117,
+     "slot": "hidden"
+    }
+   }
+  },
+  "noctowl": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 15,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 51,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 110,
+     "slot": "hidden"
+    }
+   }
+  },
+  "octillery": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 21,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 97,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 141,
+     "slot": "hidden"
+    }
+   }
+  },
+  "oddish": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 50,
+     "slot": "hidden"
+    }
+   }
+  },
+  "omanyte": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 75,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 133,
+     "slot": "hidden"
+    }
+   }
+  },
+  "omastar": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 75,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 133,
+     "slot": "hidden"
+    }
+   }
+  },
+  "onix": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 133,
+     "slot": "hidden"
+    }
+   }
+  },
+  "overqwil": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "paras": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 27,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 87,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 6,
+     "slot": "hidden"
+    }
+   }
+  },
+  "parasect": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 27,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 87,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 6,
+     "slot": "hidden"
+    }
+   }
+  },
+  "perrserker": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "persian": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 7,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 101,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 127,
+     "slot": "hidden"
+    }
+   }
+  },
+  "persian-alolan": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 7,
+     "slot": 1
+    },
+    "reason": "Fur Coat is absent from the destination"
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 101,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 155,
+     "slot": "hidden"
+    }
+   }
+  },
+  "phanpy": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 53,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 53,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 8,
+     "slot": "hidden"
+    }
+   }
+  },
+  "pichu": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 31,
+     "slot": "hidden"
+    }
+   }
+  },
+  "pichu-spiky-eared": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 31,
+     "slot": "hidden"
+    }
+   }
+  },
+  "pidgeot": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 51,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 77,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 99,
+     "slot": "hidden"
+    }
+   }
+  },
+  "pidgeotto": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 51,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 77,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 145,
+     "slot": "hidden"
+    }
+   }
+  },
+  "pidgey": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 51,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 77,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 145,
+     "slot": "hidden"
+    }
+   }
+  },
+  "pikachu": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 31,
+     "slot": "hidden"
+    }
+   }
+  },
+  "pikachu-flying": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 31,
+     "slot": "hidden"
+    }
+   }
+  },
+  "pikachu-red": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 31,
+     "slot": "hidden"
+    }
+   }
+  },
+  "pikachu-spark": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 31,
+     "slot": "hidden"
+    }
+   }
+  },
+  "pikachu-surfing": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 31,
+     "slot": "hidden"
+    }
+   }
+  },
+  "pikachu-yellow": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 31,
+     "slot": "hidden"
+    }
+   }
+  },
+  "piloswine": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 12,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 81,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 47,
+     "slot": "hidden"
+    }
+   }
+  },
+  "pineco": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 142,
+     "slot": "hidden"
+    }
+   }
+  },
+  "pinsir": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 52,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 104,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 153,
+     "slot": "hidden"
+    }
+   }
+  },
+  "politoed": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 11,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 6,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 2,
+     "slot": "hidden"
+    }
+   }
+  },
+  "poliwag": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 11,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 6,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": "hidden"
+    }
+   }
+  },
+  "poliwhirl": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 11,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 6,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": "hidden"
+    }
+   }
+  },
+  "poliwrath": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 11,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 6,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": "hidden"
+    }
+   }
+  },
+  "ponyta": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 18,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 49,
+     "slot": "hidden"
+    }
+   }
+  },
+  "ponyta-galarian": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 18,
+     "slot": 2
+    },
+    "reason": "Pastel Veil is absent from the destination"
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 107,
+     "slot": "hidden"
+    }
+   }
+  },
+  "porygon": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 36,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 88,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 148,
+     "slot": "hidden"
+    }
+   }
+  },
+  "porygon-z": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 91,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 88,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 148,
+     "slot": "hidden"
+    }
+   }
+  },
+  "porygon2": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 36,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 88,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 148,
+     "slot": "hidden"
+    }
+   }
+  },
+  "primeape": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 72,
+     "slot": 1
+    },
+    "reason": "Gorilla Tactics is absent from the destination"
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 83,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 128,
+     "slot": "hidden"
+    }
+   }
+  },
+  "psyduck": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 6,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 13,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": "hidden"
+    }
+   }
+  },
+  "pupitar": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 61,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 4,
+     "slot": "hidden"
+    }
+   }
+  },
+  "quagsire": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 6,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 11,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 109,
+     "slot": "hidden"
+    }
+   }
+  },
+  "quilava": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 66,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 49,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 18,
+     "slot": "hidden"
+    }
+   }
+  },
+  "qwilfish": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 38,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": "hidden"
+    }
+   }
+  },
+  "qwilfish-hisuian": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 38,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": "hidden"
+    }
+   }
+  },
+  "raichu": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 31,
+     "slot": "hidden"
+    }
+   }
+  },
+  "raichu-alolan": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 78,
+     "slot": "hidden"
+    }
+   }
+  },
+  "raikou": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 39,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 10,
+     "slot": "hidden"
+    }
+   }
+  },
+  "rapidash": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 18,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 49,
+     "slot": "hidden"
+    }
+   }
+  },
+  "rapidash-galarian": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 18,
+     "slot": 2
+    },
+    "reason": "Pastel Veil is absent from the destination"
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 107,
+     "slot": "hidden"
+    }
+   }
+  },
+  "raticate": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 62,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 55,
+     "slot": "hidden"
+    }
+   }
+  },
+  "raticate-alolan": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 82,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 55,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 47,
+     "slot": "hidden"
+    }
+   }
+  },
+  "rattata": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 62,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 55,
+     "slot": "hidden"
+    }
+   }
+  },
+  "rattata-alolan": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 82,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 55,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 47,
+     "slot": "hidden"
+    }
+   }
+  },
+  "remoraid": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 55,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 97,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 141,
+     "slot": "hidden"
+    }
+   }
+  },
+  "rhydon": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 116,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 120,
+     "slot": "hidden"
+    }
+   }
+  },
+  "rhyhorn": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 69,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 116,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 120,
+     "slot": "hidden"
+    }
+   }
+  },
+  "rhyperior": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 31,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 116,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 120,
+     "slot": "hidden"
+    }
+   }
+  },
+  "sandshrew": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 8,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 8,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 146,
+     "slot": "hidden"
+    }
+   }
+  },
+  "sandshrew-alolan": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 81,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 81,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 8,
+     "slot": 1
+    },
+    "reason": "Slush Rush is absent from the destination"
+   }
+  },
+  "sandslash": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 8,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 8,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 146,
+     "slot": "hidden"
+    }
+   }
+  },
+  "sandslash-alolan": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 81,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 81,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 8,
+     "slot": 1
+    },
+    "reason": "Slush Rush is absent from the destination"
+   }
+  },
+  "scizor": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 68,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 101,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 135,
+     "slot": "hidden"
+    }
+   }
+  },
+  "scyther": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 68,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 101,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 80,
+     "slot": "hidden"
+    }
+   }
+  },
+  "seadra": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 38,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 97,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 6,
+     "slot": "hidden"
+    }
+   }
+  },
+  "seaking": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 33,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 41,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 31,
+     "slot": "hidden"
+    }
+   }
+  },
+  "seel": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 47,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 93,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 115,
+     "slot": "hidden"
+    }
+   }
+  },
+  "sentret": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 50,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 51,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 119,
+     "slot": "hidden"
+    }
+   }
+  },
+  "shellder": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 75,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 92,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 142,
+     "slot": "hidden"
+    }
+   }
+  },
+  "shuckle": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 116,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 82,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 126,
+     "slot": "hidden"
+    }
+   }
+  },
+  "sirfetch-d": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "skarmory": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 51,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 133,
+     "slot": "hidden"
+    }
+   }
+  },
+  "skiploom": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 102,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 151,
+     "slot": "hidden"
+    }
+   }
+  },
+  "slowbro": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 12,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 20,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 144,
+     "slot": "hidden"
+    }
+   }
+  },
+  "slowbro-galarian": {
+   "1": {
+    "action": "replace",
+    "destination": {
+     "id": 12,
+     "slot": 1
+    },
+    "reason": "Quick Draw is absent from the destination"
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 20,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 144,
+     "slot": "hidden"
+    }
+   }
+  },
+  "slowking": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 12,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 20,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 144,
+     "slot": "hidden"
+    }
+   }
+  },
+  "slowking-galarian": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 82,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 20,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 144,
+     "slot": "hidden"
+    }
+   }
+  },
+  "slowpoke": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 12,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 20,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 144,
+     "slot": "hidden"
+    }
+   }
+  },
+  "slowpoke-galarian": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 82,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 20,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 144,
+     "slot": "hidden"
+    }
+   }
+  },
+  "slugma": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 40,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 49,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 133,
+     "slot": "hidden"
+    }
+   }
+  },
+  "smeargle": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 20,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 101,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 141,
+     "slot": "hidden"
+    }
+   }
+  },
+  "smoochum": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 12,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 111,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 93,
+     "slot": "hidden"
+    }
+   }
+  },
+  "sneasel": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 39,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 51,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 124,
+     "slot": "hidden"
+    }
+   }
+  },
+  "sneasel-hisuian": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 39,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 51,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 124,
+     "slot": "hidden"
+    }
+   }
+  },
+  "sneasler": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "snorlax": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 17,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 47,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 82,
+     "slot": "hidden"
+    }
+   }
+  },
+  "snubbull": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 50,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 155,
+     "slot": "hidden"
+    }
+   }
+  },
+  "spearow": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 51,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 51,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 97,
+     "slot": "hidden"
+    }
+   }
+  },
+  "spinarak": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 68,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 15,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 97,
+     "slot": "hidden"
+    }
+   }
+  },
+  "squirtle": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 67,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 44,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 75,
+     "slot": "hidden"
+    }
+   }
+  },
+  "stantler": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 119,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 157,
+     "slot": "hidden"
+    }
+   }
+  },
+  "starmie": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 35,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 30,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 148,
+     "slot": "hidden"
+    }
+   }
+  },
+  "staryu": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 35,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 30,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 148,
+     "slot": "hidden"
+    }
+   }
+  },
+  "steelix": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 125,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 159,
+     "slot": "hidden"
+    }
+   }
+  },
+  "sudowoodo": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 5,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 69,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 155,
+     "slot": "hidden"
+    }
+   }
+  },
+  "suicune": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 39,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 11,
+     "slot": "hidden"
+    }
+   }
+  },
+  "sunflora": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 94,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 48,
+     "slot": "hidden"
+    }
+   }
+  },
+  "sunkern": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 94,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 48,
+     "slot": "hidden"
+    }
+   }
+  },
+  "swinub": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 12,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 81,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 47,
+     "slot": "hidden"
+    }
+   }
+  },
+  "sylveon": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "tangela": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 102,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 144,
+     "slot": "hidden"
+    }
+   }
+  },
+  "tangrowth": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 102,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 144,
+     "slot": "hidden"
+    }
+   }
+  },
+  "tauros": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 83,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 125,
+     "slot": "hidden"
+    }
+   }
+  },
+  "tauros-paldean-aqua": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 83,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    },
+    "reason": "Cud Chew is absent from the destination"
+   }
+  },
+  "tauros-paldean-blaze": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 83,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    },
+    "reason": "Cud Chew is absent from the destination"
+   }
+  },
+  "tauros-paldean-combat": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 83,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "replace",
+    "destination": {
+     "id": 22,
+     "slot": 1
+    },
+    "reason": "Cud Chew is absent from the destination"
+   }
+  },
+  "teddiursa": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 53,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 95,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 118,
+     "slot": "hidden"
+    }
+   }
+  },
+  "tentacool": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 29,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 64,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 44,
+     "slot": "hidden"
+    }
+   }
+  },
+  "tentacruel": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 29,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 64,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 44,
+     "slot": "hidden"
+    }
+   }
+  },
+  "togekiss": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 55,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 32,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 105,
+     "slot": "hidden"
+    }
+   }
+  },
+  "togepi": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 55,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 32,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 105,
+     "slot": "hidden"
+    }
+   }
+  },
+  "togetic": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 55,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 32,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 105,
+     "slot": "hidden"
+    }
+   }
+  },
+  "totodile": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 67,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 62,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 125,
+     "slot": "hidden"
+    }
+   }
+  },
+  "typhlosion": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 66,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 49,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 18,
+     "slot": "hidden"
+    }
+   }
+  },
+  "typhlosion-hisuian": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 66,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 49,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 119,
+     "slot": "hidden"
+    }
+   }
+  },
+  "tyranitar": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 45,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 4,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 127,
+     "slot": "hidden"
+    }
+   }
+  },
+  "tyrogue": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 62,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 80,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 72,
+     "slot": "hidden"
+    }
+   }
+  },
+  "umbreon": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 28,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 98,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 39,
+     "slot": "hidden"
+    }
+   }
+  },
+  "unown-unown": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "unown-unown-2": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "unown-unown-a": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "unown-unown-b": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "unown-unown-c": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "unown-unown-d": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "unown-unown-e": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "unown-unown-f": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "unown-unown-g": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "unown-unown-h": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "unown-unown-i": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "unown-unown-j": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "unown-unown-k": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "unown-unown-l": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "unown-unown-m": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "unown-unown-n": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "unown-unown-o": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "unown-unown-p": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "unown-unown-q": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "unown-unown-r": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "unown-unown-s": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "unown-unown-t": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "unown-unown-u": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "unown-unown-v": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "unown-unown-w": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "unown-unown-x": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "unown-unown-y": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "unown-unown-z": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "ursaluna": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "ursaluna-bloodmoon": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "ursaring": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 62,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 95,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 127,
+     "slot": "hidden"
+    }
+   }
+  },
+  "vaporeon": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 11,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 2,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 93,
+     "slot": "hidden"
+    }
+   }
+  },
+  "venomoth": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 19,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 110,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 147,
+     "slot": "hidden"
+    }
+   }
+  },
+  "venonat": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 14,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 110,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 50,
+     "slot": "hidden"
+    }
+   }
+  },
+  "venusaur": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 65,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 47,
+     "slot": "hidden"
+    }
+   }
+  },
+  "victreebel": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 82,
+     "slot": "hidden"
+    }
+   }
+  },
+  "vileplume": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 27,
+     "slot": "hidden"
+    }
+   }
+  },
+  "voltorb": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 43,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 106,
+     "slot": "hidden"
+    }
+   }
+  },
+  "voltorb-hisuian": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 43,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 106,
+     "slot": "hidden"
+    }
+   }
+  },
+  "vulpix": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 18,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 108,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 70,
+     "slot": "hidden"
+    }
+   }
+  },
+  "vulpix-alolan": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 81,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 81,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 117,
+     "slot": "hidden"
+    }
+   }
+  },
+  "wartortle": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 67,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 44,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 75,
+     "slot": "hidden"
+    }
+   }
+  },
+  "weavile": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 101,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 124,
+     "slot": "hidden"
+    }
+   }
+  },
+  "weedle": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 19,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 19,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 50,
+     "slot": "hidden"
+    }
+   }
+  },
+  "weepinbell": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 34,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 82,
+     "slot": "hidden"
+    }
+   }
+  },
+  "weezing": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    },
+    "reason": "Neutralizing Gas is absent from the destination"
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 1,
+     "slot": "hidden"
+    }
+   }
+  },
+  "weezing-galarian": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 26,
+     "slot": 2
+    },
+    "reason": "Neutralizing Gas is absent from the destination"
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 73,
+     "slot": "hidden"
+    }
+   }
+  },
+  "wigglytuff": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 56,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "replace",
+    "destination": {
+     "id": 56,
+     "slot": 2
+    },
+    "reason": "Competitive is absent from the destination"
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 43,
+     "slot": "hidden"
+    }
+   }
+  },
+  "wobbuffet": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 23,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 23,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 23,
+     "slot": "hidden"
+    }
+   }
+  },
+  "wooper": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 6,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 11,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 109,
+     "slot": "hidden"
+    }
+   }
+  },
+  "wooper-paldean": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 38,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 11,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 109,
+     "slot": "hidden"
+    }
+   }
+  },
+  "wynaut": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 23,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 23,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 23,
+     "slot": "hidden"
+    }
+   }
+  },
+  "wyrdeer": {
+   "1": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "2": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   },
+   "3": {
+    "action": "refuse",
+    "reason": "Species or form is unavailable"
+   }
+  },
+  "xatu": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 28,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 48,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 156,
+     "slot": "hidden"
+    }
+   }
+  },
+  "yanma": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 3,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 14,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 119,
+     "slot": "hidden"
+    }
+   }
+  },
+  "yanmega": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 3,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 110,
+     "slot": 2
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 26,
+     "slot": "hidden"
+    }
+   }
+  },
+  "zapdos": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 46,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 2,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 9,
+     "slot": "hidden"
+    }
+   }
+  },
+  "zapdos-galarian": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 128,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 128,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 128,
+     "slot": "hidden"
+    }
+   }
+  },
+  "zubat": {
+   "1": {
+    "action": "map",
+    "destination": {
+     "id": 39,
+     "slot": 1
+    }
+   },
+   "2": {
+    "action": "map",
+    "destination": {
+     "id": 107,
+     "slot": 1
+    }
+   },
+   "3": {
+    "action": "map",
+    "destination": {
+     "id": 151,
+     "slot": "hidden"
+    }
+   }
+  }
+ },
+ "schema_version": 2
+}

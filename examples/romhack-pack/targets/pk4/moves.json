@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../../schemas/romhack-v2/map-moves.schema.json",
+  "schema_version": 2,
+  "entries": {
+    "none": {
+      "action": "map",
+      "destination": {
+        "id": 0,
+        "base_pp": 0
+      }
+    },
+    "tackle": {
+      "action": "map",
+      "destination": {
+        "id": 33,
+        "base_pp": 35
+      }
+    },
+    "dazzling-gleam": {
+      "action": "drop",
+      "reason": "Move introduced after Gen IV"
+    }
+  }
+}

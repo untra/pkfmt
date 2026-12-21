@@ -1,0 +1,144 @@
+import hashlib
+import json
+import zipfile
+from pathlib import Path
+
+from jsonschema import Draft202012Validator
+from tools.romhack.pack import load_pack, _decode
+
+PACKS = Path("data/polished-crystal")
+OUT = Path("downloads")
+VERSION = "0.2.0-preview.1"
+
+
+def read(path):
+    return _decode(path.read_bytes(), str(path))
+
+
+def write(path, obj):
+    path.parent.mkdir(exist_ok=True, parents=True)
+    path.write_text(json.dumps(obj, ensure_ascii=False, sort_keys=True, separators=(',', ':'))+'\n')
+
+
+def layouts():
+    schema = read(Path('schemas/layout.json'))
+    validator = Draft202012Validator(schema)
+    result = {}
+    for path in sorted(Path('registry/formats').glob('*.json')):
+        doc = read(path)
+        validator.validate(doc)
+        position = 0
+        for field in doc['fields']:
+            if field['offset'] != position:
+                raise ValueError(f'{path}: gap or overlap at {position}')
+            position += field['size']
+        if position != doc['party'] or doc['stored'] > position:
+            raise ValueError(path)
+        result[path.stem] = doc
+    return result
+
+
+def catalogs(manifest):
+    return {k: read(PACKS/v)['entries'] for k,v in manifest['catalogs'].items()}
+
+
+def direct(route, packs):
+    if route['policy'] != 'identical-encoding-and-slot-or-refuse':
+        raise ValueError(route)
+    src, dst = [catalogs(packs[route[key]]) for key in ('source','target')]
+    rows = []
+    for kind, entries in src.items():
+        for key, entry in entries.items():
+            other = dst[kind].get(key)
+            if kind == 'species_forms':
+                for slot in entry['ability_slots']:
+                    same = other and slot in other['ability_slots']
+                    rows.append(['abilities', key+' / '+slot['ability']+' #'+str(slot['slot']),
+                                 'map' if same else 'refuse', slot if same else None])
+                entry = dict(entry)
+                del entry['ability_slots']
+                if other:
+                    other = dict(other)
+                    del other['ability_slots']
+            rows.append([kind, key, 'map' if entry == other else 'refuse',
+                         entry.get('encoded', entry.get('encoded_id')) if entry == other else None])
+    return rows
+
+
+def retail(descriptor, source):
+    rows = []
+    for kind, path in descriptor['mappings'].items():
+        for key, rule in read(PACKS/path)['entries'].items():
+            if kind == 'abilities':
+                slots = source['species_forms'][key]['ability_slots']
+                for index, value in rule.items():
+                    name = next(s['ability'] for s in slots if s['slot']==int(index))
+                    rows.append([kind, f'{key} / {name} #{index}', value['action'],value.get('destination')])
+            else:
+                rows.append([kind,key,rule['action'],rule.get('destination')])
+    return rows
+
+
+def bundle(profiles):
+    paths = sorted(p for root in ('schemas','data','registry') for p in Path(root).rglob('*')
+                   if p.is_file() and not p.name.startswith('.')
+                   and (p.parent != Path('registry/generated') or p.stem in profiles))
+    archive = OUT/'pkfmt.zip'
+    with zipfile.ZipFile(archive,'w') as z:
+        for path in paths:
+            z.writestr(zipfile.ZipInfo(str(path)),path.read_bytes(),zipfile.ZIP_STORED)
+    digest = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
+    write(OUT/'pkfmt.lock.json',dict(version=VERSION, sha256=digest(archive),
+          files={str(p):digest(p) for p in paths if p.parts[0]=='data' or (p.parts[0]=='schemas' and len(p.parts)>2)}))
+
+
+def main():
+    packs = {}
+    routes = {}
+    for path in sorted(PACKS.glob('manifest-*.json')):
+        load_pack(path)
+        pack = read(path)
+        src = pack['pack_id']
+        if src in packs:
+            raise ValueError(src)
+        packs[src] = pack
+        routes[src] = {}
+        for target, file in pack['outputs'].items():
+            desc = read(PACKS/file)
+            dest = desc['vanilla_reference']['catalog_id']
+            name = src+'--'+dest+'.json'
+            routes[src][dest] = name
+            write(OUT/name,retail(desc,catalogs(pack)))
+    route = read(Path('registry/mappings/variants.json'))
+    rows = direct(route,packs)
+    routes[route['source']][route['target']] = 'variants.json'
+    write(OUT/'variants.json',rows)
+    from tools.profile.publish import publish
+    from tools.profile import assess
+    profiles = publish(layouts(), packs, write)
+    for key, spec in profiles.items():
+        if key in routes or not spec['targets']:
+            continue
+        src = read(Path('registry')/spec['path'])
+        routes[key] = {}
+        for target in spec['targets']:
+            dst = read(Path('registry')/profiles[target]['path'])
+            rows = []
+            for species in src['catalogs']['species_forms']:
+                result = assess(src, dst, {'species_forms':species}, checked=True)
+                decision = result['decisions'][0]
+                dest = decision['destination']
+                rows.append(['species_forms', species, decision['action'],
+                             [dest['name'], dest['id']] if dest else None])
+            filename = key+'--'+target+'.json'
+            routes[key][target] = filename
+            write(OUT/filename,rows)
+    write(OUT/'routes.json',routes)
+    write(Path('_data/generated.json'),dict(layouts=layouts(),routes=routes,version=VERSION,profiles=profiles,
+        targets=sorted({dest for row in routes.values() for dest in row})))
+    load_pack(Path('examples/romhack-pack/manifest.json'))
+    bundle(profiles)
+
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../schemas/vanilla-v1/capabilities.schema.json",
+  "entries": {
+    "ability_encoding": "explicit-id",
+    "format": "pk4",
+    "gender_encoding": "explicit",
+    "generation": 4,
+    "hidden_ability": false,
+    "maximums": {
+      "ability": 123,
+      "ball": 24,
+      "ev": 255,
+      "item": 536,
+      "iv": 31,
+      "move": 467,
+      "species": 493
+    },
+    "nature_encoding": "pid",
+    "nickname_length": 10,
+    "ruleset": "hgss",
+    "stored_size": 136,
+    "trainer_name_length": 7
+  },
+  "schema_version": 1
+}

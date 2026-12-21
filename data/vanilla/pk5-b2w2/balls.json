@@ -1,0 +1,156 @@
+{
+  "$schema": "../../../schemas/vanilla-v1/balls.schema.json",
+  "entries": {
+    "1": {
+      "canonical_key": "ball:1",
+      "id": 1,
+      "inventory_item_id": 1,
+      "name": "Master Ball"
+    },
+    "10": {
+      "canonical_key": "ball:10",
+      "id": 10,
+      "inventory_item_id": 10,
+      "name": "Timer Ball"
+    },
+    "11": {
+      "canonical_key": "ball:11",
+      "id": 11,
+      "inventory_item_id": 11,
+      "name": "Luxury Ball"
+    },
+    "12": {
+      "canonical_key": "ball:12",
+      "id": 12,
+      "inventory_item_id": 12,
+      "name": "Premier Ball"
+    },
+    "13": {
+      "canonical_key": "ball:13",
+      "id": 13,
+      "inventory_item_id": 13,
+      "name": "Dusk Ball"
+    },
+    "14": {
+      "canonical_key": "ball:14",
+      "id": 14,
+      "inventory_item_id": 14,
+      "name": "Heal Ball"
+    },
+    "15": {
+      "canonical_key": "ball:15",
+      "id": 15,
+      "inventory_item_id": 15,
+      "name": "Quick Ball"
+    },
+    "16": {
+      "canonical_key": "ball:16",
+      "id": 16,
+      "inventory_item_id": 16,
+      "name": "Cherish Ball"
+    },
+    "17": {
+      "canonical_key": "ball:17",
+      "id": 17,
+      "inventory_item_id": 492,
+      "name": "Fast Ball"
+    },
+    "18": {
+      "canonical_key": "ball:18",
+      "id": 18,
+      "inventory_item_id": 493,
+      "name": "Level Ball"
+    },
+    "19": {
+      "canonical_key": "ball:19",
+      "id": 19,
+      "inventory_item_id": 494,
+      "name": "Lure Ball"
+    },
+    "2": {
+      "canonical_key": "ball:2",
+      "id": 2,
+      "inventory_item_id": 2,
+      "name": "Ultra Ball"
+    },
+    "20": {
+      "canonical_key": "ball:20",
+      "id": 20,
+      "inventory_item_id": 495,
+      "name": "Heavy Ball"
+    },
+    "21": {
+      "canonical_key": "ball:21",
+      "id": 21,
+      "inventory_item_id": 496,
+      "name": "Love Ball"
+    },
+    "22": {
+      "canonical_key": "ball:22",
+      "id": 22,
+      "inventory_item_id": 497,
+      "name": "Friend Ball"
+    },
+    "23": {
+      "canonical_key": "ball:23",
+      "id": 23,
+      "inventory_item_id": 498,
+      "name": "Moon Ball"
+    },
+    "24": {
+      "canonical_key": "ball:24",
+      "id": 24,
+      "inventory_item_id": 499,
+      "name": "Sport Ball"
+    },
+    "25": {
+      "canonical_key": "ball:25",
+      "id": 25,
+      "inventory_item_id": 576,
+      "name": "Dream Ball"
+    },
+    "3": {
+      "canonical_key": "ball:3",
+      "id": 3,
+      "inventory_item_id": 3,
+      "name": "Great Ball"
+    },
+    "4": {
+      "canonical_key": "ball:4",
+      "id": 4,
+      "inventory_item_id": 4,
+      "name": "Poké Ball"
+    },
+    "5": {
+      "canonical_key": "ball:5",
+      "id": 5,
+      "inventory_item_id": 5,
+      "name": "Safari Ball"
+    },
+    "6": {
+      "canonical_key": "ball:6",
+      "id": 6,
+      "inventory_item_id": 6,
+      "name": "Net Ball"
+    },
+    "7": {
+      "canonical_key": "ball:7",
+      "id": 7,
+      "inventory_item_id": 7,
+      "name": "Dive Ball"
+    },
+    "8": {
+      "canonical_key": "ball:8",
+      "id": 8,
+      "inventory_item_id": 8,
+      "name": "Nest Ball"
+    },
+    "9": {
+      "canonical_key": "ball:9",
+      "id": 9,
+      "inventory_item_id": 9,
+      "name": "Repeat Ball"
+    }
+  },
+  "schema_version": 1
+}

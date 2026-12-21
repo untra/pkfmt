@@ -1,0 +1,932 @@
+{
+ "$schema": "../../../../../schemas/romhack-v2/map-locations.schema.json",
+ "entries": {
+  "azalea-town": {
+   "action": "map",
+   "destination": {
+    "id": 129
+   }
+  },
+  "battle-tower": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "beautiful-beach": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "bell-tower": {
+   "action": "map",
+   "destination": {
+    "id": 205
+   }
+  },
+  "bellchime-trail": {
+   "action": "map",
+   "destination": {
+    "id": 230
+   }
+  },
+  "blackthorn-city": {
+   "action": "map",
+   "destination": {
+    "id": 136
+   }
+  },
+  "burned-tower": {
+   "action": "map",
+   "destination": {
+    "id": 206
+   }
+  },
+  "celadon-city": {
+   "action": "map",
+   "destination": {
+    "id": 144
+   }
+  },
+  "celadon-university": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "cerulean-cape": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "cerulean-cave": {
+   "action": "map",
+   "destination": {
+    "id": 199
+   }
+  },
+  "cerulean-city": {
+   "action": "map",
+   "destination": {
+    "id": 141
+   }
+  },
+  "cherrygrove-bay": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "cherrygrove-city": {
+   "action": "map",
+   "destination": {
+    "id": 127
+   }
+  },
+  "cianwood-city": {
+   "action": "map",
+   "destination": {
+    "id": 130
+   }
+  },
+  "cinnabar-island": {
+   "action": "map",
+   "destination": {
+    "id": 146
+   }
+  },
+  "cinnabar-volcano": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "cliff-cave": {
+   "action": "map",
+   "destination": {
+    "id": 228
+   }
+  },
+  "cliff-edge-gate": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "dark-cave": {
+   "action": "map",
+   "destination": {
+    "id": 220
+   }
+  },
+  "diglett-s-cave": {
+   "action": "map",
+   "destination": {
+    "id": 197
+   }
+  },
+  "dim-cave": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "dragon-s-den": {
+   "action": "map",
+   "destination": {
+    "id": 222
+   }
+  },
+  "ecruteak-city": {
+   "action": "map",
+   "destination": {
+    "id": 133
+   }
+  },
+  "event": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "faraway-island": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "fast-ship": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "fire-island": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "fuchsia-city": {
+   "action": "map",
+   "destination": {
+    "id": 145
+   }
+  },
+  "goldenrod-city": {
+   "action": "map",
+   "destination": {
+    "id": 131
+   }
+  },
+  "goldenrod-harbor": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "house-of-souls": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "ice-island": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "ice-path": {
+   "action": "map",
+   "destination": {
+    "id": 217
+   }
+  },
+  "ilex-forest": {
+   "action": "map",
+   "destination": {
+    "id": 214
+   }
+  },
+  "indigo-plateau": {
+   "action": "map",
+   "destination": {
+    "id": 147
+   }
+  },
+  "lake-of-rage": {
+   "action": "map",
+   "destination": {
+    "id": 135
+   }
+  },
+  "lav-radio-tower": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "lavender-town": {
+   "action": "map",
+   "destination": {
+    "id": 142
+   }
+  },
+  "lighthouse": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "lightning-island": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "lucky-island": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "magnet-tunnel": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "mahogany-town": {
+   "action": "map",
+   "destination": {
+    "id": 134
+   }
+  },
+  "mt-moon": {
+   "action": "map",
+   "destination": {
+    "id": 198
+   }
+  },
+  "mt-mortar": {
+   "action": "map",
+   "destination": {
+    "id": 216
+   }
+  },
+  "murky-swamp": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "mystri-stage": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "national-park": {
+   "action": "map",
+   "destination": {
+    "id": 207
+   }
+  },
+  "navel-rock": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "new-bark-town": {
+   "action": "map",
+   "destination": {
+    "id": 126
+   }
+  },
+  "noisy-forest": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "olivine-city": {
+   "action": "map",
+   "destination": {
+    "id": 132
+   }
+  },
+  "pallet-town": {
+   "action": "map",
+   "destination": {
+    "id": 138
+   }
+  },
+  "pewter-city": {
+   "action": "map",
+   "destination": {
+    "id": 140
+   }
+  },
+  "pokemon-lab": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "pokemon-league-gate": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "pokemon-mansion": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "power-plant": {
+   "action": "map",
+   "destination": {
+    "id": 201
+   }
+  },
+  "quiet-cave": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "radio-tower": {
+   "action": "map",
+   "destination": {
+    "id": 208
+   }
+  },
+  "rock-tunnel": {
+   "action": "map",
+   "destination": {
+    "id": 200
+   }
+  },
+  "rocky-beach": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "route-1": {
+   "action": "map",
+   "destination": {
+    "id": 149
+   }
+  },
+  "route-10": {
+   "action": "map",
+   "destination": {
+    "id": 158
+   }
+  },
+  "route-11": {
+   "action": "map",
+   "destination": {
+    "id": 159
+   }
+  },
+  "route-12": {
+   "action": "map",
+   "destination": {
+    "id": 160
+   }
+  },
+  "route-13": {
+   "action": "map",
+   "destination": {
+    "id": 161
+   }
+  },
+  "route-14": {
+   "action": "map",
+   "destination": {
+    "id": 162
+   }
+  },
+  "route-15": {
+   "action": "map",
+   "destination": {
+    "id": 163
+   }
+  },
+  "route-16": {
+   "action": "map",
+   "destination": {
+    "id": 164
+   }
+  },
+  "route-17": {
+   "action": "map",
+   "destination": {
+    "id": 165
+   }
+  },
+  "route-18": {
+   "action": "map",
+   "destination": {
+    "id": 166
+   }
+  },
+  "route-19": {
+   "action": "map",
+   "destination": {
+    "id": 167
+   }
+  },
+  "route-2": {
+   "action": "map",
+   "destination": {
+    "id": 150
+   }
+  },
+  "route-20": {
+   "action": "map",
+   "destination": {
+    "id": 168
+   }
+  },
+  "route-21": {
+   "action": "map",
+   "destination": {
+    "id": 169
+   }
+  },
+  "route-22": {
+   "action": "map",
+   "destination": {
+    "id": 170
+   }
+  },
+  "route-23": {
+   "action": "map",
+   "destination": {
+    "id": 171
+   }
+  },
+  "route-24": {
+   "action": "map",
+   "destination": {
+    "id": 172
+   }
+  },
+  "route-25": {
+   "action": "map",
+   "destination": {
+    "id": 173
+   }
+  },
+  "route-26": {
+   "action": "map",
+   "destination": {
+    "id": 174
+   }
+  },
+  "route-27": {
+   "action": "map",
+   "destination": {
+    "id": 175
+   }
+  },
+  "route-28": {
+   "action": "map",
+   "destination": {
+    "id": 176
+   }
+  },
+  "route-29": {
+   "action": "map",
+   "destination": {
+    "id": 177
+   }
+  },
+  "route-3": {
+   "action": "map",
+   "destination": {
+    "id": 151
+   }
+  },
+  "route-30": {
+   "action": "map",
+   "destination": {
+    "id": 178
+   }
+  },
+  "route-31": {
+   "action": "map",
+   "destination": {
+    "id": 179
+   }
+  },
+  "route-32": {
+   "action": "map",
+   "destination": {
+    "id": 180
+   }
+  },
+  "route-32-coast": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "route-33": {
+   "action": "map",
+   "destination": {
+    "id": 181
+   }
+  },
+  "route-34": {
+   "action": "map",
+   "destination": {
+    "id": 182
+   }
+  },
+  "route-34-coast": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "route-35": {
+   "action": "map",
+   "destination": {
+    "id": 183
+   }
+  },
+  "route-35-coast": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "route-36": {
+   "action": "map",
+   "destination": {
+    "id": 184
+   }
+  },
+  "route-37": {
+   "action": "map",
+   "destination": {
+    "id": 185
+   }
+  },
+  "route-38": {
+   "action": "map",
+   "destination": {
+    "id": 186
+   }
+  },
+  "route-39": {
+   "action": "map",
+   "destination": {
+    "id": 187
+   }
+  },
+  "route-4": {
+   "action": "map",
+   "destination": {
+    "id": 152
+   }
+  },
+  "route-40": {
+   "action": "map",
+   "destination": {
+    "id": 188
+   }
+  },
+  "route-41": {
+   "action": "map",
+   "destination": {
+    "id": 189
+   }
+  },
+  "route-42": {
+   "action": "map",
+   "destination": {
+    "id": 190
+   }
+  },
+  "route-43": {
+   "action": "map",
+   "destination": {
+    "id": 191
+   }
+  },
+  "route-44": {
+   "action": "map",
+   "destination": {
+    "id": 192
+   }
+  },
+  "route-45": {
+   "action": "map",
+   "destination": {
+    "id": 193
+   }
+  },
+  "route-46": {
+   "action": "map",
+   "destination": {
+    "id": 194
+   }
+  },
+  "route-47": {
+   "action": "map",
+   "destination": {
+    "id": 195
+   }
+  },
+  "route-48": {
+   "action": "map",
+   "destination": {
+    "id": 196
+   }
+  },
+  "route-49": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "route-5": {
+   "action": "map",
+   "destination": {
+    "id": 153
+   }
+  },
+  "route-6": {
+   "action": "map",
+   "destination": {
+    "id": 154
+   }
+  },
+  "route-7": {
+   "action": "map",
+   "destination": {
+    "id": 155
+   }
+  },
+  "route-8": {
+   "action": "map",
+   "destination": {
+    "id": 156
+   }
+  },
+  "route-9": {
+   "action": "map",
+   "destination": {
+    "id": 157
+   }
+  },
+  "rugged-road": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "ruins-of-alph": {
+   "action": "map",
+   "destination": {
+    "id": 209
+   }
+  },
+  "safari-zone": {
+   "action": "map",
+   "destination": {
+    "id": 202
+   }
+  },
+  "saffron-city": {
+   "action": "map",
+   "destination": {
+    "id": 148
+   }
+  },
+  "scary-cave": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "seafoam-islands": {
+   "action": "map",
+   "destination": {
+    "id": 203
+   }
+  },
+  "shamouti-coast": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "shamouti-island": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "shamouti-tunnel": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "shrine-ruins": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "silver-cave": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "sinjoh-ruins": {
+   "action": "map",
+   "destination": {
+    "id": 231
+   }
+  },
+  "slowpoke-well": {
+   "action": "map",
+   "destination": {
+    "id": 211
+   }
+  },
+  "snowtop-mountain": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "special-map": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "sprout-tower": {
+   "action": "map",
+   "destination": {
+    "id": 204
+   }
+  },
+  "stormy-beach": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "tohjo-falls": {
+   "action": "map",
+   "destination": {
+    "id": 223
+   }
+  },
+  "underground": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "union-cave": {
+   "action": "map",
+   "destination": {
+    "id": 210
+   }
+  },
+  "uraga-channel": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "valencia-island": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "vermilion-city": {
+   "action": "map",
+   "destination": {
+    "id": 143
+   }
+  },
+  "victory-road": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "violet-city": {
+   "action": "map",
+   "destination": {
+    "id": 128
+   }
+  },
+  "violet-outskirts": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "viridian-city": {
+   "action": "map",
+   "destination": {
+    "id": 139
+   }
+  },
+  "viridian-forest": {
+   "action": "map",
+   "destination": {
+    "id": 224
+   }
+  },
+  "warm-beach": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  },
+  "whirl-islands": {
+   "action": "map",
+   "destination": {
+    "id": 218
+   }
+  },
+  "yellow-forest": {
+   "action": "fallback",
+   "destination": {
+    "id": 3002
+   },
+   "reason": "No destination met location has this name"
+  }
+ },
+ "schema_version": 2
+}

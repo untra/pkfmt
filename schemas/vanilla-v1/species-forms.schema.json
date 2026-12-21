@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flipper-pokemon.local/schemas/vanilla-v1/species-forms.schema.json",
+  "description": "Species and form identity for one destination baseline, including forms that are absent or not persistable. This file does not certify learnsets or encounter legality.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "description": "Document contract version. Only the const is valid for this schema file.",
+      "const": 1
+    },
+    "entries": {
+      "description": "Species/form rows keyed by national:form. The catalog includes forms the game does not store.",
+      "type": "object",
+      "propertyNames": {
+        "description": "national:form. national has no leading zero. form is a decimal integer.",
+        "pattern": "^[1-9][0-9]*:[0-9]+$"
+      },
+      "additionalProperties": {
+        "description": "One species form.",
+        "type": "object",
+        "properties": {
+          "national": {
+            "description": "National Dex number.",
+            "type": "integer",
+            "minimum": 0
+          },
+          "form": {
+            "description": "Form index in this baseline. Not a Polished Crystal personality form byte.",
+            "type": "integer",
+            "minimum": 0
+          },
+          "internal_id": {
+            "description": "Species id the format writes. Generation III and IX use their internal order. Other baselines use the national number.",
+            "type": "integer",
+            "minimum": 0
+          },
+          "canonical_key": {
+            "description": "species:<national>:<form>. Join key. Independent of the display name.",
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "description": "English species name.",
+            "type": "string",
+            "minLength": 1
+          },
+          "form_name": {
+            "description": "Form label from the upstream form list. A generated label such as Form 12 when the list has no entry.",
+            "type": "string"
+          },
+          "present": {
+            "description": "True when this form exists in the baseline's personal table.",
+            "type": "boolean"
+          },
+          "persistable": {
+            "description": "True when the form can be stored on a Pokemon in this baseline. Battle-only forms and non-persistent Deoxys forms are false.",
+            "type": "boolean"
+          },
+          "representation": {
+            "description": "How the form is stored. stored: the form value persists. pid-derived: Generation III Unown, whose letter comes from the PID. game-dependent: Generation III Deoxys; Emerald treats Speed Form as the persistent reading. battle-only: the form does not persist.",
+            "enum": [
+              "stored",
+              "pid-derived",
+              "game-dependent",
+              "battle-only"
+            ]
+          },
+          "fused": {
+            "description": "True when upstream treats the form as a fusion. A warning, not a claim that the fused Pokemon can be traded.",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "national",
+          "form",
+          "internal_id",
+          "canonical_key",
+          "name",
+          "form_name",
+          "present",
+          "persistable",
+          "representation",
+          "fused"
+        ],
+        "additionalProperties": false
+      },
+      "minProperties": 1
+    },
+    "$schema": {
+      "description": "Optional editor pointer to this schema. Use the canonical $id or a relative path ending in schemas/vanilla-v1/species-forms.schema.json. The validator reads the bundled file and does not fetch the URL.",
+      "anyOf": [
+        {
+          "const": "https://flipper-pokemon.local/schemas/vanilla-v1/species-forms.schema.json"
+        },
+        {
+          "type": "string",
+          "pattern": "(^|/)schemas/vanilla\\-v1/species\\-forms\\.schema\\.json$"
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "entries"
+  ],
+  "additionalProperties": false
+}

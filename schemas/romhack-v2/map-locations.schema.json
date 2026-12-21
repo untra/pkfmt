@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flipper-pokemon.local/schemas/romhack-v2/map-locations.schema.json",
+  "title": "map-locations",
+  "description": "Location decision for every source location key. This file does not certify learnsets or encounter legality.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "description": "Document contract version. Only the const is valid for this schema file.",
+      "const": 2
+    },
+    "entries": {
+      "description": "One outcome per source location. An unknown source location is an error, not a guess.",
+      "type": "object",
+      "propertyNames": {
+        "description": "Source catalog key.",
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_.-]*$"
+      },
+      "additionalProperties": {
+        "description": "map uses a verified destination id. fallback uses the policy location_fallback id.",
+        "oneOf": [
+          {
+            "description": "Write this location id.",
+            "type": "object",
+            "properties": {
+              "action": {
+                "description": "Use the destination as the unchanged identity. A reason is not required.",
+                "const": "map"
+              },
+              "warnings": {
+                "description": "Optional author-known mismatches. They do not change the action and cannot hide a validation error.",
+                "$ref": "common.schema.json#/$defs/warnings"
+              },
+              "destination": {
+                "description": "Destination values written for this action. Location id in this target's namespace.",
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "description": "Destination id in this target format's own numbering. It is not a source encoded id and not a National Dex number.",
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 65535
+                  }
+                },
+                "required": [
+                  "id"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "action",
+              "destination"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "description": "Write the pack's location_fallback id.",
+            "type": "object",
+            "properties": {
+              "action": {
+                "description": "Use the pack location_fallback id. The destination id must equal that policy id. A nonempty reason is required.",
+                "const": "fallback"
+              },
+              "warnings": {
+                "description": "Optional author-known mismatches. They do not change the action and cannot hide a validation error.",
+                "$ref": "common.schema.json#/$defs/warnings"
+              },
+              "destination": {
+                "description": "Destination values written for this action. Location id in this target's namespace.",
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "description": "Destination id in this target format's own numbering. It is not a source encoded id and not a National Dex number.",
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 65535
+                  }
+                },
+                "required": [
+                  "id"
+                ],
+                "additionalProperties": false
+              },
+              "reason": {
+                "description": "Nonempty explanation of this action. The assessor copies it into the conversion report.",
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "action",
+              "destination",
+              "reason"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "minProperties": 1
+    },
+    "$schema": {
+      "description": "Optional editor pointer to this schema. Use the canonical $id or a relative path ending in schemas/romhack-v2/map-locations.schema.json. The validator reads the bundled file and does not fetch the URL.",
+      "anyOf": [
+        {
+          "const": "https://flipper-pokemon.local/schemas/romhack-v2/map-locations.schema.json"
+        },
+        {
+          "type": "string",
+          "pattern": "(^|/)schemas/romhack\\-v2/map\\-locations\\.schema\\.json$"
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "entries"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,3495 @@
+{
+  "$schema": "../../../schemas/vanilla-v1/locations.schema.json",
+  "entries": {
+    "0": {
+      "canonical_key": "location:pk4:0",
+      "id": 0,
+      "name": "(None)",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "1": {
+      "canonical_key": "location:pk4:1",
+      "id": 1,
+      "name": "Twinleaf Town",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "10": {
+      "canonical_key": "location:pk4:10",
+      "id": 10,
+      "name": "Hearthome City",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "100": {
+      "canonical_key": "location:pk4:100",
+      "id": 100,
+      "name": "Pokémon Day Care",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "101": {
+      "canonical_key": "location:pk4:101",
+      "id": 101,
+      "name": "Veilstone Store",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "102": {
+      "canonical_key": "location:pk4:102",
+      "id": 102,
+      "name": "Game Corner",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "103": {
+      "canonical_key": "location:pk4:103",
+      "id": 103,
+      "name": "Canalave Library",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "104": {
+      "canonical_key": "location:pk4:104",
+      "id": 104,
+      "name": "Vista Lighthouse (D/P/Pt)",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "105": {
+      "canonical_key": "location:pk4:105",
+      "id": 105,
+      "name": "Sunyshore Market",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "106": {
+      "canonical_key": "location:pk4:106",
+      "id": 106,
+      "name": "Pokémon Mansion",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "107": {
+      "canonical_key": "location:pk4:107",
+      "id": 107,
+      "name": "Footstep House",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "108": {
+      "canonical_key": "location:pk4:108",
+      "id": 108,
+      "name": "Café",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "109": {
+      "canonical_key": "location:pk4:109",
+      "id": 109,
+      "name": "Grand Lake",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "11": {
+      "canonical_key": "location:pk4:11",
+      "id": 11,
+      "name": "Pastoria City",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "110": {
+      "canonical_key": "location:pk4:110",
+      "id": 110,
+      "name": "Restaurant",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "111": {
+      "canonical_key": "location:pk4:111",
+      "id": 111,
+      "name": "Battle Park",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "112": {
+      "canonical_key": "location:pk4:112",
+      "id": 112,
+      "name": "Battle Frontier",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "113": {
+      "canonical_key": "location:pk4:113",
+      "id": 113,
+      "name": "Battle Factory",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "114": {
+      "canonical_key": "location:pk4:114",
+      "id": 114,
+      "name": "Battle Castle",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "115": {
+      "canonical_key": "location:pk4:115",
+      "id": 115,
+      "name": "Battle Arcade",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "116": {
+      "canonical_key": "location:pk4:116",
+      "id": 116,
+      "name": "Battle Hall",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "117": {
+      "canonical_key": "location:pk4:117",
+      "id": 117,
+      "name": "Distortion World",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "118": {
+      "canonical_key": "location:pk4:118",
+      "id": 118,
+      "name": "Global Terminal",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "119": {
+      "canonical_key": "location:pk4:119",
+      "id": 119,
+      "name": "Villa",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "12": {
+      "canonical_key": "location:pk4:12",
+      "id": 12,
+      "name": "Veilstone City",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "120": {
+      "canonical_key": "location:pk4:120",
+      "id": 120,
+      "name": "Battleground",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "121": {
+      "canonical_key": "location:pk4:121",
+      "id": 121,
+      "name": "ROTOM’s Room",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "122": {
+      "canonical_key": "location:pk4:122",
+      "id": 122,
+      "name": "T.G. Eterna Bldg",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "123": {
+      "canonical_key": "location:pk4:123",
+      "id": 123,
+      "name": "Iron Ruins",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "124": {
+      "canonical_key": "location:pk4:124",
+      "id": 124,
+      "name": "Iceberg Ruins",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "125": {
+      "canonical_key": "location:pk4:125",
+      "id": 125,
+      "name": "Rock Peak Ruins",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "126": {
+      "canonical_key": "location:pk4:126",
+      "id": 126,
+      "name": "New Bark Town",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "127": {
+      "canonical_key": "location:pk4:127",
+      "id": 127,
+      "name": "Cherrygrove City",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "128": {
+      "canonical_key": "location:pk4:128",
+      "id": 128,
+      "name": "Violet City",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "129": {
+      "canonical_key": "location:pk4:129",
+      "id": 129,
+      "name": "Azalea Town",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "13": {
+      "canonical_key": "location:pk4:13",
+      "id": 13,
+      "name": "Sunyshore City",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "130": {
+      "canonical_key": "location:pk4:130",
+      "id": 130,
+      "name": "Cianwood City",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "131": {
+      "canonical_key": "location:pk4:131",
+      "id": 131,
+      "name": "Goldenrod City",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "132": {
+      "canonical_key": "location:pk4:132",
+      "id": 132,
+      "name": "Olivine City",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "133": {
+      "canonical_key": "location:pk4:133",
+      "id": 133,
+      "name": "Ecruteak City",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "134": {
+      "canonical_key": "location:pk4:134",
+      "id": 134,
+      "name": "Mahogany Town",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "135": {
+      "canonical_key": "location:pk4:135",
+      "id": 135,
+      "name": "Lake of Rage",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "136": {
+      "canonical_key": "location:pk4:136",
+      "id": 136,
+      "name": "Blackthorn City",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "137": {
+      "canonical_key": "location:pk4:137",
+      "id": 137,
+      "name": "Mt. Silver",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "138": {
+      "canonical_key": "location:pk4:138",
+      "id": 138,
+      "name": "Pallet Town",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "139": {
+      "canonical_key": "location:pk4:139",
+      "id": 139,
+      "name": "Viridian City",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "14": {
+      "canonical_key": "location:pk4:14",
+      "id": 14,
+      "name": "Snowpoint City",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "140": {
+      "canonical_key": "location:pk4:140",
+      "id": 140,
+      "name": "Pewter City",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "141": {
+      "canonical_key": "location:pk4:141",
+      "id": 141,
+      "name": "Cerulean City",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "142": {
+      "canonical_key": "location:pk4:142",
+      "id": 142,
+      "name": "Lavender Town",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "143": {
+      "canonical_key": "location:pk4:143",
+      "id": 143,
+      "name": "Vermilion City",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "144": {
+      "canonical_key": "location:pk4:144",
+      "id": 144,
+      "name": "Celadon City",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "145": {
+      "canonical_key": "location:pk4:145",
+      "id": 145,
+      "name": "Fuchsia City",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "146": {
+      "canonical_key": "location:pk4:146",
+      "id": 146,
+      "name": "Cinnabar Island",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "147": {
+      "canonical_key": "location:pk4:147",
+      "id": 147,
+      "name": "Indigo Plateau",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "148": {
+      "canonical_key": "location:pk4:148",
+      "id": 148,
+      "name": "Saffron City",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "149": {
+      "canonical_key": "location:pk4:149",
+      "id": 149,
+      "name": "Route 1",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "15": {
+      "canonical_key": "location:pk4:15",
+      "id": 15,
+      "name": "Pokémon League",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "150": {
+      "canonical_key": "location:pk4:150",
+      "id": 150,
+      "name": "Route 2",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "151": {
+      "canonical_key": "location:pk4:151",
+      "id": 151,
+      "name": "Route 3",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "152": {
+      "canonical_key": "location:pk4:152",
+      "id": 152,
+      "name": "Route 4",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "153": {
+      "canonical_key": "location:pk4:153",
+      "id": 153,
+      "name": "Route 5",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "154": {
+      "canonical_key": "location:pk4:154",
+      "id": 154,
+      "name": "Route 6",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "155": {
+      "canonical_key": "location:pk4:155",
+      "id": 155,
+      "name": "Route 7",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "156": {
+      "canonical_key": "location:pk4:156",
+      "id": 156,
+      "name": "Route 8",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "157": {
+      "canonical_key": "location:pk4:157",
+      "id": 157,
+      "name": "Route 9",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "158": {
+      "canonical_key": "location:pk4:158",
+      "id": 158,
+      "name": "Route 10",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "159": {
+      "canonical_key": "location:pk4:159",
+      "id": 159,
+      "name": "Route 11",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "16": {
+      "canonical_key": "location:pk4:16",
+      "id": 16,
+      "name": "Route 201",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "160": {
+      "canonical_key": "location:pk4:160",
+      "id": 160,
+      "name": "Route 12",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "161": {
+      "canonical_key": "location:pk4:161",
+      "id": 161,
+      "name": "Route 13",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "162": {
+      "canonical_key": "location:pk4:162",
+      "id": 162,
+      "name": "Route 14",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "163": {
+      "canonical_key": "location:pk4:163",
+      "id": 163,
+      "name": "Route 15",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "164": {
+      "canonical_key": "location:pk4:164",
+      "id": 164,
+      "name": "Route 16",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "165": {
+      "canonical_key": "location:pk4:165",
+      "id": 165,
+      "name": "Route 17",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "166": {
+      "canonical_key": "location:pk4:166",
+      "id": 166,
+      "name": "Route 18",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "167": {
+      "canonical_key": "location:pk4:167",
+      "id": 167,
+      "name": "Route 19",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "168": {
+      "canonical_key": "location:pk4:168",
+      "id": 168,
+      "name": "Route 20",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "169": {
+      "canonical_key": "location:pk4:169",
+      "id": 169,
+      "name": "Route 21",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "17": {
+      "canonical_key": "location:pk4:17",
+      "id": 17,
+      "name": "Route 202",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "170": {
+      "canonical_key": "location:pk4:170",
+      "id": 170,
+      "name": "Route 22",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "171": {
+      "canonical_key": "location:pk4:171",
+      "id": 171,
+      "name": "Route 23",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "172": {
+      "canonical_key": "location:pk4:172",
+      "id": 172,
+      "name": "Route 24",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "173": {
+      "canonical_key": "location:pk4:173",
+      "id": 173,
+      "name": "Route 25",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "174": {
+      "canonical_key": "location:pk4:174",
+      "id": 174,
+      "name": "Route 26",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "175": {
+      "canonical_key": "location:pk4:175",
+      "id": 175,
+      "name": "Route 27",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "176": {
+      "canonical_key": "location:pk4:176",
+      "id": 176,
+      "name": "Route 28",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "177": {
+      "canonical_key": "location:pk4:177",
+      "id": 177,
+      "name": "Route 29",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "178": {
+      "canonical_key": "location:pk4:178",
+      "id": 178,
+      "name": "Route 30",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "179": {
+      "canonical_key": "location:pk4:179",
+      "id": 179,
+      "name": "Route 31",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "18": {
+      "canonical_key": "location:pk4:18",
+      "id": 18,
+      "name": "Route 203",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "180": {
+      "canonical_key": "location:pk4:180",
+      "id": 180,
+      "name": "Route 32",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "181": {
+      "canonical_key": "location:pk4:181",
+      "id": 181,
+      "name": "Route 33",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "182": {
+      "canonical_key": "location:pk4:182",
+      "id": 182,
+      "name": "Route 34",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "183": {
+      "canonical_key": "location:pk4:183",
+      "id": 183,
+      "name": "Route 35",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "184": {
+      "canonical_key": "location:pk4:184",
+      "id": 184,
+      "name": "Route 36",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "185": {
+      "canonical_key": "location:pk4:185",
+      "id": 185,
+      "name": "Route 37",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "186": {
+      "canonical_key": "location:pk4:186",
+      "id": 186,
+      "name": "Route 38",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "187": {
+      "canonical_key": "location:pk4:187",
+      "id": 187,
+      "name": "Route 39",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "188": {
+      "canonical_key": "location:pk4:188",
+      "id": 188,
+      "name": "Route 40",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "189": {
+      "canonical_key": "location:pk4:189",
+      "id": 189,
+      "name": "Route 41",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "19": {
+      "canonical_key": "location:pk4:19",
+      "id": 19,
+      "name": "Route 204",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "190": {
+      "canonical_key": "location:pk4:190",
+      "id": 190,
+      "name": "Route 42",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "191": {
+      "canonical_key": "location:pk4:191",
+      "id": 191,
+      "name": "Route 43",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "192": {
+      "canonical_key": "location:pk4:192",
+      "id": 192,
+      "name": "Route 44",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "193": {
+      "canonical_key": "location:pk4:193",
+      "id": 193,
+      "name": "Route 45",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "194": {
+      "canonical_key": "location:pk4:194",
+      "id": 194,
+      "name": "Route 46",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "195": {
+      "canonical_key": "location:pk4:195",
+      "id": 195,
+      "name": "Route 47",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "196": {
+      "canonical_key": "location:pk4:196",
+      "id": 196,
+      "name": "Route 48",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "197": {
+      "canonical_key": "location:pk4:197",
+      "id": 197,
+      "name": "DIGLETT’s Cave",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "198": {
+      "canonical_key": "location:pk4:198",
+      "id": 198,
+      "name": "Mt. Moon",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "199": {
+      "canonical_key": "location:pk4:199",
+      "id": 199,
+      "name": "Cerulean Cave",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "2": {
+      "canonical_key": "location:pk4:2",
+      "id": 2,
+      "name": "Sandgem Town",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "20": {
+      "canonical_key": "location:pk4:20",
+      "id": 20,
+      "name": "Route 205",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "200": {
+      "canonical_key": "location:pk4:200",
+      "id": 200,
+      "name": "Rock Tunnel",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "2000": {
+      "canonical_key": "location:pk4:2000",
+      "id": 2000,
+      "name": "Day-Care Couple",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "2001": {
+      "canonical_key": "location:pk4:2001",
+      "id": 2001,
+      "name": "Link trade (NPC)",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "2002": {
+      "canonical_key": "location:pk4:2002",
+      "id": 2002,
+      "name": "Link trade (Egg)",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "2003": {
+      "canonical_key": "location:pk4:2003",
+      "id": 2003,
+      "name": "Kanto",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "2004": {
+      "canonical_key": "location:pk4:2004",
+      "id": 2004,
+      "name": "Johto",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "2005": {
+      "canonical_key": "location:pk4:2005",
+      "id": 2005,
+      "name": "Hoenn",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "2006": {
+      "canonical_key": "location:pk4:2006",
+      "id": 2006,
+      "name": "Sinnoh",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "2008": {
+      "canonical_key": "location:pk4:2008",
+      "id": 2008,
+      "name": "Distant land",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "2009": {
+      "canonical_key": "location:pk4:2009",
+      "id": 2009,
+      "name": "Traveling Man",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "201": {
+      "canonical_key": "location:pk4:201",
+      "id": 201,
+      "name": "Power Plant",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "2010": {
+      "canonical_key": "location:pk4:2010",
+      "id": 2010,
+      "name": "Riley",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "2011": {
+      "canonical_key": "location:pk4:2011",
+      "id": 2011,
+      "name": "Cynthia",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "2012": {
+      "canonical_key": "location:pk4:2012",
+      "id": 2012,
+      "name": "Mystery Zone",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "2013": {
+      "canonical_key": "location:pk4:2013",
+      "id": 2013,
+      "name": "Mr. Pokémon",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "2014": {
+      "canonical_key": "location:pk4:2014",
+      "id": 2014,
+      "name": "Primo",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "202": {
+      "canonical_key": "location:pk4:202",
+      "id": 202,
+      "name": "Safari Zone",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "203": {
+      "canonical_key": "location:pk4:203",
+      "id": 203,
+      "name": "Seafoam Islands",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "204": {
+      "canonical_key": "location:pk4:204",
+      "id": 204,
+      "name": "Sprout Tower",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "205": {
+      "canonical_key": "location:pk4:205",
+      "id": 205,
+      "name": "Bell Tower",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "206": {
+      "canonical_key": "location:pk4:206",
+      "id": 206,
+      "name": "Burned Tower",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "207": {
+      "canonical_key": "location:pk4:207",
+      "id": 207,
+      "name": "National Park",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "208": {
+      "canonical_key": "location:pk4:208",
+      "id": 208,
+      "name": "Radio Tower",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "209": {
+      "canonical_key": "location:pk4:209",
+      "id": 209,
+      "name": "Ruins of Alph",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "21": {
+      "canonical_key": "location:pk4:21",
+      "id": 21,
+      "name": "Route 206",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "210": {
+      "canonical_key": "location:pk4:210",
+      "id": 210,
+      "name": "Union Cave",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "211": {
+      "canonical_key": "location:pk4:211",
+      "id": 211,
+      "name": "SLOWPOKE Well",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "212": {
+      "canonical_key": "location:pk4:212",
+      "id": 212,
+      "name": "Lighthouse (HG/SS)",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "213": {
+      "canonical_key": "location:pk4:213",
+      "id": 213,
+      "name": "Team Rocket HQ",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "214": {
+      "canonical_key": "location:pk4:214",
+      "id": 214,
+      "name": "Ilex Forest",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "215": {
+      "canonical_key": "location:pk4:215",
+      "id": 215,
+      "name": "Goldenrod Tunnel",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "216": {
+      "canonical_key": "location:pk4:216",
+      "id": 216,
+      "name": "Mt. Mortar",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "217": {
+      "canonical_key": "location:pk4:217",
+      "id": 217,
+      "name": "Ice Path",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "218": {
+      "canonical_key": "location:pk4:218",
+      "id": 218,
+      "name": "Whirl Islands",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "219": {
+      "canonical_key": "location:pk4:219",
+      "id": 219,
+      "name": "Mt. Silver Cave",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "22": {
+      "canonical_key": "location:pk4:22",
+      "id": 22,
+      "name": "Route 207",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "220": {
+      "canonical_key": "location:pk4:220",
+      "id": 220,
+      "name": "Dark Cave",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "221": {
+      "canonical_key": "location:pk4:221",
+      "id": 221,
+      "name": "Victory Road (HG/SS)",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "222": {
+      "canonical_key": "location:pk4:222",
+      "id": 222,
+      "name": "Dragon’s Den",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "223": {
+      "canonical_key": "location:pk4:223",
+      "id": 223,
+      "name": "Tohjo Falls",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "224": {
+      "canonical_key": "location:pk4:224",
+      "id": 224,
+      "name": "Viridian Forest",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "225": {
+      "canonical_key": "location:pk4:225",
+      "id": 225,
+      "name": "Pokéathlon Dome",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "226": {
+      "canonical_key": "location:pk4:226",
+      "id": 226,
+      "name": "S.S. Aqua",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "227": {
+      "canonical_key": "location:pk4:227",
+      "id": 227,
+      "name": "Safari Zone Gate",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "228": {
+      "canonical_key": "location:pk4:228",
+      "id": 228,
+      "name": "Cliff Cave",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "229": {
+      "canonical_key": "location:pk4:229",
+      "id": 229,
+      "name": "Frontier Access",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "23": {
+      "canonical_key": "location:pk4:23",
+      "id": 23,
+      "name": "Route 208",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "230": {
+      "canonical_key": "location:pk4:230",
+      "id": 230,
+      "name": "Bellchime Trail",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "231": {
+      "canonical_key": "location:pk4:231",
+      "id": 231,
+      "name": "Sinjoh Ruins",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "232": {
+      "canonical_key": "location:pk4:232",
+      "id": 232,
+      "name": "Embedded Tower",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "233": {
+      "canonical_key": "location:pk4:233",
+      "id": 233,
+      "name": "Pokéwalker",
+      "namespace_id": "pk4",
+      "native": true,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "ordinary"
+    },
+    "234": {
+      "canonical_key": "location:pk4:234",
+      "id": 234,
+      "name": "Cliff Edge Gate",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "24": {
+      "canonical_key": "location:pk4:24",
+      "id": 24,
+      "name": "Route 209",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "25": {
+      "canonical_key": "location:pk4:25",
+      "id": 25,
+      "name": "Route 210",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "26": {
+      "canonical_key": "location:pk4:26",
+      "id": 26,
+      "name": "Route 211",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "27": {
+      "canonical_key": "location:pk4:27",
+      "id": 27,
+      "name": "Route 212",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "28": {
+      "canonical_key": "location:pk4:28",
+      "id": 28,
+      "name": "Route 213",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "29": {
+      "canonical_key": "location:pk4:29",
+      "id": 29,
+      "name": "Route 214",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "3": {
+      "canonical_key": "location:pk4:3",
+      "id": 3,
+      "name": "Floaroma Town",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "30": {
+      "canonical_key": "location:pk4:30",
+      "id": 30,
+      "name": "Route 215",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "3000": {
+      "canonical_key": "location:pk4:3000",
+      "id": 3000,
+      "name": "Lovely place",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3001": {
+      "canonical_key": "location:pk4:3001",
+      "id": 3001,
+      "name": "Pokémon Ranger",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3002": {
+      "canonical_key": "location:pk4:3002",
+      "id": 3002,
+      "name": "Faraway place",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "placeholder"
+    },
+    "3003": {
+      "canonical_key": "location:pk4:3003",
+      "id": 3003,
+      "name": "Pokémon Movie",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3004": {
+      "canonical_key": "location:pk4:3004",
+      "id": 3004,
+      "name": "Pokémon Movie 06",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3005": {
+      "canonical_key": "location:pk4:3005",
+      "id": 3005,
+      "name": "Pokémon Movie 07",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3006": {
+      "canonical_key": "location:pk4:3006",
+      "id": 3006,
+      "name": "Pokémon Movie 08",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3007": {
+      "canonical_key": "location:pk4:3007",
+      "id": 3007,
+      "name": "Pokémon Movie 09",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3008": {
+      "canonical_key": "location:pk4:3008",
+      "id": 3008,
+      "name": "Pokémon Movie 10",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3009": {
+      "canonical_key": "location:pk4:3009",
+      "id": 3009,
+      "name": "Pokémon Movie 11",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3010": {
+      "canonical_key": "location:pk4:3010",
+      "id": 3010,
+      "name": "Pokémon Movie 12",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3011": {
+      "canonical_key": "location:pk4:3011",
+      "id": 3011,
+      "name": "Pokémon Movie 13",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3012": {
+      "canonical_key": "location:pk4:3012",
+      "id": 3012,
+      "name": "Pokémon Movie 14",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3013": {
+      "canonical_key": "location:pk4:3013",
+      "id": 3013,
+      "name": "Pokémon Movie 15",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3014": {
+      "canonical_key": "location:pk4:3014",
+      "id": 3014,
+      "name": "Pokémon Movie 16",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3015": {
+      "canonical_key": "location:pk4:3015",
+      "id": 3015,
+      "name": "Pokémon Cartoon",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3016": {
+      "canonical_key": "location:pk4:3016",
+      "id": 3016,
+      "name": "Space World",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3017": {
+      "canonical_key": "location:pk4:3017",
+      "id": 3017,
+      "name": "Space World 06",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3018": {
+      "canonical_key": "location:pk4:3018",
+      "id": 3018,
+      "name": "Space World 07",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3019": {
+      "canonical_key": "location:pk4:3019",
+      "id": 3019,
+      "name": "Space World 08",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3020": {
+      "canonical_key": "location:pk4:3020",
+      "id": 3020,
+      "name": "Space World 09",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3021": {
+      "canonical_key": "location:pk4:3021",
+      "id": 3021,
+      "name": "Space World 10",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3022": {
+      "canonical_key": "location:pk4:3022",
+      "id": 3022,
+      "name": "Space World 11",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3023": {
+      "canonical_key": "location:pk4:3023",
+      "id": 3023,
+      "name": "Space World 12",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3024": {
+      "canonical_key": "location:pk4:3024",
+      "id": 3024,
+      "name": "Space World 13",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3025": {
+      "canonical_key": "location:pk4:3025",
+      "id": 3025,
+      "name": "Space World 14",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3026": {
+      "canonical_key": "location:pk4:3026",
+      "id": 3026,
+      "name": "Space World 15",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3027": {
+      "canonical_key": "location:pk4:3027",
+      "id": 3027,
+      "name": "Space World 16",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3028": {
+      "canonical_key": "location:pk4:3028",
+      "id": 3028,
+      "name": "Pokémon Festa",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3029": {
+      "canonical_key": "location:pk4:3029",
+      "id": 3029,
+      "name": "Pokémon Festa 06",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3030": {
+      "canonical_key": "location:pk4:3030",
+      "id": 3030,
+      "name": "Pokémon Festa 07",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3031": {
+      "canonical_key": "location:pk4:3031",
+      "id": 3031,
+      "name": "Pokémon Festa 08",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3032": {
+      "canonical_key": "location:pk4:3032",
+      "id": 3032,
+      "name": "Pokémon Festa 09",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3033": {
+      "canonical_key": "location:pk4:3033",
+      "id": 3033,
+      "name": "Pokémon Festa 10",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3034": {
+      "canonical_key": "location:pk4:3034",
+      "id": 3034,
+      "name": "Pokémon Festa 11",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3035": {
+      "canonical_key": "location:pk4:3035",
+      "id": 3035,
+      "name": "Pokémon Festa 12",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3036": {
+      "canonical_key": "location:pk4:3036",
+      "id": 3036,
+      "name": "Pokémon Festa 13",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3037": {
+      "canonical_key": "location:pk4:3037",
+      "id": 3037,
+      "name": "Pokémon Festa 14",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3038": {
+      "canonical_key": "location:pk4:3038",
+      "id": 3038,
+      "name": "Pokémon Festa 15",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3039": {
+      "canonical_key": "location:pk4:3039",
+      "id": 3039,
+      "name": "Pokémon Festa 16",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3040": {
+      "canonical_key": "location:pk4:3040",
+      "id": 3040,
+      "name": "POKéPARK",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3041": {
+      "canonical_key": "location:pk4:3041",
+      "id": 3041,
+      "name": "POKéPARK 06",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3042": {
+      "canonical_key": "location:pk4:3042",
+      "id": 3042,
+      "name": "POKéPARK 07",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3043": {
+      "canonical_key": "location:pk4:3043",
+      "id": 3043,
+      "name": "POKéPARK 08",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3044": {
+      "canonical_key": "location:pk4:3044",
+      "id": 3044,
+      "name": "POKéPARK 09",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3045": {
+      "canonical_key": "location:pk4:3045",
+      "id": 3045,
+      "name": "POKéPARK 10",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3046": {
+      "canonical_key": "location:pk4:3046",
+      "id": 3046,
+      "name": "POKéPARK 11",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3047": {
+      "canonical_key": "location:pk4:3047",
+      "id": 3047,
+      "name": "POKéPARK 12",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3048": {
+      "canonical_key": "location:pk4:3048",
+      "id": 3048,
+      "name": "POKéPARK 13",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3049": {
+      "canonical_key": "location:pk4:3049",
+      "id": 3049,
+      "name": "POKéPARK 14",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3050": {
+      "canonical_key": "location:pk4:3050",
+      "id": 3050,
+      "name": "POKéPARK 15",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3051": {
+      "canonical_key": "location:pk4:3051",
+      "id": 3051,
+      "name": "POKéPARK 16",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3052": {
+      "canonical_key": "location:pk4:3052",
+      "id": 3052,
+      "name": "Pokémon Center",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3053": {
+      "canonical_key": "location:pk4:3053",
+      "id": 3053,
+      "name": "PC Tokyo",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3054": {
+      "canonical_key": "location:pk4:3054",
+      "id": 3054,
+      "name": "PC Osaka",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3055": {
+      "canonical_key": "location:pk4:3055",
+      "id": 3055,
+      "name": "PC Fukuoka",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3056": {
+      "canonical_key": "location:pk4:3056",
+      "id": 3056,
+      "name": "PC Nagoya",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3057": {
+      "canonical_key": "location:pk4:3057",
+      "id": 3057,
+      "name": "PC Sapporo",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3058": {
+      "canonical_key": "location:pk4:3058",
+      "id": 3058,
+      "name": "PC Yokohama",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3059": {
+      "canonical_key": "location:pk4:3059",
+      "id": 3059,
+      "name": "Nintendo World",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3060": {
+      "canonical_key": "location:pk4:3060",
+      "id": 3060,
+      "name": "Pokémon Event",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3061": {
+      "canonical_key": "location:pk4:3061",
+      "id": 3061,
+      "name": "Pokémon Event 06",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3062": {
+      "canonical_key": "location:pk4:3062",
+      "id": 3062,
+      "name": "Pokémon Event 07",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3063": {
+      "canonical_key": "location:pk4:3063",
+      "id": 3063,
+      "name": "Pokémon Event 08",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3064": {
+      "canonical_key": "location:pk4:3064",
+      "id": 3064,
+      "name": "Pokémon Event 09",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3065": {
+      "canonical_key": "location:pk4:3065",
+      "id": 3065,
+      "name": "Pokémon Event 10",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3066": {
+      "canonical_key": "location:pk4:3066",
+      "id": 3066,
+      "name": "Pokémon Event 11",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3067": {
+      "canonical_key": "location:pk4:3067",
+      "id": 3067,
+      "name": "Pokémon Event 12",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3068": {
+      "canonical_key": "location:pk4:3068",
+      "id": 3068,
+      "name": "Pokémon Event 13",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3069": {
+      "canonical_key": "location:pk4:3069",
+      "id": 3069,
+      "name": "Pokémon Event 14",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3070": {
+      "canonical_key": "location:pk4:3070",
+      "id": 3070,
+      "name": "Pokémon Event 15",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3071": {
+      "canonical_key": "location:pk4:3071",
+      "id": 3071,
+      "name": "Pokémon Event 16",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3072": {
+      "canonical_key": "location:pk4:3072",
+      "id": 3072,
+      "name": "Wi-Fi Event",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3073": {
+      "canonical_key": "location:pk4:3073",
+      "id": 3073,
+      "name": "Wi-Fi Gift",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3074": {
+      "canonical_key": "location:pk4:3074",
+      "id": 3074,
+      "name": "Pokémon Fan Club",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3075": {
+      "canonical_key": "location:pk4:3075",
+      "id": 3075,
+      "name": "Event Site",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "3076": {
+      "canonical_key": "location:pk4:3076",
+      "id": 3076,
+      "name": "Concert Event",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [
+        7,
+        8
+      ],
+      "role": "event"
+    },
+    "31": {
+      "canonical_key": "location:pk4:31",
+      "id": 31,
+      "name": "Route 216",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "32": {
+      "canonical_key": "location:pk4:32",
+      "id": 32,
+      "name": "Route 217",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "33": {
+      "canonical_key": "location:pk4:33",
+      "id": 33,
+      "name": "Route 218",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "34": {
+      "canonical_key": "location:pk4:34",
+      "id": 34,
+      "name": "Route 219",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "35": {
+      "canonical_key": "location:pk4:35",
+      "id": 35,
+      "name": "Route 220",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "36": {
+      "canonical_key": "location:pk4:36",
+      "id": 36,
+      "name": "Route 221",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "37": {
+      "canonical_key": "location:pk4:37",
+      "id": 37,
+      "name": "Route 222",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "38": {
+      "canonical_key": "location:pk4:38",
+      "id": 38,
+      "name": "Route 223",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "39": {
+      "canonical_key": "location:pk4:39",
+      "id": 39,
+      "name": "Route 224",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "4": {
+      "canonical_key": "location:pk4:4",
+      "id": 4,
+      "name": "Solaceon Town",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "40": {
+      "canonical_key": "location:pk4:40",
+      "id": 40,
+      "name": "Route 225",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "41": {
+      "canonical_key": "location:pk4:41",
+      "id": 41,
+      "name": "Route 226",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "42": {
+      "canonical_key": "location:pk4:42",
+      "id": 42,
+      "name": "Route 227",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "43": {
+      "canonical_key": "location:pk4:43",
+      "id": 43,
+      "name": "Route 228",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "44": {
+      "canonical_key": "location:pk4:44",
+      "id": 44,
+      "name": "Route 229",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "45": {
+      "canonical_key": "location:pk4:45",
+      "id": 45,
+      "name": "Route 230",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "46": {
+      "canonical_key": "location:pk4:46",
+      "id": 46,
+      "name": "Oreburgh Mine",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "47": {
+      "canonical_key": "location:pk4:47",
+      "id": 47,
+      "name": "Valley Windworks",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "48": {
+      "canonical_key": "location:pk4:48",
+      "id": 48,
+      "name": "Eterna Forest",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "49": {
+      "canonical_key": "location:pk4:49",
+      "id": 49,
+      "name": "Fuego Ironworks",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "5": {
+      "canonical_key": "location:pk4:5",
+      "id": 5,
+      "name": "Celestic Town",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "50": {
+      "canonical_key": "location:pk4:50",
+      "id": 50,
+      "name": "Mt. Coronet",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "51": {
+      "canonical_key": "location:pk4:51",
+      "id": 51,
+      "name": "Spear Pillar",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "52": {
+      "canonical_key": "location:pk4:52",
+      "id": 52,
+      "name": "Great Marsh",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "53": {
+      "canonical_key": "location:pk4:53",
+      "id": 53,
+      "name": "Solaceon Ruins",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "54": {
+      "canonical_key": "location:pk4:54",
+      "id": 54,
+      "name": "Victory Road (D/P/Pt)",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "55": {
+      "canonical_key": "location:pk4:55",
+      "id": 55,
+      "name": "Pal Park",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "transfer"
+    },
+    "56": {
+      "canonical_key": "location:pk4:56",
+      "id": 56,
+      "name": "Amity Square",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "57": {
+      "canonical_key": "location:pk4:57",
+      "id": 57,
+      "name": "Ravaged Path",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "58": {
+      "canonical_key": "location:pk4:58",
+      "id": 58,
+      "name": "Floaroma Meadow",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "59": {
+      "canonical_key": "location:pk4:59",
+      "id": 59,
+      "name": "Oreburgh Gate",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "6": {
+      "canonical_key": "location:pk4:6",
+      "id": 6,
+      "name": "Jubilife City",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "60": {
+      "canonical_key": "location:pk4:60",
+      "id": 60,
+      "name": "Fullmoon Island",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "61": {
+      "canonical_key": "location:pk4:61",
+      "id": 61,
+      "name": "Sendoff Spring",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "62": {
+      "canonical_key": "location:pk4:62",
+      "id": 62,
+      "name": "Turnback Cave",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "63": {
+      "canonical_key": "location:pk4:63",
+      "id": 63,
+      "name": "Flower Paradise",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "64": {
+      "canonical_key": "location:pk4:64",
+      "id": 64,
+      "name": "Snowpoint Temple",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "65": {
+      "canonical_key": "location:pk4:65",
+      "id": 65,
+      "name": "Wayward Cave",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "66": {
+      "canonical_key": "location:pk4:66",
+      "id": 66,
+      "name": "Ruin Maniac Cave",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "67": {
+      "canonical_key": "location:pk4:67",
+      "id": 67,
+      "name": "Maniac Tunnel",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "68": {
+      "canonical_key": "location:pk4:68",
+      "id": 68,
+      "name": "Trophy Garden",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "69": {
+      "canonical_key": "location:pk4:69",
+      "id": 69,
+      "name": "Iron Island",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "7": {
+      "canonical_key": "location:pk4:7",
+      "id": 7,
+      "name": "Canalave City",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "70": {
+      "canonical_key": "location:pk4:70",
+      "id": 70,
+      "name": "Old Chateau",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "71": {
+      "canonical_key": "location:pk4:71",
+      "id": 71,
+      "name": "Galactic HQ",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "72": {
+      "canonical_key": "location:pk4:72",
+      "id": 72,
+      "name": "Verity Lakefront",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "73": {
+      "canonical_key": "location:pk4:73",
+      "id": 73,
+      "name": "Valor Lakefront",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "74": {
+      "canonical_key": "location:pk4:74",
+      "id": 74,
+      "name": "Acuity Lakefront",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "75": {
+      "canonical_key": "location:pk4:75",
+      "id": 75,
+      "name": "Spring Path",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "76": {
+      "canonical_key": "location:pk4:76",
+      "id": 76,
+      "name": "Lake Verity",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "77": {
+      "canonical_key": "location:pk4:77",
+      "id": 77,
+      "name": "Lake Valor",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "78": {
+      "canonical_key": "location:pk4:78",
+      "id": 78,
+      "name": "Lake Acuity",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "79": {
+      "canonical_key": "location:pk4:79",
+      "id": 79,
+      "name": "Newmoon Island",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "8": {
+      "canonical_key": "location:pk4:8",
+      "id": 8,
+      "name": "Oreburgh City",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "80": {
+      "canonical_key": "location:pk4:80",
+      "id": 80,
+      "name": "Battle Tower",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "81": {
+      "canonical_key": "location:pk4:81",
+      "id": 81,
+      "name": "Fight Area",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "82": {
+      "canonical_key": "location:pk4:82",
+      "id": 82,
+      "name": "Survival Area",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "83": {
+      "canonical_key": "location:pk4:83",
+      "id": 83,
+      "name": "Resort Area",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "84": {
+      "canonical_key": "location:pk4:84",
+      "id": 84,
+      "name": "Stark Mountain",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "85": {
+      "canonical_key": "location:pk4:85",
+      "id": 85,
+      "name": "Seabreak Path",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "86": {
+      "canonical_key": "location:pk4:86",
+      "id": 86,
+      "name": "Hall of Origin",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "87": {
+      "canonical_key": "location:pk4:87",
+      "id": 87,
+      "name": "Verity Cavern",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "88": {
+      "canonical_key": "location:pk4:88",
+      "id": 88,
+      "name": "Valor Cavern",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "89": {
+      "canonical_key": "location:pk4:89",
+      "id": 89,
+      "name": "Acuity Cavern",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "9": {
+      "canonical_key": "location:pk4:9",
+      "id": 9,
+      "name": "Eterna City",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "90": {
+      "canonical_key": "location:pk4:90",
+      "id": 90,
+      "name": "Jubilife TV",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "91": {
+      "canonical_key": "location:pk4:91",
+      "id": 91,
+      "name": "Pokétch Co.",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "92": {
+      "canonical_key": "location:pk4:92",
+      "id": 92,
+      "name": "GTS",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "93": {
+      "canonical_key": "location:pk4:93",
+      "id": 93,
+      "name": "Trainers’ School",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "94": {
+      "canonical_key": "location:pk4:94",
+      "id": 94,
+      "name": "Mining Museum",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "95": {
+      "canonical_key": "location:pk4:95",
+      "id": 95,
+      "name": "Flower Shop",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "96": {
+      "canonical_key": "location:pk4:96",
+      "id": 96,
+      "name": "Cycle Shop",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "97": {
+      "canonical_key": "location:pk4:97",
+      "id": 97,
+      "name": "Contest Hall",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "98": {
+      "canonical_key": "location:pk4:98",
+      "id": 98,
+      "name": "Poffin House",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "99": {
+      "canonical_key": "location:pk4:99",
+      "id": 99,
+      "name": "Foreign Building",
+      "namespace_id": "pk4",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    }
+  },
+  "schema_version": 1
+}

@@ -1,0 +1,947 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 3
+    },
+    "profile_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9._-]*$"
+    },
+    "kind": {
+      "enum": [
+        "official",
+        "romhack"
+      ]
+    },
+    "romhack": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9._-]*$"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "provenance": {
+      "type": "string",
+      "minLength": 1
+    },
+    "format": {
+      "oneOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "object"
+        }
+      ]
+    },
+    "catalogs": {
+      "type": "object",
+      "properties": {
+        "species_forms": {
+          "type": "object",
+          "additionalProperties": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "properties": {
+              "id": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "identity": {
+                "type": "string",
+                "minLength": 1
+              },
+              "form": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "slots": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "available": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "id",
+              "name"
+            ]
+          }
+        },
+        "moves": {
+          "type": "object",
+          "additionalProperties": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "properties": {
+              "id": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "identity": {
+                "type": "string",
+                "minLength": 1
+              },
+              "form": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "slots": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "available": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "id",
+              "name"
+            ]
+          }
+        },
+        "items": {
+          "type": "object",
+          "additionalProperties": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "properties": {
+              "id": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "identity": {
+                "type": "string",
+                "minLength": 1
+              },
+              "form": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "slots": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "available": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "id",
+              "name"
+            ]
+          }
+        },
+        "abilities": {
+          "type": "object",
+          "additionalProperties": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "properties": {
+              "id": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "identity": {
+                "type": "string",
+                "minLength": 1
+              },
+              "form": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "slots": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "available": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "id",
+              "name"
+            ]
+          }
+        },
+        "balls": {
+          "type": "object",
+          "additionalProperties": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "properties": {
+              "id": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "identity": {
+                "type": "string",
+                "minLength": 1
+              },
+              "form": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "slots": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "available": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "id",
+              "name"
+            ]
+          }
+        },
+        "locations": {
+          "type": "object",
+          "additionalProperties": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "properties": {
+              "id": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "identity": {
+                "type": "string",
+                "minLength": 1
+              },
+              "form": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "slots": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "available": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "id",
+              "name"
+            ]
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "translations": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "target_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "identity": {
+            "type": "boolean"
+          },
+          "rules": {
+            "type": "object",
+            "properties": {
+              "species_forms": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "object",
+                  "properties": {
+                    "action": {
+                      "enum": [
+                        "map",
+                        "drop",
+                        "replace",
+                        "fallback",
+                        "collapse",
+                        "refuse"
+                      ]
+                    },
+                    "key": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "reason": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "action"
+                  ],
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "action": {
+                            "enum": [
+                              "drop",
+                              "refuse"
+                            ]
+                          }
+                        }
+                      },
+                      "then": {
+                        "not": {
+                          "required": [
+                            "key"
+                          ]
+                        }
+                      },
+                      "else": {
+                        "required": [
+                          "key"
+                        ]
+                      }
+                    },
+                    {
+                      "if": {
+                        "properties": {
+                          "action": {
+                            "const": "map"
+                          }
+                        }
+                      },
+                      "else": {
+                        "required": [
+                          "reason"
+                        ]
+                      }
+                    }
+                  ],
+                  "propertyNames": {
+                    "not": {
+                      "enum": [
+                        "effect",
+                        "kind",
+                        "source",
+                        "destination"
+                      ]
+                    }
+                  }
+                }
+              },
+              "moves": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "object",
+                  "properties": {
+                    "action": {
+                      "enum": [
+                        "map",
+                        "drop",
+                        "replace",
+                        "fallback",
+                        "collapse",
+                        "refuse"
+                      ]
+                    },
+                    "key": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "reason": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "action"
+                  ],
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "action": {
+                            "enum": [
+                              "drop",
+                              "refuse"
+                            ]
+                          }
+                        }
+                      },
+                      "then": {
+                        "not": {
+                          "required": [
+                            "key"
+                          ]
+                        }
+                      },
+                      "else": {
+                        "required": [
+                          "key"
+                        ]
+                      }
+                    },
+                    {
+                      "if": {
+                        "properties": {
+                          "action": {
+                            "const": "map"
+                          }
+                        }
+                      },
+                      "else": {
+                        "required": [
+                          "reason"
+                        ]
+                      }
+                    }
+                  ],
+                  "propertyNames": {
+                    "not": {
+                      "enum": [
+                        "effect",
+                        "kind",
+                        "source",
+                        "destination"
+                      ]
+                    }
+                  }
+                }
+              },
+              "items": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "object",
+                  "properties": {
+                    "action": {
+                      "enum": [
+                        "map",
+                        "drop",
+                        "replace",
+                        "fallback",
+                        "collapse",
+                        "refuse"
+                      ]
+                    },
+                    "key": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "reason": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "action"
+                  ],
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "action": {
+                            "enum": [
+                              "drop",
+                              "refuse"
+                            ]
+                          }
+                        }
+                      },
+                      "then": {
+                        "not": {
+                          "required": [
+                            "key"
+                          ]
+                        }
+                      },
+                      "else": {
+                        "required": [
+                          "key"
+                        ]
+                      }
+                    },
+                    {
+                      "if": {
+                        "properties": {
+                          "action": {
+                            "const": "map"
+                          }
+                        }
+                      },
+                      "else": {
+                        "required": [
+                          "reason"
+                        ]
+                      }
+                    }
+                  ],
+                  "propertyNames": {
+                    "not": {
+                      "enum": [
+                        "effect",
+                        "kind",
+                        "source",
+                        "destination"
+                      ]
+                    }
+                  }
+                }
+              },
+              "abilities": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "object",
+                  "properties": {
+                    "action": {
+                      "enum": [
+                        "map",
+                        "drop",
+                        "replace",
+                        "fallback",
+                        "collapse",
+                        "refuse"
+                      ]
+                    },
+                    "key": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "reason": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "action"
+                  ],
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "action": {
+                            "enum": [
+                              "drop",
+                              "refuse"
+                            ]
+                          }
+                        }
+                      },
+                      "then": {
+                        "not": {
+                          "required": [
+                            "key"
+                          ]
+                        }
+                      },
+                      "else": {
+                        "required": [
+                          "key"
+                        ]
+                      }
+                    },
+                    {
+                      "if": {
+                        "properties": {
+                          "action": {
+                            "const": "map"
+                          }
+                        }
+                      },
+                      "else": {
+                        "required": [
+                          "reason"
+                        ]
+                      }
+                    }
+                  ],
+                  "propertyNames": {
+                    "not": {
+                      "enum": [
+                        "effect",
+                        "kind",
+                        "source",
+                        "destination"
+                      ]
+                    }
+                  }
+                }
+              },
+              "balls": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "object",
+                  "properties": {
+                    "action": {
+                      "enum": [
+                        "map",
+                        "drop",
+                        "replace",
+                        "fallback",
+                        "collapse",
+                        "refuse"
+                      ]
+                    },
+                    "key": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "reason": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "action"
+                  ],
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "action": {
+                            "enum": [
+                              "drop",
+                              "refuse"
+                            ]
+                          }
+                        }
+                      },
+                      "then": {
+                        "not": {
+                          "required": [
+                            "key"
+                          ]
+                        }
+                      },
+                      "else": {
+                        "required": [
+                          "key"
+                        ]
+                      }
+                    },
+                    {
+                      "if": {
+                        "properties": {
+                          "action": {
+                            "const": "map"
+                          }
+                        }
+                      },
+                      "else": {
+                        "required": [
+                          "reason"
+                        ]
+                      }
+                    }
+                  ],
+                  "propertyNames": {
+                    "not": {
+                      "enum": [
+                        "effect",
+                        "kind",
+                        "source",
+                        "destination"
+                      ]
+                    }
+                  }
+                }
+              },
+              "locations": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "object",
+                  "properties": {
+                    "action": {
+                      "enum": [
+                        "map",
+                        "drop",
+                        "replace",
+                        "fallback",
+                        "collapse",
+                        "refuse"
+                      ]
+                    },
+                    "key": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "reason": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "action"
+                  ],
+                  "allOf": [
+                    {
+                      "if": {
+                        "properties": {
+                          "action": {
+                            "enum": [
+                              "drop",
+                              "refuse"
+                            ]
+                          }
+                        }
+                      },
+                      "then": {
+                        "not": {
+                          "required": [
+                            "key"
+                          ]
+                        }
+                      },
+                      "else": {
+                        "required": [
+                          "key"
+                        ]
+                      }
+                    },
+                    {
+                      "if": {
+                        "properties": {
+                          "action": {
+                            "const": "map"
+                          }
+                        }
+                      },
+                      "else": {
+                        "required": [
+                          "reason"
+                        ]
+                      }
+                    }
+                  ],
+                  "propertyNames": {
+                    "not": {
+                      "enum": [
+                        "effect",
+                        "kind",
+                        "source",
+                        "destination"
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            "additionalProperties": false
+          },
+          "by_species": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "object",
+                "properties": {
+                  "action": {
+                    "enum": [
+                      "map",
+                      "drop",
+                      "replace",
+                      "fallback",
+                      "collapse",
+                      "refuse"
+                    ]
+                  },
+                  "key": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "reason": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "action"
+                ],
+                "allOf": [
+                  {
+                    "if": {
+                      "properties": {
+                        "action": {
+                          "enum": [
+                            "drop",
+                            "refuse"
+                          ]
+                        }
+                      }
+                    },
+                    "then": {
+                      "not": {
+                        "required": [
+                          "key"
+                        ]
+                      }
+                    },
+                    "else": {
+                      "required": [
+                        "key"
+                      ]
+                    }
+                  },
+                  {
+                    "if": {
+                      "properties": {
+                        "action": {
+                          "const": "map"
+                        }
+                      }
+                    },
+                    "else": {
+                      "required": [
+                        "reason"
+                      ]
+                    }
+                  }
+                ],
+                "propertyNames": {
+                  "not": {
+                    "enum": [
+                      "effect",
+                      "kind",
+                      "source",
+                      "destination"
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "policy": {
+            "type": "object",
+            "properties": {
+              "extra_fields": {
+                "type": "object",
+                "additionalProperties": {
+                  "enum": [
+                    "derive",
+                    "synthesize",
+                    "drop",
+                    "refuse"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "target_sha256",
+          "identity",
+          "rules"
+        ]
+      }
+    },
+    "base": {
+      "type": "object",
+      "properties": {
+        "profile_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "profile_id",
+        "sha256"
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "profile_id",
+    "kind",
+    "revision",
+    "provenance",
+    "format",
+    "catalogs",
+    "translations"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "romhack"
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      },
+      "then": {
+        "required": [
+          "romhack"
+        ]
+      },
+      "else": {
+        "not": {
+          "required": [
+            "romhack"
+          ]
+        }
+      }
+    }
+  ]
+}

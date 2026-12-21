@@ -1,0 +1,757 @@
+{
+ "$schema": "../../../../schemas/romhack-v2/source-abilities.schema.json",
+ "entries": {
+  "adaptability": {
+   "encoded_id": 80,
+   "name": "Adaptability",
+   "official_key": "ability:91"
+  },
+  "aftermath": {
+   "encoded_id": 92,
+   "name": "Aftermath",
+   "official_key": "ability:106"
+  },
+  "analytic": {
+   "encoded_id": 122,
+   "name": "Analytic",
+   "official_key": "ability:148"
+  },
+  "anger-point": {
+   "encoded_id": 74,
+   "name": "Anger Point",
+   "official_key": "ability:83"
+  },
+  "anticipation": {
+   "encoded_id": 93,
+   "name": "Anticipation",
+   "official_key": "ability:107"
+  },
+  "arena-trap": {
+   "encoded_id": 64,
+   "name": "Arena Trap",
+   "official_key": "ability:71"
+  },
+  "armor-tail": {
+   "encoded_id": 153,
+   "name": "Armor Tail"
+  },
+  "battle-armor": {
+   "encoded_id": 4,
+   "name": "Battle Armor",
+   "official_key": "ability:4"
+  },
+  "berserk": {
+   "encoded_id": 139,
+   "name": "Berserk"
+  },
+  "big-pecks": {
+   "encoded_id": 119,
+   "name": "Big Pecks",
+   "official_key": "ability:145"
+  },
+  "blaze": {
+   "encoded_id": 59,
+   "name": "Blaze",
+   "official_key": "ability:66"
+  },
+  "bulletproof": {
+   "encoded_id": 133,
+   "name": "Bulletproof"
+  },
+  "chlorophyll": {
+   "encoded_id": 31,
+   "name": "Chlorophyll",
+   "official_key": "ability:34"
+  },
+  "clear-body": {
+   "encoded_id": 26,
+   "name": "Clear Body",
+   "official_key": "ability:29"
+  },
+  "cloud-nine": {
+   "encoded_id": 13,
+   "name": "Cloud Nine",
+   "official_key": "ability:13"
+  },
+  "competitive": {
+   "encoded_id": 134,
+   "name": "Competitive"
+  },
+  "compound-eyes": {
+   "encoded_id": 14,
+   "name": "Compound Eyes",
+   "official_key": "ability:14"
+  },
+  "contrary": {
+   "encoded_id": 107,
+   "name": "Contrary",
+   "official_key": "ability:126"
+  },
+  "corrosion": {
+   "encoded_id": 142,
+   "name": "Corrosion"
+  },
+  "cud-chew": {
+   "encoded_id": 151,
+   "name": "Cud Chew"
+  },
+  "cursed-body": {
+   "encoded_id": 110,
+   "name": "Cursed Body",
+   "official_key": "ability:130"
+  },
+  "cute-charm": {
+   "encoded_id": 52,
+   "name": "Cute Charm",
+   "official_key": "ability:56"
+  },
+  "damp": {
+   "encoded_id": 6,
+   "name": "Damp",
+   "official_key": "ability:6"
+  },
+  "defiant": {
+   "encoded_id": 109,
+   "name": "Defiant",
+   "official_key": "ability:128"
+  },
+  "download": {
+   "encoded_id": 77,
+   "name": "Download",
+   "official_key": "ability:88"
+  },
+  "drizzle": {
+   "encoded_id": 2,
+   "name": "Drizzle",
+   "official_key": "ability:2"
+  },
+  "drought": {
+   "encoded_id": 63,
+   "name": "Drought",
+   "official_key": "ability:70"
+  },
+  "dry-skin": {
+   "encoded_id": 76,
+   "name": "Dry Skin",
+   "official_key": "ability:87"
+  },
+  "early-bird": {
+   "encoded_id": 45,
+   "name": "Early Bird",
+   "official_key": "ability:48"
+  },
+  "effect-spore": {
+   "encoded_id": 24,
+   "name": "Effect Spore",
+   "official_key": "ability:27"
+  },
+  "filter": {
+   "encoded_id": 97,
+   "name": "Filter",
+   "official_key": "ability:111"
+  },
+  "flame-body": {
+   "encoded_id": 46,
+   "name": "Flame Body",
+   "official_key": "ability:49"
+  },
+  "flash-fire": {
+   "encoded_id": 17,
+   "name": "Flash Fire",
+   "official_key": "ability:18"
+  },
+  "forewarn": {
+   "encoded_id": 94,
+   "name": "Forewarn",
+   "official_key": "ability:108"
+  },
+  "frisk": {
+   "encoded_id": 103,
+   "name": "Frisk",
+   "official_key": "ability:119"
+  },
+  "fur-coat": {
+   "encoded_id": 132,
+   "name": "Fur Coat"
+  },
+  "galvanize": {
+   "encoded_id": 141,
+   "name": "Galvanize"
+  },
+  "gluttony": {
+   "encoded_id": 73,
+   "name": "Gluttony",
+   "official_key": "ability:82"
+  },
+  "gorilla-tactics": {
+   "encoded_id": 147,
+   "name": "Gorilla Tactics"
+  },
+  "guts": {
+   "encoded_id": 55,
+   "name": "Guts",
+   "official_key": "ability:62"
+  },
+  "harvest": {
+   "encoded_id": 114,
+   "name": "Harvest",
+   "official_key": "ability:139"
+  },
+  "honey-gather": {
+   "encoded_id": 102,
+   "name": "Honey Gather",
+   "official_key": "ability:118"
+  },
+  "huge-power": {
+   "encoded_id": 34,
+   "name": "Huge Power",
+   "official_key": "ability:37"
+  },
+  "hustle": {
+   "encoded_id": 51,
+   "name": "Hustle",
+   "official_key": "ability:55"
+  },
+  "hydration": {
+   "encoded_id": 82,
+   "name": "Hydration",
+   "official_key": "ability:93"
+  },
+  "hyper-cutter": {
+   "encoded_id": 49,
+   "name": "Hyper Cutter",
+   "official_key": "ability:52"
+  },
+  "ice-body": {
+   "encoded_id": 99,
+   "name": "Ice Body",
+   "official_key": "ability:115"
+  },
+  "illuminate": {
+   "encoded_id": 32,
+   "name": "Illuminate",
+   "official_key": "ability:35"
+  },
+  "immunity": {
+   "encoded_id": 16,
+   "name": "Immunity",
+   "official_key": "ability:17"
+  },
+  "imposter": {
+   "encoded_id": 123,
+   "name": "Imposter",
+   "official_key": "ability:150"
+  },
+  "infiltrator": {
+   "encoded_id": 124,
+   "name": "Infiltrator",
+   "official_key": "ability:151"
+  },
+  "inner-focus": {
+   "encoded_id": 36,
+   "name": "Inner Focus",
+   "official_key": "ability:39"
+  },
+  "insomnia": {
+   "encoded_id": 15,
+   "name": "Insomnia",
+   "official_key": "ability:15"
+  },
+  "intimidate": {
+   "encoded_id": 21,
+   "name": "Intimidate",
+   "official_key": "ability:22"
+  },
+  "iron-fist": {
+   "encoded_id": 78,
+   "name": "Iron Fist",
+   "official_key": "ability:89"
+  },
+  "justified": {
+   "encoded_id": 126,
+   "name": "Justified",
+   "official_key": "ability:154"
+  },
+  "keen-eye": {
+   "encoded_id": 48,
+   "name": "Keen Eye",
+   "official_key": "ability:51"
+  },
+  "leaf-guard": {
+   "encoded_id": 89,
+   "name": "Leaf Guard",
+   "official_key": "ability:102"
+  },
+  "levitate": {
+   "encoded_id": 23,
+   "name": "Levitate",
+   "official_key": "ability:26"
+  },
+  "light-metal": {
+   "encoded_id": 112,
+   "name": "Light Metal",
+   "official_key": "ability:135"
+  },
+  "lightning-rod": {
+   "encoded_id": 28,
+   "name": "Lightning Rod",
+   "official_key": "ability:31"
+  },
+  "limber": {
+   "encoded_id": 7,
+   "name": "Limber",
+   "official_key": "ability:7"
+  },
+  "liquid-ooze": {
+   "encoded_id": 57,
+   "name": "Liquid Ooze",
+   "official_key": "ability:64"
+  },
+  "magic-bounce": {
+   "encoded_id": 128,
+   "name": "Magic Bounce",
+   "official_key": "ability:156"
+  },
+  "magic-guard": {
+   "encoded_id": 86,
+   "name": "Magic Guard",
+   "official_key": "ability:98"
+  },
+  "magma-armor": {
+   "encoded_id": 37,
+   "name": "Magma Armor",
+   "official_key": "ability:40"
+  },
+  "magnet-pull": {
+   "encoded_id": 39,
+   "name": "Magnet Pull",
+   "official_key": "ability:42"
+  },
+  "marvel-scale": {
+   "encoded_id": 56,
+   "name": "Marvel Scale",
+   "official_key": "ability:63"
+  },
+  "mega-launcher": {
+   "encoded_id": 135,
+   "name": "Mega Launcher"
+  },
+  "mind-s-eye": {
+   "encoded_id": 154,
+   "name": "Mind's Eye"
+  },
+  "mold-breaker": {
+   "encoded_id": 90,
+   "name": "Mold Breaker",
+   "official_key": "ability:104"
+  },
+  "moody": {
+   "encoded_id": 115,
+   "name": "Moody",
+   "official_key": "ability:141"
+  },
+  "motor-drive": {
+   "encoded_id": 69,
+   "name": "Motor Drive",
+   "official_key": "ability:78"
+  },
+  "moxie": {
+   "encoded_id": 125,
+   "name": "Moxie",
+   "official_key": "ability:153"
+  },
+  "multiscale": {
+   "encoded_id": 113,
+   "name": "Multiscale",
+   "official_key": "ability:136"
+  },
+  "natural-cure": {
+   "encoded_id": 27,
+   "name": "Natural Cure",
+   "official_key": "ability:30"
+  },
+  "neutralizing-gas": {
+   "encoded_id": 148,
+   "name": "Neutralizing Gas"
+  },
+  "no-ability": {
+   "encoded_id": 0,
+   "name": "---"
+  },
+  "no-guard": {
+   "encoded_id": 87,
+   "name": "No Guard",
+   "official_key": "ability:99"
+  },
+  "oblivious": {
+   "encoded_id": 12,
+   "name": "Oblivious",
+   "official_key": "ability:12"
+  },
+  "overcoat": {
+   "encoded_id": 116,
+   "name": "Overcoat",
+   "official_key": "ability:142"
+  },
+  "overgrow": {
+   "encoded_id": 58,
+   "name": "Overgrow",
+   "official_key": "ability:65"
+  },
+  "own-tempo": {
+   "encoded_id": 19,
+   "name": "Own Tempo",
+   "official_key": "ability:20"
+  },
+  "parental-bond": {
+   "encoded_id": 138,
+   "name": "Parental Bond"
+  },
+  "pastel-veil": {
+   "encoded_id": 149,
+   "name": "Pastel Veil"
+  },
+  "perish-body": {
+   "encoded_id": 146,
+   "name": "Perish Body"
+  },
+  "pickpocket": {
+   "encoded_id": 105,
+   "name": "Pickpocket",
+   "official_key": "ability:124"
+  },
+  "pickup": {
+   "encoded_id": 50,
+   "name": "Pickup",
+   "official_key": "ability:53"
+  },
+  "pixilate": {
+   "encoded_id": 137,
+   "name": "Pixilate"
+  },
+  "poison-heal": {
+   "encoded_id": 79,
+   "name": "Poison Heal",
+   "official_key": "ability:90"
+  },
+  "poison-point": {
+   "encoded_id": 35,
+   "name": "Poison Point",
+   "official_key": "ability:38"
+  },
+  "poison-touch": {
+   "encoded_id": 117,
+   "name": "Poison Touch",
+   "official_key": "ability:143"
+  },
+  "prankster": {
+   "encoded_id": 130,
+   "name": "Prankster",
+   "official_key": "ability:158"
+  },
+  "pressure": {
+   "encoded_id": 43,
+   "name": "Pressure",
+   "official_key": "ability:46"
+  },
+  "quick-draw": {
+   "encoded_id": 150,
+   "name": "Quick Draw"
+  },
+  "quick-feet": {
+   "encoded_id": 84,
+   "name": "Quick Feet",
+   "official_key": "ability:95"
+  },
+  "rain-dish": {
+   "encoded_id": 41,
+   "name": "Rain Dish",
+   "official_key": "ability:44"
+  },
+  "rattled": {
+   "encoded_id": 127,
+   "name": "Rattled",
+   "official_key": "ability:155"
+  },
+  "reckless": {
+   "encoded_id": 104,
+   "name": "Reckless",
+   "official_key": "ability:120"
+  },
+  "regenerator": {
+   "encoded_id": 118,
+   "name": "Regenerator",
+   "official_key": "ability:144"
+  },
+  "rivalry": {
+   "encoded_id": 70,
+   "name": "Rivalry",
+   "official_key": "ability:79"
+  },
+  "rock-head": {
+   "encoded_id": 62,
+   "name": "Rock Head",
+   "official_key": "ability:69"
+  },
+  "run-away": {
+   "encoded_id": 47,
+   "name": "Run Away",
+   "official_key": "ability:50"
+  },
+  "sand-force": {
+   "encoded_id": 131,
+   "name": "Sand Force",
+   "official_key": "ability:159"
+  },
+  "sand-rush": {
+   "encoded_id": 120,
+   "name": "Sand Rush",
+   "official_key": "ability:146"
+  },
+  "sand-stream": {
+   "encoded_id": 42,
+   "name": "Sand Stream",
+   "official_key": "ability:45"
+  },
+  "sand-veil": {
+   "encoded_id": 8,
+   "name": "Sand Veil",
+   "official_key": "ability:8"
+  },
+  "sap-sipper": {
+   "encoded_id": 129,
+   "name": "Sap Sipper",
+   "official_key": "ability:157"
+  },
+  "scrappy": {
+   "encoded_id": 98,
+   "name": "Scrappy",
+   "official_key": "ability:113"
+  },
+  "screen-cleaner": {
+   "encoded_id": 144,
+   "name": "Screen Cleaner"
+  },
+  "serene-grace": {
+   "encoded_id": 29,
+   "name": "Serene Grace",
+   "official_key": "ability:32"
+  },
+  "shadow-tag": {
+   "encoded_id": 22,
+   "name": "Shadow Tag",
+   "official_key": "ability:23"
+  },
+  "sharpness": {
+   "encoded_id": 152,
+   "name": "Sharpness"
+  },
+  "shed-skin": {
+   "encoded_id": 54,
+   "name": "Shed Skin",
+   "official_key": "ability:61"
+  },
+  "sheer-force": {
+   "encoded_id": 106,
+   "name": "Sheer Force",
+   "official_key": "ability:125"
+  },
+  "shell-armor": {
+   "encoded_id": 67,
+   "name": "Shell Armor",
+   "official_key": "ability:75"
+  },
+  "shield-dust": {
+   "encoded_id": 18,
+   "name": "Shield Dust",
+   "official_key": "ability:19"
+  },
+  "skill-link": {
+   "encoded_id": 81,
+   "name": "Skill Link",
+   "official_key": "ability:92"
+  },
+  "slush-rush": {
+   "encoded_id": 140,
+   "name": "Slush Rush"
+  },
+  "sniper": {
+   "encoded_id": 85,
+   "name": "Sniper",
+   "official_key": "ability:97"
+  },
+  "snow-cloak": {
+   "encoded_id": 72,
+   "name": "Snow Cloak",
+   "official_key": "ability:81"
+  },
+  "snow-warning": {
+   "encoded_id": 101,
+   "name": "Snow Warning",
+   "official_key": "ability:117"
+  },
+  "solar-power": {
+   "encoded_id": 83,
+   "name": "Solar Power",
+   "official_key": "ability:94"
+  },
+  "solid-rock": {
+   "encoded_id": 100,
+   "name": "Solid Rock",
+   "official_key": "ability:116"
+  },
+  "soundproof": {
+   "encoded_id": 40,
+   "name": "Soundproof",
+   "official_key": "ability:43"
+  },
+  "speed-boost": {
+   "encoded_id": 3,
+   "name": "Speed Boost",
+   "official_key": "ability:3"
+  },
+  "static": {
+   "encoded_id": 9,
+   "name": "Static",
+   "official_key": "ability:9"
+  },
+  "steadfast": {
+   "encoded_id": 71,
+   "name": "Steadfast",
+   "official_key": "ability:80"
+  },
+  "steely-spirit": {
+   "encoded_id": 145,
+   "name": "Steely Spirit"
+  },
+  "stench": {
+   "encoded_id": 1,
+   "name": "Stench",
+   "official_key": "ability:1"
+  },
+  "sticky-hold": {
+   "encoded_id": 53,
+   "name": "Sticky Hold",
+   "official_key": "ability:60"
+  },
+  "sturdy": {
+   "encoded_id": 5,
+   "name": "Sturdy",
+   "official_key": "ability:5"
+  },
+  "suction-cups": {
+   "encoded_id": 20,
+   "name": "Suction Cups",
+   "official_key": "ability:21"
+  },
+  "super-luck": {
+   "encoded_id": 91,
+   "name": "Super Luck",
+   "official_key": "ability:105"
+  },
+  "swarm": {
+   "encoded_id": 61,
+   "name": "Swarm",
+   "official_key": "ability:68"
+  },
+  "swift-swim": {
+   "encoded_id": 30,
+   "name": "Swift Swim",
+   "official_key": "ability:33"
+  },
+  "synchronize": {
+   "encoded_id": 25,
+   "name": "Synchronize",
+   "official_key": "ability:28"
+  },
+  "tangled-feet": {
+   "encoded_id": 68,
+   "name": "Tangled Feet",
+   "official_key": "ability:77"
+  },
+  "tangling-hair": {
+   "encoded_id": 143,
+   "name": "Tangling Hair"
+  },
+  "technician": {
+   "encoded_id": 88,
+   "name": "Technician",
+   "official_key": "ability:101"
+  },
+  "thick-fat": {
+   "encoded_id": 44,
+   "name": "Thick Fat",
+   "official_key": "ability:47"
+  },
+  "tinted-lens": {
+   "encoded_id": 96,
+   "name": "Tinted Lens",
+   "official_key": "ability:110"
+  },
+  "torrent": {
+   "encoded_id": 60,
+   "name": "Torrent",
+   "official_key": "ability:67"
+  },
+  "tough-claws": {
+   "encoded_id": 136,
+   "name": "Tough Claws"
+  },
+  "trace": {
+   "encoded_id": 33,
+   "name": "Trace",
+   "official_key": "ability:36"
+  },
+  "unaware": {
+   "encoded_id": 95,
+   "name": "Unaware",
+   "official_key": "ability:109"
+  },
+  "unburden": {
+   "encoded_id": 75,
+   "name": "Unburden",
+   "official_key": "ability:84"
+  },
+  "unnerve": {
+   "encoded_id": 108,
+   "name": "Unnerve",
+   "official_key": "ability:127"
+  },
+  "vital-spirit": {
+   "encoded_id": 65,
+   "name": "Vital Spirit",
+   "official_key": "ability:72"
+  },
+  "volt-absorb": {
+   "encoded_id": 10,
+   "name": "Volt Absorb",
+   "official_key": "ability:10"
+  },
+  "water-absorb": {
+   "encoded_id": 11,
+   "name": "Water Absorb",
+   "official_key": "ability:11"
+  },
+  "water-veil": {
+   "encoded_id": 38,
+   "name": "Water Veil",
+   "official_key": "ability:41"
+  },
+  "weak-armor": {
+   "encoded_id": 111,
+   "name": "Weak Armor",
+   "official_key": "ability:133"
+  },
+  "white-smoke": {
+   "encoded_id": 66,
+   "name": "White Smoke",
+   "official_key": "ability:73"
+  },
+  "wonder-skin": {
+   "encoded_id": 121,
+   "name": "Wonder Skin",
+   "official_key": "ability:147"
+  }
+ },
+ "schema_version": 2
+}

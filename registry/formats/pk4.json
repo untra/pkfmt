@@ -1,0 +1,427 @@
+{
+  "name": "HeartGold / SoulSilver",
+  "stored": 136,
+  "party": 236,
+  "evidence": "https://github.com/kwsch/PKHeX/blob/74b88906e935e4a52d6d9243b8e373056409c738/PKHeX.Core/Saves/SAV4HGSS.cs",
+  "revision": 2,
+  "status": "draft",
+  "storage": {
+    "en": "Party General + 0x98 · PC 0xF700 · 18 × 30. Little endian. Verify block integrity before reading. Box stride 0x1000. Checksum covers decoded words at 0x08–0x87. Offsets below use the decoded, unshuffled block order.",
+    "es": "Equipo General + 0x98 · PC 0xF700 · 18 × 30. Orden little endian. Verifica los bloques antes de leer. Distancia entre cajas de 0x1000. La suma cubre las palabras descodificadas en 0x08–0x87. Los desplazamientos corresponden a los bloques descodificados en su orden original."
+  },
+  "fields": [
+    {
+      "size": 4,
+      "offset": 0,
+      "label": {
+        "en": "PID",
+        "es": "PID"
+      },
+      "id": "pid",
+      "type": "uint"
+    },
+    {
+      "size": 2,
+      "offset": 4,
+      "label": {
+        "en": "Sanity",
+        "es": "Control"
+      },
+      "id": "sanity",
+      "type": "uint"
+    },
+    {
+      "size": 2,
+      "offset": 6,
+      "label": {
+        "en": "Checksum",
+        "es": "Suma de control"
+      },
+      "id": "checksum",
+      "type": "uint"
+    },
+    {
+      "size": 2,
+      "offset": 8,
+      "label": {
+        "en": "Species",
+        "es": "Especie"
+      },
+      "id": "species",
+      "type": "uint",
+      "catalog": "species_forms"
+    },
+    {
+      "size": 2,
+      "offset": 10,
+      "label": {
+        "en": "Item",
+        "es": "Objeto"
+      },
+      "id": "held_item",
+      "type": "uint",
+      "catalog": "items"
+    },
+    {
+      "size": 4,
+      "offset": 12,
+      "label": {
+        "en": "Trainer IDs",
+        "es": "ID de entrenador"
+      },
+      "id": "trainer_ids",
+      "type": "uint"
+    },
+    {
+      "size": 4,
+      "offset": 16,
+      "label": {
+        "en": "Experience",
+        "es": "Experiencia"
+      },
+      "id": "experience",
+      "type": "uint"
+    },
+    {
+      "size": 1,
+      "offset": 20,
+      "label": {
+        "en": "Friendship",
+        "es": "Amistad"
+      },
+      "id": "friendship",
+      "type": "uint"
+    },
+    {
+      "size": 1,
+      "offset": 21,
+      "label": {
+        "en": "Ability",
+        "es": "Habilidad"
+      },
+      "id": "ability",
+      "type": "uint",
+      "catalog": "abilities"
+    },
+    {
+      "size": 1,
+      "offset": 22,
+      "label": {
+        "en": "Markings",
+        "es": "Marcas"
+      },
+      "id": "markings",
+      "type": "uint"
+    },
+    {
+      "size": 1,
+      "offset": 23,
+      "label": {
+        "en": "Language",
+        "es": "Idioma"
+      },
+      "id": "language",
+      "type": "uint"
+    },
+    {
+      "size": 6,
+      "offset": 24,
+      "label": {
+        "en": "EVs",
+        "es": "PE"
+      },
+      "id": "evs",
+      "type": "uint",
+      "count": 6
+    },
+    {
+      "size": 6,
+      "offset": 30,
+      "label": {
+        "en": "Contest stats",
+        "es": "Concurso"
+      },
+      "id": "contest_stats",
+      "type": "uint",
+      "count": 6
+    },
+    {
+      "size": 4,
+      "offset": 36,
+      "label": {
+        "en": "Ribbons",
+        "es": "Cintas"
+      },
+      "id": "ribbons",
+      "type": "bytes"
+    },
+    {
+      "size": 8,
+      "offset": 40,
+      "label": {
+        "en": "Moves",
+        "es": "Movimientos"
+      },
+      "id": "moves",
+      "type": "uint",
+      "count": 4,
+      "catalog": "moves"
+    },
+    {
+      "size": 4,
+      "offset": 48,
+      "label": {
+        "en": "PP",
+        "es": "PP"
+      },
+      "id": "pp",
+      "type": "uint",
+      "count": 4
+    },
+    {
+      "size": 4,
+      "offset": 52,
+      "label": {
+        "en": "PP Ups",
+        "es": "Aumentos de PP"
+      },
+      "id": "pp_ups",
+      "type": "uint",
+      "count": 4
+    },
+    {
+      "size": 4,
+      "offset": 56,
+      "label": {
+        "en": "IVs and flags",
+        "es": "IV e indicadores"
+      },
+      "id": "ivs_and_flags",
+      "type": "uint"
+    },
+    {
+      "size": 4,
+      "offset": 60,
+      "label": {
+        "en": "Ribbons",
+        "es": "Cintas"
+      },
+      "id": "ribbons_60",
+      "type": "bytes"
+    },
+    {
+      "size": 1,
+      "offset": 64,
+      "label": {
+        "en": "Form and gender",
+        "es": "Forma y sexo"
+      },
+      "id": "form_and_gender",
+      "type": "uint"
+    },
+    {
+      "size": 3,
+      "offset": 65,
+      "label": {
+        "en": "Reserved",
+        "es": "Reservado"
+      },
+      "id": "reserved",
+      "type": "bytes"
+    },
+    {
+      "size": 2,
+      "offset": 68,
+      "label": {
+        "en": "Egg location",
+        "es": "Lugar del huevo"
+      },
+      "id": "egg_location",
+      "type": "uint"
+    },
+    {
+      "size": 2,
+      "offset": 70,
+      "label": {
+        "en": "Met location",
+        "es": "Lugar de encuentro"
+      },
+      "id": "met_location",
+      "type": "uint"
+    },
+    {
+      "size": 22,
+      "offset": 72,
+      "label": {
+        "en": "Nickname",
+        "es": "Mote"
+      },
+      "id": "nickname",
+      "type": "text",
+      "encoding": "gen4"
+    },
+    {
+      "size": 1,
+      "offset": 94,
+      "label": {
+        "en": "Extra",
+        "es": "Extra"
+      },
+      "id": "extra",
+      "type": "uint"
+    },
+    {
+      "size": 1,
+      "offset": 95,
+      "label": {
+        "en": "Origin game",
+        "es": "Juego de origen"
+      },
+      "id": "origin_game",
+      "type": "uint"
+    },
+    {
+      "size": 8,
+      "offset": 96,
+      "label": {
+        "en": "Ribbons and padding",
+        "es": "Cintas y relleno"
+      },
+      "id": "ribbons_and_padding",
+      "type": "bytes"
+    },
+    {
+      "size": 16,
+      "offset": 104,
+      "label": {
+        "en": "OT",
+        "es": "EO"
+      },
+      "id": "trainer_name",
+      "type": "text",
+      "encoding": "gen4"
+    },
+    {
+      "size": 3,
+      "offset": 120,
+      "label": {
+        "en": "Egg date",
+        "es": "Fecha del huevo"
+      },
+      "id": "egg_date",
+      "type": "uint"
+    },
+    {
+      "size": 3,
+      "offset": 123,
+      "label": {
+        "en": "Met date",
+        "es": "Fecha de encuentro"
+      },
+      "id": "met_date",
+      "type": "uint"
+    },
+    {
+      "size": 2,
+      "offset": 126,
+      "label": {
+        "en": "Egg location",
+        "es": "Lugar del huevo"
+      },
+      "id": "egg_location_126",
+      "type": "uint"
+    },
+    {
+      "size": 2,
+      "offset": 128,
+      "label": {
+        "en": "Met location",
+        "es": "Lugar de encuentro"
+      },
+      "id": "met_location_128",
+      "type": "uint"
+    },
+    {
+      "size": 1,
+      "offset": 130,
+      "label": {
+        "en": "Pokérus",
+        "es": "Pokérus"
+      },
+      "id": "pok_rus",
+      "type": "uint"
+    },
+    {
+      "size": 1,
+      "offset": 131,
+      "label": {
+        "en": "Ball",
+        "es": "Ball"
+      },
+      "id": "ball",
+      "type": "uint",
+      "catalog": "balls"
+    },
+    {
+      "size": 1,
+      "offset": 132,
+      "label": {
+        "en": "Level and OT gender",
+        "es": "Nivel y sexo del EO"
+      },
+      "id": "level_and_ot_gender",
+      "type": "uint"
+    },
+    {
+      "size": 3,
+      "offset": 133,
+      "label": {
+        "en": "Encounter details",
+        "es": "Datos de encuentro"
+      },
+      "id": "encounter_details",
+      "type": "bytes"
+    },
+    {
+      "size": 100,
+      "offset": 136,
+      "label": {
+        "en": "Party data",
+        "es": "Datos de equipo"
+      },
+      "id": "party_data",
+      "type": "bytes"
+    }
+  ],
+  "schema_version": 2,
+  "format_id": "pk4",
+  "byte_order": "little",
+  "codec": "pk4-v1",
+  "offset_basis": "decoded",
+  "segments": {
+    "form": [
+      [
+        64,
+        3,
+        5,
+        0
+      ]
+    ],
+    "gender": [
+      [
+        64,
+        1,
+        2,
+        0
+      ]
+    ],
+    "egg": [
+      [
+        59,
+        6,
+        1,
+        0
+      ]
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flipper-pokemon.local/schemas/vanilla-v1/balls.schema.json",
+  "description": "Caught-ball ids for one destination baseline, with the inventory item id resolved separately. This file does not certify learnsets or encounter legality.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "description": "Document contract version. Only the const is valid for this schema file.",
+      "const": 1
+    },
+    "entries": {
+      "description": "Caught-ball rows keyed by decimal ball id.",
+      "type": "object",
+      "propertyNames": {
+        "description": "Decimal caught-ball id.",
+        "pattern": "^(0|[1-9][0-9]*)$"
+      },
+      "additionalProperties": {
+        "description": "One caught ball.",
+        "type": "object",
+        "properties": {
+          "id": {
+            "description": "Caught-ball id stored on the Pokemon. Not the inventory item id.",
+            "type": "integer",
+            "minimum": 0
+          },
+          "canonical_key": {
+            "description": "ball:<id> Join key. Independent of the display name.",
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "description": "English ball name.",
+            "type": "string"
+          },
+          "inventory_item_id": {
+            "description": "Inventory item id for this ball, resolved on its own. Null when that item is outside this baseline's item range. Generation III uses the old item id.",
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          }
+        },
+        "required": [
+          "id",
+          "canonical_key",
+          "name",
+          "inventory_item_id"
+        ],
+        "additionalProperties": false
+      },
+      "minProperties": 1
+    },
+    "$schema": {
+      "description": "Optional editor pointer to this schema. Use the canonical $id or a relative path ending in schemas/vanilla-v1/balls.schema.json. The validator reads the bundled file and does not fetch the URL.",
+      "anyOf": [
+        {
+          "const": "https://flipper-pokemon.local/schemas/vanilla-v1/balls.schema.json"
+        },
+        {
+          "type": "string",
+          "pattern": "(^|/)schemas/vanilla\\-v1/balls\\.schema\\.json$"
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "entries"
+  ],
+  "additionalProperties": false
+}

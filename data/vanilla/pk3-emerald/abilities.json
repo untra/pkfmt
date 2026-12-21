@@ -1,0 +1,391 @@
+{
+  "$schema": "../../../schemas/vanilla-v1/abilities.schema.json",
+  "entries": {
+    "1": {
+      "canonical_key": "ability:1",
+      "id": 1,
+      "name": "Stench"
+    },
+    "10": {
+      "canonical_key": "ability:10",
+      "id": 10,
+      "name": "Volt Absorb"
+    },
+    "11": {
+      "canonical_key": "ability:11",
+      "id": 11,
+      "name": "Water Absorb"
+    },
+    "12": {
+      "canonical_key": "ability:12",
+      "id": 12,
+      "name": "Oblivious"
+    },
+    "13": {
+      "canonical_key": "ability:13",
+      "id": 13,
+      "name": "Cloud Nine"
+    },
+    "14": {
+      "canonical_key": "ability:14",
+      "id": 14,
+      "name": "Compound Eyes"
+    },
+    "15": {
+      "canonical_key": "ability:15",
+      "id": 15,
+      "name": "Insomnia"
+    },
+    "16": {
+      "canonical_key": "ability:16",
+      "id": 16,
+      "name": "Color Change"
+    },
+    "17": {
+      "canonical_key": "ability:17",
+      "id": 17,
+      "name": "Immunity"
+    },
+    "18": {
+      "canonical_key": "ability:18",
+      "id": 18,
+      "name": "Flash Fire"
+    },
+    "19": {
+      "canonical_key": "ability:19",
+      "id": 19,
+      "name": "Shield Dust"
+    },
+    "2": {
+      "canonical_key": "ability:2",
+      "id": 2,
+      "name": "Drizzle"
+    },
+    "20": {
+      "canonical_key": "ability:20",
+      "id": 20,
+      "name": "Own Tempo"
+    },
+    "21": {
+      "canonical_key": "ability:21",
+      "id": 21,
+      "name": "Suction Cups"
+    },
+    "22": {
+      "canonical_key": "ability:22",
+      "id": 22,
+      "name": "Intimidate"
+    },
+    "23": {
+      "canonical_key": "ability:23",
+      "id": 23,
+      "name": "Shadow Tag"
+    },
+    "24": {
+      "canonical_key": "ability:24",
+      "id": 24,
+      "name": "Rough Skin"
+    },
+    "25": {
+      "canonical_key": "ability:25",
+      "id": 25,
+      "name": "Wonder Guard"
+    },
+    "26": {
+      "canonical_key": "ability:26",
+      "id": 26,
+      "name": "Levitate"
+    },
+    "27": {
+      "canonical_key": "ability:27",
+      "id": 27,
+      "name": "Effect Spore"
+    },
+    "28": {
+      "canonical_key": "ability:28",
+      "id": 28,
+      "name": "Synchronize"
+    },
+    "29": {
+      "canonical_key": "ability:29",
+      "id": 29,
+      "name": "Clear Body"
+    },
+    "3": {
+      "canonical_key": "ability:3",
+      "id": 3,
+      "name": "Speed Boost"
+    },
+    "30": {
+      "canonical_key": "ability:30",
+      "id": 30,
+      "name": "Natural Cure"
+    },
+    "31": {
+      "canonical_key": "ability:31",
+      "id": 31,
+      "name": "Lightning Rod"
+    },
+    "32": {
+      "canonical_key": "ability:32",
+      "id": 32,
+      "name": "Serene Grace"
+    },
+    "33": {
+      "canonical_key": "ability:33",
+      "id": 33,
+      "name": "Swift Swim"
+    },
+    "34": {
+      "canonical_key": "ability:34",
+      "id": 34,
+      "name": "Chlorophyll"
+    },
+    "35": {
+      "canonical_key": "ability:35",
+      "id": 35,
+      "name": "Illuminate"
+    },
+    "36": {
+      "canonical_key": "ability:36",
+      "id": 36,
+      "name": "Trace"
+    },
+    "37": {
+      "canonical_key": "ability:37",
+      "id": 37,
+      "name": "Huge Power"
+    },
+    "38": {
+      "canonical_key": "ability:38",
+      "id": 38,
+      "name": "Poison Point"
+    },
+    "39": {
+      "canonical_key": "ability:39",
+      "id": 39,
+      "name": "Inner Focus"
+    },
+    "4": {
+      "canonical_key": "ability:4",
+      "id": 4,
+      "name": "Battle Armor"
+    },
+    "40": {
+      "canonical_key": "ability:40",
+      "id": 40,
+      "name": "Magma Armor"
+    },
+    "41": {
+      "canonical_key": "ability:41",
+      "id": 41,
+      "name": "Water Veil"
+    },
+    "42": {
+      "canonical_key": "ability:42",
+      "id": 42,
+      "name": "Magnet Pull"
+    },
+    "43": {
+      "canonical_key": "ability:43",
+      "id": 43,
+      "name": "Soundproof"
+    },
+    "44": {
+      "canonical_key": "ability:44",
+      "id": 44,
+      "name": "Rain Dish"
+    },
+    "45": {
+      "canonical_key": "ability:45",
+      "id": 45,
+      "name": "Sand Stream"
+    },
+    "46": {
+      "canonical_key": "ability:46",
+      "id": 46,
+      "name": "Pressure"
+    },
+    "47": {
+      "canonical_key": "ability:47",
+      "id": 47,
+      "name": "Thick Fat"
+    },
+    "48": {
+      "canonical_key": "ability:48",
+      "id": 48,
+      "name": "Early Bird"
+    },
+    "49": {
+      "canonical_key": "ability:49",
+      "id": 49,
+      "name": "Flame Body"
+    },
+    "5": {
+      "canonical_key": "ability:5",
+      "id": 5,
+      "name": "Sturdy"
+    },
+    "50": {
+      "canonical_key": "ability:50",
+      "id": 50,
+      "name": "Run Away"
+    },
+    "51": {
+      "canonical_key": "ability:51",
+      "id": 51,
+      "name": "Keen Eye"
+    },
+    "52": {
+      "canonical_key": "ability:52",
+      "id": 52,
+      "name": "Hyper Cutter"
+    },
+    "53": {
+      "canonical_key": "ability:53",
+      "id": 53,
+      "name": "Pickup"
+    },
+    "54": {
+      "canonical_key": "ability:54",
+      "id": 54,
+      "name": "Truant"
+    },
+    "55": {
+      "canonical_key": "ability:55",
+      "id": 55,
+      "name": "Hustle"
+    },
+    "56": {
+      "canonical_key": "ability:56",
+      "id": 56,
+      "name": "Cute Charm"
+    },
+    "57": {
+      "canonical_key": "ability:57",
+      "id": 57,
+      "name": "Plus"
+    },
+    "58": {
+      "canonical_key": "ability:58",
+      "id": 58,
+      "name": "Minus"
+    },
+    "59": {
+      "canonical_key": "ability:59",
+      "id": 59,
+      "name": "Forecast"
+    },
+    "6": {
+      "canonical_key": "ability:6",
+      "id": 6,
+      "name": "Damp"
+    },
+    "60": {
+      "canonical_key": "ability:60",
+      "id": 60,
+      "name": "Sticky Hold"
+    },
+    "61": {
+      "canonical_key": "ability:61",
+      "id": 61,
+      "name": "Shed Skin"
+    },
+    "62": {
+      "canonical_key": "ability:62",
+      "id": 62,
+      "name": "Guts"
+    },
+    "63": {
+      "canonical_key": "ability:63",
+      "id": 63,
+      "name": "Marvel Scale"
+    },
+    "64": {
+      "canonical_key": "ability:64",
+      "id": 64,
+      "name": "Liquid Ooze"
+    },
+    "65": {
+      "canonical_key": "ability:65",
+      "id": 65,
+      "name": "Overgrow"
+    },
+    "66": {
+      "canonical_key": "ability:66",
+      "id": 66,
+      "name": "Blaze"
+    },
+    "67": {
+      "canonical_key": "ability:67",
+      "id": 67,
+      "name": "Torrent"
+    },
+    "68": {
+      "canonical_key": "ability:68",
+      "id": 68,
+      "name": "Swarm"
+    },
+    "69": {
+      "canonical_key": "ability:69",
+      "id": 69,
+      "name": "Rock Head"
+    },
+    "7": {
+      "canonical_key": "ability:7",
+      "id": 7,
+      "name": "Limber"
+    },
+    "70": {
+      "canonical_key": "ability:70",
+      "id": 70,
+      "name": "Drought"
+    },
+    "71": {
+      "canonical_key": "ability:71",
+      "id": 71,
+      "name": "Arena Trap"
+    },
+    "72": {
+      "canonical_key": "ability:72",
+      "id": 72,
+      "name": "Vital Spirit"
+    },
+    "73": {
+      "canonical_key": "ability:73",
+      "id": 73,
+      "name": "White Smoke"
+    },
+    "74": {
+      "canonical_key": "ability:74",
+      "id": 74,
+      "name": "Pure Power"
+    },
+    "75": {
+      "canonical_key": "ability:75",
+      "id": 75,
+      "name": "Shell Armor"
+    },
+    "76": {
+      "canonical_key": "ability:76",
+      "id": 76,
+      "name": "Air Lock"
+    },
+    "77": {
+      "canonical_key": "ability:77",
+      "id": 77,
+      "name": "Tangled Feet"
+    },
+    "8": {
+      "canonical_key": "ability:8",
+      "id": 8,
+      "name": "Sand Veil"
+    },
+    "9": {
+      "canonical_key": "ability:9",
+      "id": 9,
+      "name": "Static"
+    }
+  },
+  "schema_version": 1
+}

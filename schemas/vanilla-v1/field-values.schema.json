@@ -1,0 +1,210 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flipper-pokemon.local/schemas/vanilla-v1/field-values.schema.json",
+  "description": "Closed field tables for one destination baseline: natures, types, genders, languages, origins, experience curves, Tera types, and the character encoder name. This file does not certify learnsets or encounter legality.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "description": "Document contract version. Only the const is valid for this schema file.",
+      "const": 1
+    },
+    "entries": {
+      "description": "Field tables for this baseline. Ids here are the ids writers store.",
+      "type": "object",
+      "properties": {
+        "natures": {
+          "description": "The 25 natures, in id order.",
+          "type": "array",
+          "items": {
+            "description": "One nature.",
+            "type": "object",
+            "properties": {
+              "id": {
+                "description": "Nature id.",
+                "type": "integer",
+                "minimum": 0
+              },
+              "name": {
+                "description": "English nature name.",
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "id",
+              "name"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "types": {
+          "description": "Normalized types. Usable is true for every exported row. The namespace is pkhex-normalized, not a ROM type constant.",
+          "type": "array",
+          "items": {
+            "description": "One type.",
+            "type": "object",
+            "properties": {
+              "id": {
+                "description": "Normalized type id. Personal types use these ids.",
+                "type": "integer",
+                "minimum": 0
+              },
+              "name": {
+                "description": "English type name.",
+                "type": "string",
+                "minLength": 1
+              },
+              "usable": {
+                "description": "True when this type may be stored. The extractor marks every exported type usable.",
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "id",
+              "name",
+              "usable"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "genders": {
+          "description": "Gender values stored by this baseline.",
+          "type": "array",
+          "items": {
+            "description": "One gender.",
+            "type": "object",
+            "properties": {
+              "id": {
+                "description": "Gender id. 0 male, 1 female, 2 genderless, as exported.",
+                "type": "integer",
+                "minimum": 0
+              },
+              "name": {
+                "description": "male, female, or genderless.",
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "id",
+              "name"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "languages": {
+          "description": "Language ids this generation accepts.",
+          "type": "array",
+          "items": {
+            "description": "One language.",
+            "type": "object",
+            "properties": {
+              "id": {
+                "description": "Language id. English is 2 in the generations this project writes.",
+                "type": "integer",
+                "minimum": 0
+              },
+              "name": {
+                "description": "Upstream language label.",
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "id",
+              "name"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "origin_games": {
+          "description": "Origin game ids for this baseline only. A synthetic origin policy may use these ids and no others.",
+          "type": "array",
+          "items": {
+            "description": "One origin game id.",
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "growth_rates": {
+          "description": "Six experience curves. Index is the personal growth_rate id.",
+          "type": "array",
+          "items": {
+            "description": "One experience curve.",
+            "type": "object",
+            "properties": {
+              "id": {
+                "description": "Growth-rate id, 0 through 5.",
+                "type": "integer",
+                "minimum": 0
+              },
+              "experience": {
+                "description": "Total experience required to reach each level from 1 through 100.",
+                "type": "array",
+                "items": {
+                  "description": "Experience to reach one level. Index 0 is level 1.",
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "minItems": 100,
+                "maxItems": 100
+              }
+            },
+            "required": [
+              "id",
+              "experience"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "tera_types": {
+          "description": "Tera type ids. Empty except on PK9.",
+          "type": "array",
+          "items": {
+            "description": "One Tera type id.",
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "character_encoding": {
+          "description": "PKHeX string-converter name for a future writer, such as PKHeX.StringConverter4. This catalog does not convert strings.",
+          "type": "string",
+          "minLength": 1
+        },
+        "type_namespace": {
+          "description": "Always pkhex-normalized. Personal and field type ids use that namespace.",
+          "const": "pkhex-normalized"
+        }
+      },
+      "required": [
+        "natures",
+        "types",
+        "genders",
+        "languages",
+        "origin_games",
+        "growth_rates",
+        "tera_types",
+        "character_encoding",
+        "type_namespace"
+      ],
+      "additionalProperties": false
+    },
+    "$schema": {
+      "description": "Optional editor pointer to this schema. Use the canonical $id or a relative path ending in schemas/vanilla-v1/field-values.schema.json. The validator reads the bundled file and does not fetch the URL.",
+      "anyOf": [
+        {
+          "const": "https://flipper-pokemon.local/schemas/vanilla-v1/field-values.schema.json"
+        },
+        {
+          "type": "string",
+          "pattern": "(^|/)schemas/vanilla\\-v1/field\\-values\\.schema\\.json$"
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "entries"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../schemas/vanilla-v1/capabilities.schema.json",
+  "entries": {
+    "ability_encoding": "explicit-id",
+    "format": "pk5",
+    "gender_encoding": "explicit",
+    "generation": 5,
+    "hidden_ability": true,
+    "maximums": {
+      "ability": 164,
+      "ball": 25,
+      "ev": 255,
+      "item": 638,
+      "iv": 31,
+      "move": 559,
+      "species": 649
+    },
+    "nature_encoding": "explicit",
+    "nickname_length": 10,
+    "ruleset": "b2w2",
+    "stored_size": 136,
+    "trainer_name_length": 7
+  },
+  "schema_version": 1
+}

@@ -1,0 +1,2160 @@
+{
+  "$schema": "../../../schemas/vanilla-v1/locations.schema.json",
+  "entries": {
+    "0": {
+      "canonical_key": "location:pk3:0",
+      "id": 0,
+      "name": "Littleroot Town",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "1": {
+      "canonical_key": "location:pk3:1",
+      "id": 1,
+      "name": "Oldale Town",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "10": {
+      "canonical_key": "location:pk3:10",
+      "id": 10,
+      "name": "Rustboro City",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "100": {
+      "canonical_key": "location:pk3:100",
+      "id": 100,
+      "name": "Route 10 (Pokémon Center)",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "101": {
+      "canonical_key": "location:pk3:101",
+      "id": 101,
+      "name": "Route 1",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "102": {
+      "canonical_key": "location:pk3:102",
+      "id": 102,
+      "name": "Route 2",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "103": {
+      "canonical_key": "location:pk3:103",
+      "id": 103,
+      "name": "Route 3",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "104": {
+      "canonical_key": "location:pk3:104",
+      "id": 104,
+      "name": "Route 4",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "105": {
+      "canonical_key": "location:pk3:105",
+      "id": 105,
+      "name": "Route 5",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "106": {
+      "canonical_key": "location:pk3:106",
+      "id": 106,
+      "name": "Route 6",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "107": {
+      "canonical_key": "location:pk3:107",
+      "id": 107,
+      "name": "Route 7",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "108": {
+      "canonical_key": "location:pk3:108",
+      "id": 108,
+      "name": "Route 8",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "109": {
+      "canonical_key": "location:pk3:109",
+      "id": 109,
+      "name": "Route 9",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "11": {
+      "canonical_key": "location:pk3:11",
+      "id": 11,
+      "name": "Fortree City",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "110": {
+      "canonical_key": "location:pk3:110",
+      "id": 110,
+      "name": "Route 10",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "111": {
+      "canonical_key": "location:pk3:111",
+      "id": 111,
+      "name": "Route 11",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "112": {
+      "canonical_key": "location:pk3:112",
+      "id": 112,
+      "name": "Route 12",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "113": {
+      "canonical_key": "location:pk3:113",
+      "id": 113,
+      "name": "Route 13",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "114": {
+      "canonical_key": "location:pk3:114",
+      "id": 114,
+      "name": "Route 14",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "115": {
+      "canonical_key": "location:pk3:115",
+      "id": 115,
+      "name": "Route 15",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "116": {
+      "canonical_key": "location:pk3:116",
+      "id": 116,
+      "name": "Route 16",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "117": {
+      "canonical_key": "location:pk3:117",
+      "id": 117,
+      "name": "Route 17",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "118": {
+      "canonical_key": "location:pk3:118",
+      "id": 118,
+      "name": "Route 18",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "119": {
+      "canonical_key": "location:pk3:119",
+      "id": 119,
+      "name": "Route 19",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "12": {
+      "canonical_key": "location:pk3:12",
+      "id": 12,
+      "name": "Lilycove City",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "120": {
+      "canonical_key": "location:pk3:120",
+      "id": 120,
+      "name": "Route 20",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "121": {
+      "canonical_key": "location:pk3:121",
+      "id": 121,
+      "name": "Route 21",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "122": {
+      "canonical_key": "location:pk3:122",
+      "id": 122,
+      "name": "Route 22",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "123": {
+      "canonical_key": "location:pk3:123",
+      "id": 123,
+      "name": "Route 23",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "124": {
+      "canonical_key": "location:pk3:124",
+      "id": 124,
+      "name": "Route 24",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "125": {
+      "canonical_key": "location:pk3:125",
+      "id": 125,
+      "name": "Route 25",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "126": {
+      "canonical_key": "location:pk3:126",
+      "id": 126,
+      "name": "Viridian Forest",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "127": {
+      "canonical_key": "location:pk3:127",
+      "id": 127,
+      "name": "Mt. Moon",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "128": {
+      "canonical_key": "location:pk3:128",
+      "id": 128,
+      "name": "S.S. Anne",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "129": {
+      "canonical_key": "location:pk3:129",
+      "id": 129,
+      "name": "Underground Path (Routes 5-6)",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "13": {
+      "canonical_key": "location:pk3:13",
+      "id": 13,
+      "name": "Mossdeep City",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "130": {
+      "canonical_key": "location:pk3:130",
+      "id": 130,
+      "name": "Underground Path (Routes 7-8)",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "131": {
+      "canonical_key": "location:pk3:131",
+      "id": 131,
+      "name": "Diglett's Cave",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "132": {
+      "canonical_key": "location:pk3:132",
+      "id": 132,
+      "name": "Victory Road (Kanto)",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "133": {
+      "canonical_key": "location:pk3:133",
+      "id": 133,
+      "name": "Rocket Hideout",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "134": {
+      "canonical_key": "location:pk3:134",
+      "id": 134,
+      "name": "Silph Co.",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "135": {
+      "canonical_key": "location:pk3:135",
+      "id": 135,
+      "name": "Pokémon Mansion",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "136": {
+      "canonical_key": "location:pk3:136",
+      "id": 136,
+      "name": "Safari Zone (Kanto)",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "137": {
+      "canonical_key": "location:pk3:137",
+      "id": 137,
+      "name": "Pokémon League",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "138": {
+      "canonical_key": "location:pk3:138",
+      "id": 138,
+      "name": "Rock Tunnel",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "139": {
+      "canonical_key": "location:pk3:139",
+      "id": 139,
+      "name": "Seafoam Islands",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "14": {
+      "canonical_key": "location:pk3:14",
+      "id": 14,
+      "name": "Sootopolis City",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "140": {
+      "canonical_key": "location:pk3:140",
+      "id": 140,
+      "name": "Pokémon Tower",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "141": {
+      "canonical_key": "location:pk3:141",
+      "id": 141,
+      "name": "Cerulean Cave",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "142": {
+      "canonical_key": "location:pk3:142",
+      "id": 142,
+      "name": "Power Plant",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "143": {
+      "canonical_key": "location:pk3:143",
+      "id": 143,
+      "name": "One Island",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "144": {
+      "canonical_key": "location:pk3:144",
+      "id": 144,
+      "name": "Two Island",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "145": {
+      "canonical_key": "location:pk3:145",
+      "id": 145,
+      "name": "Three Island",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "146": {
+      "canonical_key": "location:pk3:146",
+      "id": 146,
+      "name": "Four Island",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "147": {
+      "canonical_key": "location:pk3:147",
+      "id": 147,
+      "name": "Five Island",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "148": {
+      "canonical_key": "location:pk3:148",
+      "id": 148,
+      "name": "Seven Island",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "149": {
+      "canonical_key": "location:pk3:149",
+      "id": 149,
+      "name": "Six Island",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "15": {
+      "canonical_key": "location:pk3:15",
+      "id": 15,
+      "name": "Ever Grande City",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "150": {
+      "canonical_key": "location:pk3:150",
+      "id": 150,
+      "name": "Kindle Road",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "151": {
+      "canonical_key": "location:pk3:151",
+      "id": 151,
+      "name": "Treasure Beach",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "152": {
+      "canonical_key": "location:pk3:152",
+      "id": 152,
+      "name": "Cape Brink",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "153": {
+      "canonical_key": "location:pk3:153",
+      "id": 153,
+      "name": "Bond Bridge",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "154": {
+      "canonical_key": "location:pk3:154",
+      "id": 154,
+      "name": "Three Isle Port",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "155": {
+      "canonical_key": "location:pk3:155",
+      "id": 155,
+      "name": "Sevii Isle 6",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "156": {
+      "canonical_key": "location:pk3:156",
+      "id": 156,
+      "name": "Sevii Isle 7",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "157": {
+      "canonical_key": "location:pk3:157",
+      "id": 157,
+      "name": "Sevii Isle 8",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "158": {
+      "canonical_key": "location:pk3:158",
+      "id": 158,
+      "name": "Sevii Isle 9",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "159": {
+      "canonical_key": "location:pk3:159",
+      "id": 159,
+      "name": "Resort Gorgeous",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "16": {
+      "canonical_key": "location:pk3:16",
+      "id": 16,
+      "name": "Route 101",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "160": {
+      "canonical_key": "location:pk3:160",
+      "id": 160,
+      "name": "Water Labyrinth",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "161": {
+      "canonical_key": "location:pk3:161",
+      "id": 161,
+      "name": "Five Isle Meadow",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "162": {
+      "canonical_key": "location:pk3:162",
+      "id": 162,
+      "name": "Memorial Pillar",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "163": {
+      "canonical_key": "location:pk3:163",
+      "id": 163,
+      "name": "Outcast Island",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "164": {
+      "canonical_key": "location:pk3:164",
+      "id": 164,
+      "name": "Green Path",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "165": {
+      "canonical_key": "location:pk3:165",
+      "id": 165,
+      "name": "Water Path",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "166": {
+      "canonical_key": "location:pk3:166",
+      "id": 166,
+      "name": "Ruin Valley",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "167": {
+      "canonical_key": "location:pk3:167",
+      "id": 167,
+      "name": "Trainer Tower (exterior)",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "168": {
+      "canonical_key": "location:pk3:168",
+      "id": 168,
+      "name": "Canyon Entrance",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "169": {
+      "canonical_key": "location:pk3:169",
+      "id": 169,
+      "name": "Sevault Canyon",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "17": {
+      "canonical_key": "location:pk3:17",
+      "id": 17,
+      "name": "Route 102",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "170": {
+      "canonical_key": "location:pk3:170",
+      "id": 170,
+      "name": "Tanoby Ruins",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "171": {
+      "canonical_key": "location:pk3:171",
+      "id": 171,
+      "name": "Sevii Isle 22",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "172": {
+      "canonical_key": "location:pk3:172",
+      "id": 172,
+      "name": "Sevii Isle 23",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "173": {
+      "canonical_key": "location:pk3:173",
+      "id": 173,
+      "name": "Sevii Isle 24",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "174": {
+      "canonical_key": "location:pk3:174",
+      "id": 174,
+      "name": "Navel Rock (FRLG)",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "175": {
+      "canonical_key": "location:pk3:175",
+      "id": 175,
+      "name": "Mt. Ember",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "176": {
+      "canonical_key": "location:pk3:176",
+      "id": 176,
+      "name": "Berry Forest",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "177": {
+      "canonical_key": "location:pk3:177",
+      "id": 177,
+      "name": "Icefall Cave",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "178": {
+      "canonical_key": "location:pk3:178",
+      "id": 178,
+      "name": "Rocket Warehouse",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "179": {
+      "canonical_key": "location:pk3:179",
+      "id": 179,
+      "name": "Trainer Tower",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "18": {
+      "canonical_key": "location:pk3:18",
+      "id": 18,
+      "name": "Route 103",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "180": {
+      "canonical_key": "location:pk3:180",
+      "id": 180,
+      "name": "Dotted Hole",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "181": {
+      "canonical_key": "location:pk3:181",
+      "id": 181,
+      "name": "Lost Cave",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "182": {
+      "canonical_key": "location:pk3:182",
+      "id": 182,
+      "name": "Pattern Bush",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "183": {
+      "canonical_key": "location:pk3:183",
+      "id": 183,
+      "name": "Altering Cave (FRLG)",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "184": {
+      "canonical_key": "location:pk3:184",
+      "id": 184,
+      "name": "Tanoby Chambers",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "185": {
+      "canonical_key": "location:pk3:185",
+      "id": 185,
+      "name": "Three Isle Path",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "186": {
+      "canonical_key": "location:pk3:186",
+      "id": 186,
+      "name": "Tanoby Key",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "187": {
+      "canonical_key": "location:pk3:187",
+      "id": 187,
+      "name": "Birth Island (FRLG)",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "188": {
+      "canonical_key": "location:pk3:188",
+      "id": 188,
+      "name": "Monean Chamber",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "189": {
+      "canonical_key": "location:pk3:189",
+      "id": 189,
+      "name": "Liptoo Chamber",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "19": {
+      "canonical_key": "location:pk3:19",
+      "id": 19,
+      "name": "Route 104",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "190": {
+      "canonical_key": "location:pk3:190",
+      "id": 190,
+      "name": "Weepth Chamber",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "191": {
+      "canonical_key": "location:pk3:191",
+      "id": 191,
+      "name": "Dilford Chamber",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "192": {
+      "canonical_key": "location:pk3:192",
+      "id": 192,
+      "name": "Scufib Chamber",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "193": {
+      "canonical_key": "location:pk3:193",
+      "id": 193,
+      "name": "Rixy Chamber",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "194": {
+      "canonical_key": "location:pk3:194",
+      "id": 194,
+      "name": "Viapois Chamber",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "195": {
+      "canonical_key": "location:pk3:195",
+      "id": 195,
+      "name": "Ember Spa",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "196": {
+      "canonical_key": "location:pk3:196",
+      "id": 196,
+      "name": "Celadon Dept. (FRLG) / Special Area (E)",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "197": {
+      "canonical_key": "location:pk3:197",
+      "id": 197,
+      "name": "Aqua Hideout",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "198": {
+      "canonical_key": "location:pk3:198",
+      "id": 198,
+      "name": "Magma Hideout",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "199": {
+      "canonical_key": "location:pk3:199",
+      "id": 199,
+      "name": "Mirage Tower",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "2": {
+      "canonical_key": "location:pk3:2",
+      "id": 2,
+      "name": "Dewford Town",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "20": {
+      "canonical_key": "location:pk3:20",
+      "id": 20,
+      "name": "Route 105",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "200": {
+      "canonical_key": "location:pk3:200",
+      "id": 200,
+      "name": "Birth Island (E)",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "201": {
+      "canonical_key": "location:pk3:201",
+      "id": 201,
+      "name": "Faraway Island",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "202": {
+      "canonical_key": "location:pk3:202",
+      "id": 202,
+      "name": "Artisan Cave",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "203": {
+      "canonical_key": "location:pk3:203",
+      "id": 203,
+      "name": "Marine Cave",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "204": {
+      "canonical_key": "location:pk3:204",
+      "id": 204,
+      "name": "Underwater (Marine Cave)",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "205": {
+      "canonical_key": "location:pk3:205",
+      "id": 205,
+      "name": "Terra Cave",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "206": {
+      "canonical_key": "location:pk3:206",
+      "id": 206,
+      "name": "Underwater (Route 105)",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "207": {
+      "canonical_key": "location:pk3:207",
+      "id": 207,
+      "name": "Underwater (Route 125)",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "208": {
+      "canonical_key": "location:pk3:208",
+      "id": 208,
+      "name": "Underwater (Route 129)",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "209": {
+      "canonical_key": "location:pk3:209",
+      "id": 209,
+      "name": "Desert Underpass",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "21": {
+      "canonical_key": "location:pk3:21",
+      "id": 21,
+      "name": "Route 106",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "210": {
+      "canonical_key": "location:pk3:210",
+      "id": 210,
+      "name": "Altering Cave (E)",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "211": {
+      "canonical_key": "location:pk3:211",
+      "id": 211,
+      "name": "Navel Rock (E)",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "212": {
+      "canonical_key": "location:pk3:212",
+      "id": 212,
+      "name": "Trainer Hill",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "22": {
+      "canonical_key": "location:pk3:22",
+      "id": 22,
+      "name": "Route 107",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "23": {
+      "canonical_key": "location:pk3:23",
+      "id": 23,
+      "name": "Route 108",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "24": {
+      "canonical_key": "location:pk3:24",
+      "id": 24,
+      "name": "Route 109",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "25": {
+      "canonical_key": "location:pk3:25",
+      "id": 25,
+      "name": "Route 110",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "253": {
+      "canonical_key": "location:pk3:253",
+      "id": 253,
+      "name": "(gift egg)",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "254": {
+      "canonical_key": "location:pk3:254",
+      "id": 254,
+      "name": "(in-game trade)",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "255": {
+      "canonical_key": "location:pk3:255",
+      "id": 255,
+      "name": "(fateful encounter)",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [
+        3
+      ],
+      "role": "event"
+    },
+    "26": {
+      "canonical_key": "location:pk3:26",
+      "id": 26,
+      "name": "Route 111",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "27": {
+      "canonical_key": "location:pk3:27",
+      "id": 27,
+      "name": "Route 112",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "28": {
+      "canonical_key": "location:pk3:28",
+      "id": 28,
+      "name": "Route 113",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "29": {
+      "canonical_key": "location:pk3:29",
+      "id": 29,
+      "name": "Route 114",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "3": {
+      "canonical_key": "location:pk3:3",
+      "id": 3,
+      "name": "Lavaridge Town",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "30": {
+      "canonical_key": "location:pk3:30",
+      "id": 30,
+      "name": "Route 115",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "31": {
+      "canonical_key": "location:pk3:31",
+      "id": 31,
+      "name": "Route 116",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "32": {
+      "canonical_key": "location:pk3:32",
+      "id": 32,
+      "name": "Route 117",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "33": {
+      "canonical_key": "location:pk3:33",
+      "id": 33,
+      "name": "Route 118",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "34": {
+      "canonical_key": "location:pk3:34",
+      "id": 34,
+      "name": "Route 119",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "35": {
+      "canonical_key": "location:pk3:35",
+      "id": 35,
+      "name": "Route 120",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "36": {
+      "canonical_key": "location:pk3:36",
+      "id": 36,
+      "name": "Route 121",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "37": {
+      "canonical_key": "location:pk3:37",
+      "id": 37,
+      "name": "Route 122",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "38": {
+      "canonical_key": "location:pk3:38",
+      "id": 38,
+      "name": "Route 123",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "39": {
+      "canonical_key": "location:pk3:39",
+      "id": 39,
+      "name": "Route 124",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "4": {
+      "canonical_key": "location:pk3:4",
+      "id": 4,
+      "name": "Fallarbor Town",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "40": {
+      "canonical_key": "location:pk3:40",
+      "id": 40,
+      "name": "Route 125",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "41": {
+      "canonical_key": "location:pk3:41",
+      "id": 41,
+      "name": "Route 126",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "42": {
+      "canonical_key": "location:pk3:42",
+      "id": 42,
+      "name": "Route 127",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "43": {
+      "canonical_key": "location:pk3:43",
+      "id": 43,
+      "name": "Route 128",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "44": {
+      "canonical_key": "location:pk3:44",
+      "id": 44,
+      "name": "Route 129",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "45": {
+      "canonical_key": "location:pk3:45",
+      "id": 45,
+      "name": "Route 130",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "46": {
+      "canonical_key": "location:pk3:46",
+      "id": 46,
+      "name": "Route 131",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "47": {
+      "canonical_key": "location:pk3:47",
+      "id": 47,
+      "name": "Route 132",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "48": {
+      "canonical_key": "location:pk3:48",
+      "id": 48,
+      "name": "Route 133",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "49": {
+      "canonical_key": "location:pk3:49",
+      "id": 49,
+      "name": "Route 134",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "5": {
+      "canonical_key": "location:pk3:5",
+      "id": 5,
+      "name": "Verdanturf Town",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "50": {
+      "canonical_key": "location:pk3:50",
+      "id": 50,
+      "name": "Underwater (Route 124)",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "51": {
+      "canonical_key": "location:pk3:51",
+      "id": 51,
+      "name": "Underwater (Route 126)",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "52": {
+      "canonical_key": "location:pk3:52",
+      "id": 52,
+      "name": "Underwater (Route 127)",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "53": {
+      "canonical_key": "location:pk3:53",
+      "id": 53,
+      "name": "Underwater (Route 128)",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "54": {
+      "canonical_key": "location:pk3:54",
+      "id": 54,
+      "name": "Underwater (Sootopolis City)",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "55": {
+      "canonical_key": "location:pk3:55",
+      "id": 55,
+      "name": "Granite Cave",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "56": {
+      "canonical_key": "location:pk3:56",
+      "id": 56,
+      "name": "Mt. Chimney",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "57": {
+      "canonical_key": "location:pk3:57",
+      "id": 57,
+      "name": "Safari Zone (RSE)",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "58": {
+      "canonical_key": "location:pk3:58",
+      "id": 58,
+      "name": "Battle Tower (RS) / Battle Frontier (E)",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "59": {
+      "canonical_key": "location:pk3:59",
+      "id": 59,
+      "name": "Petalburg Woods",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "6": {
+      "canonical_key": "location:pk3:6",
+      "id": 6,
+      "name": "Pacifidlog Town",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "60": {
+      "canonical_key": "location:pk3:60",
+      "id": 60,
+      "name": "Rusturf Tunnel",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "61": {
+      "canonical_key": "location:pk3:61",
+      "id": 61,
+      "name": "Abandoned Ship",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "62": {
+      "canonical_key": "location:pk3:62",
+      "id": 62,
+      "name": "New Mauville",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "63": {
+      "canonical_key": "location:pk3:63",
+      "id": 63,
+      "name": "Meteor Falls",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "64": {
+      "canonical_key": "location:pk3:64",
+      "id": 64,
+      "name": "Meteor Falls (unused)",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "65": {
+      "canonical_key": "location:pk3:65",
+      "id": 65,
+      "name": "Mt. Pyre",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "66": {
+      "canonical_key": "location:pk3:66",
+      "id": 66,
+      "name": "Hideout",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "67": {
+      "canonical_key": "location:pk3:67",
+      "id": 67,
+      "name": "Shoal Cave",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "68": {
+      "canonical_key": "location:pk3:68",
+      "id": 68,
+      "name": "Seafloor Cavern",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "69": {
+      "canonical_key": "location:pk3:69",
+      "id": 69,
+      "name": "Underwater (Seafloor Cavern)",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "7": {
+      "canonical_key": "location:pk3:7",
+      "id": 7,
+      "name": "Petalburg City",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "70": {
+      "canonical_key": "location:pk3:70",
+      "id": 70,
+      "name": "Victory Road (RSE)",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "71": {
+      "canonical_key": "location:pk3:71",
+      "id": 71,
+      "name": "Mirage Island",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "72": {
+      "canonical_key": "location:pk3:72",
+      "id": 72,
+      "name": "Cave of Origin",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "73": {
+      "canonical_key": "location:pk3:73",
+      "id": 73,
+      "name": "Southern Island",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "74": {
+      "canonical_key": "location:pk3:74",
+      "id": 74,
+      "name": "Fiery Path",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "75": {
+      "canonical_key": "location:pk3:75",
+      "id": 75,
+      "name": "Fiery Path (unused)",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "76": {
+      "canonical_key": "location:pk3:76",
+      "id": 76,
+      "name": "Jagged Pass",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "77": {
+      "canonical_key": "location:pk3:77",
+      "id": 77,
+      "name": "Jagged Pass (unused)",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "78": {
+      "canonical_key": "location:pk3:78",
+      "id": 78,
+      "name": "Sealed Chamber",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "79": {
+      "canonical_key": "location:pk3:79",
+      "id": 79,
+      "name": "Underwater (Route 134)",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "8": {
+      "canonical_key": "location:pk3:8",
+      "id": 8,
+      "name": "Slateport City",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "80": {
+      "canonical_key": "location:pk3:80",
+      "id": 80,
+      "name": "Scorched Slab",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "81": {
+      "canonical_key": "location:pk3:81",
+      "id": 81,
+      "name": "Island Cave",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "82": {
+      "canonical_key": "location:pk3:82",
+      "id": 82,
+      "name": "Desert Ruins",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "83": {
+      "canonical_key": "location:pk3:83",
+      "id": 83,
+      "name": "Ancient Tomb",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "84": {
+      "canonical_key": "location:pk3:84",
+      "id": 84,
+      "name": "Inside of Truck",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "85": {
+      "canonical_key": "location:pk3:85",
+      "id": 85,
+      "name": "Sky Pillar",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "86": {
+      "canonical_key": "location:pk3:86",
+      "id": 86,
+      "name": "Secret Base",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "87": {
+      "canonical_key": "location:pk3:87",
+      "id": 87,
+      "name": "Ferry",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "88": {
+      "canonical_key": "location:pk3:88",
+      "id": 88,
+      "name": "Pallet Town",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "89": {
+      "canonical_key": "location:pk3:89",
+      "id": 89,
+      "name": "Viridian City",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "9": {
+      "canonical_key": "location:pk3:9",
+      "id": 9,
+      "name": "Mauville City",
+      "namespace_id": "pk3",
+      "native": true,
+      "origin_games": [
+        3
+      ],
+      "role": "ordinary"
+    },
+    "90": {
+      "canonical_key": "location:pk3:90",
+      "id": 90,
+      "name": "Pewter City",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "91": {
+      "canonical_key": "location:pk3:91",
+      "id": 91,
+      "name": "Cerulean City",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "92": {
+      "canonical_key": "location:pk3:92",
+      "id": 92,
+      "name": "Lavender Town",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "93": {
+      "canonical_key": "location:pk3:93",
+      "id": 93,
+      "name": "Vermilion City",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "94": {
+      "canonical_key": "location:pk3:94",
+      "id": 94,
+      "name": "Celadon City",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "95": {
+      "canonical_key": "location:pk3:95",
+      "id": 95,
+      "name": "Fuchsia City",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "96": {
+      "canonical_key": "location:pk3:96",
+      "id": 96,
+      "name": "Cinnabar Island",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "97": {
+      "canonical_key": "location:pk3:97",
+      "id": 97,
+      "name": "Indigo Plateau",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "98": {
+      "canonical_key": "location:pk3:98",
+      "id": 98,
+      "name": "Saffron City",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    },
+    "99": {
+      "canonical_key": "location:pk3:99",
+      "id": 99,
+      "name": "Route 4 (Pokémon Center)",
+      "namespace_id": "pk3",
+      "native": false,
+      "origin_games": [],
+      "role": "special"
+    }
+  },
+  "schema_version": 1
+}
