@@ -21,6 +21,14 @@ jobs:
           bundler-cache: true
       - run: pip install -r requirements.txt
       - run: python -m tools.build
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - run: npm run build && npm test
+      - run: pip install kaitaistruct==0.11
+      - run: python -m unittest tools.test_kaitai
       - run: bundle exec jekyll build
         env:
           JEKYLL_ENV: production

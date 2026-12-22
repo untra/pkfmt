@@ -1,0 +1,321 @@
+{
+  "$schema": "../../schemas/layout-v2.json",
+  "name": "Polished Crystal (Newbox)",
+  "category": "custom",
+  "romhack": "polished-crystal",
+  "format_version": "1",
+  "romhack_versions": [
+    "3.1.x",
+    "3.2.x"
+  ],
+  "changelog": [
+    {
+      "version": "1",
+      "summary": {
+        "en": "Native 49-byte (0x31) big-endian Polished Crystal newbox pokedb record (savemon_struct) with 9-bit species, 5-bit form, packed PP Ups, Hyper Training, and 16-bit MSB-packed name checksum.",
+        "es": "Registro nativo newbox pokedb (savemon_struct) de Polished Crystal de 49 bytes (0x31) en big endian con especie de 9 bits, forma de 5 bits, aumentos de PP empaquetados, Entrenamiento Extremo y suma de control de 16 bits en los bits altos de los nombres."
+      }
+    }
+  ],
+  "stored": 49,
+  "party": 49,
+  "evidence": "https://github.com/Rangi42/polishedcrystal/blob/master/docs/newbox_format.md",
+  "revision": 1,
+  "status": "draft",
+  "storage": {
+    "en": "Big endian. 49-byte (0x31) newbox pokedb entry (savemon_struct) shared by both standard and faithful Polished Crystal builds. Saved newbox metadata spans SRAM 0x2F20–0x3130 (16 boxes × 33 bytes) referencing 334 indirect pokedb entries across two banks (0x4000–0x5FF7 and 0x6000–0x7FF7). Bytes 0x00–0x15 match party_struct. Species uses 9 bits (byte 0x00 plus bit 5 of byte 0x15). Nickname (0x20–0x29) and OT (0x2A–0x30) store modified 7-bit GSC characters (0xFA=space, 0xFB=terminator, 0xFC=zero) while their MSBs pack the 16-bit checksum (seed 127; 0x30 MSB must be 0).",
+    "es": "Orden big endian. Registro newbox pokedb (savemon_struct) de 49 bytes (0x31) compartido por las compilaciones estándar y faithful de Polished Crystal. Los metadatos guardados de newbox ocupan SRAM 0x2F20–0x3130 (16 cajas × 33 bytes) y apuntan a 334 registros pokedb en dos bancos (0x4000–0x5FF7 y 0x6000–0x7FF7). Los bytes 0x00–0x15 coinciden con party_struct. La especie usa 9 bits (byte 0x00 más el bit 5 del byte 0x15). El mote (0x20–0x29) y el EO (0x2A–0x30) almacenan caracteres GSC modificados de 7 bits (0xFA=espacio, 0xFB=terminador, 0xFC=cero) y sus bits más significativos guardan la suma de control de 16 bits (semilla 127; el bit alto de 0x30 debe ser 0)."
+  },
+  "fields": [
+    {
+      "size": 1,
+      "offset": 0,
+      "label": {
+        "en": "Species (low 8 bits)",
+        "es": "Especie (8 bits bajos)"
+      },
+      "id": "species_low",
+      "type": "uint",
+      "catalog": "species_forms"
+    },
+    {
+      "size": 1,
+      "offset": 1,
+      "label": {
+        "en": "Held item",
+        "es": "Objeto equipado"
+      },
+      "id": "held_item",
+      "type": "uint",
+      "catalog": "items"
+    },
+    {
+      "size": 4,
+      "offset": 2,
+      "label": {
+        "en": "Moves",
+        "es": "Movimientos"
+      },
+      "id": "moves",
+      "type": "uint",
+      "count": 4,
+      "catalog": "moves"
+    },
+    {
+      "size": 2,
+      "offset": 6,
+      "label": {
+        "en": "OT ID",
+        "es": "ID del EO"
+      },
+      "id": "ot_id",
+      "type": "uint"
+    },
+    {
+      "size": 3,
+      "offset": 8,
+      "label": {
+        "en": "Experience",
+        "es": "Experiencia"
+      },
+      "id": "experience",
+      "type": "uint"
+    },
+    {
+      "size": 6,
+      "offset": 11,
+      "label": {
+        "en": "EVs (HP, Atk, Def, Spe, SpA, SpD)",
+        "es": "PE (PS, Ata, Def, Vel, AtE, DfE)"
+      },
+      "id": "evs",
+      "type": "uint",
+      "count": 6
+    },
+    {
+      "size": 3,
+      "offset": 17,
+      "label": {
+        "en": "DVs (HP/Atk, Def/Spe, SpA/SpD)",
+        "es": "VD (PS/Ata, Def/Vel, AtE/DfE)"
+      },
+      "id": "dvs",
+      "type": "uint"
+    },
+    {
+      "size": 1,
+      "offset": 20,
+      "label": {
+        "en": "Shiny 80 / ability 60 / nature 1F",
+        "es": "Variocolor 80 / habilidad 60 / naturaleza 1F"
+      },
+      "id": "traits",
+      "type": "uint"
+    },
+    {
+      "size": 1,
+      "offset": 21,
+      "label": {
+        "en": "Gender 80 / egg 40 / species bit 8 (20) / form 1F",
+        "es": "Sexo 80 / huevo 40 / bit 8 de especie (20) / forma 1F"
+      },
+      "id": "flags",
+      "type": "uint"
+    },
+    {
+      "size": 1,
+      "offset": 22,
+      "label": {
+        "en": "PP Ups (0bDDCCBBAA)",
+        "es": "Aumentos de PP (0bDDCCBBAA)"
+      },
+      "id": "pp_ups",
+      "type": "uint"
+    },
+    {
+      "size": 1,
+      "offset": 23,
+      "label": {
+        "en": "Friendship / Egg cycles",
+        "es": "Amistad / Ciclos de huevo"
+      },
+      "id": "friendship",
+      "type": "uint"
+    },
+    {
+      "size": 1,
+      "offset": 24,
+      "label": {
+        "en": "Pokérus",
+        "es": "Pokérus"
+      },
+      "id": "pokerus",
+      "type": "uint"
+    },
+    {
+      "size": 1,
+      "offset": 25,
+      "label": {
+        "en": "OT gender 80 / caught time 60 / caught ball 1F",
+        "es": "Sexo EO 80 / hora captura 60 / Ball 1F"
+      },
+      "id": "caught_ball_and_time",
+      "type": "uint"
+    },
+    {
+      "size": 1,
+      "offset": 26,
+      "label": {
+        "en": "Caught level",
+        "es": "Nivel de captura"
+      },
+      "id": "caught_level",
+      "type": "uint"
+    },
+    {
+      "size": 1,
+      "offset": 27,
+      "label": {
+        "en": "Caught location",
+        "es": "Lugar de captura"
+      },
+      "id": "caught_location",
+      "type": "uint",
+      "catalog": "locations"
+    },
+    {
+      "size": 1,
+      "offset": 28,
+      "label": {
+        "en": "Level",
+        "es": "Nivel"
+      },
+      "id": "level",
+      "type": "uint"
+    },
+    {
+      "size": 1,
+      "offset": 29,
+      "label": {
+        "en": "Hyper Training (6 stat bits 0xFC)",
+        "es": "Entrenamiento Extremo (6 bits 0xFC)"
+      },
+      "id": "hyper_training",
+      "type": "uint"
+    },
+    {
+      "size": 2,
+      "offset": 30,
+      "label": {
+        "en": "Extra data (unused)",
+        "es": "Datos extra (sin usar)"
+      },
+      "id": "extra",
+      "type": "bytes"
+    },
+    {
+      "size": 10,
+      "offset": 32,
+      "label": {
+        "en": "Nickname (7-bit GSC + checksum bits 15–6 in MSBs)",
+        "es": "Mote (GSC 7 bits + bits 15–6 de suma de control en MSB)"
+      },
+      "id": "nickname",
+      "type": "text",
+      "encoding": "newbox"
+    },
+    {
+      "size": 7,
+      "offset": 42,
+      "label": {
+        "en": "OT name (7-bit GSC + checksum bits 5–0 in MSBs of 0x2A–0x2F)",
+        "es": "Nombre EO (GSC 7 bits + bits 5–0 de suma de control en MSB de 0x2A–0x2F)"
+      },
+      "id": "trainer_name",
+      "type": "text",
+      "encoding": "newbox"
+    }
+  ],
+  "schema_version": 2,
+  "format_id": "newbox",
+  "byte_order": "big",
+  "codec": "newbox-v1",
+  "offset_basis": "decoded",
+  "segments": {
+    "species": [
+      [0, 0, 8, 0],
+      [21, 5, 1, 8]
+    ],
+    "form": [
+      [21, 0, 5, 0]
+    ],
+    "ability_slot": [
+      [20, 5, 2, 0]
+    ],
+    "nature": [
+      [20, 0, 5, 0]
+    ],
+    "shiny": [
+      [20, 7, 1, 0]
+    ],
+    "gender": [
+      [21, 7, 1, 0]
+    ],
+    "egg": [
+      [21, 6, 1, 0]
+    ],
+    "pp_up_1": [
+      [22, 0, 2, 0]
+    ],
+    "pp_up_2": [
+      [22, 2, 2, 0]
+    ],
+    "pp_up_3": [
+      [22, 4, 2, 0]
+    ],
+    "pp_up_4": [
+      [22, 6, 2, 0]
+    ],
+    "caught_ball": [
+      [25, 0, 5, 0]
+    ],
+    "caught_time": [
+      [25, 5, 2, 0]
+    ],
+    "caught_ot_gender": [
+      [25, 7, 1, 0]
+    ],
+    "hyper_trained_stats": [
+      [29, 2, 6, 0]
+    ]
+  },
+  "regions": [
+    {
+      "id": "core",
+      "offset": 0,
+      "size": 22,
+      "label": {
+        "en": "Core (matches party_struct)",
+        "es": "Núcleo (coincide con party_struct)"
+      }
+    },
+    {
+      "id": "storage_meta",
+      "offset": 22,
+      "size": 10,
+      "label": {
+        "en": "Storage & Encounter",
+        "es": "Almacenamiento y encuentro"
+      }
+    },
+    {
+      "id": "names_and_checksum",
+      "offset": 32,
+      "size": 17,
+      "label": {
+        "en": "Names & Checksum",
+        "es": "Nombres y suma de control"
+      }
+    }
+  ]
+}

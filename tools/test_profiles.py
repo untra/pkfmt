@@ -20,7 +20,7 @@ from tools.profile import (
 from tools.pkfmt import run, recover
 
 INDEX = read(Path('registry/index.json'))
-PC = 'polished-crystal-3.2.1-nonfaithful'
+PC = 'polished-crystal-3.2.x'
 
 
 def profile(key):
@@ -100,13 +100,16 @@ class Profiles(unittest.TestCase):
             doc = read(Path(f'registry/formats/{fmt}.json'))
             self.assertEqual((doc['stored'],doc['party']), sizes)
             self.assertEqual(doc['category'], 'official')
-        self.assertEqual(sorted(INDEX['formats']), sorted((*OFFICIAL_FORMATS, 'pkpc')))
-        for removed in ('pc', 'pcbox', 'pk2-party-v1'):
+        self.assertEqual(sorted(INDEX['formats']), sorted((*OFFICIAL_FORMATS, 'newbox', 'pk3e')))
+        for removed in ('pc', 'pcbox', 'pkpc', 'pk2-party-v1'):
             self.assertNotIn(removed, INDEX['formats'])
             self.assertFalse(Path(f'registry/formats/{removed}.json').exists())
-        pkpc = read(Path('registry/formats/pkpc.json'))
-        self.assertEqual((pkpc['category'], pkpc['romhack'], pkpc['format_version']), ('custom', 'polished-crystal', '2'))
-        self.assertEqual(sorted(INDEX['format_mappings']), ['pkpc--pk3', 'pkpc--pk4', 'pkpc--pk5'])
+        newbox = read(Path('registry/formats/newbox.json'))
+        self.assertEqual((newbox['category'], newbox['romhack'], newbox['format_version']), ('custom', 'polished-crystal', '1'))
+        pk3e = read(Path('registry/formats/pk3e.json'))
+        self.assertEqual((pk3e['category'], pk3e['romhack'], pk3e['format_version']), ('custom', 'pokeemerald-expansion', '1'))
+        self.assertEqual((pk3e['stored'], pk3e['party']), (80, 100))
+        self.assertEqual(sorted(INDEX['format_mappings']), ['newbox--pk3', 'newbox--pk4', 'newbox--pk5', 'pk3e--pk3'])
         for key,entry in INDEX['profiles'].items():
             if key.startswith('polished-crystal-'):
                 for target in entry['targets']:
@@ -114,14 +117,35 @@ class Profiles(unittest.TestCase):
         self.assertEqual(profile('pk1-rb')['catalogs']['species_forms']['1']['id'],153)
 
     def test_split(self):
-        doc = read(Path('registry/formats/pkpc.json'))
-        data = bytearray(94)
-        data[20], data[41] = 3, 0xa1
+        doc = read(Path('registry/formats/newbox.json'))
+        data = bytearray(49)
+        data[0], data[21] = 3, 0xa1
         values = unpack_segments(doc, data)
         self.assertEqual((values['species'],values['form'],values['gender']), (259,1,1))
         doc['segments']['form'][0][2] = 6
         with self.assertRaises(ValueError):
             unpack_segments(doc,data)
+
+    def test_pk3e_segments(self):
+        doc = read(Path('registry/formats/pk3e.json'))
+        data = bytearray(80)
+        # Substruct 0: species=1025 (0x401), teraType=18 (0x12) -> (18 << 11) | 1025 = 0x9401
+        data[32:34] = (0x9401).to_bytes(2, 'little')
+        # Substruct 1: move1=850 (0x352), evo1=0x15; move2=900 (0x384), evo2=0x0A -> evo = (0x0A << 5) | 0x15 = 341
+        data[44:46] = ((0x15 << 11) | 850).to_bytes(2, 'little')
+        data[46:48] = ((0x0A << 11) | 900).to_bytes(2, 'little')
+        # Substruct 3: dynamaxLevel=10 (bits 11..14 of 0x46), otGender=1 (bit 15)
+        data[70:72] = ((1 << 15) | (10 << 11) | (3 << 7) | 50).to_bytes(2, 'little')
+        # Substruct 3: abilityNum=2 (bits 29..30 of 0x4C), isShadow=1 (bit 27), modernFateful=1 (bit 31)
+        data[76:80] = ((1 << 31) | (2 << 29) | (1 << 27)).to_bytes(4, 'little')
+        values = unpack_segments(doc, data)
+        self.assertEqual(values['species'], 1025)
+        self.assertEqual(values['tera_type'], 18)
+        self.assertEqual(values['move1'], 850)
+        self.assertEqual(values['move2'], 900)
+        self.assertEqual(values['evolution_tracker'], 341)
+        self.assertEqual((values['met_level'], values['met_game'], values['dynamax_level'], values['ot_gender']), (50, 3, 10, 1))
+        self.assertEqual((values['is_shadow'], values['ability_num'], values['modern_fateful_encounter']), (1, 2, 1))
 
     def test_same_format(self):
         _, a, b, _ = synthetic_pk3_pair()
@@ -177,14 +201,14 @@ class Profiles(unittest.TestCase):
 
         # Duplicate custom format for the same romhack must fail
         dup = copy.deepcopy(layouts)
-        other = copy.deepcopy(layouts['pkpc'])
-        other['format_id'] = 'pkpc-alt'
-        dup['pkpc-alt'] = other
+        other = copy.deepcopy(layouts['newbox'])
+        other['format_id'] = 'newbox-alt'
+        dup['newbox-alt'] = other
         with self.assertRaises(ValueError):
             validate_registry_formats(dup)
 
         # Custom format without romhack or official format with romhack must fail schema
-        bad_custom = copy.deepcopy(layouts['pkpc'])
+        bad_custom = copy.deepcopy(layouts['newbox'])
         bad_custom.pop('romhack')
         with self.assertRaises(ValidationError):
             layout(bad_custom)
@@ -204,7 +228,7 @@ class Profiles(unittest.TestCase):
         for name, rel in INDEX['format_mappings'].items():
             doc = read(Path('registry') / rel)
             validate_format_mapping(doc, layouts)
-        bad_map = read(Path('registry/format-mappings/pkpc--pk4.json'))
+        bad_map = read(Path('registry/format-mappings/newbox--pk4.json'))
         bad_map['fields'][0]['source'].append('nonexistent_field')
         with self.assertRaises(ValueError):
             validate_format_mapping(bad_map, layouts)

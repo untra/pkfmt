@@ -1,0 +1,2894 @@
+{
+ "$schema": "../../../../../schemas/romhack-v2/map-species-forms.schema.json",
+ "entries": {
+  "abra": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 63
+   }
+  },
+  "aerodactyl": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 142
+   }
+  },
+  "aipom": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 190
+   }
+  },
+  "alakazam": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 65
+   }
+  },
+  "ambipom": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 424
+   }
+  },
+  "ampharos": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 181
+   }
+  },
+  "annihilape": {
+   "action": "refuse",
+   "reason": "Species does not exist in the destination"
+  },
+  "arbok-agatha-pattern": {
+   "action": "collapse",
+   "destination": {
+    "form": 0,
+    "national": 24
+   },
+   "reason": "Cosmetic form has no separate destination form"
+  },
+  "arbok-ariana-pattern": {
+   "action": "collapse",
+   "destination": {
+    "form": 0,
+    "national": 24
+   },
+   "reason": "Cosmetic form has no separate destination form"
+  },
+  "arbok-johto-pattern": {
+   "action": "collapse",
+   "destination": {
+    "form": 0,
+    "national": 24
+   },
+   "reason": "Cosmetic form has no separate destination form"
+  },
+  "arbok-kanto-pattern": {
+   "action": "collapse",
+   "destination": {
+    "form": 0,
+    "national": 24
+   },
+   "reason": "Cosmetic form has no separate destination form"
+  },
+  "arbok-koga-pattern": {
+   "action": "collapse",
+   "destination": {
+    "form": 0,
+    "national": 24
+   },
+   "reason": "Cosmetic form has no separate destination form"
+  },
+  "arcanine": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 59
+   }
+  },
+  "arcanine-hisuian": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 59
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "ariados": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 168
+   }
+  },
+  "articuno": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 144
+   }
+  },
+  "articuno-galarian": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 144
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "azumarill": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 184
+   }
+  },
+  "azurill": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 298
+   }
+  },
+  "bayleef": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 153
+   }
+  },
+  "beedrill": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 15
+   }
+  },
+  "bellossom": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 182
+   }
+  },
+  "bellsprout": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 69
+   }
+  },
+  "blastoise": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 9
+   }
+  },
+  "blissey": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 242
+   }
+  },
+  "bonsly": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 438
+   }
+  },
+  "bulbasaur": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 1
+   }
+  },
+  "butterfree": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 12
+   }
+  },
+  "caterpie": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 10
+   }
+  },
+  "celebi": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 251
+   }
+  },
+  "chansey": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 113
+   }
+  },
+  "charizard": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 6
+   }
+  },
+  "charmander": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 4
+   }
+  },
+  "charmeleon": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 5
+   }
+  },
+  "chikorita": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 152
+   }
+  },
+  "chinchou": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 170
+   }
+  },
+  "clefable": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 36
+   }
+  },
+  "clefairy": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 35
+   }
+  },
+  "cleffa": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 173
+   }
+  },
+  "clodsire": {
+   "action": "refuse",
+   "reason": "Species does not exist in the destination"
+  },
+  "cloyster": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 91
+   }
+  },
+  "corsola": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 222
+   }
+  },
+  "corsola-galarian": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 222
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "crobat": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 169
+   }
+  },
+  "croconaw": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 159
+   }
+  },
+  "cubone": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 104
+   }
+  },
+  "cursola": {
+   "action": "refuse",
+   "reason": "Species does not exist in the destination"
+  },
+  "cyndaquil": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 155
+   }
+  },
+  "delibird": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 225
+   }
+  },
+  "dewgong": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 87
+   }
+  },
+  "diglett": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 50
+   }
+  },
+  "diglett-alolan": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 50
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "ditto": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 132
+   }
+  },
+  "dodrio": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 85
+   }
+  },
+  "doduo": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 84
+   }
+  },
+  "donphan": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 232
+   }
+  },
+  "dragonair": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 148
+   }
+  },
+  "dragonite": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 149
+   }
+  },
+  "dratini": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 147
+   }
+  },
+  "drowzee": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 96
+   }
+  },
+  "dudunsparc-three-segment": {
+   "action": "refuse",
+   "reason": "Species does not exist in the destination"
+  },
+  "dudunsparc-two-segment": {
+   "action": "refuse",
+   "reason": "Species does not exist in the destination"
+  },
+  "dugtrio": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 51
+   }
+  },
+  "dugtrio-alolan": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 51
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "dunsparce": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 206
+   }
+  },
+  "eevee": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 133
+   }
+  },
+  "ekans": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 23
+   }
+  },
+  "electabuzz": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 125
+   }
+  },
+  "electivire": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 466
+   }
+  },
+  "electrode": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 101
+   }
+  },
+  "electrode-hisuian": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 101
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "elekid": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 239
+   }
+  },
+  "entei": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 244
+   }
+  },
+  "espeon": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 196
+   }
+  },
+  "exeggcute": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 102
+   }
+  },
+  "exeggutor": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 103
+   }
+  },
+  "exeggutor-alolan": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 103
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "farfetch-d": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 83
+   }
+  },
+  "farfetch-d-galarian": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 83
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "farigiraf": {
+   "action": "refuse",
+   "reason": "Species does not exist in the destination"
+  },
+  "fearow": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 22
+   }
+  },
+  "feraligatr": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 160
+   }
+  },
+  "flaaffy": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 180
+   }
+  },
+  "flareon": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 136
+   }
+  },
+  "forretress": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 205
+   }
+  },
+  "furret": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 162
+   }
+  },
+  "gastly": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 92
+   }
+  },
+  "gengar": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 94
+   }
+  },
+  "geodude": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 74
+   }
+  },
+  "geodude-alolan": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 74
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "girafarig": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 203
+   }
+  },
+  "glaceon": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 471
+   }
+  },
+  "gligar": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 207
+   }
+  },
+  "gliscor": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 472
+   }
+  },
+  "gloom": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 44
+   }
+  },
+  "golbat": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 42
+   }
+  },
+  "goldeen": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 118
+   }
+  },
+  "golduck": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 55
+   }
+  },
+  "golem": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 76
+   }
+  },
+  "golem-alolan": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 76
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "granbull": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 210
+   }
+  },
+  "graveler": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 75
+   }
+  },
+  "graveler-alolan": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 75
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "grimer": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 88
+   }
+  },
+  "grimer-alolan": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 88
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "growlithe": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 58
+   }
+  },
+  "growlithe-hisuian": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 58
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "gyarados": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 130
+   }
+  },
+  "gyarados-form-21": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 130
+   }
+  },
+  "happiny": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 440
+   }
+  },
+  "haunter": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 93
+   }
+  },
+  "heracross": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 214
+   }
+  },
+  "hitmonchan": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 107
+   }
+  },
+  "hitmonlee": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 106
+   }
+  },
+  "hitmontop": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 237
+   }
+  },
+  "ho-oh": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 250
+   }
+  },
+  "honchkrow": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 430
+   }
+  },
+  "hoothoot": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 163
+   }
+  },
+  "hoppip": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 187
+   }
+  },
+  "horsea": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 116
+   }
+  },
+  "houndoom": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 229
+   }
+  },
+  "houndour": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 228
+   }
+  },
+  "hypno": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 97
+   }
+  },
+  "igglybuff": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 174
+   }
+  },
+  "ivysaur": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 2
+   }
+  },
+  "jigglypuff": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 39
+   }
+  },
+  "jolteon": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 135
+   }
+  },
+  "jumpluff": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 189
+   }
+  },
+  "jynx": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 124
+   }
+  },
+  "kabuto": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 140
+   }
+  },
+  "kabutops": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 141
+   }
+  },
+  "kadabra": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 64
+   }
+  },
+  "kakuna": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 14
+   }
+  },
+  "kangaskhan": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 115
+   }
+  },
+  "kingdra": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 230
+   }
+  },
+  "kingler": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 99
+   }
+  },
+  "kleavor": {
+   "action": "refuse",
+   "reason": "Species does not exist in the destination"
+  },
+  "koffing": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 109
+   }
+  },
+  "krabby": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 98
+   }
+  },
+  "lanturn": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 171
+   }
+  },
+  "lapras": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 131
+   }
+  },
+  "larvitar": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 246
+   }
+  },
+  "leafeon": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 470
+   }
+  },
+  "ledian": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 166
+   }
+  },
+  "ledyba": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 165
+   }
+  },
+  "lickilicky": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 463
+   }
+  },
+  "lickitung": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 108
+   }
+  },
+  "lugia": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 249
+   }
+  },
+  "machamp": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 68
+   }
+  },
+  "machoke": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 67
+   }
+  },
+  "machop": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 66
+   }
+  },
+  "magby": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 240
+   }
+  },
+  "magcargo": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 219
+   }
+  },
+  "magikarp": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 129
+   }
+  },
+  "magikarp-bubbles": {
+   "action": "collapse",
+   "destination": {
+    "form": 0,
+    "national": 129
+   },
+   "reason": "Cosmetic form has no separate destination form"
+  },
+  "magikarp-calico-1": {
+   "action": "collapse",
+   "destination": {
+    "form": 0,
+    "national": 129
+   },
+   "reason": "Cosmetic form has no separate destination form"
+  },
+  "magikarp-calico-2": {
+   "action": "collapse",
+   "destination": {
+    "form": 0,
+    "national": 129
+   },
+   "reason": "Cosmetic form has no separate destination form"
+  },
+  "magikarp-calico-3": {
+   "action": "collapse",
+   "destination": {
+    "form": 0,
+    "national": 129
+   },
+   "reason": "Cosmetic form has no separate destination form"
+  },
+  "magikarp-dapples": {
+   "action": "collapse",
+   "destination": {
+    "form": 0,
+    "national": 129
+   },
+   "reason": "Cosmetic form has no separate destination form"
+  },
+  "magikarp-diamonds": {
+   "action": "collapse",
+   "destination": {
+    "form": 0,
+    "national": 129
+   },
+   "reason": "Cosmetic form has no separate destination form"
+  },
+  "magikarp-forehead-1": {
+   "action": "collapse",
+   "destination": {
+    "form": 0,
+    "national": 129
+   },
+   "reason": "Cosmetic form has no separate destination form"
+  },
+  "magikarp-forehead-2": {
+   "action": "collapse",
+   "destination": {
+    "form": 0,
+    "national": 129
+   },
+   "reason": "Cosmetic form has no separate destination form"
+  },
+  "magikarp-mask-1": {
+   "action": "collapse",
+   "destination": {
+    "form": 0,
+    "national": 129
+   },
+   "reason": "Cosmetic form has no separate destination form"
+  },
+  "magikarp-mask-2": {
+   "action": "collapse",
+   "destination": {
+    "form": 0,
+    "national": 129
+   },
+   "reason": "Cosmetic form has no separate destination form"
+  },
+  "magikarp-orca": {
+   "action": "collapse",
+   "destination": {
+    "form": 0,
+    "national": 129
+   },
+   "reason": "Cosmetic form has no separate destination form"
+  },
+  "magikarp-patches": {
+   "action": "collapse",
+   "destination": {
+    "form": 0,
+    "national": 129
+   },
+   "reason": "Cosmetic form has no separate destination form"
+  },
+  "magikarp-raindrop": {
+   "action": "collapse",
+   "destination": {
+    "form": 0,
+    "national": 129
+   },
+   "reason": "Cosmetic form has no separate destination form"
+  },
+  "magikarp-saucy": {
+   "action": "collapse",
+   "destination": {
+    "form": 0,
+    "national": 129
+   },
+   "reason": "Cosmetic form has no separate destination form"
+  },
+  "magikarp-skelly": {
+   "action": "collapse",
+   "destination": {
+    "form": 0,
+    "national": 129
+   },
+   "reason": "Cosmetic form has no separate destination form"
+  },
+  "magikarp-stripe": {
+   "action": "collapse",
+   "destination": {
+    "form": 0,
+    "national": 129
+   },
+   "reason": "Cosmetic form has no separate destination form"
+  },
+  "magikarp-tiger": {
+   "action": "collapse",
+   "destination": {
+    "form": 0,
+    "national": 129
+   },
+   "reason": "Cosmetic form has no separate destination form"
+  },
+  "magikarp-two-tone": {
+   "action": "collapse",
+   "destination": {
+    "form": 0,
+    "national": 129
+   },
+   "reason": "Cosmetic form has no separate destination form"
+  },
+  "magikarp-zebra": {
+   "action": "collapse",
+   "destination": {
+    "form": 0,
+    "national": 129
+   },
+   "reason": "Cosmetic form has no separate destination form"
+  },
+  "magmar": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 126
+   }
+  },
+  "magmortar": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 467
+   }
+  },
+  "magnemite": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 81
+   }
+  },
+  "magneton": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 82
+   }
+  },
+  "magnezone": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 462
+   }
+  },
+  "mamoswine": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 473
+   }
+  },
+  "mankey": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 56
+   }
+  },
+  "mantine": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 226
+   }
+  },
+  "mantyke": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 458
+   }
+  },
+  "mareep": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 179
+   }
+  },
+  "marill": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 183
+   }
+  },
+  "marowak": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 105
+   }
+  },
+  "marowak-alolan": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 105
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "meganium": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 154
+   }
+  },
+  "meowth": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 52
+   }
+  },
+  "meowth-alolan": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 52
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "meowth-galarian": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 52
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "metapod": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 11
+   }
+  },
+  "mew": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 151
+   }
+  },
+  "mewtwo": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 150
+   }
+  },
+  "mewtwo-armored": {
+   "action": "collapse",
+   "destination": {
+    "form": 0,
+    "national": 150
+   },
+   "reason": "Cosmetic form has no separate destination form"
+  },
+  "miltank": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 241
+   }
+  },
+  "mime-jr": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 439
+   }
+  },
+  "misdreavus": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 200
+   }
+  },
+  "mismagius": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 429
+   }
+  },
+  "moltres": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 146
+   }
+  },
+  "moltres-galarian": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 146
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "mr-mime": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 122
+   }
+  },
+  "mr-mime-galarian": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 122
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "mr-rime": {
+   "action": "refuse",
+   "reason": "Species does not exist in the destination"
+  },
+  "muk": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 89
+   }
+  },
+  "muk-alolan": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 89
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "munchlax": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 446
+   }
+  },
+  "murkrow": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 198
+   }
+  },
+  "natu": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 177
+   }
+  },
+  "nidoking": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 34
+   }
+  },
+  "nidoqueen": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 31
+   }
+  },
+  "nidoran-f": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 29
+   }
+  },
+  "nidoran-m": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 32
+   }
+  },
+  "nidorina": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 30
+   }
+  },
+  "nidorino": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 33
+   }
+  },
+  "ninetales": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 38
+   }
+  },
+  "ninetales-alolan": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 38
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "noctowl": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 164
+   }
+  },
+  "octillery": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 224
+   }
+  },
+  "oddish": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 43
+   }
+  },
+  "omanyte": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 138
+   }
+  },
+  "omastar": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 139
+   }
+  },
+  "onix": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 95
+   }
+  },
+  "overqwil": {
+   "action": "refuse",
+   "reason": "Species does not exist in the destination"
+  },
+  "paras": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 46
+   }
+  },
+  "parasect": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 47
+   }
+  },
+  "perrserker": {
+   "action": "refuse",
+   "reason": "Species does not exist in the destination"
+  },
+  "persian": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 53
+   }
+  },
+  "persian-alolan": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 53
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "phanpy": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 231
+   }
+  },
+  "pichu": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 172
+   }
+  },
+  "pichu-spiky-eared": {
+   "action": "collapse",
+   "destination": {
+    "form": 0,
+    "national": 172
+   },
+   "reason": "Cosmetic form has no separate destination form"
+  },
+  "pidgeot": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 18
+   }
+  },
+  "pidgeotto": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 17
+   }
+  },
+  "pidgey": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 16
+   }
+  },
+  "pikachu": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 25
+   }
+  },
+  "pikachu-flying": {
+   "action": "collapse",
+   "destination": {
+    "form": 0,
+    "national": 25
+   },
+   "reason": "Cosmetic form has no separate destination form"
+  },
+  "pikachu-red": {
+   "action": "collapse",
+   "destination": {
+    "form": 0,
+    "national": 25
+   },
+   "reason": "Cosmetic form has no separate destination form"
+  },
+  "pikachu-spark": {
+   "action": "collapse",
+   "destination": {
+    "form": 0,
+    "national": 25
+   },
+   "reason": "Cosmetic form has no separate destination form"
+  },
+  "pikachu-surfing": {
+   "action": "collapse",
+   "destination": {
+    "form": 0,
+    "national": 25
+   },
+   "reason": "Cosmetic form has no separate destination form"
+  },
+  "pikachu-yellow": {
+   "action": "collapse",
+   "destination": {
+    "form": 0,
+    "national": 25
+   },
+   "reason": "Cosmetic form has no separate destination form"
+  },
+  "piloswine": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 221
+   }
+  },
+  "pineco": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 204
+   }
+  },
+  "pinsir": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 127
+   }
+  },
+  "politoed": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 186
+   }
+  },
+  "poliwag": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 60
+   }
+  },
+  "poliwhirl": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 61
+   }
+  },
+  "poliwrath": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 62
+   }
+  },
+  "ponyta": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 77
+   }
+  },
+  "ponyta-galarian": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 77
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "porygon": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 137
+   }
+  },
+  "porygon-z": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 474
+   }
+  },
+  "porygon2": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 233
+   }
+  },
+  "primeape": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 57
+   }
+  },
+  "psyduck": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 54
+   }
+  },
+  "pupitar": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 247
+   }
+  },
+  "quagsire": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 195
+   }
+  },
+  "quilava": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 156
+   }
+  },
+  "qwilfish": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 211
+   }
+  },
+  "qwilfish-hisuian": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 211
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "raichu": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 26
+   }
+  },
+  "raichu-alolan": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 26
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "raikou": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 243
+   }
+  },
+  "rapidash": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 78
+   }
+  },
+  "rapidash-galarian": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 78
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "raticate": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 20
+   }
+  },
+  "raticate-alolan": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 20
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "rattata": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 19
+   }
+  },
+  "rattata-alolan": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 19
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "remoraid": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 223
+   }
+  },
+  "rhydon": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 112
+   }
+  },
+  "rhyhorn": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 111
+   }
+  },
+  "rhyperior": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 464
+   }
+  },
+  "sandshrew": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 27
+   }
+  },
+  "sandshrew-alolan": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 27
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "sandslash": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 28
+   }
+  },
+  "sandslash-alolan": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 28
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "scizor": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 212
+   }
+  },
+  "scyther": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 123
+   }
+  },
+  "seadra": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 117
+   }
+  },
+  "seaking": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 119
+   }
+  },
+  "seel": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 86
+   }
+  },
+  "sentret": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 161
+   }
+  },
+  "shellder": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 90
+   }
+  },
+  "shuckle": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 213
+   }
+  },
+  "sirfetch-d": {
+   "action": "refuse",
+   "reason": "Species does not exist in the destination"
+  },
+  "skarmory": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 227
+   }
+  },
+  "skiploom": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 188
+   }
+  },
+  "slowbro": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 80
+   }
+  },
+  "slowbro-galarian": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 80
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "slowking": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 199
+   }
+  },
+  "slowking-galarian": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 199
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "slowpoke": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 79
+   }
+  },
+  "slowpoke-galarian": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 79
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "slugma": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 218
+   }
+  },
+  "smeargle": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 235
+   }
+  },
+  "smoochum": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 238
+   }
+  },
+  "sneasel": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 215
+   }
+  },
+  "sneasel-hisuian": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 215
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "sneasler": {
+   "action": "refuse",
+   "reason": "Species does not exist in the destination"
+  },
+  "snorlax": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 143
+   }
+  },
+  "snubbull": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 209
+   }
+  },
+  "spearow": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 21
+   }
+  },
+  "spinarak": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 167
+   }
+  },
+  "squirtle": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 7
+   }
+  },
+  "stantler": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 234
+   }
+  },
+  "starmie": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 121
+   }
+  },
+  "staryu": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 120
+   }
+  },
+  "steelix": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 208
+   }
+  },
+  "sudowoodo": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 185
+   }
+  },
+  "suicune": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 245
+   }
+  },
+  "sunflora": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 192
+   }
+  },
+  "sunkern": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 191
+   }
+  },
+  "swinub": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 220
+   }
+  },
+  "sylveon": {
+   "action": "refuse",
+   "reason": "Species does not exist in the destination"
+  },
+  "tangela": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 114
+   }
+  },
+  "tangrowth": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 465
+   }
+  },
+  "tauros": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 128
+   }
+  },
+  "tauros-paldean-aqua": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 128
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "tauros-paldean-blaze": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 128
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "tauros-paldean-combat": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 128
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "teddiursa": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 216
+   }
+  },
+  "tentacool": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 72
+   }
+  },
+  "tentacruel": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 73
+   }
+  },
+  "togekiss": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 468
+   }
+  },
+  "togepi": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 175
+   }
+  },
+  "togetic": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 176
+   }
+  },
+  "totodile": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 158
+   }
+  },
+  "typhlosion": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 157
+   }
+  },
+  "typhlosion-hisuian": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 157
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "tyranitar": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 248
+   }
+  },
+  "tyrogue": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 236
+   }
+  },
+  "umbreon": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 197
+   }
+  },
+  "unown-unown": {
+   "action": "map",
+   "destination": {
+    "form": 26,
+    "national": 201
+   }
+  },
+  "unown-unown-2": {
+   "action": "map",
+   "destination": {
+    "form": 27,
+    "national": 201
+   }
+  },
+  "unown-unown-a": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 201
+   }
+  },
+  "unown-unown-b": {
+   "action": "map",
+   "destination": {
+    "form": 1,
+    "national": 201
+   }
+  },
+  "unown-unown-c": {
+   "action": "map",
+   "destination": {
+    "form": 2,
+    "national": 201
+   }
+  },
+  "unown-unown-d": {
+   "action": "map",
+   "destination": {
+    "form": 3,
+    "national": 201
+   }
+  },
+  "unown-unown-e": {
+   "action": "map",
+   "destination": {
+    "form": 4,
+    "national": 201
+   }
+  },
+  "unown-unown-f": {
+   "action": "map",
+   "destination": {
+    "form": 5,
+    "national": 201
+   }
+  },
+  "unown-unown-g": {
+   "action": "map",
+   "destination": {
+    "form": 6,
+    "national": 201
+   }
+  },
+  "unown-unown-h": {
+   "action": "map",
+   "destination": {
+    "form": 7,
+    "national": 201
+   }
+  },
+  "unown-unown-i": {
+   "action": "map",
+   "destination": {
+    "form": 8,
+    "national": 201
+   }
+  },
+  "unown-unown-j": {
+   "action": "map",
+   "destination": {
+    "form": 9,
+    "national": 201
+   }
+  },
+  "unown-unown-k": {
+   "action": "map",
+   "destination": {
+    "form": 10,
+    "national": 201
+   }
+  },
+  "unown-unown-l": {
+   "action": "map",
+   "destination": {
+    "form": 11,
+    "national": 201
+   }
+  },
+  "unown-unown-m": {
+   "action": "map",
+   "destination": {
+    "form": 12,
+    "national": 201
+   }
+  },
+  "unown-unown-n": {
+   "action": "map",
+   "destination": {
+    "form": 13,
+    "national": 201
+   }
+  },
+  "unown-unown-o": {
+   "action": "map",
+   "destination": {
+    "form": 14,
+    "national": 201
+   }
+  },
+  "unown-unown-p": {
+   "action": "map",
+   "destination": {
+    "form": 15,
+    "national": 201
+   }
+  },
+  "unown-unown-q": {
+   "action": "map",
+   "destination": {
+    "form": 16,
+    "national": 201
+   }
+  },
+  "unown-unown-r": {
+   "action": "map",
+   "destination": {
+    "form": 17,
+    "national": 201
+   }
+  },
+  "unown-unown-s": {
+   "action": "map",
+   "destination": {
+    "form": 18,
+    "national": 201
+   }
+  },
+  "unown-unown-t": {
+   "action": "map",
+   "destination": {
+    "form": 19,
+    "national": 201
+   }
+  },
+  "unown-unown-u": {
+   "action": "map",
+   "destination": {
+    "form": 20,
+    "national": 201
+   }
+  },
+  "unown-unown-v": {
+   "action": "map",
+   "destination": {
+    "form": 21,
+    "national": 201
+   }
+  },
+  "unown-unown-w": {
+   "action": "map",
+   "destination": {
+    "form": 22,
+    "national": 201
+   }
+  },
+  "unown-unown-x": {
+   "action": "map",
+   "destination": {
+    "form": 23,
+    "national": 201
+   }
+  },
+  "unown-unown-y": {
+   "action": "map",
+   "destination": {
+    "form": 24,
+    "national": 201
+   }
+  },
+  "unown-unown-z": {
+   "action": "map",
+   "destination": {
+    "form": 25,
+    "national": 201
+   }
+  },
+  "ursaluna": {
+   "action": "refuse",
+   "reason": "Species does not exist in the destination"
+  },
+  "ursaluna-bloodmoon": {
+   "action": "refuse",
+   "reason": "Species does not exist in the destination"
+  },
+  "ursaring": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 217
+   }
+  },
+  "vaporeon": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 134
+   }
+  },
+  "venomoth": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 49
+   }
+  },
+  "venonat": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 48
+   }
+  },
+  "venusaur": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 3
+   }
+  },
+  "victreebel": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 71
+   }
+  },
+  "vileplume": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 45
+   }
+  },
+  "voltorb": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 100
+   }
+  },
+  "voltorb-hisuian": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 100
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "vulpix": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 37
+   }
+  },
+  "vulpix-alolan": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 37
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "wartortle": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 8
+   }
+  },
+  "weavile": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 461
+   }
+  },
+  "weedle": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 13
+   }
+  },
+  "weepinbell": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 70
+   }
+  },
+  "weezing": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 110
+   }
+  },
+  "weezing-galarian": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 110
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "wigglytuff": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 40
+   }
+  },
+  "wobbuffet": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 202
+   }
+  },
+  "wooper": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 194
+   }
+  },
+  "wooper-paldean": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 194
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "wynaut": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 360
+   }
+  },
+  "wyrdeer": {
+   "action": "refuse",
+   "reason": "Species does not exist in the destination"
+  },
+  "xatu": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 178
+   }
+  },
+  "yanma": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 193
+   }
+  },
+  "yanmega": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 469
+   }
+  },
+  "zapdos": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 145
+   }
+  },
+  "zapdos-galarian": {
+   "action": "refuse",
+   "collapse_option": {
+    "destination": {
+     "form": 0,
+     "national": 145
+    },
+    "reason": "Explicit opt-in uses the base form"
+   },
+   "reason": "This form does not persist in the destination"
+  },
+  "zubat": {
+   "action": "map",
+   "destination": {
+    "form": 0,
+    "national": 41
+   }
+  }
+ },
+ "schema_version": 2
+}

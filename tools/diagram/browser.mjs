@@ -1,0 +1,82 @@
+import {chromium} from 'playwright-core';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {resolve} from 'node:path';
+
+const {references,official_formats} = JSON.parse(readFileSync('_data/generated.json'));
+const browser = await chromium.launch({channel:'chrome'});
+try {
+  for (const [lang,width] of [['',1200],['es/',390]]) {
+    const page = await browser.newPage({viewport:{width,height:850}});
+    page.setDefaultTimeout(5000);
+    const errors = [];
+    page.on('pageerror',error => errors.push(error.message));
+    page.on('console',message => {if(!page.url().includes("pk3/") && message.type()==='error') console.error(message.text());});
+    const root = 'http://localhost/pkfmt/';
+    let loads = 0;
+    await page.route(root+'**',route => {
+      const path = new URL(route.request().url()).pathname.slice('/pkfmt/'.length);
+      if (path === 'data/ksy/pk1.ksy') loads++;
+      return route.fulfill({path:resolve('_site',path,path.endsWith('/')?'index.html':'')});
+    });
+    await page.goto(root+lang+'formats/pk1/');
+    const nested = page.locator('.reference:visible .ksy[data-root^=pokemon]');
+    for (const variant of ['party','stored']) {
+      if (variant==='stored') await page.locator('[href="#pk1_stored"]').click();
+      await page.waitForSelector("#pk1_"+variant+":visible");
+      await nested.locator('summary').click();
+      await nested.locator('svg a[data-key=dvs]').first().waitFor();
+      const widths = await nested.evaluate(el => ['paralyzed','sleep_turns'].map(name =>
+        el.querySelector('a[aria-label="'+name+'"] polygon').getBBox().width));
+      assert.ok(Math.abs(widths[1]/widths[0]-3)<0.05, widths.join(','));
+      await nested.locator('svg a[data-key=dvs]').first().focus();
+      assert.equal(await page.locator('.reference:visible tr.selected').getAttribute('data-key'),'dvs');
+      await nested.locator('[data-scale]').first().click();
+      await nested.locator('[data-fit]').click();
+      await nested.locator('[data-nested]').click();
+      await nested.locator('svg .edge').first().waitFor({state:'detached'});
+      await nested.locator('[data-nested]').click();
+      await nested.locator('svg .edge').first().waitFor();
+      await nested.locator('summary').click();
+      await nested.locator('summary').click();
+    }
+    assert.equal(loads,1);
+    await page.goBack();
+    await page.waitForSelector('#pk1_party:visible');
+    await page.locator('#pk1_party .ksy summary').first().click();
+    await page.waitForSelector('#pk1_party .ksy[data-root=""] svg a[data-key=experience]');
+    assert.ok(await page.evaluate(()=>document.body.scrollWidth<=innerWidth));
+    for (const format of Object.keys(references)) {
+      await page.goto(root+lang+'formats/'+format+'/');
+      const variants = await page.locator('.reference').evaluateAll(nodes=>nodes.map(node=>node.id));
+      for (const variant of variants) {
+        if (variants.length > 1) await page.locator('[href="#'+variant+'"]').click();
+        const view = page.locator('#'+variant);
+        await view.waitFor();
+        const generated = view.locator('.ksy[data-root=""]');
+        await generated.locator('summary').click();
+        await generated.locator('svg a[data-key]').first().waitFor();
+        const links = await generated.locator('svg a').evaluateAll(nodes=>
+          nodes.map(node=>node.getAttribute('href')));
+        const targets = await view.locator('tr[data-key]').evaluateAll(nodes=>nodes.map(node=>'#'+node.id));
+        assert.deepEqual(links, targets);
+        if (official_formats.includes(format)) {
+          const detailed = view.locator('.ksy:not([data-root=""])');
+          await detailed.locator('summary').click();
+          await detailed.locator('svg .edge').first().waitFor();
+          assert.equal(await detailed.locator('svg a:not([data-key])').count(),0);
+          assert.ok(await detailed.locator('svg a').count() > targets.length);
+        }
+      }
+    }
+    assert.deepEqual(errors,[]);
+    await page.route('**/ksy-diagram.js',route=>route.abort());
+    await page.goto(root+lang+'formats/pk3/');
+    await page.locator('.ksy summary').first().click();
+    await page.waitForFunction(()=>document.querySelector('.ksy [role=status]').textContent===document.querySelector('.ksy').dataset.error);
+    assert.equal(await page.locator('.reference:visible .hex-map a').count(),100);
+    await page.close();
+  }
+} finally {
+  await browser.close();
+}

@@ -36,7 +36,7 @@ TARGET_LIMITS = {
     'pk9': {'species': 1025, 'form': 255, 'location': 65535},
 }
 TARGET_RULESETS = {'pk3': 'emerald', 'pk4': 'hgss', 'pk5': 'b2w2', 'pk9': 'sv'}
-DECODERS = frozenset({'pkpc-party-v1', 'example-record-v1'})
+DECODERS = frozenset({'newbox-v1', 'pkpc-party-v1', 'example-record-v1'})
 
 
 class PackError(ValueError):

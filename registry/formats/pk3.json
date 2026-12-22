@@ -6,7 +6,7 @@
   "stored": 80,
   "party": 100,
   "evidence": "https://github.com/pret/pokeemerald/blob/master/include/pokemon.h",
-  "revision": 2,
+  "revision": 3,
   "status": "draft",
   "storage": {
     "en": "Little endian. Use the newest complete valid 14-sector save. Party starts at section 1 + 0x238. Concatenate PC sections 5–13 without footers and skip four bytes. PID selects block order. Sum the decoded 16-bit words modulo 65536. Offsets below use the decoded, unshuffled block order.",
@@ -270,5 +270,34 @@
   "byte_order": "little",
   "codec": "pk3-v1",
   "offset_basis": "decoded",
-  "segments": {}
+  "segments": {},
+  "regions": [
+    {
+      "id": "header",
+      "offset": 0,
+      "size": 32,
+      "label": {
+        "en": "Header",
+        "es": "Cabecera"
+      }
+    },
+    {
+      "id": "blocks",
+      "offset": 32,
+      "size": 48,
+      "label": {
+        "en": "Decoded blocks",
+        "es": "Bloques decodificados"
+      }
+    },
+    {
+      "id": "party",
+      "offset": 80,
+      "size": 20,
+      "label": {
+        "en": "Party extras",
+        "es": "Datos de equipo"
+      }
+    }
+  ]
 }

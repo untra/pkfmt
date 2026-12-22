@@ -48,17 +48,14 @@
   <div class="meta-row">
     {% if f.category == 'custom' %}<span class="badge badge-custom">{{t.category_custom}}</span><span>{{t.romhack}} <code>{{f.romhack}}</code></span>{% else %}<span class="badge badge-official">{{t.category_official}}</span>{% endif %}
     <span class="badge badge-neutral">v{{f.format_version}}</span>
-    <span>{{t.stored}} {{f.stored}} B · {{t.party}} {{f.party}} B · {{f.byte_order}} · <code>{{f.codec}}</code></span>
+    <span>{{t.stored}} {{f.stored}} B · {{t.party}} {{f.party}} B · {% if d.references[page.format].first.mixed %}{{t.mixed}}{% else %}{{f.byte_order}}{% endif %} · <code>{{f.codec}}</code></span>
   </div>
   {% if f.romhack_versions %}<p>{{t.releases}}: {% for rel in f.romhack_versions %}<code>{{rel}}</code> {% endfor %}</p>{% endif %}
   {% for w in f.wrappers %}<p>{{w[0]}} · {{w[1].size}} B</p>{% endfor %}
   <p>{{f.storage[lang]}}</p>
-  {% if f.segments.size > 0 %}<div class="segments-list">{% for pair in f.segments %}<code>{{pair[0]}} {{pair[1] | jsonify}}</code>{% endfor %}</div>{% endif %}
-  <div class="meta-links"><a href="{{f.evidence}}">{{t.source}} ↗</a><a href="{{site.baseurl}}/registry/formats/{{page.format}}.json">JSON</a><a href="{{site.baseurl}}/schemas/layout-v2.json">{{t.schema_link}}</a><span>{{t.draft}}</span></div>
+  <div class="meta-links"><a href="{{f.evidence}}">{{t.source}} ↗</a><a href="{{site.baseurl}}/registry/formats/{{page.format}}.json">JSON</a><a href="{{site.baseurl}}/schemas/layout-v2.json">{{t.schema_link}}</a><span>{{t[f.status]}}</span></div>
 </section>
-<div class="bytes">{% for field in f.fields %}<a style="flex:{{field.size}}" href="#b{{field.offset}}" title="{{field.label[lang]}}" aria-label="{{field.label[lang]}}"></a>{% endfor %}</div>
-<div class="table-wrap"><table><thead><tr><th>HEX</th><th>DEC</th><th>Bytes</th><th>{{t.field}}</th></tr></thead>
-<tbody>{% for field in f.fields %}<tr id="b{{field.offset}}"><td data-hex="{{field.offset}}"></td><td>{{field.offset}}</td><td>{{field.size}}</td><td><span class="field-label">{{field.label[lang]}}</span><br><code>{{field.id}} {{field.type}}{% if field.catalog %} {{field.catalog}}{% endif %}</code></td></tr>{% endfor %}</tbody></table></div>
+{% include reference.html %}
 {% if f.changelog %}
 <section class="changelog-box framed no-hd neutral">
   <h2>{{t.changelog}}</h2>

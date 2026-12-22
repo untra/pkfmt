@@ -1,4 +1,28 @@
 en:
+  ksy:
+    title: Structure diagram
+    detailed: Nested fields and bits
+    source: Diagram source (.ksy)
+    headings: Offset|Field|Type|Size
+    error: Cannot display this structure. Check the KSY source.
+    loading: Loading diagram…
+    plus: Zoom in
+    minus: Zoom out
+    fit: Fit
+    nested: Nested structures
+    legend: [Number, Bits, Array or text, Structure, Padding, "? = dynamic"]
+  mixed: Mixed endian
+  reviewed: Reviewed
+  verified: Verified
+  record: Record
+  international: International
+  japanese: Japanese
+  sample: Synthetic sample
+  ref_title: Decoded layout
+  ref_note: Select a byte or field to trace its location. Samples illustrate structure only. Parsers expect decoded bytes, leave text raw and skip checksum validation.
+  bits: Packed bits
+  result: Result
+  datatype: Type
   stored: Stored
   party: Party
   identity: Identity
@@ -49,6 +73,30 @@ en:
   actions: {map: Mapped, replace: Replaced, fallback: Fallback, collapse: Base form, drop: Dropped, refuse: Refused}
   kinds: {species_forms: Species, abilities: Ability, balls: Ball, locations: Location, items: Item, moves: Move}
 es:
+  ksy:
+    title: Diagrama de estructura
+    detailed: Campos anidados y bits
+    source: Fuente del diagrama (.ksy)
+    headings: Posición|Campo|Tipo|Tamaño
+    error: No se puede mostrar esta estructura. Revisa el archivo KSY.
+    loading: Cargando diagrama…
+    plus: Ampliar
+    minus: Reducir
+    fit: Ajustar
+    nested: Estructuras anidadas
+    legend: [Número, Bits, Lista o texto, Estructura, Relleno, "? = dinámico"]
+  mixed: Orden de bytes mixto
+  reviewed: Revisado
+  verified: Verificado
+  record: Registro
+  international: Internacional
+  japanese: Japonés
+  sample: Ejemplo sintético
+  ref_title: Estructura decodificada
+  ref_note: Selecciona un byte o campo para ver su ubicación. Los ejemplos solo ilustran la estructura. Los analizadores requieren bytes decodificados, dejan el texto sin procesar y omiten la verificación de sumas de control.
+  bits: Bits empaquetados
+  result: Resultado
+  datatype: Tipo
   stored: Caja
   party: Equipo
   identity: Identidad

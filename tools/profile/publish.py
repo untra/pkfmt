@@ -78,7 +78,7 @@ def polished(m, profiles):
                 rules[kind] = {k:rule(r) for k,r in rows.items()}
         routes[target] = dict(target_sha256=digest(profiles[target]['catalogs']),identity=False,
                               rules=rules,by_species=slots,policy=read(PC/d['policy']))
-    return dict(profile_id=m['pack_id'], kind='romhack', romhack=m['source']['hack_id'], format='pkpc',
+    return dict(profile_id=m['pack_id'], kind='romhack', romhack=m['source']['hack_id'], format='newbox',
                 schema_version=3, revision=m['pack_revision'], catalogs=tables,
                 provenance=m['source']['provenance']['revision'], translations=routes)
 

@@ -100,3 +100,63 @@ if (byId('profile')) {
   byId('filter').oninput = byId('kind').onchange = display;
   changeProfile();
 }
+
+const references = [...document.querySelectorAll('.reference')];
+if (references.length) {
+  function highlight(view, target) {
+    const key = target?.closest('[data-key]')?.dataset.key;
+    const formula = [...view.querySelectorAll('.formula')].find(node => node.dataset.key === key);
+    const offsets = formula?.dataset.offsets.split(',').map(Number);
+    const bytes = [...view.querySelectorAll('.hex-map a')];
+    const selected = offsets ? offsets.map(index => bytes[index]) : bytes.filter(node => node.dataset.key === key);
+    const keys = new Set(selected.map(node => node.dataset.key));
+    view.querySelectorAll('[data-key]').forEach(node => {
+      const active = node.dataset.key === key || (node.matches('tr') && keys.has(node.dataset.key));
+      node.classList.toggle('selected', active);
+    });
+    selected.forEach(node => node.classList.add('selected'));
+    const info = view.querySelector('output');
+    info.textContent = key ? key + ' · ' + selected.map(node => node.textContent).join(' ') : '';
+  }
+  function showReference() {
+    const target = byId(location.hash.slice(1));
+    const view = target?.closest('.reference') || references[0];
+    const switching = view.hidden;
+    references.forEach(node => { node.hidden = node !== view; });
+    document.querySelectorAll('.view-links a').forEach(link => {
+      link.setAttribute('aria-current', String(link.hash === '#' + view.id));
+    });
+    highlight(view, target);
+    if (switching && target && target !== view) target.scrollIntoView();
+  }
+  references.forEach(view => {
+    for (const event of ['focusin','pointerover']) {
+      view.addEventListener(event, e => {
+        const target = e.target.closest('[data-key]');
+        if (target) highlight(view, target);
+      });
+    }
+    view.addEventListener('pointerleave', () => highlight(view, view.querySelector(':target')));
+  });
+  window.addEventListener('hashchange', showReference);
+  showReference();
+}
+
+document.querySelectorAll('details.ksy').forEach((element, index) => {
+  element.id = 'ksy-diagram-' + index;
+  async function loadDiagram() {
+    if (!element.open || element.dataset.started) return;
+    element.dataset.started = 'true';
+    const status = element.querySelector('[role=status]');
+    status.textContent = status.dataset.loading;
+    try {
+      const diagrams = await import('./ksy-diagram.js');
+      await diagrams.render(element);
+    } catch (error) {
+      status.textContent = element.dataset.error;
+      console.error(error);
+    }
+  }
+  element.addEventListener('toggle', loadDiagram);
+  loadDiagram();
+});

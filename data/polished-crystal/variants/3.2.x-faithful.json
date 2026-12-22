@@ -1,0 +1,5727 @@
+{
+ "base_pack_id": "polished-crystal-3.2.x",
+ "catalog_overrides": {
+  "items": {
+   "cake-of-rage": null,
+   "guard-spec": {
+    "encoded_id": 107,
+    "kind": "item",
+    "name": "Guard Spec.",
+    "official_key": "item:55"
+   },
+   "guard-stats": null,
+   "honey": {
+    "encoded_id": 99,
+    "kind": "item",
+    "name": "Honey",
+    "official_key": "item:94"
+   },
+   "ragecandybar": {
+    "encoded_id": 55,
+    "kind": "item",
+    "name": "RageCandyBar",
+    "official_key": "item:504"
+   },
+   "sweet-honey": null
+  },
+  "moves": {
+   "brick-break": null,
+   "metronome": {
+    "base_pp": 10,
+    "encoded_id": 118,
+    "kind": "move",
+    "name": "Metronome",
+    "official_key": "move:118"
+   },
+   "rapid-spin": {
+    "base_pp": 40,
+    "encoded_id": 229,
+    "kind": "move",
+    "name": "Rapid Spin",
+    "official_key": "move:229"
+   },
+   "rock-smash": {
+    "base_pp": 15,
+    "encoded_id": 249,
+    "kind": "move",
+    "name": "Rock Smash",
+    "official_key": "move:249"
+   },
+   "take-down": {
+    "base_pp": 20,
+    "encoded_id": 36,
+    "kind": "move",
+    "name": "Take Down",
+    "official_key": "move:36"
+   }
+  },
+  "species_forms": {
+   "annihilape": {
+    "ability_slots": [
+     {
+      "ability": "vital-spirit",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "inner-focus",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "defiant",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 291
+    },
+    "kind": "base",
+    "name": "Annihilape",
+    "official": {
+     "form": 0,
+     "national": 979
+    }
+   },
+   "articuno": {
+    "ability_slots": [
+     {
+      "ability": "pressure",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "pressure",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "snow-cloak",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 144
+    },
+    "kind": "base",
+    "name": "Articuno",
+    "official": {
+     "form": 0,
+     "national": 144
+    }
+   },
+   "bayleef": {
+    "ability_slots": [
+     {
+      "ability": "overgrow",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "overgrow",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "leaf-guard",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 153
+    },
+    "kind": "base",
+    "name": "Bayleef",
+    "official": {
+     "form": 0,
+     "national": 153
+    }
+   },
+   "bellossom": {
+    "ability_slots": [
+     {
+      "ability": "chlorophyll",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "chlorophyll",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "chlorophyll",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 182
+    },
+    "kind": "base",
+    "name": "Bellossom",
+    "official": {
+     "form": 0,
+     "national": 182
+    }
+   },
+   "butterfree": {
+    "ability_slots": [
+     {
+      "ability": "compound-eyes",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "compound-eyes",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "tinted-lens",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 12
+    },
+    "kind": "base",
+    "name": "Butterfree",
+    "official": {
+     "form": 0,
+     "national": 12
+    }
+   },
+   "celebi": {
+    "ability_slots": [
+     {
+      "ability": "natural-cure",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "natural-cure",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "natural-cure",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 251
+    },
+    "kind": "base",
+    "name": "Celebi",
+    "official": {
+     "form": 0,
+     "national": 251
+    }
+   },
+   "charizard": {
+    "ability_slots": [
+     {
+      "ability": "blaze",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "solar-power",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "drought",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 6
+    },
+    "kind": "base",
+    "name": "Charizard",
+    "official": {
+     "form": 0,
+     "national": 6
+    }
+   },
+   "chikorita": {
+    "ability_slots": [
+     {
+      "ability": "overgrow",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "overgrow",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "leaf-guard",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 152
+    },
+    "kind": "base",
+    "name": "Chikorita",
+    "official": {
+     "form": 0,
+     "national": 152
+    }
+   },
+   "crobat": {
+    "ability_slots": [
+     {
+      "ability": "inner-focus",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "inner-focus",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "infiltrator",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 169
+    },
+    "kind": "base",
+    "name": "Crobat",
+    "official": {
+     "form": 0,
+     "national": 169
+    }
+   },
+   "croconaw": {
+    "ability_slots": [
+     {
+      "ability": "torrent",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "torrent",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "sheer-force",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 159
+    },
+    "kind": "base",
+    "name": "Croconaw",
+    "official": {
+     "form": 0,
+     "national": 159
+    }
+   },
+   "cubone": {
+    "ability_slots": [
+     {
+      "ability": "rock-head",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "lightning-rod",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "battle-armor",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 104
+    },
+    "kind": "base",
+    "name": "Cubone",
+    "official": {
+     "form": 0,
+     "national": 104
+    }
+   },
+   "cyndaquil": {
+    "ability_slots": [
+     {
+      "ability": "blaze",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "blaze",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "flash-fire",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 155
+    },
+    "kind": "base",
+    "name": "Cyndaquil",
+    "official": {
+     "form": 0,
+     "national": 155
+    }
+   },
+   "dragonite": {
+    "ability_slots": [
+     {
+      "ability": "inner-focus",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "inner-focus",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "multiscale",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 149
+    },
+    "kind": "base",
+    "name": "Dragonite",
+    "official": {
+     "form": 0,
+     "national": 149
+    }
+   },
+   "dunsparce": {
+    "ability_slots": [
+     {
+      "ability": "serene-grace",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "run-away",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "rattled",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 206
+    },
+    "kind": "base",
+    "name": "Dunsparce",
+    "official": {
+     "form": 0,
+     "national": 206
+    }
+   },
+   "entei": {
+    "ability_slots": [
+     {
+      "ability": "pressure",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "pressure",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "inner-focus",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 244
+    },
+    "kind": "base",
+    "name": "Entei",
+    "official": {
+     "form": 0,
+     "national": 244
+    }
+   },
+   "espeon": {
+    "ability_slots": [
+     {
+      "ability": "synchronize",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "synchronize",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "magic-bounce",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 196
+    },
+    "kind": "base",
+    "name": "Espeon",
+    "official": {
+     "form": 0,
+     "national": 196
+    }
+   },
+   "feraligatr": {
+    "ability_slots": [
+     {
+      "ability": "torrent",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "torrent",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "sheer-force",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 160
+    },
+    "kind": "base",
+    "name": "Feraligatr",
+    "official": {
+     "form": 0,
+     "national": 160
+    }
+   },
+   "flaaffy": {
+    "ability_slots": [
+     {
+      "ability": "static",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "static",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "static",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 180
+    },
+    "kind": "base",
+    "name": "Flaaffy",
+    "official": {
+     "form": 0,
+     "national": 180
+    }
+   },
+   "flareon": {
+    "ability_slots": [
+     {
+      "ability": "flash-fire",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "flash-fire",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "guts",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 136
+    },
+    "kind": "base",
+    "name": "Flareon",
+    "official": {
+     "form": 0,
+     "national": 136
+    }
+   },
+   "gengar": {
+    "ability_slots": [
+     {
+      "ability": "cursed-body",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "cursed-body",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "shadow-tag",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 94
+    },
+    "kind": "base",
+    "name": "Gengar",
+    "official": {
+     "form": 0,
+     "national": 94
+    }
+   },
+   "glaceon": {
+    "ability_slots": [
+     {
+      "ability": "snow-cloak",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "snow-cloak",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "ice-body",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 274
+    },
+    "kind": "base",
+    "name": "Glaceon",
+    "official": {
+     "form": 0,
+     "national": 471
+    }
+   },
+   "golbat": {
+    "ability_slots": [
+     {
+      "ability": "inner-focus",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "inner-focus",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "infiltrator",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 42
+    },
+    "kind": "base",
+    "name": "Golbat",
+    "official": {
+     "form": 0,
+     "national": 42
+    }
+   },
+   "ho-oh": {
+    "ability_slots": [
+     {
+      "ability": "pressure",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "pressure",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "regenerator",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 250
+    },
+    "kind": "base",
+    "name": "Ho-Oh",
+    "official": {
+     "form": 0,
+     "national": 250
+    }
+   },
+   "igglybuff": {
+    "ability_slots": [
+     {
+      "ability": "cute-charm",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "competitive",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "frisk",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 174
+    },
+    "kind": "base",
+    "name": "Igglybuff",
+    "official": {
+     "form": 0,
+     "national": 174
+    }
+   },
+   "jigglypuff": {
+    "ability_slots": [
+     {
+      "ability": "cute-charm",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "competitive",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "frisk",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 39
+    },
+    "kind": "base",
+    "name": "Jigglypuff",
+    "official": {
+     "form": 0,
+     "national": 39
+    }
+   },
+   "jolteon": {
+    "ability_slots": [
+     {
+      "ability": "volt-absorb",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "volt-absorb",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "quick-feet",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 135
+    },
+    "kind": "base",
+    "name": "Jolteon",
+    "official": {
+     "form": 0,
+     "national": 135
+    }
+   },
+   "jynx": {
+    "ability_slots": [
+     {
+      "ability": "oblivious",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "forewarn",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "dry-skin",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 124
+    },
+    "kind": "base",
+    "name": "Jynx",
+    "official": {
+     "form": 0,
+     "national": 124
+    }
+   },
+   "kangaskhan": {
+    "ability_slots": [
+     {
+      "ability": "early-bird",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "scrappy",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "inner-focus",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 115
+    },
+    "kind": "base",
+    "name": "Kangaskhan",
+    "official": {
+     "form": 0,
+     "national": 115
+    }
+   },
+   "larvitar": {
+    "ability_slots": [
+     {
+      "ability": "guts",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "guts",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "sand-veil",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 246
+    },
+    "kind": "base",
+    "name": "Larvitar",
+    "official": {
+     "form": 0,
+     "national": 246
+    }
+   },
+   "leafeon": {
+    "ability_slots": [
+     {
+      "ability": "leaf-guard",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "leaf-guard",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "chlorophyll",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 273
+    },
+    "kind": "base",
+    "name": "Leafeon",
+    "official": {
+     "form": 0,
+     "national": 470
+    }
+   },
+   "lugia": {
+    "ability_slots": [
+     {
+      "ability": "pressure",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "pressure",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "multiscale",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 249
+    },
+    "kind": "base",
+    "name": "Lugia",
+    "official": {
+     "form": 0,
+     "national": 249
+    }
+   },
+   "magnemite": {
+    "ability_slots": [
+     {
+      "ability": "magnet-pull",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "sturdy",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "analytic",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 81
+    },
+    "kind": "base",
+    "name": "Magnemite",
+    "official": {
+     "form": 0,
+     "national": 81
+    }
+   },
+   "magneton": {
+    "ability_slots": [
+     {
+      "ability": "magnet-pull",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "sturdy",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "analytic",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 82
+    },
+    "kind": "base",
+    "name": "Magneton",
+    "official": {
+     "form": 0,
+     "national": 82
+    }
+   },
+   "magnezone": {
+    "ability_slots": [
+     {
+      "ability": "magnet-pull",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "sturdy",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "analytic",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 265
+    },
+    "kind": "base",
+    "name": "Magnezone",
+    "official": {
+     "form": 0,
+     "national": 462
+    }
+   },
+   "mareep": {
+    "ability_slots": [
+     {
+      "ability": "static",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "static",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "static",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 179
+    },
+    "kind": "base",
+    "name": "Mareep",
+    "official": {
+     "form": 0,
+     "national": 179
+    }
+   },
+   "meganium": {
+    "ability_slots": [
+     {
+      "ability": "overgrow",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "overgrow",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "leaf-guard",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 154
+    },
+    "kind": "base",
+    "name": "Meganium",
+    "official": {
+     "form": 0,
+     "national": 154
+    }
+   },
+   "mew": {
+    "ability_slots": [
+     {
+      "ability": "synchronize",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "synchronize",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "synchronize",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 151
+    },
+    "kind": "base",
+    "name": "Mew",
+    "official": {
+     "form": 0,
+     "national": 151
+    }
+   },
+   "moltres": {
+    "ability_slots": [
+     {
+      "ability": "pressure",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "pressure",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "flame-body",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 146
+    },
+    "kind": "base",
+    "name": "Moltres",
+    "official": {
+     "form": 0,
+     "national": 146
+    }
+   },
+   "ninetales": {
+    "ability_slots": [
+     {
+      "ability": "flash-fire",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "flash-fire",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "drought",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 38
+    },
+    "kind": "base",
+    "name": "Ninetales",
+    "official": {
+     "form": 0,
+     "national": 38
+    }
+   },
+   "primeape": {
+    "ability_slots": [
+     {
+      "ability": "vital-spirit",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "anger-point",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "defiant",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 57
+    },
+    "kind": "base",
+    "name": "Primeape",
+    "official": {
+     "form": 0,
+     "national": 57
+    }
+   },
+   "pupitar": {
+    "ability_slots": [
+     {
+      "ability": "shed-skin",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "shed-skin",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "shed-skin",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 247
+    },
+    "kind": "base",
+    "name": "Pupitar",
+    "official": {
+     "form": 0,
+     "national": 247
+    }
+   },
+   "quilava": {
+    "ability_slots": [
+     {
+      "ability": "blaze",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "blaze",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "flash-fire",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 156
+    },
+    "kind": "base",
+    "name": "Quilava",
+    "official": {
+     "form": 0,
+     "national": 156
+    }
+   },
+   "raikou": {
+    "ability_slots": [
+     {
+      "ability": "pressure",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "pressure",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "inner-focus",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 243
+    },
+    "kind": "base",
+    "name": "Raikou",
+    "official": {
+     "form": 0,
+     "national": 243
+    }
+   },
+   "rhydon": {
+    "ability_slots": [
+     {
+      "ability": "lightning-rod",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "rock-head",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "reckless",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 112
+    },
+    "kind": "base",
+    "name": "Rhydon",
+    "official": {
+     "form": 0,
+     "national": 112
+    }
+   },
+   "rhyhorn": {
+    "ability_slots": [
+     {
+      "ability": "lightning-rod",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "rock-head",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "reckless",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 111
+    },
+    "kind": "base",
+    "name": "Rhyhorn",
+    "official": {
+     "form": 0,
+     "national": 111
+    }
+   },
+   "shuckle": {
+    "ability_slots": [
+     {
+      "ability": "sturdy",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "gluttony",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "contrary",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 213
+    },
+    "kind": "base",
+    "name": "Shuckle",
+    "official": {
+     "form": 0,
+     "national": 213
+    }
+   },
+   "smoochum": {
+    "ability_slots": [
+     {
+      "ability": "oblivious",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "forewarn",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "hydration",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 238
+    },
+    "kind": "base",
+    "name": "Smoochum",
+    "official": {
+     "form": 0,
+     "national": 238
+    }
+   },
+   "sneasler": {
+    "ability_slots": [
+     {
+      "ability": "pressure",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "unburden",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "poison-touch",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 286
+    },
+    "kind": "base",
+    "name": "Sneasler",
+    "official": {
+     "form": 0,
+     "national": 903
+    }
+   },
+   "suicune": {
+    "ability_slots": [
+     {
+      "ability": "pressure",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "pressure",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "inner-focus",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 245
+    },
+    "kind": "base",
+    "name": "Suicune",
+    "official": {
+     "form": 0,
+     "national": 245
+    }
+   },
+   "sylveon": {
+    "ability_slots": [
+     {
+      "ability": "cute-charm",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "cute-charm",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "pixilate",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 278
+    },
+    "kind": "base",
+    "name": "Sylveon",
+    "official": {
+     "form": 0,
+     "national": 700
+    }
+   },
+   "totodile": {
+    "ability_slots": [
+     {
+      "ability": "torrent",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "torrent",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "sheer-force",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 158
+    },
+    "kind": "base",
+    "name": "Totodile",
+    "official": {
+     "form": 0,
+     "national": 158
+    }
+   },
+   "typhlosion": {
+    "ability_slots": [
+     {
+      "ability": "blaze",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "blaze",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "flash-fire",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 157
+    },
+    "kind": "base",
+    "name": "Typhlosion",
+    "official": {
+     "form": 0,
+     "national": 157
+    }
+   },
+   "typhlosion-hisuian": {
+    "ability_slots": [
+     {
+      "ability": "blaze",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "blaze",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "frisk",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 4,
+     "species": 157
+    },
+    "kind": "regional",
+    "name": "Typhlosion",
+    "official": {
+     "form": 1,
+     "national": 157
+    }
+   },
+   "tyranitar": {
+    "ability_slots": [
+     {
+      "ability": "sand-stream",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "sand-stream",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "unnerve",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 248
+    },
+    "kind": "base",
+    "name": "Tyranitar",
+    "official": {
+     "form": 0,
+     "national": 248
+    }
+   },
+   "umbreon": {
+    "ability_slots": [
+     {
+      "ability": "synchronize",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "synchronize",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "inner-focus",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 197
+    },
+    "kind": "base",
+    "name": "Umbreon",
+    "official": {
+     "form": 0,
+     "national": 197
+    }
+   },
+   "vaporeon": {
+    "ability_slots": [
+     {
+      "ability": "water-absorb",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "water-absorb",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "hydration",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 134
+    },
+    "kind": "base",
+    "name": "Vaporeon",
+    "official": {
+     "form": 0,
+     "national": 134
+    }
+   },
+   "vulpix": {
+    "ability_slots": [
+     {
+      "ability": "flash-fire",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "flash-fire",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "drought",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 37
+    },
+    "kind": "base",
+    "name": "Vulpix",
+    "official": {
+     "form": 0,
+     "national": 37
+    }
+   },
+   "weavile": {
+    "ability_slots": [
+     {
+      "ability": "pressure",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "pressure",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "pickpocket",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 264
+    },
+    "kind": "base",
+    "name": "Weavile",
+    "official": {
+     "form": 0,
+     "national": 461
+    }
+   },
+   "wigglytuff": {
+    "ability_slots": [
+     {
+      "ability": "cute-charm",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "competitive",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "frisk",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 40
+    },
+    "kind": "base",
+    "name": "Wigglytuff",
+    "official": {
+     "form": 0,
+     "national": 40
+    }
+   },
+   "yanmega": {
+    "ability_slots": [
+     {
+      "ability": "speed-boost",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "tinted-lens",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "frisk",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 272
+    },
+    "kind": "base",
+    "name": "Yanmega",
+    "official": {
+     "form": 0,
+     "national": 469
+    }
+   },
+   "zapdos": {
+    "ability_slots": [
+     {
+      "ability": "pressure",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "pressure",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "static",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 145
+    },
+    "kind": "base",
+    "name": "Zapdos",
+    "official": {
+     "form": 0,
+     "national": 145
+    }
+   },
+   "zubat": {
+    "ability_slots": [
+     {
+      "ability": "inner-focus",
+      "hidden": false,
+      "slot": 1
+     },
+     {
+      "ability": "inner-focus",
+      "hidden": false,
+      "slot": 2
+     },
+     {
+      "ability": "infiltrator",
+      "hidden": true,
+      "slot": 3
+     }
+    ],
+    "encoded": {
+     "form": 1,
+     "species": 41
+    },
+    "kind": "base",
+    "name": "Zubat",
+    "official": {
+     "form": 0,
+     "national": 41
+    }
+   }
+  }
+ },
+ "compatibility": [
+  {
+   "game_id": 1,
+   "link_version": 3,
+   "minimum_link_version": 3
+  }
+ ],
+ "format": "newbox",
+ "notes": "Binary-specific delta overrides for Polished Crystal faithful builds (game_id=1) relative to the canonical standard dex pack.",
+ "provenance": {
+  "license": "Polished Crystal license; see the upstream repository",
+  "notes": "Pinned tag. A link pair selects this representative and does not prove an unpinned build.",
+  "repository": "https://github.com/Rangi42/polishedcrystal",
+  "revision": "5066428d909dba2aa647f5e554ff7df95877c68e"
+ },
+ "target_overrides": {
+  "pk3": {
+   "abilities": {
+    "articuno": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "bayleef": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 65,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 65,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 65,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "butterfree": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 14,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 14,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 14,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "chikorita": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 65,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 65,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 65,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "crobat": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 39,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 39,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 39,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "croconaw": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 67,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 67,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 67,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "cubone": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 69,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 31,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 69,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "cyndaquil": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 66,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 66,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 66,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "dragonite": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 39,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 39,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 39,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "entei": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "espeon": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 28,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 28,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 28,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "feraligatr": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 67,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 67,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 67,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "flareon": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 18,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 18,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 18,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "gengar": {
+     "1": {
+      "action": "replace",
+      "destination": {
+       "id": 26,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     },
+     "2": {
+      "action": "replace",
+      "destination": {
+       "id": 26,
+       "slot": 2
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 26,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "golbat": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 39,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 39,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 39,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "ho-oh": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "jolteon": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 10,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 10,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 10,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "larvitar": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 62,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 62,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 62,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "lugia": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "magnemite": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 42,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 5,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 42,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "magneton": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 42,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 5,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 42,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "meganium": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 65,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 65,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 65,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "moltres": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "ninetales": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 18,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 18,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 18,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "primeape": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 72,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "replace",
+      "destination": {
+       "id": 72,
+       "slot": 2
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 72,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "quilava": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 66,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 66,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 66,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "raikou": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "rhydon": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 31,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 69,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 31,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "rhyhorn": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 31,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 69,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 31,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "shuckle": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 5,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "replace",
+      "destination": {
+       "id": 5,
+       "slot": 2
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 5,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "suicune": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "totodile": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 67,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 67,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 67,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "typhlosion": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 66,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 66,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 66,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "typhlosion-hisuian": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 66,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 66,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 66,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "tyranitar": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 45,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 45,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 45,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "umbreon": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 28,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 28,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 28,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "vaporeon": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 11,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 11,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 11,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "vulpix": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 18,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 18,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 18,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "zapdos": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    },
+    "zubat": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 39,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 39,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 39,
+       "slot": 1
+      },
+      "reason": "PK3 stores the ability derived from the species slot"
+     }
+    }
+   },
+   "items": {
+    "cake-of-rage": null,
+    "guard-spec": {
+     "action": "map",
+     "destination": {
+      "id": 73
+     }
+    },
+    "guard-stats": null,
+    "honey": {
+     "action": "drop",
+     "reason": "Honey cannot be held in the destination"
+    },
+    "ragecandybar": {
+     "action": "drop",
+     "reason": "RageCandyBar cannot be held in the destination"
+    },
+    "sweet-honey": null
+   },
+   "moves": {
+    "brick-break": null,
+    "rock-smash": {
+     "action": "map",
+     "destination": {
+      "base_pp": 15,
+      "id": 249
+     }
+    }
+   }
+  },
+  "pk4": {
+   "abilities": {
+    "articuno": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      },
+      "reason": "Snow Cloak is absent from the destination"
+     }
+    },
+    "bayleef": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 65,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 65,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 65,
+       "slot": 1
+      },
+      "reason": "Leaf Guard is absent from the destination"
+     }
+    },
+    "bellossom": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 34,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 34,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 34,
+       "slot": 1
+      },
+      "reason": "Hidden ability status is not stored"
+     }
+    },
+    "butterfree": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 14,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 14,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 14,
+       "slot": 1
+      },
+      "reason": "Tinted Lens is absent from the destination"
+     }
+    },
+    "celebi": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 30,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 30,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 30,
+       "slot": 1
+      },
+      "reason": "Hidden ability status is not stored"
+     }
+    },
+    "charizard": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 66,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 94,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 66,
+       "slot": 1
+      },
+      "reason": "Drought is absent from the destination"
+     }
+    },
+    "chikorita": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 65,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 65,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 65,
+       "slot": 1
+      },
+      "reason": "Leaf Guard is absent from the destination"
+     }
+    },
+    "crobat": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 39,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 39,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 39,
+       "slot": 1
+      },
+      "reason": "Infiltrator is absent from the destination"
+     }
+    },
+    "croconaw": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 67,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 67,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 67,
+       "slot": 1
+      },
+      "reason": "Sheer Force is absent from the destination"
+     }
+    },
+    "cubone": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 69,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 31,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 69,
+       "slot": 1
+      },
+      "reason": "Battle Armor is absent from the destination"
+     }
+    },
+    "cyndaquil": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 66,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 66,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 66,
+       "slot": 1
+      },
+      "reason": "Flash Fire is absent from the destination"
+     }
+    },
+    "dragonite": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 39,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 39,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 39,
+       "slot": 1
+      },
+      "reason": "Multiscale is absent from the destination"
+     }
+    },
+    "dunsparce": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 32,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 50,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 32,
+       "slot": 1
+      },
+      "reason": "Rattled is absent from the destination"
+     }
+    },
+    "entei": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      },
+      "reason": "Inner Focus is absent from the destination"
+     }
+    },
+    "espeon": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 28,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 28,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 28,
+       "slot": 1
+      },
+      "reason": "Magic Bounce is absent from the destination"
+     }
+    },
+    "feraligatr": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 67,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 67,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 67,
+       "slot": 1
+      },
+      "reason": "Sheer Force is absent from the destination"
+     }
+    },
+    "flaaffy": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 9,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 9,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 9,
+       "slot": 1
+      },
+      "reason": "Hidden ability status is not stored"
+     }
+    },
+    "flareon": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 18,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 18,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 18,
+       "slot": 1
+      },
+      "reason": "Guts is absent from the destination"
+     }
+    },
+    "gengar": {
+     "1": {
+      "action": "replace",
+      "destination": {
+       "id": 26,
+       "slot": 1
+      },
+      "reason": "Cursed Body is absent from the destination"
+     },
+     "2": {
+      "action": "replace",
+      "destination": {
+       "id": 26,
+       "slot": 2
+      },
+      "reason": "Cursed Body is absent from the destination"
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 26,
+       "slot": 1
+      },
+      "reason": "Shadow Tag is absent from the destination"
+     }
+    },
+    "glaceon": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 81,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 81,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 81,
+       "slot": 1
+      },
+      "reason": "Ice Body is absent from the destination"
+     }
+    },
+    "golbat": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 39,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 39,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 39,
+       "slot": 1
+      },
+      "reason": "Infiltrator is absent from the destination"
+     }
+    },
+    "ho-oh": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      },
+      "reason": "Regenerator is absent from the destination"
+     }
+    },
+    "igglybuff": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 56,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "replace",
+      "destination": {
+       "id": 56,
+       "slot": 2
+      },
+      "reason": "Competitive is absent from the destination"
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 56,
+       "slot": 1
+      },
+      "reason": "Frisk is absent from the destination"
+     }
+    },
+    "jigglypuff": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 56,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "replace",
+      "destination": {
+       "id": 56,
+       "slot": 2
+      },
+      "reason": "Competitive is absent from the destination"
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 56,
+       "slot": 1
+      },
+      "reason": "Frisk is absent from the destination"
+     }
+    },
+    "jolteon": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 10,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 10,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 10,
+       "slot": 1
+      },
+      "reason": "Quick Feet is absent from the destination"
+     }
+    },
+    "jynx": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 12,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 108,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 12,
+       "slot": 1
+      },
+      "reason": "Dry Skin is absent from the destination"
+     }
+    },
+    "kangaskhan": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 48,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 113,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 48,
+       "slot": 1
+      },
+      "reason": "Inner Focus is absent from the destination"
+     }
+    },
+    "larvitar": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 62,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 62,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 62,
+       "slot": 1
+      },
+      "reason": "Sand Veil is absent from the destination"
+     }
+    },
+    "leafeon": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 102,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 102,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 102,
+       "slot": 1
+      },
+      "reason": "Chlorophyll is absent from the destination"
+     }
+    },
+    "lugia": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      },
+      "reason": "Multiscale is absent from the destination"
+     }
+    },
+    "magnemite": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 42,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 5,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 42,
+       "slot": 1
+      },
+      "reason": "Analytic is absent from the destination"
+     }
+    },
+    "magneton": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 42,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 5,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 42,
+       "slot": 1
+      },
+      "reason": "Analytic is absent from the destination"
+     }
+    },
+    "magnezone": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 42,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 5,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 42,
+       "slot": 1
+      },
+      "reason": "Analytic is absent from the destination"
+     }
+    },
+    "mareep": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 9,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 9,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 9,
+       "slot": 1
+      },
+      "reason": "Hidden ability status is not stored"
+     }
+    },
+    "meganium": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 65,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 65,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 65,
+       "slot": 1
+      },
+      "reason": "Leaf Guard is absent from the destination"
+     }
+    },
+    "mew": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 28,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 28,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 28,
+       "slot": 1
+      },
+      "reason": "Hidden ability status is not stored"
+     }
+    },
+    "moltres": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      },
+      "reason": "Flame Body is absent from the destination"
+     }
+    },
+    "ninetales": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 18,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 18,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 18,
+       "slot": 1
+      },
+      "reason": "Drought is absent from the destination"
+     }
+    },
+    "primeape": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 72,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 83,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 72,
+       "slot": 1
+      },
+      "reason": "Defiant is absent from the destination"
+     }
+    },
+    "pupitar": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 61,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 61,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 61,
+       "slot": 1
+      },
+      "reason": "Hidden ability status is not stored"
+     }
+    },
+    "quilava": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 66,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 66,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 66,
+       "slot": 1
+      },
+      "reason": "Flash Fire is absent from the destination"
+     }
+    },
+    "raikou": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      },
+      "reason": "Inner Focus is absent from the destination"
+     }
+    },
+    "rhydon": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 31,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 69,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 31,
+       "slot": 1
+      },
+      "reason": "Reckless is absent from the destination"
+     }
+    },
+    "rhyhorn": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 31,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 69,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 31,
+       "slot": 1
+      },
+      "reason": "Reckless is absent from the destination"
+     }
+    },
+    "shuckle": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 5,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 82,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 5,
+       "slot": 1
+      },
+      "reason": "Contrary is absent from the destination"
+     }
+    },
+    "smoochum": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 12,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 108,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 12,
+       "slot": 1
+      },
+      "reason": "Hydration is absent from the destination"
+     }
+    },
+    "suicune": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      },
+      "reason": "Inner Focus is absent from the destination"
+     }
+    },
+    "totodile": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 67,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 67,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 67,
+       "slot": 1
+      },
+      "reason": "Sheer Force is absent from the destination"
+     }
+    },
+    "typhlosion": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 66,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 66,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 66,
+       "slot": 1
+      },
+      "reason": "Flash Fire is absent from the destination"
+     }
+    },
+    "typhlosion-hisuian": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 66,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 66,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 66,
+       "slot": 1
+      },
+      "reason": "Frisk is absent from the destination"
+     }
+    },
+    "tyranitar": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 45,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 45,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 45,
+       "slot": 1
+      },
+      "reason": "Unnerve is absent from the destination"
+     }
+    },
+    "umbreon": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 28,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 28,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 28,
+       "slot": 1
+      },
+      "reason": "Inner Focus is absent from the destination"
+     }
+    },
+    "vaporeon": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 11,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 11,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 11,
+       "slot": 1
+      },
+      "reason": "Hydration is absent from the destination"
+     }
+    },
+    "vulpix": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 18,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 18,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 18,
+       "slot": 1
+      },
+      "reason": "Drought is absent from the destination"
+     }
+    },
+    "weavile": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      },
+      "reason": "Pickpocket is absent from the destination"
+     }
+    },
+    "wigglytuff": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 56,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "replace",
+      "destination": {
+       "id": 56,
+       "slot": 2
+      },
+      "reason": "Competitive is absent from the destination"
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 56,
+       "slot": 1
+      },
+      "reason": "Frisk is absent from the destination"
+     }
+    },
+    "yanmega": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 3,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 110,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 3,
+       "slot": 1
+      },
+      "reason": "Frisk is absent from the destination"
+     }
+    },
+    "zapdos": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      },
+      "reason": "Static is absent from the destination"
+     }
+    },
+    "zubat": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 39,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 39,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "replace",
+      "destination": {
+       "id": 39,
+       "slot": 1
+      },
+      "reason": "Infiltrator is absent from the destination"
+     }
+    }
+   },
+   "items": {
+    "cake-of-rage": null,
+    "guard-spec": {
+     "action": "map",
+     "destination": {
+      "id": 55
+     }
+    },
+    "guard-stats": null,
+    "honey": {
+     "action": "map",
+     "destination": {
+      "id": 94
+     }
+    },
+    "ragecandybar": {
+     "action": "drop",
+     "reason": "RageCandyBar cannot be held in the destination"
+    },
+    "sweet-honey": null
+   },
+   "moves": {
+    "brick-break": null,
+    "rock-smash": {
+     "action": "map",
+     "destination": {
+      "base_pp": 15,
+      "id": 249
+     }
+    }
+   }
+  },
+  "pk5": {
+   "abilities": {
+    "articuno": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 81,
+       "slot": "hidden"
+      }
+     }
+    },
+    "bayleef": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 65,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 65,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 102,
+       "slot": "hidden"
+      }
+     }
+    },
+    "bellossom": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 34,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 34,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 34,
+       "slot": "hidden"
+      }
+     }
+    },
+    "butterfree": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 14,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 14,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 110,
+       "slot": "hidden"
+      }
+     }
+    },
+    "celebi": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 30,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 30,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 30,
+       "slot": "hidden"
+      }
+     }
+    },
+    "charizard": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 66,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 94,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 70,
+       "slot": "hidden"
+      }
+     }
+    },
+    "chikorita": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 65,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 65,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 102,
+       "slot": "hidden"
+      }
+     }
+    },
+    "crobat": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 39,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 39,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 151,
+       "slot": "hidden"
+      }
+     }
+    },
+    "croconaw": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 67,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 67,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 125,
+       "slot": "hidden"
+      }
+     }
+    },
+    "cubone": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 69,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 31,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 4,
+       "slot": "hidden"
+      }
+     }
+    },
+    "cyndaquil": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 66,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 66,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 18,
+       "slot": "hidden"
+      }
+     }
+    },
+    "dragonite": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 39,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 39,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 136,
+       "slot": "hidden"
+      }
+     }
+    },
+    "dunsparce": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 32,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 50,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 155,
+       "slot": "hidden"
+      }
+     }
+    },
+    "entei": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 39,
+       "slot": "hidden"
+      }
+     }
+    },
+    "espeon": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 28,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 28,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 156,
+       "slot": "hidden"
+      }
+     }
+    },
+    "feraligatr": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 67,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 67,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 125,
+       "slot": "hidden"
+      }
+     }
+    },
+    "flaaffy": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 9,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 9,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 9,
+       "slot": "hidden"
+      }
+     }
+    },
+    "flareon": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 18,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 18,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 62,
+       "slot": "hidden"
+      }
+     }
+    },
+    "gengar": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 130,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 130,
+       "slot": 1
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 23,
+       "slot": "hidden"
+      }
+     }
+    },
+    "glaceon": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 81,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 81,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 115,
+       "slot": "hidden"
+      }
+     }
+    },
+    "golbat": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 39,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 39,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 151,
+       "slot": "hidden"
+      }
+     }
+    },
+    "ho-oh": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 144,
+       "slot": "hidden"
+      }
+     }
+    },
+    "igglybuff": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 56,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "replace",
+      "destination": {
+       "id": 56,
+       "slot": 2
+      },
+      "reason": "Competitive is absent from the destination"
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 119,
+       "slot": "hidden"
+      }
+     }
+    },
+    "jigglypuff": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 56,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "replace",
+      "destination": {
+       "id": 56,
+       "slot": 2
+      },
+      "reason": "Competitive is absent from the destination"
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 119,
+       "slot": "hidden"
+      }
+     }
+    },
+    "jolteon": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 10,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 10,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 95,
+       "slot": "hidden"
+      }
+     }
+    },
+    "jynx": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 12,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 108,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 87,
+       "slot": "hidden"
+      }
+     }
+    },
+    "kangaskhan": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 48,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 113,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 39,
+       "slot": "hidden"
+      }
+     }
+    },
+    "larvitar": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 62,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 62,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 8,
+       "slot": "hidden"
+      }
+     }
+    },
+    "leafeon": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 102,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 102,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 34,
+       "slot": "hidden"
+      }
+     }
+    },
+    "lugia": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 136,
+       "slot": "hidden"
+      }
+     }
+    },
+    "magnemite": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 42,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 5,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 148,
+       "slot": "hidden"
+      }
+     }
+    },
+    "magneton": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 42,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 5,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 148,
+       "slot": "hidden"
+      }
+     }
+    },
+    "magnezone": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 42,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 5,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 148,
+       "slot": "hidden"
+      }
+     }
+    },
+    "mareep": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 9,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 9,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 9,
+       "slot": "hidden"
+      }
+     }
+    },
+    "meganium": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 65,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 65,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 102,
+       "slot": "hidden"
+      }
+     }
+    },
+    "mew": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 28,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 28,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 28,
+       "slot": "hidden"
+      }
+     }
+    },
+    "moltres": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 49,
+       "slot": "hidden"
+      }
+     }
+    },
+    "ninetales": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 18,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 18,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 70,
+       "slot": "hidden"
+      }
+     }
+    },
+    "primeape": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 72,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 83,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 128,
+       "slot": "hidden"
+      }
+     }
+    },
+    "pupitar": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 61,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 61,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 61,
+       "slot": "hidden"
+      }
+     }
+    },
+    "quilava": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 66,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 66,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 18,
+       "slot": "hidden"
+      }
+     }
+    },
+    "raikou": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 39,
+       "slot": "hidden"
+      }
+     }
+    },
+    "rhydon": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 31,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 69,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 120,
+       "slot": "hidden"
+      }
+     }
+    },
+    "rhyhorn": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 31,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 69,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 120,
+       "slot": "hidden"
+      }
+     }
+    },
+    "shuckle": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 5,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 82,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 126,
+       "slot": "hidden"
+      }
+     }
+    },
+    "smoochum": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 12,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 108,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 93,
+       "slot": "hidden"
+      }
+     }
+    },
+    "suicune": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 39,
+       "slot": "hidden"
+      }
+     }
+    },
+    "totodile": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 67,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 67,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 125,
+       "slot": "hidden"
+      }
+     }
+    },
+    "typhlosion": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 66,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 66,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 18,
+       "slot": "hidden"
+      }
+     }
+    },
+    "typhlosion-hisuian": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 66,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 66,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 119,
+       "slot": "hidden"
+      }
+     }
+    },
+    "tyranitar": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 45,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 45,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 127,
+       "slot": "hidden"
+      }
+     }
+    },
+    "umbreon": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 28,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 28,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 39,
+       "slot": "hidden"
+      }
+     }
+    },
+    "vaporeon": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 11,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 11,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 93,
+       "slot": "hidden"
+      }
+     }
+    },
+    "vulpix": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 18,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 18,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 70,
+       "slot": "hidden"
+      }
+     }
+    },
+    "weavile": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 124,
+       "slot": "hidden"
+      }
+     }
+    },
+    "wigglytuff": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 56,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "replace",
+      "destination": {
+       "id": 56,
+       "slot": 2
+      },
+      "reason": "Competitive is absent from the destination"
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 119,
+       "slot": "hidden"
+      }
+     }
+    },
+    "yanmega": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 3,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 110,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 119,
+       "slot": "hidden"
+      }
+     }
+    },
+    "zapdos": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 46,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 9,
+       "slot": "hidden"
+      }
+     }
+    },
+    "zubat": {
+     "1": {
+      "action": "map",
+      "destination": {
+       "id": 39,
+       "slot": 1
+      }
+     },
+     "2": {
+      "action": "map",
+      "destination": {
+       "id": 39,
+       "slot": 2
+      }
+     },
+     "3": {
+      "action": "map",
+      "destination": {
+       "id": 151,
+       "slot": "hidden"
+      }
+     }
+    }
+   },
+   "items": {
+    "cake-of-rage": null,
+    "guard-spec": {
+     "action": "map",
+     "destination": {
+      "id": 55
+     }
+    },
+    "guard-stats": null,
+    "honey": {
+     "action": "map",
+     "destination": {
+      "id": 94
+     }
+    },
+    "ragecandybar": {
+     "action": "map",
+     "destination": {
+      "id": 504
+     }
+    },
+    "sweet-honey": null
+   },
+   "moves": {
+    "brick-break": null,
+    "rock-smash": {
+     "action": "map",
+     "destination": {
+      "base_pp": 15,
+      "id": 249
+     }
+    }
+   }
+  }
+ },
+ "variant": "faithful"
+}

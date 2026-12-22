@@ -3,6 +3,7 @@ import json
 import zipfile
 from pathlib import Path
 
+from tools.kaitai import export_layouts
 from tools.profile import OFFICIAL_FORMATS, layout as validate_layout, validate_registry_formats
 from tools.romhack.pack import load_pack, _decode
 
@@ -136,6 +137,7 @@ def main():
     write(OUT/'routes.json',routes)
     write(Path('_data/generated.json'), dict(
         layouts=all_layouts,
+        references=export_layouts(all_layouts),
         official_formats=list(OFFICIAL_FORMATS),
         custom_formats=[k for k, v in all_layouts.items() if v['category'] == 'custom'],
         format_mappings=format_mappings,

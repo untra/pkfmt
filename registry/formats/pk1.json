@@ -6,7 +6,7 @@
   "stored": 33,
   "party": 44,
   "evidence": "https://github.com/pret/pokered/blob/master/macros/ram.asm",
-  "revision": 2,
+  "revision": 3,
   "status": "draft",
   "storage": {
     "en": "English SRAM · Party list 0x2F2C, current box 0x30C0. Big endian. Count and species list precede records. OT and nickname arrays follow (11 bytes each). A single-entry .pk1 wraps a party record with count, species, FF and both names.",
@@ -178,5 +178,25 @@
       "party_offset": 3,
       "name_length": 6
     }
-  }
+  },
+  "regions": [
+    {
+      "id": "core",
+      "offset": 0,
+      "size": 33,
+      "label": {
+        "en": "Core",
+        "es": "Base"
+      }
+    },
+    {
+      "id": "party",
+      "offset": 33,
+      "size": 11,
+      "label": {
+        "en": "Party extras",
+        "es": "Datos de equipo"
+      }
+    }
+  ]
 }

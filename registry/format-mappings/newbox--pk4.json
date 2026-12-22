@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "mapping_id": "newbox--pk4",
+  "source_format": "newbox",
+  "source_format_version": "1",
+  "target_format": "pk4",
+  "target_format_version": "1",
+  "revision": 1,
+  "status": "draft",
+  "evidence": "https://github.com/Rangi42/polishedcrystal/blob/master/docs/newbox_format.md",
+  "summary": {
+    "en": "Structural field and encoding conversion from Polished Crystal 49-byte newbox pokedb record (v1) to Gen 4 .pk4 (HeartGold / SoulSilver ruleset).",
+    "es": "Conversión estructural de campos y codificación del registro newbox pokedb de 49 bytes (v1) de Polished Crystal a .pk4 de 4.ª generación (reglas de HeartGold / SoulSilver)."
+  },
+  "fields": [
+    {
+      "source": ["species", "form"],
+      "target": ["species", "form"],
+      "mode": "catalog",
+      "catalog": "species_forms",
+      "rule": "unpack-9bit-species-and-form",
+      "lossy": false,
+      "notes": {
+        "en": "Reassemble 9-bit species (byte 0x00 + bit 5 of byte 0x15) and 5-bit form, then write translated species ID and Gen 4 form bits.",
+        "es": "Reconstruye la especie de 9 bits (byte 0x00 + bit 5 del byte 0x15) y la forma de 5 bits y escribe la especie y forma de 4.ª gen."
+      }
+    },
+    {
+      "source": ["held_item"],
+      "target": ["held_item"],
+      "mode": "catalog",
+      "catalog": "items",
+      "rule": "catalog-item-id",
+      "lossy": false,
+      "notes": {
+        "en": "Translate held item via the romhack items catalog.",
+        "es": "Traduce el objeto equipado mediante el catálogo items."
+      }
+    },
+    {
+      "source": ["moves"],
+      "target": ["moves"],
+      "mode": "catalog",
+      "catalog": "moves",
+      "rule": "catalog-move-ids",
+      "lossy": false,
+      "notes": {
+        "en": "Translate each of the four move slots via the romhack moves catalog.",
+        "es": "Traduce cada uno de los cuatro movimientos mediante el catálogo moves."
+      }
+    },
+    {
+      "source": ["ability_slot"],
+      "target": ["ability"],
+      "mode": "catalog",
+      "catalog": "abilities",
+      "rule": "resolve-species-ability-slot",
+      "lossy": true,
+      "notes": {
+        "en": "Resolve source species ability slot into a Gen 4 ability byte; hidden abilities are replaced or refused per mapping rules.",
+        "es": "Resuelve la ranura de habilidad en el byte de habilidad de 4.ª gen.; las habilidades ocultas se sustituyen o rechazan."
+      }
+    },
+    {
+      "source": ["pp_ups"],
+      "target": ["pp", "pp_ups"],
+      "mode": "convert",
+      "rule": "unpack-pp-ups-derive-max-pp",
+      "lossy": false,
+      "notes": {
+        "en": "Unpack 2-bit-per-move PP Ups into 4 PP Up bytes and initialize pk4 current PP to each destination move's max PP.",
+        "es": "Desempaqueta los aumentos de PP de 2 bits en 4 bytes e inicializa los PP actuales de pk4 al máximo de cada movimiento destino."
+      }
+    },
+    {
+      "source": ["ot_id", "shiny", "nature", "gender"],
+      "target": ["pid", "trainer_ids", "gender"],
+      "mode": "derive",
+      "rule": "deterministic-pid-sid-preserve-traits",
+      "lossy": true,
+      "notes": {
+        "en": "Synthesize deterministic SID and PID preserving OT ID, shiny status, nature, and gender; write gender bits to byte 64.",
+        "es": "Genera SID y PID deterministas conservando ID del EO, variocolor, naturaleza y sexo; escribe los bits de sexo en el byte 64."
+      }
+    },
+    {
+      "source": ["dvs", "egg"],
+      "target": ["ivs_and_flags", "egg"],
+      "mode": "convert",
+      "rule": "dv-times-two-plus-one",
+      "lossy": true,
+      "notes": {
+        "en": "Scale 4-bit DVs to 5-bit IVs using (DV * 2 + 1) and map the egg flag to byte 59 bit 6.",
+        "es": "Escala VD de 4 bits a IV de 5 bits mediante (VD * 2 + 1) y asigna el indicador de huevo al bit 6 del byte 59."
+      }
+    },
+    {
+      "source": ["experience"],
+      "target": ["experience"],
+      "mode": "direct",
+      "rule": "copy-uint-endian-swap",
+      "lossy": false,
+      "notes": {
+        "en": "Copy 24-bit big-endian experience into 32-bit little-endian experience.",
+        "es": "Copia la experiencia big endian de 24 bits a little endian de 32 bits."
+      }
+    },
+    {
+      "source": ["evs"],
+      "target": ["evs"],
+      "mode": "direct",
+      "rule": "copy-6-stat-evs",
+      "lossy": false,
+      "notes": {
+        "en": "Copy all six 1-byte EVs.",
+        "es": "Copia los seis PE de 1 byte."
+      }
+    },
+    {
+      "source": ["friendship", "pokerus"],
+      "target": ["friendship", "pok_rus"],
+      "mode": "direct",
+      "rule": "copy-bytes",
+      "lossy": false,
+      "notes": {
+        "en": "Copy friendship and Pokérus status bytes directly.",
+        "es": "Copia directamente la amistad y el estado de Pokérus."
+      }
+    },
+    {
+      "source": ["caught_location", "caught_ball", "caught_level", "caught_ot_gender"],
+      "target": ["met_location", "met_location_128", "ball", "level_and_ot_gender", "origin_game"],
+      "mode": "catalog",
+      "catalog": "locations",
+      "rule": "map-location-ball-and-origin",
+      "lossy": true,
+      "notes": {
+        "en": "Translate caught location and ball via catalogs; write met level and OT gender and synthesize HGSS origin game.",
+        "es": "Traduce lugar y Ball mediante catálogos; escribe nivel de encuentro y sexo del EO y sintetiza origen HGSS."
+      }
+    },
+    {
+      "source": ["trainer_name", "nickname"],
+      "target": ["trainer_name", "nickname"],
+      "mode": "convert",
+      "rule": "decode-7bit-newbox-names-to-pk4",
+      "lossy": true,
+      "notes": {
+        "en": "Strip checksum MSBs, restore 7-bit newbox GSC characters, and transcode into Gen 4 16-bit character encoding.",
+        "es": "Retira los MSB de suma de control, restaura caracteres GSC de 7 bits de newbox y convierte a la codificación de 16 bits de 4.ª gen."
+      }
+    },
+    {
+      "source": ["level"],
+      "target": ["party_data"],
+      "mode": "derive",
+      "rule": "recompute-party-stats-or-stored-only",
+      "lossy": true,
+      "notes": {
+        "en": "Recompute Gen 4 party stats for 236-byte party pk4 or omit for 136-byte stored pk4.",
+        "es": "Recalcula las estadísticas de equipo de 4.ª gen. para pk4 de 236 bytes u omítelas para pk4 almacenado de 136 bytes."
+      }
+    },
+    {
+      "source": [],
+      "target": ["sanity", "checksum", "markings", "language", "contest_stats", "ribbons", "ribbons_60", "ribbons_and_padding", "egg_date", "met_date", "egg_location", "egg_location_126", "encounter_details"],
+      "mode": "synthesize",
+      "rule": "synthesize-pk4-headers-and-checksum",
+      "lossy": false,
+      "notes": {
+        "en": "Initialize Gen 4 metadata defaults (met date unset) and compute the 16-bit checksum over decoded words 0x08–0x87.",
+        "es": "Inicializa los metadatos de 4.ª gen. (sin fecha de encuentro) y calcula la suma de control de 16 bits sobre 0x08–0x87."
+      }
+    },
+    {
+      "source": ["caught_time", "hyper_training", "extra"],
+      "target": [],
+      "mode": "drop",
+      "rule": "drop-newbox-only-fields",
+      "lossy": true,
+      "notes": {
+        "en": "Drop time-of-day, Hyper Training bitmask, and unused extra bytes unsupported by pk4; retain original bytes in a private .pkfmt.json archive for recovery.",
+        "es": "Descarta hora de captura, máscara de Entrenamiento Extremo y bytes extra no soportados en pk4; conserva el original en un archivo privado .pkfmt.json."
+      }
+    }
+  ]
+}

@@ -1,0 +1,810 @@
+{
+ "$schema": "../../../../schemas/romhack-v2/source-locations.schema.json",
+ "entries": {
+  "azalea-town": {
+   "encoded_id": 15,
+   "name": "Azalea Town",
+   "official_key": "location:pk4:129",
+   "region": "johto"
+  },
+  "battle-tower": {
+   "encoded_id": 42,
+   "name": "Battle Tower",
+   "region": "johto"
+  },
+  "beautiful-beach": {
+   "encoded_id": 131,
+   "name": "Beautiful Beach",
+   "region": "orange"
+  },
+  "bell-tower": {
+   "encoded_id": 33,
+   "name": "Bell Tower",
+   "official_key": "location:pk4:205",
+   "region": "johto"
+  },
+  "bellchime-trail": {
+   "encoded_id": 32,
+   "name": "Bellchime Trail",
+   "official_key": "location:pk4:230",
+   "region": "johto"
+  },
+  "blackthorn-city": {
+   "encoded_id": 59,
+   "name": "Blackthorn City",
+   "official_key": "location:pk4:136",
+   "region": "johto"
+  },
+  "burned-tower": {
+   "encoded_id": 34,
+   "name": "Burned Tower",
+   "official_key": "location:pk4:206",
+   "region": "johto"
+  },
+  "celadon-city": {
+   "encoded_id": 97,
+   "name": "Celadon City",
+   "official_key": "location:pk4:144",
+   "region": "kanto"
+  },
+  "celadon-university": {
+   "encoded_id": 98,
+   "name": "Celadon University",
+   "region": "kanto"
+  },
+  "cerulean-cape": {
+   "encoded_id": 81,
+   "name": "Cerulean Cape",
+   "region": "kanto"
+  },
+  "cerulean-cave": {
+   "encoded_id": 78,
+   "name": "Cerulean Cave",
+   "official_key": "location:pk4:199",
+   "region": "kanto"
+  },
+  "cerulean-city": {
+   "encoded_id": 77,
+   "name": "Cerulean City",
+   "official_key": "location:pk4:141",
+   "region": "kanto"
+  },
+  "cherrygrove-bay": {
+   "encoded_id": 4,
+   "name": "Cherrygrove Bay",
+   "region": "johto"
+  },
+  "cherrygrove-city": {
+   "encoded_id": 3,
+   "name": "Cherrygrove City",
+   "official_key": "location:pk4:127",
+   "region": "johto"
+  },
+  "cianwood-city": {
+   "encoded_id": 45,
+   "name": "Cianwood City",
+   "official_key": "location:pk4:130",
+   "region": "johto"
+  },
+  "cinnabar-island": {
+   "encoded_id": 116,
+   "name": "Cinnabar Island",
+   "official_key": "location:pk4:146",
+   "region": "kanto"
+  },
+  "cinnabar-volcano": {
+   "encoded_id": 118,
+   "name": "Cinnabar Volcano",
+   "region": "kanto"
+  },
+  "cliff-cave": {
+   "encoded_id": 48,
+   "name": "Cliff Cave",
+   "official_key": "location:pk4:228",
+   "region": "johto"
+  },
+  "cliff-edge-gate": {
+   "encoded_id": 46,
+   "name": "Cliff Edge Gate",
+   "region": "johto"
+  },
+  "dark-cave": {
+   "encoded_id": 62,
+   "name": "Dark Cave",
+   "official_key": "location:pk4:220",
+   "region": "johto"
+  },
+  "diglett-s-cave": {
+   "encoded_id": 86,
+   "name": "Diglett's Cave",
+   "official_key": "location:pk4:197",
+   "region": "kanto"
+  },
+  "dim-cave": {
+   "encoded_id": 93,
+   "name": "Dim Cave",
+   "region": "kanto"
+  },
+  "dragon-s-den": {
+   "encoded_id": 60,
+   "name": "Dragon's Den",
+   "official_key": "location:pk4:222",
+   "region": "johto"
+  },
+  "ecruteak-city": {
+   "encoded_id": 31,
+   "name": "Ecruteak City",
+   "official_key": "location:pk4:133",
+   "region": "johto"
+  },
+  "event": {
+   "encoded_id": 255,
+   "name": "Event",
+   "region": "event"
+  },
+  "faraway-island": {
+   "encoded_id": 144,
+   "name": "Faraway Island",
+   "official_key": "location:pk3:201",
+   "region": "orange"
+  },
+  "fast-ship": {
+   "encoded_id": 65,
+   "name": "Fast Ship",
+   "region": "johto"
+  },
+  "fire-island": {
+   "encoded_id": 138,
+   "name": "Fire Island",
+   "region": "orange"
+  },
+  "fuchsia-city": {
+   "encoded_id": 109,
+   "name": "Fuchsia City",
+   "official_key": "location:pk4:145",
+   "region": "kanto"
+  },
+  "goldenrod-city": {
+   "encoded_id": 22,
+   "name": "Goldenrod City",
+   "official_key": "location:pk4:131",
+   "region": "johto"
+  },
+  "goldenrod-harbor": {
+   "encoded_id": 24,
+   "name": "Goldenrod Harbor",
+   "region": "johto"
+  },
+  "house-of-souls": {
+   "encoded_id": 96,
+   "name": "House of Souls",
+   "region": "kanto"
+  },
+  "ice-island": {
+   "encoded_id": 139,
+   "name": "Ice Island",
+   "region": "orange"
+  },
+  "ice-path": {
+   "encoded_id": 58,
+   "name": "Ice Path",
+   "official_key": "location:pk4:217",
+   "region": "johto"
+  },
+  "ilex-forest": {
+   "encoded_id": 17,
+   "name": "Ilex Forest",
+   "official_key": "location:pk4:214",
+   "region": "johto"
+  },
+  "indigo-plateau": {
+   "encoded_id": 127,
+   "name": "Indigo Plateau",
+   "official_key": "location:pk4:147",
+   "region": "kanto"
+  },
+  "lake-of-rage": {
+   "encoded_id": 56,
+   "name": "Lake of Rage",
+   "official_key": "location:pk4:135",
+   "region": "johto"
+  },
+  "lav-radio-tower": {
+   "encoded_id": 95,
+   "name": "Lav.Radio Tower",
+   "region": "kanto"
+  },
+  "lavender-town": {
+   "encoded_id": 94,
+   "name": "Lavender Town",
+   "official_key": "location:pk4:142",
+   "region": "kanto"
+  },
+  "lighthouse": {
+   "encoded_id": 40,
+   "name": "Lighthouse",
+   "region": "johto"
+  },
+  "lightning-island": {
+   "encoded_id": 140,
+   "name": "Lightning Island",
+   "region": "orange"
+  },
+  "lucky-island": {
+   "encoded_id": 105,
+   "name": "Lucky Island",
+   "region": "kanto"
+  },
+  "magnet-tunnel": {
+   "encoded_id": 25,
+   "name": "Magnet Tunnel",
+   "region": "johto"
+  },
+  "mahogany-town": {
+   "encoded_id": 54,
+   "name": "Mahogany Town",
+   "official_key": "location:pk4:134",
+   "region": "johto"
+  },
+  "mt-moon": {
+   "encoded_id": 75,
+   "name": "Mt.Moon",
+   "official_key": "location:pk4:198",
+   "region": "kanto"
+  },
+  "mt-mortar": {
+   "encoded_id": 53,
+   "name": "Mt.Mortar",
+   "official_key": "location:pk4:216",
+   "region": "johto"
+  },
+  "murky-swamp": {
+   "encoded_id": 21,
+   "name": "Murky Swamp",
+   "region": "johto"
+  },
+  "mystri-stage": {
+   "encoded_id": 67,
+   "name": "Mystri Stage",
+   "region": "johto"
+  },
+  "national-park": {
+   "encoded_id": 28,
+   "name": "National Park",
+   "official_key": "location:pk4:207",
+   "region": "johto"
+  },
+  "navel-rock": {
+   "encoded_id": 143,
+   "name": "Navel Rock",
+   "region": "orange"
+  },
+  "new-bark-town": {
+   "encoded_id": 1,
+   "name": "New Bark Town",
+   "official_key": "location:pk4:126",
+   "region": "johto"
+  },
+  "noisy-forest": {
+   "encoded_id": 133,
+   "name": "Noisy Forest",
+   "region": "orange"
+  },
+  "olivine-city": {
+   "encoded_id": 39,
+   "name": "Olivine City",
+   "official_key": "location:pk4:132",
+   "region": "johto"
+  },
+  "pallet-town": {
+   "encoded_id": 68,
+   "name": "Pallet Town",
+   "official_key": "location:pk4:138",
+   "region": "kanto"
+  },
+  "pewter-city": {
+   "encoded_id": 73,
+   "name": "Pewter City",
+   "official_key": "location:pk4:140",
+   "region": "kanto"
+  },
+  "pokemon-lab": {
+   "encoded_id": 129,
+   "name": "Pok\u00e9mon Lab",
+   "region": "kanto"
+  },
+  "pokemon-league-gate": {
+   "encoded_id": 124,
+   "name": "Pok\u00e9mon League Gate",
+   "region": "kanto"
+  },
+  "pokemon-mansion": {
+   "encoded_id": 117,
+   "name": "Pok\u00e9mon Mansion",
+   "region": "kanto"
+  },
+  "power-plant": {
+   "encoded_id": 92,
+   "name": "Power Plant",
+   "official_key": "location:pk4:201",
+   "region": "kanto"
+  },
+  "quiet-cave": {
+   "encoded_id": 51,
+   "name": "Quiet Cave",
+   "region": "johto"
+  },
+  "radio-tower": {
+   "encoded_id": 23,
+   "name": "Radio Tower",
+   "official_key": "location:pk4:208",
+   "region": "johto"
+  },
+  "rock-tunnel": {
+   "encoded_id": 91,
+   "name": "Rock Tunnel",
+   "official_key": "location:pk4:200",
+   "region": "kanto"
+  },
+  "rocky-beach": {
+   "encoded_id": 132,
+   "name": "Rocky Beach",
+   "region": "orange"
+  },
+  "route-1": {
+   "encoded_id": 69,
+   "name": "Route 1",
+   "region": "kanto"
+  },
+  "route-10": {
+   "encoded_id": 90,
+   "name": "Route 10",
+   "region": "kanto"
+  },
+  "route-11": {
+   "encoded_id": 100,
+   "name": "Route 11",
+   "region": "kanto"
+  },
+  "route-12": {
+   "encoded_id": 101,
+   "name": "Route 12",
+   "region": "kanto"
+  },
+  "route-13": {
+   "encoded_id": 102,
+   "name": "Route 13",
+   "region": "kanto"
+  },
+  "route-14": {
+   "encoded_id": 103,
+   "name": "Route 14",
+   "region": "kanto"
+  },
+  "route-15": {
+   "encoded_id": 104,
+   "name": "Route 15",
+   "region": "kanto"
+  },
+  "route-16": {
+   "encoded_id": 106,
+   "name": "Route 16",
+   "region": "kanto"
+  },
+  "route-17": {
+   "encoded_id": 107,
+   "name": "Route 17",
+   "region": "kanto"
+  },
+  "route-18": {
+   "encoded_id": 108,
+   "name": "Route 18",
+   "region": "kanto"
+  },
+  "route-19": {
+   "encoded_id": 113,
+   "name": "Route 19",
+   "region": "kanto"
+  },
+  "route-2": {
+   "encoded_id": 71,
+   "name": "Route 2",
+   "region": "kanto"
+  },
+  "route-20": {
+   "encoded_id": 114,
+   "name": "Route 20",
+   "region": "kanto"
+  },
+  "route-21": {
+   "encoded_id": 119,
+   "name": "Route 21",
+   "region": "kanto"
+  },
+  "route-22": {
+   "encoded_id": 120,
+   "name": "Route 22",
+   "region": "kanto"
+  },
+  "route-23": {
+   "encoded_id": 125,
+   "name": "Route 23",
+   "region": "kanto"
+  },
+  "route-24": {
+   "encoded_id": 79,
+   "name": "Route 24",
+   "official_key": "location:pk4:172",
+   "region": "kanto"
+  },
+  "route-25": {
+   "encoded_id": 80,
+   "name": "Route 25",
+   "official_key": "location:pk4:173",
+   "region": "kanto"
+  },
+  "route-26": {
+   "encoded_id": 123,
+   "name": "Route 26",
+   "official_key": "location:pk4:174",
+   "region": "kanto"
+  },
+  "route-27": {
+   "encoded_id": 121,
+   "name": "Route 27",
+   "official_key": "location:pk4:175",
+   "region": "kanto"
+  },
+  "route-28": {
+   "encoded_id": 128,
+   "name": "Route 28",
+   "official_key": "location:pk4:176",
+   "region": "kanto"
+  },
+  "route-29": {
+   "encoded_id": 2,
+   "name": "Route 29",
+   "official_key": "location:pk4:177",
+   "region": "johto"
+  },
+  "route-3": {
+   "encoded_id": 74,
+   "name": "Route 3",
+   "region": "kanto"
+  },
+  "route-30": {
+   "encoded_id": 5,
+   "name": "Route 30",
+   "official_key": "location:pk4:178",
+   "region": "johto"
+  },
+  "route-31": {
+   "encoded_id": 6,
+   "name": "Route 31",
+   "official_key": "location:pk4:179",
+   "region": "johto"
+  },
+  "route-32": {
+   "encoded_id": 11,
+   "name": "Route 32",
+   "official_key": "location:pk4:180",
+   "region": "johto"
+  },
+  "route-32-coast": {
+   "encoded_id": 12,
+   "name": "Route 32 Coast",
+   "region": "johto"
+  },
+  "route-33": {
+   "encoded_id": 14,
+   "name": "Route 33",
+   "official_key": "location:pk4:181",
+   "region": "johto"
+  },
+  "route-34": {
+   "encoded_id": 18,
+   "name": "Route 34",
+   "official_key": "location:pk4:182",
+   "region": "johto"
+  },
+  "route-34-coast": {
+   "encoded_id": 19,
+   "name": "Route 34 Coast",
+   "region": "johto"
+  },
+  "route-35": {
+   "encoded_id": 26,
+   "name": "Route 35",
+   "official_key": "location:pk4:183",
+   "region": "johto"
+  },
+  "route-35-coast": {
+   "encoded_id": 27,
+   "name": "Route 35 Coast",
+   "region": "johto"
+  },
+  "route-36": {
+   "encoded_id": 29,
+   "name": "Route 36",
+   "official_key": "location:pk4:184",
+   "region": "johto"
+  },
+  "route-37": {
+   "encoded_id": 30,
+   "name": "Route 37",
+   "official_key": "location:pk4:185",
+   "region": "johto"
+  },
+  "route-38": {
+   "encoded_id": 35,
+   "name": "Route 38",
+   "official_key": "location:pk4:186",
+   "region": "johto"
+  },
+  "route-39": {
+   "encoded_id": 36,
+   "name": "Route 39",
+   "official_key": "location:pk4:187",
+   "region": "johto"
+  },
+  "route-4": {
+   "encoded_id": 76,
+   "name": "Route 4",
+   "region": "kanto"
+  },
+  "route-40": {
+   "encoded_id": 41,
+   "name": "Route 40",
+   "official_key": "location:pk4:188",
+   "region": "johto"
+  },
+  "route-41": {
+   "encoded_id": 44,
+   "name": "Route 41",
+   "official_key": "location:pk4:189",
+   "region": "johto"
+  },
+  "route-42": {
+   "encoded_id": 52,
+   "name": "Route 42",
+   "official_key": "location:pk4:190",
+   "region": "johto"
+  },
+  "route-43": {
+   "encoded_id": 55,
+   "name": "Route 43",
+   "official_key": "location:pk4:191",
+   "region": "johto"
+  },
+  "route-44": {
+   "encoded_id": 57,
+   "name": "Route 44",
+   "official_key": "location:pk4:192",
+   "region": "johto"
+  },
+  "route-45": {
+   "encoded_id": 61,
+   "name": "Route 45",
+   "official_key": "location:pk4:193",
+   "region": "johto"
+  },
+  "route-46": {
+   "encoded_id": 63,
+   "name": "Route 46",
+   "official_key": "location:pk4:194",
+   "region": "johto"
+  },
+  "route-47": {
+   "encoded_id": 47,
+   "name": "Route 47",
+   "official_key": "location:pk4:195",
+   "region": "johto"
+  },
+  "route-48": {
+   "encoded_id": 49,
+   "name": "Route 48",
+   "official_key": "location:pk4:196",
+   "region": "johto"
+  },
+  "route-49": {
+   "encoded_id": 141,
+   "name": "Route 49",
+   "region": "orange"
+  },
+  "route-5": {
+   "encoded_id": 82,
+   "name": "Route 5",
+   "region": "kanto"
+  },
+  "route-6": {
+   "encoded_id": 84,
+   "name": "Route 6",
+   "region": "kanto"
+  },
+  "route-7": {
+   "encoded_id": 87,
+   "name": "Route 7",
+   "region": "kanto"
+  },
+  "route-8": {
+   "encoded_id": 88,
+   "name": "Route 8",
+   "region": "kanto"
+  },
+  "route-9": {
+   "encoded_id": 89,
+   "name": "Route 9",
+   "region": "kanto"
+  },
+  "rugged-road": {
+   "encoded_id": 37,
+   "name": "Rugged Road",
+   "region": "johto"
+  },
+  "ruins-of-alph": {
+   "encoded_id": 10,
+   "name": "Ruins of Alph",
+   "official_key": "location:pk4:209",
+   "region": "johto"
+  },
+  "safari-zone": {
+   "encoded_id": 110,
+   "name": "Safari Zone",
+   "official_key": "location:pk4:202",
+   "region": "kanto"
+  },
+  "saffron-city": {
+   "encoded_id": 99,
+   "name": "Saffron City",
+   "official_key": "location:pk4:148",
+   "region": "kanto"
+  },
+  "scary-cave": {
+   "encoded_id": 112,
+   "name": "Scary Cave",
+   "region": "kanto"
+  },
+  "seafoam-islands": {
+   "encoded_id": 115,
+   "name": "Seafoam Islands",
+   "official_key": "location:pk4:203",
+   "region": "kanto"
+  },
+  "shamouti-coast": {
+   "encoded_id": 137,
+   "name": "Shamouti Coast",
+   "region": "orange"
+  },
+  "shamouti-island": {
+   "encoded_id": 130,
+   "name": "Shamouti Island",
+   "region": "orange"
+  },
+  "shamouti-tunnel": {
+   "encoded_id": 135,
+   "name": "Shamouti Tunnel",
+   "region": "orange"
+  },
+  "shrine-ruins": {
+   "encoded_id": 134,
+   "name": "Shrine Ruins",
+   "region": "orange"
+  },
+  "silver-cave": {
+   "encoded_id": 64,
+   "name": "Silver Cave",
+   "region": "johto"
+  },
+  "sinjoh-ruins": {
+   "encoded_id": 66,
+   "name": "Sinjoh Ruins",
+   "official_key": "location:pk4:231",
+   "region": "johto"
+  },
+  "slowpoke-well": {
+   "encoded_id": 16,
+   "name": "Slowpoke Well",
+   "official_key": "location:pk4:211",
+   "region": "johto"
+  },
+  "snowtop-mountain": {
+   "encoded_id": 38,
+   "name": "Snowtop Mountain",
+   "region": "johto"
+  },
+  "special-map": {
+   "encoded_id": 0,
+   "name": "?",
+   "region": "johto"
+  },
+  "sprout-tower": {
+   "encoded_id": 8,
+   "name": "Sprout Tower",
+   "official_key": "location:pk4:204",
+   "region": "johto"
+  },
+  "stormy-beach": {
+   "encoded_id": 20,
+   "name": "Stormy Beach",
+   "region": "johto"
+  },
+  "tohjo-falls": {
+   "encoded_id": 122,
+   "name": "Tohjo Falls",
+   "official_key": "location:pk4:223",
+   "region": "kanto"
+  },
+  "underground": {
+   "encoded_id": 83,
+   "name": "Underground",
+   "region": "kanto"
+  },
+  "union-cave": {
+   "encoded_id": 13,
+   "name": "Union Cave",
+   "official_key": "location:pk4:210",
+   "region": "johto"
+  },
+  "uraga-channel": {
+   "encoded_id": 111,
+   "name": "Uraga Channel",
+   "region": "kanto"
+  },
+  "valencia-island": {
+   "encoded_id": 142,
+   "name": "Valencia Island",
+   "region": "orange"
+  },
+  "vermilion-city": {
+   "encoded_id": 85,
+   "name": "Vermilion City",
+   "official_key": "location:pk4:143",
+   "region": "kanto"
+  },
+  "victory-road": {
+   "encoded_id": 126,
+   "name": "Victory Road",
+   "region": "kanto"
+  },
+  "violet-city": {
+   "encoded_id": 7,
+   "name": "Violet City",
+   "official_key": "location:pk4:128",
+   "region": "johto"
+  },
+  "violet-outskirts": {
+   "encoded_id": 9,
+   "name": "Violet Outskirts",
+   "region": "johto"
+  },
+  "viridian-city": {
+   "encoded_id": 70,
+   "name": "Viridian City",
+   "official_key": "location:pk4:139",
+   "region": "kanto"
+  },
+  "viridian-forest": {
+   "encoded_id": 72,
+   "name": "Viridian Forest",
+   "official_key": "location:pk4:224",
+   "region": "kanto"
+  },
+  "warm-beach": {
+   "encoded_id": 136,
+   "name": "Warm Beach",
+   "region": "orange"
+  },
+  "whirl-islands": {
+   "encoded_id": 43,
+   "name": "Whirl Islands",
+   "official_key": "location:pk4:218",
+   "region": "johto"
+  },
+  "yellow-forest": {
+   "encoded_id": 50,
+   "name": "Yellow Forest",
+   "region": "johto"
+  }
+ },
+ "schema_version": 2
+}

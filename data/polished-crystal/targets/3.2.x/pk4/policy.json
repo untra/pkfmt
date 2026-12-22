@@ -1,0 +1,25 @@
+{
+ "$schema": "../../../../../schemas/romhack-v2/policy.schema.json",
+ "ivs": "dv-times-two-plus-one",
+ "location_fallback": {
+  "id": 3002,
+  "label": "Faraway place",
+  "reason": "No target equivalent exists"
+ },
+ "met_date": "unset",
+ "missing_ot_gender": {
+  "reason": "Source record has no trainer gender",
+  "value": "male"
+ },
+ "nature": "preserve-unless-overridden",
+ "origin_game": {
+  "id": 7,
+  "reason": "Synthetic HeartGold origin for this conversion"
+ },
+ "pp": "preserve-pp-ups-clamp-current",
+ "representable_mismatches": "preserve-and-warn",
+ "schema_version": 2,
+ "sid": "deterministic-preserve-shiny",
+ "strings": "target-encoding-replace-and-truncate",
+ "unsupported_moves_items": "apply-explicit-mapping"
+}

@@ -39,6 +39,19 @@ def layout(doc):
             raise ValueError('stored boundary')
     if pos != doc['party'] or pos < doc['stored']:
         raise ValueError('invalid length')
+    if 'regions' in doc:
+        boundaries = {f['offset'] for f in doc['fields']} | {pos}
+        end = 0
+        names = set()
+        for region in doc['regions']:
+            if region['id'] in names or region['offset'] != end:
+                raise ValueError('invalid region')
+            names.add(region['id'])
+            end += region['size']
+            if end not in boundaries:
+                raise ValueError('region splits field')
+        if end != pos:
+            raise ValueError('incomplete regions')
     occupied = set()
     for name, segments in doc['segments'].items():
         bits = set()

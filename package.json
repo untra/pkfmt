@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "@hpcc-js/wasm": "2.38.2",
+    "d3": "7.9.2",
+    "d3-graphviz": "5.6.0",
+    "esbuild": "0.25.12",
+    "js-yaml": "4.3.3",
+    "kaitai-struct-compiler": "0.11.0",
+    "playwright-core": "1.55.0"
+  },
+  "scripts": {
+    "build": "esbuild tools/diagram/render.mjs --bundle --format=esm --minify --legal-comments=linked --outfile=assets/ksy-diagram.js",
+    "test": "node --test tools/diagram/*.test.mjs"
+  }
+}

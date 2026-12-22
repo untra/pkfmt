@@ -7,7 +7,7 @@ default_lang: en
 lang_from_path: true
 parallel_localization: false
 exclude_from_localization: [assets, registry, schemas, downloads, data, examples]
-exclude: [tools, fixtures, vendor, README.md, CONTRIBUTING.md, Makefile, requirements.txt]
+exclude: [package.json, package-lock.json, node_modules, tools, fixtures, vendor, README.md, CONTRIBUTING.md, Makefile, requirements.txt]
 defaults:
   - scope: {path: ""}
     values: {layout: default}

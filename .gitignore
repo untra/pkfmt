@@ -8,3 +8,8 @@ downloads/
 .venv/
 registry/generated/
 registry/index.json
+
+registry/kaitai/
+
+node_modules/
+assets/ksy-diagram.js*

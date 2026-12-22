@@ -1,4 +1,4 @@
-# Contribute / Contribuir
+# Contribute
 
 A ROM hack may specify up to three pieces: (1) at most one versioned custom file format (`schemas/layout-v2.json` in `registry/formats/`, or reuse `pk1`–`pk5`), (2) a dex schema (`schemas/profile-v3.json` or `schemas/romhack-v2/` via `examples/romhack-pack`), and (3) format-to-format mappings (`schemas/format-mapping-v1.json` in `registry/format-mappings/`) plus dex mappings to at least one official `.pkx` profile. Reference files relative to the manifest and pin SHA-256 digests. Preserve upstream license notices. Pair `en` and `es` pages with identical `page_id` and `permalink`. Submit synthetic tests, including refused values. Run the README checks. Never include personal saves or ROMs.
 

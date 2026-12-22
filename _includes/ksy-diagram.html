@@ -1,0 +1,14 @@
+{% assign ksy_ui = site.data.ui[site.active_lang].ksy %}
+<details class="ksy" data-src="{{include.src | relative_url | escape}}" data-root="{{include.root_type | escape}}" data-prefix="{{include.doc_prefix | default: '#ref-' | escape}}" data-headings="{{ksy_ui.headings}}" data-error="{{ksy_ui.error}}" {% if include.expanded %}open{% endif %}>
+  <summary>{{include.title | default: ksy_ui.title | escape}}{% if include.root_type %} · <code>{{include.root_type | escape}}</code>{% endif %}</summary>
+  <a href="{{include.src | relative_url | escape}}" download>{{ksy_ui.source}}</a>
+  <p role="status" data-loading="{{ksy_ui.loading}}"></p>
+  <div class="ksy-controls" hidden>
+    <button type="button" data-scale="1.25" aria-label="{{ksy_ui.plus}}">+</button>
+    <button type="button" data-scale="0.8" aria-label="{{ksy_ui.minus}}">−</button>
+    <button type="button" data-fit>{{ksy_ui.fit}}</button>
+    <button type="button" data-nested aria-pressed="true">{{ksy_ui.nested}}</button>
+    <div class="ksy-legend">{% for label in ksy_ui.legend %}<span>{{label}}</span>{% endfor %}</div>
+  </div>
+  <div class="ksy-canvas"></div>
+</details>

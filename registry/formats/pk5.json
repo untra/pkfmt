@@ -5,8 +5,8 @@
   "format_version": "1",
   "stored": 136,
   "party": 220,
-  "evidence": "https://github.com/kwsch/PKHeX/blob/74b88906e935e4a52d6d9243b8e373056409c738/PKHeX.Core/Saves/SAV5B2W2.cs",
-  "revision": 2,
+  "evidence": "https://github.com/kwsch/PKHeX/blob/master/PKHeX.Core/PKM/PK5.cs",
+  "revision": 3,
   "status": "draft",
   "storage": {
     "en": "Party 0x18E08 · PC 0x400 · 24 × 30. Little endian. Verify block integrity before reading. Box stride 0x1000. Checksum covers decoded words at 0x08–0x87. Offsets below use the decoded, unshuffled block order.",
@@ -308,21 +308,23 @@
       "size": 3,
       "offset": 120,
       "label": {
-        "en": "Egg date",
-        "es": "Fecha del huevo"
+        "en": "Egg date (year, month, day)",
+        "es": "Fecha del huevo (año, mes, día)"
       },
       "id": "egg_date",
-      "type": "uint"
+      "type": "uint",
+      "count": 3
     },
     {
       "size": 3,
       "offset": 123,
       "label": {
-        "en": "Met date",
-        "es": "Fecha de encuentro"
+        "en": "Met date (year, month, day)",
+        "es": "Fecha de encuentro (año, mes, día)"
       },
       "id": "met_date",
-      "type": "uint"
+      "type": "uint",
+      "count": 3
     },
     {
       "size": 2,
@@ -426,5 +428,34 @@
         0
       ]
     ]
-  }
+  },
+  "regions": [
+    {
+      "id": "header",
+      "offset": 0,
+      "size": 8,
+      "label": {
+        "en": "Header",
+        "es": "Cabecera"
+      }
+    },
+    {
+      "id": "blocks",
+      "offset": 8,
+      "size": 128,
+      "label": {
+        "en": "Decoded blocks",
+        "es": "Bloques decodificados"
+      }
+    },
+    {
+      "id": "party",
+      "offset": 136,
+      "size": 84,
+      "label": {
+        "en": "Party extras",
+        "es": "Datos de equipo"
+      }
+    }
+  ]
 }
