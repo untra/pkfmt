@@ -1,4 +1,4 @@
-{% assign ksy_ui = site.data.ui[site.active_lang].ksy %}
+{% assign ksy_ui = t.ksy %}
 <details class="ksy" data-src="{{include.src | relative_url | escape}}" data-root="{{include.root_type | escape}}" data-prefix="{{include.doc_prefix | default: '#ref-' | escape}}" data-headings="{{ksy_ui.headings}}" data-error="{{ksy_ui.error}}" {% if include.expanded %}open{% endif %}>
   <summary>{{include.title | default: ksy_ui.title | escape}}{% if include.root_type %} · <code>{{include.root_type | escape}}</code>{% endif %}</summary>
   <a href="{{include.src | relative_url | escape}}" download>{{ksy_ui.source}}</a>

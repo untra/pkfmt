@@ -1,0 +1,76 @@
+{
+  "$schema": "../../schemas/transfer-mechanism-v1.json",
+  "schema_version": 1,
+  "mechanism_id": "ds-wireless",
+  "category": "official",
+  "medium": "wireless",
+  "name": {
+    "en": "DS Local Wireless (Union Room)",
+    "es": "Conexión inalámbrica local DS (Sala Unión)"
+  },
+  "short_label": {
+    "en": "DS Wireless",
+    "es": "DS Local"
+  },
+  "summary": {
+    "en": "Official local DS wireless trading within Generation 4 (pk4 ↔ pk4) and within Generation 5 (pk5 ↔ pk5).",
+    "es": "Intercambio inalámbrico local oficial en Nintendo DS dentro de la 4.ª generación (pk4 ↔ pk4) y la 5.ª generación (pk5 ↔ pk5)."
+  },
+  "description": {
+    "en": [
+      "Using Nintendo DS local NiFi wireless inside the Union Room, Gen 4 cartridges (Diamond, Pearl, Platinum, HeartGold, SoulSilver) exchange full 236-byte pk4 party records losslessly, and Gen 5 cartridges (Black, White, Black 2, White 2) exchange full 220-byte pk5 party records losslessly.",
+      "Cross-language trades within the same generation are supported natively because Gen 4 and Gen 5 store language IDs and fixed-width 16-bit character tables."
+    ],
+    "es": [
+      "Mediante la conexión inalámbrica local de Nintendo DS en la Sala Unión, los juegos de 4.ª gen. (Diamante, Perla, Platino, HeartGold, SoulSilver) intercambian registros pk4 de 236 bytes sin pérdida, y los de 5.ª gen. (Negro, Blanco, Negro 2, Blanco 2) intercambian registros pk5 de 220 bytes sin pérdida.",
+      "Los intercambios entre idiomas dentro de la misma generación funcionan de forma nativa gracias al identificador de idioma y las cadenas de 16 bits."
+    ]
+  },
+  "requirements": {
+    "en": [
+      "Two Nintendo DS / DSi / 3DS family consoles",
+      "Two cartridges from the same generation (Gen 4 with Gen 4, or Gen 5 with Gen 5)"
+    ],
+    "es": [
+      "Dos consolas de la familia Nintendo DS / DSi / 3DS",
+      "Dos cartuchos de la misma generación (4.ª con 4.ª, o 5.ª con 5.ª)"
+    ]
+  },
+  "limitations": {
+    "en": [
+      "Cannot trade directly between Gen 4 and Gen 5 (use Poké Transfer Lab for one-way pk4 → pk5 migration).",
+      "Form-specific items introduced in Platinum/HGSS or B2W2 cannot be held when trading to earlier titles in the same generation."
+    ],
+    "es": [
+      "No permite intercambiar directamente entre 4.ª y 5.ª gen. (usa Pokétransfer para migración unidireccional pk4 → pk5).",
+      "Algunos objetos exclusivos de Platino/HGSS o N2B2 no pueden enviarse equipados a títulos anteriores de la misma generación."
+    ]
+  },
+  "evidence": "https://bulbapedia.bulbagarden.net/wiki/Union_Room",
+  "revision": 1,
+  "status": "draft",
+  "routes": [
+    {
+      "source_format": "pk4",
+      "target_format": "pk4",
+      "lossy": false,
+      "format_mapping": null,
+      "note": {
+        "en": "Lossless 236-byte pk4 trade across DPPt and HGSS.",
+        "es": "Intercambio sin pérdida de registros pk4 de 236 bytes entre DPPt y HGSS."
+      }
+    },
+    {
+      "source_format": "pk5",
+      "target_format": "pk5",
+      "lossy": false,
+      "format_mapping": null,
+      "note": {
+        "en": "Lossless 220-byte pk5 trade across BW and B2W2.",
+        "es": "Intercambio sin pérdida de registros pk5 de 220 bytes entre NB y N2B2."
+      }
+    }
+  ],
+  "license": "Official",
+  "scope": "route-specific"
+}

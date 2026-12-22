@@ -27,7 +27,7 @@
     {% include ksy-diagram.html src=official_path root_type=root_type title=t.ksy.detailed %}
   {% endif %}
   <div class="region-bar">
-    {% for r in v.regions %}<a style="flex-grow:{{r.size}}" href="#{{prefix}}b{{r.offset}}">{{r.label[lang] | escape}} <small>{{r.size}} B</small></a>{% endfor %}
+    {% for r in v.regions %}<a style="flex-grow:{{r.size}}" href="#{{prefix}}b{{r.offset}}">{% include localized.html text=r.label %} <small>{{r.size}} B</small></a>{% endfor %}
   </div>
   <div class="hex-scroll">
     <div class="hex-map">
@@ -55,12 +55,12 @@
   {% endfor %}
   {% endif %}
   <div class="table-wrap"><table>
-    <thead><tr><th>HEX</th><th>DEC</th><th>Bytes</th><th>{{t.datatype}}</th><th>{{t.field}}</th></tr></thead>
+    <thead><tr><th>HEX</th><th>DEC</th><th>{{t.bytes}}</th><th>{{t.datatype}}</th><th>{{t.field}}</th></tr></thead>
     <tbody>{% for field in v.fields %}
     <tr id="{{prefix}}field-{{field.id}}" data-key="{{field.id}}">
       <td id="{{prefix}}b{{field.offset}}">{{field.hex}}</td><td>{{field.offset}}</td><td>{{field.size}}</td>
       <td>{{field.display}} {{field.encoding | escape}}</td>
-      <td><a href="#{{prefix}}field-{{field.id}}">{{field.id}}</a> {{field.catalog}}<br>{{field.label[lang] | escape}}</td>
+      <td><a href="#{{prefix}}field-{{field.id}}">{{field.id}}</a> {{field.catalog}}<br>{% include localized.html text=field.label %}</td>
     </tr>{% endfor %}</tbody>
   </table></div>
 </section>

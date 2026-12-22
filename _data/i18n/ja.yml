@@ -1,0 +1,255 @@
+ksy:
+  title: 構造図
+  detailed: 入れ子のフィールドとビット
+  source: 構造図のソース (.ksy)
+  headings: 位置|フィールド|型|サイズ
+  error: 構造を表示できません。KSY ファイルを確認してください。
+  loading: 構造図を読み込み中…
+  plus: 拡大
+  minus: 縮小
+  fit: 全体を表示
+  nested: 入れ子の構造
+  legend:
+  - 数値
+  - ビット
+  - 配列または文字列
+  - 構造体
+  - パディング
+  - '? = 可変'
+mixed: バイト順混在
+reviewed: レビュー済み
+verified: 検証済み
+record: レコード
+international: 海外版
+japanese: 日本語版
+sample: テスト用サンプル
+ref_title: デコード後の構造
+ref_note: バイトやフィールドを選ぶと位置を確認できます。サンプルは構造を示すためのものです。パーサーにはデコード済みのバイト列を渡してください。文字列の変換やチェックサムの検証は行いません。
+bits: ビットの配置
+result: 結果
+datatype: データ型
+stored: ボックス
+party: 手持ち
+identity: 共通識別子
+nav:
+  formats: 形式
+  transfers: 転送手段
+  databases: データベース
+  compare: 比較
+  romhacks: ROM ハック
+  preservation: 保存
+  developers: 開発者向け
+  contribute: 参加方法
+from: 送り元
+to: 送り先
+search: 検索
+all: すべて
+field: フィールド
+action: 結果
+draft: 草案
+source: 出典
+schema_link: スキーマ
+missing: 移動経路の情報がありません
+error: データを読み込めませんでした
+footer: コミュニティによる非公式資料
+credits: クレジット
+theme_credit: テーマ：css-pokemon-gameboy
+official_formats: 公式の .pkx 形式
+custom_formats: ROM ハック独自の形式
+category_official: 公式
+category_custom: 独自
+version: バージョン
+romhack: ROM ハック
+releases: 対応バージョン
+changelog: 形式の変更履歴
+format_mappings: 形式間の対応表
+source_fields: 送り元のフィールド
+target_fields: 送り先のフィールド
+mode: 方式
+rule: ルール
+lossy: 情報の損失
+lossy_yes: あり
+lossy_no: なし
+dex_schema: 図鑑スキーマ
+format_label: 形式
+how_title: 移動時のデータ変換の仕組み
+pillar_format_title: 1. バイナリ構造
+pillar_format_desc: バイト位置やビット範囲、独自形式を layout-v2 で検証します。
+pillar_format_cta: 形式を見る
+pillar_dex_title: 2. 図鑑スキーマ
+pillar_dex_desc: 各ゲームの種類、フォルム、技、道具、特性、場所を profile-v3 で定義します。
+pillar_dex_cta: データベースを見る
+pillar_map_title: 3. 対応表
+pillar_map_desc: 公式の .pkx 形式に合わせてフィールドや図鑑データを変換するルールです。
+pillar_map_cta: ROM ハックを見る
+actions:
+  map: 対応あり
+  replace: 置換
+  fallback: 代替値
+  collapse: 基本フォルムに変更
+  drop: 削除
+  refuse: 移動不可
+kinds:
+  species_forms: 種類
+  abilities: 特性
+  balls: ボール
+  locations: 場所
+  items: 道具
+  moves: 技
+language_name: 日本語
+languages: 言語
+main: メインメニュー
+artifacts: レジストリのファイル
+bytes: バイト数
+reference: 基準となるゲーム
+pages:
+  home:
+    title: 捕まえたポケモンを、これからも。
+    intro: '[移動結果を比較](compare/)して、何が変わるか、何が失われるか、移動できない場合があるかを確認しましょう。移動前に[元のデータを保存](preservation/)してください。
+
+
+      開発者向けに、公式形式（`pk1`～`pk5`）と [Polished Crystal](formats/newbox/) や [pokeemerald-expansion](formats/pk3e/)
+      の独自形式をまとめた[形式一覧](formats/)、図鑑スキーマ、[ROM ハック](romhacks/)と公式ゲームの間の対応表を公開しています。'
+  compare:
+    title: 移動結果を比較
+    intro: カタログのキー（例：`cyndaquil`）で検索できます。対応する値でも符号化が変わることがあります。結果は各フィールドについての情報で、出会い方が正規のものかどうかは保証しません。派生版同士の比較には特性スロットの一致が必要です。
+  databases:
+    title: ゲームデータベース
+    intro: ゲームのプロファイルとカタログを選びます。最初の列はゲーム内の ID です。ID、キー、名前、共通識別子で検索できます。共通識別子が空の場合は対応を明示する必要があります。
+  formats:
+    title: レコードの構造
+    intro: 公式の `.pkx` 形式（`pk1`～`pk5`）または ROM ハック独自の形式（各作品につき有効な形式は1つまで）を選ぶと、バイト位置、ビット範囲、変更履歴、形式間の対応を確認できます。
+  romhacks:
+    title: ROM ハック
+    intro: バージョンと送り先を選んでください。各作品では公式形式またはバージョン付きの独自形式を1つ使い、図鑑が変わるたびにスキーマを更新します。形式と図鑑の対応表には少なくとも1つの公式プロファイルへの経路を定義します。派生版ごとの差分も指定できます。
+  preservation:
+    title: 元のデータを保存
+    intro: '繰り返し移動する場合に備え、元のバイト列を Base64 で記録し、SHA-256 のダイジェストとともに格納した `.pkfmt.json`
+      を、書き出したポケモンと一緒に非公開で保管してください。
+
+
+      移動のたびに入出力のダイジェスト、プロファイル、対応表の版、判断と同意が追記されます。ゲーム内で変更があった場合は次の移動前に差分を確認してください。元のデータを復元するとレベルや技も当時の状態に戻ります。
+
+
+      ## 結果の見方
+
+
+      保持された値は意味が変わりません。再符号化では表現が変わります。元の属性から計算する値と、送り先の要件に合わせて生成する値もあります。置換、削除、場所の代替には明示的な同意が必要です。移動不可の場合は同意しても書き出せません。'
+  contribute:
+    title: ゲーム情報を提供する
+    intro: 'ROM ハックの情報は次の項目に分けて提供できます。
+
+
+      1. **ファイル形式（任意）** 公式形式を再利用するか、`category: "custom"`、`romhack`、`format_version`
+      を指定した `layout-v2` を1つだけ `registry/formats/` に登録します。
+
+
+      2. **図鑑** 種類、技、道具、特性、ボール、場所を [profile-v3](%baseurl%/schemas/profile-v3.json)
+      または [サンプル](%baseurl%/examples/romhack-pack/manifest.json)のような `romhack-v2` パックで定義します。
+
+
+      3. **対応表** 形式が変わる場合は `format-mapping-v1` で変換を定義し、図鑑には少なくとも1つの公式 `.pkx` プロファイルへの対応表を用意します。
+
+
+      プルリクエストにはバージョン、派生版、元のリビジョン、ライセンス、合成データによるテスト、4言語の翻訳を含めてください。ROM や個人のセーブデータは送らないでください。'
+  developers:
+    title: レジストリのダウンロード
+  credits:
+    title: クレジット
+    intro: 'このプロジェクトは、ドット絵やポケモンのデータ保存に関わる多くの方々の成果に支えられています。
+
+
+      ## デザインとフォント
+
+
+      - **[luttje](https://github.com/luttje)** — [css-pokemon-gameboy](https://github.com/luttje/css-pokemon-gameboy/releases/tag/v0.6.1)（[MIT
+      ライセンス](%baseurl%/LICENSE.css-pokemon-gameboy)）の枠、カーソル、進捗バー、配色を制作。
+
+      - **Cody Boisclair ([CodeMan38](https://www.zone38.net/))** — **Press Start
+      2P**（SIL Open Font License 1.1）を制作。
+
+      - **Jackster Productions (Jackster3000)** — `css-pokemon-gameboy` 同梱のビットマップフォント
+      **Pokemon GB** を制作。
+
+      - **B.C.Rikko・[NES.css](https://github.com/nostalgic-css/NES.css) の貢献者** — テーマのもとになったレトロな
+      CSS フレームワークを制作。
+
+
+      ## 形式、逆アセンブル、データ保存
+
+
+      - **Esteban Fuentealba**, **KBEmbedded**,・**[untra](https://github.com/untra)**
+      — [Flipper Pokémon Trading](https://github.com/untra/Flipper-Zero-Game-Boy-Pokemon-Trading/tree/polished-crystal)（[MIT
+      ライセンス](%baseurl%/LICENSE.flipper)）と `pkfmt` のスキーマ、ローダー、対応表を制作。
+
+      - **Rangi ([Rangi42](https://github.com/Rangi42))・[Polished Crystal](https://github.com/Rangi42/polishedcrystal)
+      の貢献者** — Polished Crystal と `party_struct`、`newbox` の資料を制作。
+
+      - **[rh-hideout](https://github.com/rh-hideout)・[pokeemerald-expansion](https://github.com/rh-hideout/pokeemerald-expansion)
+      の貢献者** — 第3世代の拡張エンジンと `BoxPokemon`、`Pokemon` の再構成形式（`pk3e`）を保守。
+
+      - **[pret](https://github.com/pret) の貢献者** — 第1～3世代の構造を記録した [pokered](https://github.com/pret/pokered)、[pokecrystal](https://github.com/pret/pokecrystal)、[pokeemerald](https://github.com/pret/pokeemerald)
+      を保守。
+
+      - **Kurt ([kwsch](https://github.com/kwsch))・[PKHeX](https://github.com/kwsch/PKHeX)
+      の貢献者** — 第3～5世代の構造資料とカタログの出典である PKHeX（[GPL-3.0](%baseurl%/data/vanilla/LICENSE.PKHeX)）を制作。
+
+
+      ## ライセンスと商標
+
+
+      `pkfmt` 独自のツールには [MIT ライセンス](%baseurl%/LICENSE)、独自の文章と仕様データには [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)
+      が適用されます。
+
+
+      ゲームボーイの画面デザイン、ポケモンの名称および関連商標は任天堂、ゲームフリーク、クリーチャーズに帰属します。第三者の商標の使用許諾は含まれません。'
+  transfers:
+    title: 転送手段
+    intro: バイナリフォーマット間でポケモンデータを移動するための公式ハードウェア通信および非公式コミュニティツールの一覧です。各ページは `registry/transfers/`
+      のスキーマ検証済み JSON から生成されます。
+formats:
+  pk1:
+    title: PK1 · 赤 / 青 / ピカチュウ
+    name: 赤 / 青
+  pk2:
+    title: PK2 · 金 / 銀 / クリスタル
+    name: クリスタル
+  pk3:
+    title: PK3 · ルビー / サファイア / エメラルド / ファイアレッド / リーフグリーン
+    name: エメラルド
+  pk4:
+    title: PK4 · ダイヤモンド / パール / プラチナ / ハートゴールド / ソウルシルバー
+    name: ハートゴールド / ソウルシルバー
+  pk5:
+    title: PK5 · ブラック / ホワイト / ブラック２ / ホワイト２
+    name: ブラック２ / ホワイト２
+  newbox:
+    title: Newbox · Polished Crystal
+    name: Polished Crystal (Newbox)
+  pk3e:
+    title: PK3E · pokeemerald-expansion
+    name: pokeemerald-expansion
+category_unofficial: 非公式
+matrix_title: 転送対応マトリクス
+matrix_desc: 行が転送元、列が転送先のフォーマットです。下のメニューからカスタムフォーマットを選ぶと (+1) の行と列が表示されます。各手段をクリックすると詳細ページへ移動します。
+matrix_custom_label: カスタムフォーマットを比較 (+1)
+matrix_custom_none: — 未選択 —
+matrix_custom_col: カスタム (+1)
+matrix_source_target: 転送元 \ 転送先
+matrix_none: 記録された経路なし
+official_transfers: 公式の転送手段
+unofficial_transfers: 非公式・コミュニティ製ツール
+requirements: 必要な環境
+limitations: 制限・注意事項
+supported_routes: 対応フォーマット経路
+mapping_col: フォーマット対応表
+notes_col: 備考
+medium_labels:
+  cable: 通信ケーブル
+  time-capsule: タイムカプセル
+  dual-slot: DSダブルスロット
+  wireless: ワイヤレス通信
+  hardware-bridge: ハードウェア橋渡し
+  software: ソフトウェア
+universal_transfers: 全世代対応セーブ管理・保管ツール（非公式）
+universal_transfers_desc: ほぼすべての世代間でオフライン転送を行えるオープンソースツール（使用前に必ずセーブデータをバックアップしてください）。

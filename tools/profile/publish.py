@@ -9,6 +9,7 @@ from tools.profile import (
     resolve,
     validate_format_mapping,
     validate_registry_formats,
+    validate_transfer_mechanism,
 )
 
 PC = Path('data/polished-crystal')
@@ -96,11 +97,29 @@ def load_format_mappings(layouts):
     return mappings
 
 
+def load_transfer_mechanisms(layouts, format_mappings):
+    expected_schema = Path('schemas/transfer-mechanism-v1.json').resolve()
+    transfers = {}
+    root = Path('registry/transfers')
+    if root.is_dir():
+        for path in sorted(root.glob('*.json')):
+            doc = read(path)
+            schema_ref = doc.get('$schema')
+            if not isinstance(schema_ref, str) or (path.parent / schema_ref).resolve() != expected_schema:
+                raise ValueError(f'{path}: $schema must resolve to schemas/transfer-mechanism-v1.json')
+            if path.stem != doc.get('mechanism_id'):
+                raise ValueError(f'{path}: filename does not match mechanism_id')
+            validate_transfer_mechanism(doc, layouts, format_mappings)
+            transfers[path.stem] = doc
+    return transfers
+
+
 def publish(layouts, packs, write):
     for doc in layouts.values():
         layout(doc)
     validate_registry_formats(layouts)
     format_mappings = load_format_mappings(layouts)
+    transfers = load_transfer_mechanisms(layouts, format_mappings)
     profiles = {}
     def add(doc):
         key = doc['profile_id']
@@ -141,5 +160,6 @@ def publish(layouts, packs, write):
         profiles=index,
         formats={k: f'formats/{k}.json' for k in layouts},
         format_mappings={k: f'format-mappings/{k}.json' for k in format_mappings},
+        transfers={k: f'transfers/{k}.json' for k in transfers},
     ))
-    return index, format_mappings
+    return index, format_mappings, transfers

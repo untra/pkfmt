@@ -1,0 +1,66 @@
+{
+  "$schema": "../../schemas/transfer-mechanism-v1.json",
+  "schema_version": 1,
+  "mechanism_id": "gba-link-cable",
+  "category": "official",
+  "medium": "cable",
+  "name": {
+    "en": "GBA Link Cable & Wireless Adapter",
+    "es": "Cable Link GBA y Adaptador Inalámbrico"
+  },
+  "short_label": {
+    "en": "GBA Link",
+    "es": "Link GBA"
+  },
+  "summary": {
+    "en": "Official Gen 3 trade link between Ruby, Sapphire, Emerald, FireRed, and LeafGreen using the AGB-005 cable or GBA Wireless Adapter.",
+    "es": "Enlace oficial de intercambio de 3.ª generación entre Rubí, Zafiro, Esmeralda, Rojo Fuego y Verde Hoja mediante cable AGB-005 o Adaptador Inalámbrico GBA."
+  },
+  "description": {
+    "en": [
+      "Transfers full 100-byte Gen 3 party Pokémon (struct Pokemon) across all five mainline GBA titles without data loss, preserving PID, IVs, EVs, ribbons, and contest stats.",
+      "Emerald, FireRed, and LeafGreen also support the GBA Wireless Adapter inside the Union Room and Direct Corner."
+    ],
+    "es": [
+      "Transfiere registros completos de equipo de 100 bytes de 3.ª generación (struct Pokemon) entre los cinco títulos principales de GBA sin pérdida de datos, conservando PID, IV, PE, cintas y concurso.",
+      "Esmeralda, Rojo Fuego y Verde Hoja también admiten el Adaptador Inalámbrico GBA en la Sala Unión y el Rincón Directo."
+    ]
+  },
+  "requirements": {
+    "en": [
+      "Two Game Boy Advance / GBA SP consoles",
+      "GBA Game Link Cable (AGB-005) or two GBA Wireless Adapters (FRLG/Emerald)",
+      "National Pokédex / Network Machine unlocked when trading between Hoenn and Kanto"
+    ],
+    "es": [
+      "Dos consolas Game Boy Advance / GBA SP",
+      "Cable Game Link GBA (AGB-005) o dos Adaptadores Inalámbricos GBA (RFVH/Esmeralda)",
+      "Pokédex Nacional / Máquina de Red desbloqueada entre Hoenn y Kanto"
+    ]
+  },
+  "limitations": {
+    "en": [
+      "Gen 3 only; cannot connect to Gen 1/2 GBC cartridges or Gen 4 DS wireless."
+    ],
+    "es": [
+      "Solo 3.ª generación; no puede conectarse a cartuchos GBC de 1.ª/2.ª gen. ni a la conexión inalámbrica DS de 4.ª gen."
+    ]
+  },
+  "evidence": "https://github.com/pret/pokeemerald/blob/master/src/trade.c",
+  "revision": 1,
+  "status": "draft",
+  "routes": [
+    {
+      "source_format": "pk3",
+      "target_format": "pk3",
+      "lossy": false,
+      "format_mapping": null,
+      "note": {
+        "en": "Lossless 100-byte Gen 3 party exchange across RSE and FRLG.",
+        "es": "Intercambio sin pérdida de registros de equipo de 100 bytes entre RZE y RFVH."
+      }
+    }
+  ],
+  "license": "Official",
+  "scope": "route-specific"
+}

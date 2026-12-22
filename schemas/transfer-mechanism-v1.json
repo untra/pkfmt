@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "minLength": 1
+    },
+    "schema_version": {
+      "const": 1
+    },
+    "mechanism_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]*$"
+    },
+    "category": {
+      "enum": ["official", "unofficial"]
+    },
+    "scope": {
+      "enum": ["route-specific", "universal"]
+    },
+    "medium": {
+      "enum": ["cable", "time-capsule", "dual-slot", "wireless", "hardware-bridge", "software"]
+    },
+    "icon": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Built-in pixel icon key (e.g. cable, time-capsule, dual-slot, wireless, hardware-bridge, software, multiboot, home-vault, homebrew-3ds, save-editor) or relative path to a custom SVG under assets/icons/."
+    },
+    "license": {
+      "type": "string",
+      "minLength": 1
+    },
+    "name": {
+      "$ref": "#/$defs/localized_string"
+    },
+    "short_label": {
+      "$ref": "#/$defs/localized_string"
+    },
+    "summary": {
+      "$ref": "#/$defs/localized_string"
+    },
+    "description": {
+      "$ref": "#/$defs/localized_list"
+    },
+    "requirements": {
+      "$ref": "#/$defs/localized_list"
+    },
+    "limitations": {
+      "$ref": "#/$defs/localized_list"
+    },
+    "evidence": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "status": {
+      "enum": ["draft", "reviewed", "verified"]
+    },
+    "routes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "source_format": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]*$"
+          },
+          "target_format": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]*$"
+          },
+          "lossy": {
+            "type": "boolean"
+          },
+          "format_mapping": {
+            "type": ["string", "null"]
+          },
+          "note": {
+            "$ref": "#/$defs/localized_string"
+          }
+        },
+        "required": ["source_format", "target_format", "lossy", "note"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "mechanism_id",
+    "category",
+    "medium",
+    "name",
+    "short_label",
+    "summary",
+    "description",
+    "requirements",
+    "limitations",
+    "evidence",
+    "revision",
+    "status",
+    "routes"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "localized_string": {
+      "type": "object",
+      "properties": {
+        "en": { "type": "string", "minLength": 1 },
+        "es": { "type": "string", "minLength": 1 }
+      },
+      "required": ["en", "es"],
+      "additionalProperties": false
+    },
+    "localized_list": {
+      "type": "object",
+      "properties": {
+        "en": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "es": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        }
+      },
+      "required": ["en", "es"],
+      "additionalProperties": false
+    }
+  }
+}

@@ -105,6 +105,28 @@ def validate_format_mapping(doc, layouts):
                 raise ValueError(f'{doc["mapping_id"]}: unknown target field {name!r}')
 
 
+def validate_transfer_mechanism(doc, layouts, format_mappings):
+    validate(doc, read(ROOT / 'schemas/transfer-mechanism-v1.json'))
+    mid = doc['mechanism_id']
+    seen = set()
+    for route in doc['routes']:
+        src, dst = route['source_format'], route['target_format']
+        if src not in layouts:
+            raise ValueError(f'{mid}: unknown source_format {src!r}')
+        if dst not in layouts:
+            raise ValueError(f'{mid}: unknown target_format {dst!r}')
+        if (src, dst) in seen:
+            raise ValueError(f'{mid}: duplicate route {src}->{dst}')
+        seen.add((src, dst))
+        fm = route.get('format_mapping')
+        if fm is not None:
+            if fm not in format_mappings:
+                raise ValueError(f'{mid}: unknown format_mapping {fm!r}')
+            m = format_mappings[fm]
+            if (m['source_format'], m['target_format']) != (src, dst):
+                raise ValueError(f'{mid}: format_mapping {fm!r} does not match {src}->{dst}')
+
+
 def check_romhack_targets(profile, profiles):
     if profile['kind'] != 'romhack':
         return

@@ -1,0 +1,5 @@
+{%- if include.text[lang] -%}
+  {{ include.text[lang] | escape }}
+{%- elsif include.text[site.default_lang] -%}
+  <span lang="{{site.default_lang}}">{{ include.text[site.default_lang] | escape }}</span>
+{%- endif -%}

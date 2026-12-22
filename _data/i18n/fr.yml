@@ -1,0 +1,299 @@
+ksy:
+  title: Schéma de structure
+  detailed: Champs imbriqués et bits
+  source: Source du schéma (.ksy)
+  headings: Position|Champ|Type|Taille
+  error: Impossible d’afficher la structure. Vérifiez le fichier KSY.
+  loading: Chargement du schéma…
+  plus: Agrandir
+  minus: Réduire
+  fit: Ajuster
+  nested: Structures imbriquées
+  legend:
+  - Nombre
+  - Bits
+  - Tableau ou texte
+  - Structure
+  - Remplissage
+  - '? = dynamique'
+mixed: Ordre des octets mixte
+reviewed: Relu
+verified: Vérifié
+record: Enregistrement
+international: International
+japanese: Japonais
+sample: Exemple synthétique
+ref_title: Structure décodée
+ref_note: Sélectionnez un octet ou un champ pour le localiser. Les exemples illustrent
+  la structure. Les analyseurs attendent des octets décodés, laissent le texte brut
+  et ne vérifient pas les sommes de contrôle.
+bits: Bits regroupés
+result: Résultat
+datatype: Type
+stored: Boîte
+party: Équipe
+identity: Identité
+nav:
+  formats: Formats
+  transfers: Transferts
+  databases: Bases de données
+  compare: Comparer
+  romhacks: ROM hacks
+  preservation: Conservation
+  developers: Développement
+  contribute: Contribuer
+from: Source
+to: Destination
+search: Rechercher
+all: Tous
+field: Champ
+action: Résultat
+draft: Brouillon
+source: Source
+schema_link: Schéma
+missing: Aucun transfert documenté
+error: Impossible de charger les données
+footer: Référence communautaire indépendante
+credits: Crédits
+theme_credit: 'Thème : css-pokemon-gameboy'
+official_formats: Formats .pkx officiels
+custom_formats: Formats propres aux ROM hacks
+category_official: Officiel
+category_custom: Personnalisé
+version: Version
+romhack: ROM hack
+releases: Versions
+changelog: Historique du format
+format_mappings: Correspondances entre formats
+source_fields: Champs source
+target_fields: Champs de destination
+mode: Mode
+rule: Règle
+lossy: Avec perte
+lossy_yes: Oui
+lossy_no: Non
+dex_schema: Schéma du Pokédex
+format_label: Format
+how_title: Comment les données sont transférées
+pillar_format_title: 1. Structures binaires
+pillar_format_desc: Positions des octets, segments de bits et formats personnalisés
+  validés avec layout-v2.
+pillar_format_cta: Voir les formats
+pillar_dex_title: 2. Schémas du Pokédex
+pillar_dex_desc: Espèces, formes, capacités, objets, talents et lieux de chaque jeu
+  définis avec profile-v3.
+pillar_dex_cta: Voir les bases
+pillar_map_title: 3. Correspondances
+pillar_map_desc: Règles de conversion des champs et du Pokédex vers les formats .pkx
+  officiels.
+pillar_map_cta: Voir les ROM hacks
+actions:
+  map: Correspondance
+  replace: Remplacement
+  fallback: Valeur de secours
+  collapse: Forme de base
+  drop: Suppression
+  refuse: Refus
+kinds:
+  species_forms: Espèce
+  abilities: Talent
+  balls: Ball
+  locations: Lieu
+  items: Objet
+  moves: Capacité
+language_name: Français
+languages: Langues
+main: Navigation principale
+artifacts: Fichiers du registre
+bytes: Octets
+reference: Jeu de référence
+pages:
+  home:
+    title: Gardez les Pokémon que vous avez attrapés.
+    intro: '[Comparez les transferts](compare/) pour savoir ce qui change, ce qui
+      se perd et quels transferts sont refusés. [Conservez l’original](preservation/)
+      avant de déplacer un Pokémon.
+
+
+      Pour développer un outil, consultez les [formats](formats/) officiels (`pk1`
+      à `pk5`) et personnalisés de [Polished Crystal](formats/newbox/) et de [pokeemerald-expansion](formats/pk3e/),
+      les schémas du Pokédex et les correspondances entre [ROM hacks](romhacks/) et
+      jeux officiels.'
+  compare:
+    title: Comparer les transferts
+    intro: Recherchez une clé du catalogue, par exemple `cyndaquil`. Même avec une
+      correspondance, le codage peut changer. Les résultats portent sur chaque champ
+      et ne garantissent pas la légalité de la rencontre. Entre variantes, les emplacements
+      de talent doivent correspondre.
+  databases:
+    title: Bases de données des jeux
+    intro: Sélectionnez un profil et un catalogue. La première colonne indique les
+      identifiants locaux. Recherchez par identifiant, clé, nom ou identité commune.
+      Une identité vide exige une correspondance explicite.
+  formats:
+    title: Structures des enregistrements
+    intro: Choisissez un format officiel `.pkx` (`pk1` à `pk5`) ou personnalisé (un
+      seul actif par ROM hack) pour consulter les positions des octets, les segments
+      de bits, les versions et les correspondances.
+  romhacks:
+    title: ROM hacks
+    intro: Choisissez une version puis une destination. Chaque ROM hack peut utiliser
+      un format officiel ou un format personnalisé versionné, un schéma du Pokédex
+      mis à jour à chaque modification et des correspondances vers au moins un profil
+      officiel. Des règles supplémentaires peuvent distinguer les variantes.
+  preservation:
+    title: Conserver l’original
+    intro: 'Une archive `.pkfmt.json` conserve les octets d’origine en Base64 et leur
+      empreinte SHA-256. Gardez-la privée avec votre Pokémon exporté.
+
+
+      Chaque transfert ajoute les empreintes d’entrée et de sortie, le profil, la
+      révision des correspondances, les décisions et le consentement. Si vous avez
+      joué depuis, vérifiez les changements avant de continuer. Restaurer l’original
+      rétablit aussi son niveau et ses capacités de l’époque.
+
+
+      ## Lire un transfert
+
+
+      Les valeurs conservées gardent leur sens. Le recodage change leur représentation.
+      Les valeurs dérivées sont calculées à partir de la source et les valeurs générées
+      répondent aux exigences de la destination. Confirmez les remplacements, les
+      suppressions et les lieux de secours. Un refus bloque toujours l’exportation.'
+  contribute:
+    title: Documenter un jeu
+    intro: 'Pour contribuer un ROM hack, décrivez les éléments suivants.
+
+
+      1. **Format facultatif.** Réutilisez un format officiel ou déclarez un seul
+      `layout-v2` dans `registry/formats/` avec `category: "custom"`, `romhack` et
+      `format_version`.
+
+
+      2. **Pokédex.** Définissez espèces, capacités, objets, talents, Balls et lieux
+      avec [profile-v3](%baseurl%/schemas/profile-v3.json) ou un pack `romhack-v2`
+      [comme cet exemple](%baseurl%/examples/romhack-pack/manifest.json).
+
+
+      3. **Correspondances.** Décrivez les changements de format avec `format-mapping-v1`
+      et les correspondances du Pokédex vers au moins un profil officiel `.pkx`.
+
+
+      Joignez à votre demande de fusion la version, la variante, la révision source,
+      la licence, les tests synthétiques et les traductions dans les quatre langues.
+      Ne soumettez ni ROM ni sauvegardes personnelles.'
+  developers:
+    title: Télécharger le registre
+  credits:
+    title: Crédits
+    intro: 'Ce projet s’appuie sur le travail des communautés du pixel art et de la
+      conservation de Pokémon.
+
+
+      ## Graphismes et typographie
+
+
+      - **[luttje](https://github.com/luttje)** — Création de [css-pokemon-gameboy](https://github.com/luttje/css-pokemon-gameboy/releases/tag/v0.6.1)
+      ([licence MIT](%baseurl%/LICENSE.css-pokemon-gameboy)), de ses cadres, curseurs,
+      barres de progression et couleurs.
+
+      - **Cody Boisclair ([CodeMan38](https://www.zone38.net/))** — Création de **Press
+      Start 2P** (SIL Open Font License 1.1).
+
+      - **Jackster Productions (Jackster3000)** — Création de la police bitmap **Pokemon
+      GB** incluse dans `css-pokemon-gameboy`.
+
+      - **B.C.Rikko et [NES.css](https://github.com/nostalgic-css/NES.css) et les
+      contributeurs** — Création du framework CSS rétro qui a inspiré ce thème.
+
+
+      ## Formats, désassemblages et conservation
+
+
+      - **Esteban Fuentealba**, **KBEmbedded**, et **[untra](https://github.com/untra)**
+      — Création de [Flipper Pokémon Trading](https://github.com/untra/Flipper-Zero-Game-Boy-Pokemon-Trading/tree/polished-crystal)
+      ([licence MIT](%baseurl%/LICENSE.flipper)) et des schémas, chargeurs et correspondances
+      de `pkfmt`.
+
+      - **Rangi ([Rangi42](https://github.com/Rangi42)) et [Polished Crystal](https://github.com/Rangi42/polishedcrystal)
+      et les contributeurs** — Création de Polished Crystal et de la documentation
+      de `party_struct` et `newbox`.
+
+      - **[rh-hideout](https://github.com/rh-hideout) et [pokeemerald-expansion](https://github.com/rh-hideout/pokeemerald-expansion)
+      et les contributeurs** — Maintenance du moteur étendu de troisième génération
+      et de ses structures `BoxPokemon` et `Pokemon` (`pk3e`).
+
+      - **[pret](https://github.com/pret) et les contributeurs** — Maintenance des
+      désassemblages [pokered](https://github.com/pret/pokered), [pokecrystal](https://github.com/pret/pokecrystal)
+      et [pokeemerald](https://github.com/pret/pokeemerald) pour les générations 1
+      à 3.
+
+      - **Kurt ([kwsch](https://github.com/kwsch)) et [PKHeX](https://github.com/kwsch/PKHeX)
+      et les contributeurs** — Création de PKHeX ([GPL-3.0](%baseurl%/data/vanilla/LICENSE.PKHeX)),
+      source des catalogues et des références des générations 3 à 5.
+
+
+      ## Licences et marques
+
+
+      Les outils originaux de `pkfmt` sont sous [licence MIT](%baseurl%/LICENSE).
+      Les textes et spécifications d’origine sont sous [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr).
+
+
+      Le style Game Boy, les noms Pokémon et les marques associées appartiennent à
+      Nintendo, Game Freak et Creatures Inc. Aucune licence n’est accordée sur les
+      marques de tiers.'
+  transfers:
+    title: Mécanismes de transfert
+    intro: Liaisons matérielles officielles et passerelles communautaires non officielles
+      permettant de déplacer des enregistrements Pokémon entre formats binaires. Chaque
+      page est générée depuis une définition JSON validée dans `registry/transfers/`.
+formats:
+  pk1:
+    title: PK1 · Rouge / Bleu / Jaune
+    name: Rouge / Bleu
+  pk2:
+    title: PK2 · Or / Argent / Cristal
+    name: Cristal
+  pk3:
+    title: PK3 · Rubis / Saphir / Émeraude / Rouge Feu / Vert Feuille
+    name: Émeraude
+  pk4:
+    title: PK4 · Diamant / Perle / Platine / Or HeartGold / Argent SoulSilver
+    name: Or HeartGold / Argent SoulSilver
+  pk5:
+    title: PK5 · Noir / Blanc / Noir 2 / Blanc 2
+    name: Noir 2 / Blanc 2
+  newbox:
+    title: Newbox · Polished Crystal
+    name: Polished Crystal (Newbox)
+  pk3e:
+    title: PK3E · pokeemerald-expansion
+    name: pokeemerald-expansion
+category_unofficial: Non officiel
+matrix_title: Matrice des capacités de transfert
+matrix_desc: Les lignes indiquent les formats source et les colonnes les formats cible.
+  Sélectionnez un format personnalisé ci-dessous pour remplir la ligne et la colonne
+  (+1). Cliquez sur un mécanisme pour voir ses détails.
+matrix_custom_label: Comparer un format personnalisé (+1)
+matrix_custom_none: — Aucun sélectionné —
+matrix_custom_col: Perso (+1)
+matrix_source_target: Source \ Cible
+matrix_none: Aucun chemin documenté
+official_transfers: Mécanismes officiels de transfert
+unofficial_transfers: Mécanismes non officiels et communautaires
+requirements: Prérequis
+limitations: Limites et notes
+supported_routes: Routes de format prises en charge
+mapping_col: Correspondance de format
+notes_col: Notes
+medium_labels:
+  cable: Câble Link
+  time-capsule: Bloc Temporel
+  dual-slot: Double port DS
+  wireless: Sans fil
+  hardware-bridge: Pont matériel
+  software: Logiciel
+universal_transfers: Gestionnaires de sauvegardes multigénérations (non officiels)
+universal_transfers_desc: Outils open source permettant de déplacer des Pokémon entre
+  la plupart ou toutes les générations hors ligne (sauvegardez toujours vos fichiers).

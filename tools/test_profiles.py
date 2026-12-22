@@ -16,6 +16,7 @@ from tools.profile import (
     check_romhack_targets,
     validate_registry_formats,
     validate_format_mapping,
+    validate_transfer_mechanism,
 )
 from tools.pkfmt import run, recover
 
@@ -109,7 +110,9 @@ class Profiles(unittest.TestCase):
         pk3e = read(Path('registry/formats/pk3e.json'))
         self.assertEqual((pk3e['category'], pk3e['romhack'], pk3e['format_version']), ('custom', 'pokeemerald-expansion', '1'))
         self.assertEqual((pk3e['stored'], pk3e['party']), (80, 100))
-        self.assertEqual(sorted(INDEX['format_mappings']), ['newbox--pk3', 'newbox--pk4', 'newbox--pk5', 'pk3e--pk3'])
+        self.assertEqual(sorted(INDEX['format_mappings']), ['newbox--pk2', 'newbox--pk3', 'newbox--pk4', 'newbox--pk5', 'pk3e--pk3'])
+        self.assertTrue({'gb-link-cable', 'time-capsule', 'gba-link-cable', 'pal-park', 'ds-wireless', 'poke-transfer', 'flipper-gb-trading', 'pkhex', 'pk3e-bridge', 'openhome', 'pksm', 'poke-transporter-gb'} <= INDEX['transfers'].keys())
+        self.assertNotIn('pokebridge', INDEX['transfers'])
         for key,entry in INDEX['profiles'].items():
             if key.startswith('polished-crystal-'):
                 for target in entry['targets']:
@@ -232,6 +235,15 @@ class Profiles(unittest.TestCase):
         bad_map['fields'][0]['source'].append('nonexistent_field')
         with self.assertRaises(ValueError):
             validate_format_mapping(bad_map, layouts)
+
+        # Transfer mechanisms must reference valid layouts and format mappings
+        fms = {k: read(Path('registry') / v) for k, v in INDEX['format_mappings'].items()}
+        for name, rel in INDEX['transfers'].items():
+            validate_transfer_mechanism(read(Path('registry') / rel), layouts, fms)
+        bad_tr = read(Path('registry/transfers/flipper-gb-trading.json'))
+        bad_tr['routes'][0]['source_format'] = 'nonexistent'
+        with self.assertRaises(ValueError):
+            validate_transfer_mechanism(bad_tr, layouts, fms)
 
     def test_private_archive(self):
         with TemporaryDirectory() as folder:

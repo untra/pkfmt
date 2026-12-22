@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "mapping_id": "newbox--pk2",
+  "source_format": "newbox",
+  "source_format_version": "1",
+  "target_format": "pk2",
+  "target_format_version": "1",
+  "revision": 1,
+  "status": "draft",
+  "evidence": "https://github.com/Rangi42/polishedcrystal/blob/master/docs/newbox_format.md",
+  "summary": {
+    "en": "Partial structural and encoding conversion from Polished Crystal 49-byte newbox pokedb record (v1) to vanilla Gen 2 Crystal (.pk2 v1) for Gen 1–2 compatible Pokémon.",
+    "es": "Conversión estructural parcial del registro newbox pokedb de 49 bytes (v1) de Polished Crystal a Pokémon Cristal de 2.ª generación (.pk2 v1) para especies compatibles de 1.ª–2.ª gen."
+  },
+  "fields": [
+    {
+      "source": ["species", "form"],
+      "target": ["species"],
+      "mode": "catalog",
+      "catalog": "species_forms",
+      "rule": "unpack-9bit-species-gen1-2-only",
+      "lossy": true,
+      "notes": {
+        "en": "Reassemble 9-bit species and 5-bit form; only Gen 1–2 base species (1–251) transfer to Crystal (Unown letter is re-encoded via DVs). Extended 9-bit species (256+) and regional forms refuse.",
+        "es": "Reconstruye especie de 9 bits y forma de 5 bits; solo especies base de 1.ª–2.ª gen. (1–251) pasan a Cristal (Unown se codifica en los VD). Especies extendidas (256+) y formas regionales se rechazan."
+      }
+    },
+    {
+      "source": ["held_item"],
+      "target": ["held_item"],
+      "mode": "catalog",
+      "catalog": "items",
+      "rule": "catalog-gen2-item-id",
+      "lossy": true,
+      "notes": {
+        "en": "Translate held item to vanilla Crystal item ID; Polished Crystal-only items drop or refuse.",
+        "es": "Traduce el objeto equipado al ID de Cristal original; los objetos exclusivos de Polished Crystal se descartan o rechazan."
+      }
+    },
+    {
+      "source": ["moves"],
+      "target": ["moves"],
+      "mode": "catalog",
+      "catalog": "moves",
+      "rule": "catalog-gen2-move-ids",
+      "lossy": true,
+      "notes": {
+        "en": "Translate moves 1–251 directly; Gen 3–9 moves drop, replace, or refuse per policy.",
+        "es": "Traduce movimientos 1–251 directamente; los movimientos de 3.ª–9.ª gen. se descartan, sustituyen o rechazan según política."
+      }
+    },
+    {
+      "source": ["ot_id", "experience"],
+      "target": ["trainer_id", "experience"],
+      "mode": "direct",
+      "rule": "copy-big-endian-identity-and-exp",
+      "lossy": false,
+      "notes": {
+        "en": "Copy 16-bit big-endian OT ID and 24-bit big-endian experience directly.",
+        "es": "Copia directamente el ID del EO de 16 bits y la experiencia de 24 bits en big endian."
+      }
+    },
+    {
+      "source": ["evs"],
+      "target": ["stat_experience"],
+      "mode": "convert",
+      "rule": "scale-6-evs-to-5-stat-exp",
+      "lossy": true,
+      "notes": {
+        "en": "Convert 6 modern 1-byte EVs into 5 Gen 2 16-bit Stat Experience words (merging SpA/SpD into Special, scaled up to 65535).",
+        "es": "Convierte 6 PE modernos de 1 byte en 5 palabras de experiencia de estadísticas de 2.ª gen. (combinando AtE/DfE en Especial, hasta 65535)."
+      }
+    },
+    {
+      "source": ["dvs", "shiny", "gender"],
+      "target": ["dvs"],
+      "mode": "convert",
+      "rule": "collapse-3byte-dvs-to-2byte-gen2-dvs",
+      "lossy": true,
+      "notes": {
+        "en": "Pack 3-byte 6-stat DVs into 2-byte Gen 2 DVs (Atk/Def/Spe/Spc; HP derived from LSBs; SpA/SpD merged). Because Crystal derives shiny status and gender from DVs, preserving shiny/gender may alter DVs.",
+        "es": "Empaqueta VD de 3 bytes (6 estadísticas) en VD de 2 bytes de 2.ª gen. (Ata/Def/Vel/Esp; PS derivado de bits bajos). Como Cristal deriva variocolor y sexo desde los VD, conservarlos puede alterar los VD."
+      }
+    },
+    {
+      "source": ["pp_ups"],
+      "target": ["packed_pp"],
+      "mode": "convert",
+      "rule": "pack-pp-ups-and-derive-max-pp",
+      "lossy": false,
+      "notes": {
+        "en": "Write 2-bit PP Ups into bits 6–7 of each packed_pp byte and set bits 0–5 to each destination move's max PP.",
+        "es": "Escribe los aumentos de PP de 2 bits en los bits 6–7 de cada byte packed_pp y los bits 0–5 al PP máximo de cada movimiento."
+      }
+    },
+    {
+      "source": ["friendship", "pokerus"],
+      "target": ["friendship", "pok_rus"],
+      "mode": "direct",
+      "rule": "copy-bytes",
+      "lossy": false,
+      "notes": {
+        "en": "Copy friendship and Pokérus bytes directly.",
+        "es": "Copia directamente la amistad y el estado de Pokérus."
+      }
+    },
+    {
+      "source": ["caught_time", "caught_level", "caught_ot_gender", "caught_location"],
+      "target": ["encounter"],
+      "mode": "catalog",
+      "catalog": "locations",
+      "rule": "pack-crystal-2byte-encounter",
+      "lossy": true,
+      "notes": {
+        "en": "Pack caught time (2b), caught level (6b), OT gender (1b), and mapped Crystal landmark (7b) into the 2-byte Crystal encounter field; Polished Crystal-only landmarks fallback to 0.",
+        "es": "Empaqueta hora (2b), nivel (6b), sexo del EO (1b) y lugar de Cristal (7b) en el campo encounter de 2 bytes; los lugares exclusivos pasan a 0."
+      }
+    },
+    {
+      "source": ["level"],
+      "target": ["level", "status_and_padding", "hp", "stats"],
+      "mode": "derive",
+      "rule": "copy-level-recompute-pk2-party-stats",
+      "lossy": true,
+      "notes": {
+        "en": "Copy level directly and recompute Gen 2 party stats/HP for 48-byte party .pk2, or omit party tail for 32-byte stored .pk2.",
+        "es": "Copia el nivel directamente y recalcula estadísticas/PS de equipo de 2.ª gen. para .pk2 de 48 bytes, u omite la cola para .pk2 de caja de 32 bytes."
+      }
+    },
+    {
+      "source": ["nickname", "trainer_name"],
+      "target": [],
+      "mode": "drop",
+      "rule": "move-names-to-pk2-list-wrapper",
+      "lossy": true,
+      "notes": {
+        "en": "Core 32/48-byte .pk2 omits names; strip newbox checksum MSBs, restore 8-bit GSC characters (0xFA/0xFB/0xFC), and write them into the outer .pk2 list wrapper (11 B OT + 11 B nickname).",
+        "es": "El registro base .pk2 de 32/48 bytes omite los nombres; retira los MSB de suma de control, restaura caracteres GSC de 8 bits y escríbelos en el envoltorio externo de lista .pk2 (11 B EO + 11 B mote)."
+      }
+    },
+    {
+      "source": ["ability_slot", "nature", "egg", "caught_ball", "hyper_training", "extra"],
+      "target": [],
+      "mode": "drop",
+      "rule": "drop-non-gen2-mechanics",
+      "lossy": true,
+      "notes": {
+        "en": "Drop abilities, natures, caught Poké Ball, Hyper Training, and unused bytes absent from vanilla Crystal (eggs use species 0xFD in the outer list header).",
+        "es": "Descarta habilidades, naturalezas, Poké Ball de captura, Entrenamiento Extremo y bytes extra ausentes en Cristal original (los huevos usan especie 0xFD en la cabecera de lista)."
+      }
+    }
+  ]
+}

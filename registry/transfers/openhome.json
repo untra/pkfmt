@@ -1,0 +1,127 @@
+{
+  "$schema": "../../schemas/transfer-mechanism-v1.json",
+  "schema_version": 1,
+  "mechanism_id": "openhome",
+  "category": "unofficial",
+  "scope": "universal",
+  "medium": "software",
+  "icon": "home-vault",
+  "license": "GPL-3.0",
+  "name": {
+    "en": "OpenHome",
+    "es": "OpenHome"
+  },
+  "short_label": {
+    "en": "OpenHome",
+    "es": "OpenHome"
+  },
+  "summary": {
+    "en": "Open-source, cross-platform Pokémon Home-like vault supporting forward and backward transfers across Gen 1–9 saves and selected ROM hacks with local data preservation.",
+    "es": "Bóveda multiplataforma de código abierto similar a Pokémon Home que permite transferencias hacia adelante y hacia atrás entre partidas de 1.ª–9.ª gen. y varios ROM hacks conservando datos localmente."
+  },
+  "description": {
+    "en": [
+      "Built with Tauri, React, and Rust, OpenHome moves Pokémon between save files both forwards and backwards across nearly all mainline Gen 1–9 formats (and selected ROM hacks including Radical Red, Unbound, Luminescent Platinum, and Compass).",
+      "When a Pokémon moves to an earlier generation, OpenHome stores its future-generation metadata (such as ribbons and extra fields) locally and backs up original bytes so those attributes are restored when the Pokémon returns to a later generation, while attempting to preserve nature, ability, gender, and shininess."
+    ],
+    "es": [
+      "Desarrollado con Tauri, React y Rust, OpenHome mueve Pokémon entre partidas tanto hacia adelante como hacia atrás en casi todos los formatos principales de 1.ª–9.ª gen. (y ROM hacks como Radical Red, Unbound, Luminescent Platinum y Compass).",
+      "Al mover un Pokémon a una generación anterior, OpenHome conserva localmente sus metadatos de generaciones posteriores (como cintas y campos extra) y respalda los bytes originales para restaurarlos al volver a una generación moderna, preservando naturaleza, habilidad, sexo y variocolor en la medida de lo posible."
+    ]
+  },
+  "requirements": {
+    "en": [
+      "Windows, macOS, or Linux desktop running OpenHome",
+      "Extracted source and destination save files (.sav) from cartridges, flash carts, or emulators"
+    ],
+    "es": [
+      "Ordenador con Windows, macOS o Linux ejecutando OpenHome",
+      "Partidas de origen y destino (.sav) extraídas de cartuchos, flashcarts o emuladores"
+    ]
+  },
+  "limitations": {
+    "en": [
+      "Korean Gen 1/2, Colosseum/XD, and official Pokémon HOME files are not currently supported.",
+      "Intended for offline/personal use only; modified Pokémon are not guaranteed legal for official online play or Pokémon HOME. Always back up saves first."
+    ],
+    "es": [
+      "Actualmente no soporta versiones coreanas de 1.ª/2.ª gen., Colosseum/XD ni archivos de Pokémon HOME.",
+      "Solo para uso personal sin conexión; no garantiza legalidad para juego en línea oficial ni Pokémon HOME. Haz siempre copia de seguridad de tus partidas."
+    ]
+  },
+  "evidence": "https://github.com/andrewbenington/OpenHome",
+  "revision": 1,
+  "status": "draft",
+  "routes": [
+    {
+      "source_format": "pk1",
+      "target_format": "pk2",
+      "lossy": false,
+      "format_mapping": null,
+      "note": {
+        "en": "Upward Gen 1 → Gen 2 conversion via OpenHome local vault.",
+        "es": "Conversión de 1.ª → 2.ª gen. mediante la bóveda local de OpenHome."
+      }
+    },
+    {
+      "source_format": "pk2",
+      "target_format": "pk3",
+      "lossy": true,
+      "format_mapping": null,
+      "note": {
+        "en": "Bridges the Gen 2 → Gen 3 divide while retaining original Gen 2 data locally for round-trip restoration.",
+        "es": "Salva la brecha de 2.ª → 3.ª gen. conservando localmente los datos originales de 2.ª gen."
+      }
+    },
+    {
+      "source_format": "pk3",
+      "target_format": "pk4",
+      "lossy": false,
+      "format_mapping": null,
+      "note": {
+        "en": "Upward Gen 3 → Gen 4 transfer preserving original metadata in local storage.",
+        "es": "Transferencia de 3.ª → 4.ª gen. conservando los metadatos originales localmente."
+      }
+    },
+    {
+      "source_format": "pk4",
+      "target_format": "pk5",
+      "lossy": false,
+      "format_mapping": null,
+      "note": {
+        "en": "Upward Gen 4 → Gen 5 transfer (and onward to Gen 6–9).",
+        "es": "Transferencia de 4.ª → 5.ª gen. (y hacia 6.ª–9.ª gen.)."
+      }
+    },
+    {
+      "source_format": "pk5",
+      "target_format": "pk4",
+      "lossy": true,
+      "format_mapping": null,
+      "note": {
+        "en": "Backward Gen 5 → Gen 4 transfer; Gen 5-only attributes are cached locally and restored upon return.",
+        "es": "Transferencia inversa de 5.ª → 4.ª gen.; los atributos exclusivos de 5.ª gen. se guardan localmente para restaurarlos al volver."
+      }
+    },
+    {
+      "source_format": "pk4",
+      "target_format": "pk3",
+      "lossy": true,
+      "format_mapping": null,
+      "note": {
+        "en": "Backward Gen 4 → Gen 3 transfer for Gen 1–3 species with local preservation of Gen 4 ribbons/data.",
+        "es": "Transferencia inversa de 4.ª → 3.ª gen. para especies de 1.ª–3.ª gen. conservando localmente cintas y datos de 4.ª gen."
+      }
+    },
+    {
+      "source_format": "pk3",
+      "target_format": "pk2",
+      "lossy": true,
+      "format_mapping": null,
+      "note": {
+        "en": "Backward Gen 3 → Gen 2 transfer for Gen 1–2 species; caches modern fields locally for later restoration.",
+        "es": "Transferencia inversa de 3.ª → 2.ª gen. para especies de 1.ª–2.ª gen.; guarda los campos modernos localmente."
+      }
+    }
+  ]
+}

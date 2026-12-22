@@ -6,7 +6,7 @@ import {resolve} from 'node:path';
 const {references,official_formats} = JSON.parse(readFileSync('_data/generated.json'));
 const browser = await chromium.launch({channel:'chrome'});
 try {
-  for (const [lang,width] of [['',1200],['es/',390]]) {
+  for (const [lang,width] of [['',1200],['es/',390],['fr/',390],['ja/',390]]) {
     const page = await browser.newPage({viewport:{width,height:850}});
     page.setDefaultTimeout(5000);
     const errors = [];
@@ -17,13 +17,38 @@ try {
     await page.route(root+'**',route => {
       const path = new URL(route.request().url()).pathname.slice('/pkfmt/'.length);
       if (path === 'data/ksy/pk1.ksy') loads++;
-      return route.fulfill({path:resolve('_site',path,path.endsWith('/')?'index.html':'')});
+      return route.fulfill({path:resolve(process.env.PKFMT_SITE || '_site',path,!path || path.endsWith('/')?'index.html':'')});
     });
+    for (const path of ['', 'formats/', 'romhacks/', 'databases/', 'compare/']) {
+      await page.goto(root+lang+path);
+      assert.ok(await page.evaluate(()=>document.body.scrollWidth<=innerWidth),lang+path);
+    }
+    await page.goto(root+lang+'databases/');
+    await page.selectOption('#profile',{index:2});
+    await page.fill('#filter','cyndaquil');
+    await page.locator('#entries tr').first().waitFor();
+    await page.locator('.languages summary').click();
+    await page.locator('.lang-switch:not([aria-current])').first().click();
+    assert.equal(await page.inputValue('#filter'),'cyndaquil');
+    assert.equal(await page.locator('#profile').evaluate(el=>el.selectedIndex),2);
+    await page.goto(root+lang+'compare/');
+    await page.locator('#q').fill('cyndaquil');
+    await page.locator('#results tr').first().waitFor();
+    await page.locator('.languages summary').click();
+    await page.locator('.lang-switch:not([aria-current])').first().click();
+    assert.equal(await page.locator('#q').inputValue(),'cyndaquil');
     await page.goto(root+lang+'formats/pk1/');
     const nested = page.locator('.reference:visible .ksy[data-root^=pokemon]');
     for (const variant of ['party','stored']) {
       if (variant==='stored') await page.locator('[href="#pk1_stored"]').click();
       await page.waitForSelector("#pk1_"+variant+":visible");
+      if (variant==='stored') {
+        const toggle = page.locator('.languages summary');
+        await toggle.press('Enter');
+        await page.waitForSelector('.lang-switch[href$="#pk1_stored"]');
+        await page.keyboard.press('Escape');
+        assert.equal(await page.locator('.languages').evaluate(el=>el.open),false);
+      }
       await nested.locator('summary').click();
       await nested.locator('svg a[data-key=dvs]').first().waitFor();
       const widths = await nested.evaluate(el => ['paralyzed','sleep_turns'].map(name =>

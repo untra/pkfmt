@@ -116,7 +116,15 @@ def main():
     from tools.profile.publish import publish
     from tools.profile import assess
     all_layouts = layouts()
-    profiles, format_mappings = publish(all_layouts, packs, write)
+    profiles, format_mappings, transfers = publish(all_layouts, packs, write)
+    transfer_matrix = {}
+    universal_transfers = []
+    for mid, doc in sorted(transfers.items(), key=lambda kv: (kv[1]['category'] != 'official', kv[0])):
+        if doc.get('scope') == 'universal':
+            universal_transfers.append(mid)
+            continue
+        for r in doc['routes']:
+            transfer_matrix.setdefault(r['source_format'], {}).setdefault(r['target_format'], []).append(mid)
     for key, spec in profiles.items():
         if key in routes or not spec['targets']:
             continue
@@ -141,6 +149,9 @@ def main():
         official_formats=list(OFFICIAL_FORMATS),
         custom_formats=[k for k, v in all_layouts.items() if v['category'] == 'custom'],
         format_mappings=format_mappings,
+        transfers=transfers,
+        transfer_matrix=transfer_matrix,
+        universal_transfers=universal_transfers,
         routes=routes,
         version=VERSION,
         profiles=profiles,

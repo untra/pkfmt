@@ -1,0 +1,68 @@
+{
+  "$schema": "../../schemas/transfer-mechanism-v1.json",
+  "schema_version": 1,
+  "mechanism_id": "poke-transfer",
+  "category": "official",
+  "medium": "wireless",
+  "name": {
+    "en": "Poké Transfer Lab (DS Download Play)",
+    "es": "Pokétransfer (Descarga DS)"
+  },
+  "short_label": {
+    "en": "Poké Transfer",
+    "es": "Pokétransfer"
+  },
+  "summary": {
+    "en": "Official one-way Gen 4 → Gen 5 migration over Nintendo DS Download Play between two DS consoles.",
+    "es": "Migración oficial unidireccional de 4.ª → 5.ª generación mediante Descarga DS entre dos consolas Nintendo DS."
+  },
+  "description": {
+    "en": [
+      "Located on Route 15 in Unova, the Poké Transfer Lab streams a DS Download Play applet from a Gen 5 cartridge to a second console holding a Gen 4 cartridge, migrating six boxed 136-byte pk4 records at a time into 136-byte pk5 records.",
+      "Text is transcoded from Gen 4 proprietary 16-bit encoding to Gen 5 UTF-16LE, met location is replaced with Poké Transfer (30001), met date updates to the transfer date, nature is copied to the dedicated Gen 5 nature byte, and held items are automatically stripped back to the Gen 4 bag."
+    ],
+    "es": [
+      "Situado en la Ruta 15 de Teselia, el Pokétransfer envía una aplicación de Descarga DS desde un cartucho de 5.ª gen. a una segunda consola con un cartucho de 4.ª gen., migrando seis registros pk4 de 136 bytes a registros pk5 de 136 bytes.",
+      "El texto se recodifica a UTF-16LE, el lugar de encuentro pasa a ser Pokétransfer (30001), la fecha cambia a la fecha de transferencia, la naturaleza se copia al byte dedicado de 5.ª gen. y los objetos equipados se devuelven a la mochila de 4.ª gen."
+    ]
+  },
+  "requirements": {
+    "en": [
+      "Two Nintendo DS / DSi / 3DS consoles",
+      "Gen 4 cartridge and Gen 5 cartridge (Hall of Fame cleared in Gen 5)",
+      "Matching language region between source and destination cartridges"
+    ],
+    "es": [
+      "Dos consolas Nintendo DS / DSi / 3DS",
+      "Cartucho de 4.ª gen. y cartucho de 5.ª gen. (Hall de la Fama completado en 5.ª gen.)",
+      "Misma región lingüística entre origen y destino"
+    ]
+  },
+  "limitations": {
+    "en": [
+      "Strictly one-way (pk4 → pk5); Pokémon cannot return to Gen 4.",
+      "Held items are never transferred; Eggs, Spiky-eared Pichu, and Pokémon with HM moves are refused."
+    ],
+    "es": [
+      "Estrictamente unidireccional (pk4 → pk5); los Pokémon no pueden regresar a 4.ª gen.",
+      "Los objetos equipados nunca se transfieren; se rechazan huevos, Pichu Picoreja y movimientos MO."
+    ]
+  },
+  "evidence": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9_Transfer",
+  "revision": 1,
+  "status": "draft",
+  "routes": [
+    {
+      "source_format": "pk4",
+      "target_format": "pk5",
+      "lossy": true,
+      "format_mapping": null,
+      "note": {
+        "en": "One-way migration; strips held items, overwrites met location/date, and disallows HM moves and Eggs.",
+        "es": "Migración unidireccional; retira objetos equipados, sobrescribe lugar/fecha de encuentro y prohíbe MO y huevos."
+      }
+    }
+  ],
+  "license": "Official",
+  "scope": "route-specific"
+}

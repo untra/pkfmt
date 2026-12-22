@@ -1,0 +1,97 @@
+{
+  "$schema": "../../schemas/transfer-mechanism-v1.json",
+  "schema_version": 1,
+  "mechanism_id": "pkhex",
+  "category": "unofficial",
+  "scope": "universal",
+  "medium": "software",
+  "icon": "save-editor",
+  "license": "GPL-3.0",
+  "name": {
+    "en": "PKHeX Save & Record Editor",
+    "es": "Editor de partidas y registros PKHeX"
+  },
+  "short_label": {
+    "en": "PKHeX",
+    "es": "PKHeX"
+  },
+  "summary": {
+    "en": "Open-source desktop save editor supporting offline export, import, and unofficial cross-generation conversion across pk1–pk5 (including bridging the Gen 2 → Gen 3 cutoff).",
+    "es": "Editor de partidas de escritorio de código abierto para exportar, importar y convertir registros entre pk1–pk5 sin conexión (incluido el salto no oficial de 2.ª → 3.ª gen.)."
+  },
+  "description": {
+    "en": [
+      "PKHeX reads and writes raw save files and standalone .pk1–.pk5 records offline, allowing players with cartridge dumpers or emulators to move Pokémon freely within or across generations.",
+      "Notably, PKHeX provides an unofficial community bridge across the famous Gen 2 → Gen 3 hardware divide (pk2 → pk3) by synthesizing a PID/SID, scaling 4-bit DVs to 5-bit IVs, resetting EVs, and transcoding GSC text to Gen 3 encoding."
+    ],
+    "es": [
+      "PKHeX lee y escribe partidas guardadas y registros independientes .pk1–.pk5 sin conexión, permitiendo a usuarios con volcadores de cartuchos o emuladores mover Pokémon entre generaciones.",
+      "En particular, PKHeX ofrece un puente comunitario no oficial sobre la famosa brecha de hardware entre 2.ª y 3.ª gen. (pk2 → pk3) sintetizando PID/SID, escalando VD a IV, reiniciando PE y convirtiendo el texto."
+    ]
+  },
+  "requirements": {
+    "en": [
+      "Desktop computer running PKHeX",
+      "Extracted source and destination save files (via cartridge dumper, homebrew, or emulator)"
+    ],
+    "es": [
+      "Ordenador con PKHeX instalado",
+      "Partidas de origen y destino extraídas (mediante volcador de cartuchos, homebrew o emulador)"
+    ]
+  },
+  "limitations": {
+    "en": [
+      "Unofficial software conversion; records bridged across pk2 → pk3 or downgraded across generations are not legally obtainable via retail hardware.",
+      "Custom ROM hack formats (newbox, pk3e) are not natively supported by upstream PKHeX without specialized forks or converters."
+    ],
+    "es": [
+      "Conversión por software no oficial; los registros convertidos de pk2 → pk3 o degradados entre generaciones no son obtenibles en hardware oficial.",
+      "Los formatos propios de ROM hacks (newbox, pk3e) no cuentan con soporte nativo en PKHeX sin bifurcaciones o conversores específicos."
+    ]
+  },
+  "evidence": "https://github.com/kwsch/PKHeX",
+  "revision": 1,
+  "status": "draft",
+  "routes": [
+    {
+      "source_format": "pk1",
+      "target_format": "pk2",
+      "lossy": false,
+      "format_mapping": null,
+      "note": {
+        "en": "Offline Time Capsule-equivalent conversion from pk1 to pk2.",
+        "es": "Conversión sin conexión equivalente a Cápsula del Tiempo de pk1 a pk2."
+      }
+    },
+    {
+      "source_format": "pk2",
+      "target_format": "pk3",
+      "lossy": true,
+      "format_mapping": null,
+      "note": {
+        "en": "Unofficial community bridge across the Gen 2 → Gen 3 hardware divide; synthesizes PID/SID and scales DVs to IVs.",
+        "es": "Puente comunitario no oficial sobre la brecha 2.ª → 3.ª gen.; sintetiza PID/SID y escala VD a IV."
+      }
+    },
+    {
+      "source_format": "pk3",
+      "target_format": "pk4",
+      "lossy": true,
+      "format_mapping": null,
+      "note": {
+        "en": "Offline Pal Park-equivalent conversion from pk3 to pk4.",
+        "es": "Conversión sin conexión equivalente a Parque Compi de pk3 a pk4."
+      }
+    },
+    {
+      "source_format": "pk4",
+      "target_format": "pk5",
+      "lossy": true,
+      "format_mapping": null,
+      "note": {
+        "en": "Offline Poké Transfer-equivalent conversion from pk4 to pk5.",
+        "es": "Conversión sin conexión equivalente a Pokétransfer de pk4 a pk5."
+      }
+    }
+  ]
+}

@@ -2,7 +2,7 @@ title: pkfmt
 url: https://untra.github.io
 baseurl: /pkfmt
 plugins: [jekyll-polyglot]
-languages: [en, es]
+languages: [en, es, fr, ja]
 default_lang: en
 lang_from_path: true
 parallel_localization: false

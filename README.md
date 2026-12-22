@@ -1,6 +1,6 @@
 # pkfmt
 
-Community documentation of Pokémon records and transfers. English and Spanish pages share one catalog. All layouts and the direct variant comparison are drafts. Existing Polished Crystal mappings have passed catalog validation. They are not independent gameplay or legality certifications.
+Community documentation of Pokémon records and transfers. English, Spanish, French and Japanese pages share one catalog. All layouts and the direct variant comparison are drafts. Existing Polished Crystal mappings have passed catalog validation. They are not independent gameplay or legality certifications.
 
 ## Build / Compilar
 
@@ -17,7 +17,7 @@ Use Python 3.11, Node.js 22 and Ruby with Bundler. Run from the repository root.
     python -m tools.check
     bundle exec jekyll serve
 
-Open /pkfmt/ or /pkfmt/es/. Choose GitHub Actions as the Pages source. Tags beginning with v publish preview archives. The lock file pins the ZIP and its offline Flipper subset. Data and schemas retain their original directory relationships for compatibility.
+Open `/pkfmt/` (English), `/pkfmt/es/`, `/pkfmt/fr/` or `/pkfmt/ja/`. Restart Jekyll after changing the configured languages. Choose GitHub Actions as the Pages source. Tags beginning with v publish preview archives. The lock file pins the ZIP and its offline Flipper subset. Data and schemas retain their original directory relationships for compatibility.
 
 ## Sources and licensing
 
@@ -71,7 +71,7 @@ A standalone diagram links to existing anchors such as `#ref-pokemon_box_entry-i
 
 The browser loads the local Graphviz bundle on first use. The resolver handles fixed sequences, literal sizes and repetition counts, and arguments bound to integer parameters. Runtime expressions are shown as unknown. Cycles, missing types and oversized diagrams produce an error with a source link. Computed instances consume no space and stay out of the diagram.
 
-Run `npm run build` after editing diagram modules. Run `npm test` after the Python build. With Chrome installed, run `node tools/diagram/browser.mjs` after the Jekyll build to test both languages against the local site.
+Run `npm run build` after editing diagram modules. Run `npm test` after the Python build. With Chrome installed, run `node tools/diagram/browser.mjs` after the Jekyll build to test all four languages against the local site.
 
 ### Official record structures
 

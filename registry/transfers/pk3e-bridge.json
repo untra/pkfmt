@@ -1,0 +1,76 @@
+{
+  "$schema": "../../schemas/transfer-mechanism-v1.json",
+  "schema_version": 1,
+  "mechanism_id": "pk3e-bridge",
+  "category": "unofficial",
+  "medium": "software",
+  "name": {
+    "en": "pokeemerald-expansion Record Converter",
+    "es": "Conversor de registros pokeemerald-expansion"
+  },
+  "short_label": {
+    "en": "PK3E Bridge",
+    "es": "Puente PK3E"
+  },
+  "summary": {
+    "en": "Offline bitfield repacker converting decoded 80/100-byte pokeemerald-expansion (pk3e) records to vanilla Gen 3 Emerald (.pk3) or between expansion hacks.",
+    "es": "Reempaquetador de bits sin conexión para convertir registros pokeemerald-expansion (pk3e) de 80/100 bytes a Esmeralda (.pk3) o entre hacks basados en la expansión."
+  },
+  "description": {
+    "en": [
+      "Because pokeemerald-expansion repacks all four 12-byte BoxPokemon substructs and header bitfields while keeping the 80/100-byte Gen 3 envelope, vanilla Gen 3 tools and link cables will misread species, moves, items, Poké Balls, and ability bits unless explicitly unpacked.",
+      "Using the pk3e--pk3 format mapping, a converter decrypts the 48-byte secure block (otId ^ personality), unshuffles substructs by (personality % 24), unpacks 11-bit species/moves, 10-bit items, 6-bit Poké Balls, and 2-bit ability slots, drops Gen 4–9 expansion fields (Tera Type, Dynamax, Hyper Training, mints), and re-packs a valid vanilla pk3 checksum."
+    ],
+    "es": [
+      "Como pokeemerald-expansion reempaqueta las cuatro subestructuras de 12 bytes y los bits de cabecera manteniendo el tamaño de 80/100 bytes, las herramientas y cables de 3.ª gen. leen mal especies, movimientos, objetos, Poké Balls y habilidades sin desempaquetarlos.",
+      "Con la correspondencia pk3e--pk3, un conversor descifra el bloque de 48 bytes (otId ^ personality), deshace la permutación (personality % 24), desempaqueta especies/movimientos de 11 bits, objetos de 10 bits, Poké Balls de 6 bits y habilidades de 2 bits, descarta campos exclusivos de 4.ª–9.ª gen. y recalcula la suma de control pk3."
+    ]
+  },
+  "requirements": {
+    "en": [
+      "Extracted pokeemerald-expansion save file or decoded 80/100-byte pk3e record",
+      "ROM hack species/moves/items catalog matching the hack's compiled constants"
+    ],
+    "es": [
+      "Partida extraída de pokeemerald-expansion o registro pk3e decodificado de 80/100 bytes",
+      "Catálogo de especies/movimientos/objetos acorde a las constantes compiladas del ROM hack"
+    ]
+  },
+  "limitations": {
+    "en": [
+      "Unofficial offline conversion; Gen 4–9 species, regional forms, moves, items, hidden abilities, Tera Type, Dynamax/Gigantamax, Hyper Training, and nickname characters 11–12 cannot be represented in vanilla pk3.",
+      "Individual pokeemerald-expansion hacks may further customize struct bit widths (checked at compile time by sBoxPokemonConstantsFit in src/pokemon.c)."
+    ],
+    "es": [
+      "Conversión no oficial sin conexión; especies de 4.ª–9.ª gen., formas regionales, movimientos, objetos, habilidades ocultas, Teratipo, Dinamax/Gigamax, Entrenamiento Extremo y caracteres 11–12 del mote no caben en pk3.",
+      "Cada ROM hack basado en pokeemerald-expansion puede modificar anchos de bits (verificados en compilación por sBoxPokemonConstantsFit en src/pokemon.c)."
+    ]
+  },
+  "evidence": "https://github.com/rh-hideout/pokeemerald-expansion/blob/master/include/pokemon.h",
+  "revision": 1,
+  "status": "draft",
+  "routes": [
+    {
+      "source_format": "pk3e",
+      "target_format": "pk3e",
+      "lossy": false,
+      "format_mapping": null,
+      "note": {
+        "en": "Lossless exchange between builds sharing the same pokeemerald-expansion struct layout and ID catalogs.",
+        "es": "Intercambio sin pérdida entre compilaciones con la misma estructura de pokeemerald-expansion y los mismos catálogos."
+      }
+    },
+    {
+      "source_format": "pk3e",
+      "target_format": "pk3",
+      "lossy": true,
+      "format_mapping": "pk3e--pk3",
+      "note": {
+        "en": "Unpacks repacked bitfields into vanilla Emerald (.pk3); drops Gen 4–9 expansion mechanics and truncates 12-char nicknames to 10.",
+        "es": "Desempaqueta los campos de bits hacia Esmeralda (.pk3); descarta mecánicas de 4.ª–9.ª gen. y trunca motes de 12 a 10 caracteres."
+      }
+    }
+  ],
+  "license": "MIT",
+  "scope": "route-specific"
+}
