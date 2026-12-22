@@ -1,5 +1,8 @@
 {
+  "$schema": "../../schemas/layout-v2.json",
   "name": "Red / Blue",
+  "category": "official",
+  "format_version": "1",
   "stored": 33,
   "party": 44,
   "evidence": "https://github.com/pret/pokered/blob/master/macros/ram.asm",

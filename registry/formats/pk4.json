@@ -1,5 +1,8 @@
 {
+  "$schema": "../../schemas/layout-v2.json",
   "name": "HeartGold / SoulSilver",
+  "category": "official",
+  "format_version": "1",
   "stored": 136,
   "party": 236,
   "evidence": "https://github.com/kwsch/PKHeX/blob/74b88906e935e4a52d6d9243b8e373056409c738/PKHeX.Core/Saves/SAV4HGSS.cs",

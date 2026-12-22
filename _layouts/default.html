@@ -5,50 +5,119 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{{ page.title }} · pkfmt</title>
 {% I18n_Headers %}
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/css-pokemon-gameboy.css">
 <link rel="stylesheet" href="{{ site.baseurl }}/assets/style.css">
 <script defer src="{{ site.baseurl }}/assets/site.js"></script>
 </head>
 <body data-root="{{ site.baseurl }}">
-<header><a class="brand" href="{{ site.baseurl }}/">◉ pkfmt</a>
-<nav>{% for item in t.nav %}<a href="{{ site.baseurl }}/{{item[0]}}/" {% if page.section == item[0] %}aria-current="page"{% endif %}>{{item[1]}}</a>{% endfor %}</nav>
-<a id="switch" {% static_href %}href="{{ site.baseurl }}{% if lang == 'en' %}/es{% endif %}{{ page.permalink }}"{% endstatic_href %}>{{t.switch}}</a></header>
+<div class="wrapper">
+<header class="site-header framed no-hd neutral">
+  <a class="brand" href="{{ site.baseurl }}/"><span class="brand-mark" aria-hidden="true">◉</span>pkfmt</a>
+  <nav class="site-nav" aria-label="Main">{% for item in t.nav %}<a class="button" href="{{ site.baseurl }}/{{item[0]}}/" {% if page.section == item[0] %}aria-current="page"{% endif %}>{{item[1]}}</a>{% endfor %}</nav>
+  <a id="switch" class="button lang-switch" {% static_href %}href="{{ site.baseurl }}{% if lang == 'en' %}/es{% endif %}{{ page.permalink }}"{% endstatic_href %}>{{t.switch}}</a>
+</header>
 <main>
-<small>PKFMT &nbsp; / &nbsp; {{ d.version }}</small>
-<h1>{{page.title}}</h1>
+<div class="page-head stats">
+  <small class="kicker">PKFMT / {{ d.version }}</small>
+  <h1>{{page.title}}</h1>
+</div>
+{% if page.section == 'home' %}
+<section class="hero framed neutral">
 {{content}}
-{% if page.section == 'formats' or page.section == 'home' %}
-<div class="cards">{% for pair in d.layouts %}<a href="{{site.baseurl}}/formats/{{pair[0]}}/"><small>{{pair[0]}} ↗</small><strong>{{pair[1].name}}</strong>{{pair[1].stored}} / {{pair[1].party}} B</a>{% endfor %}</div>
+</section>
+<h2 class="section-title">{{t.official_formats}}</h2>
+<div class="cards">{% for id in d.official_formats %}{% assign f = d.layouts[id] %}{% assign pct = f.stored | times: 100 | divided_by: f.party %}<a class="card framed no-hd neutral" href="{{site.baseurl}}/formats/{{id}}/"><span class="card-top"><span class="card-id">{{id}}</span><span class="card-arrow">↗</span></span><strong class="card-title">{{f.name}}</strong><span class="card-bytes">{{f.stored}} / {{f.party}} B</span><span class="card-bar progress-bar-container"><progress class="p{{pct}} primary" value="{{pct}}" max="100">{{pct}}%</progress></span></a>{% endfor %}</div>
+<h2 class="section-title">{{t.how_title}}</h2>
+<div class="pillars">
+  <article class="pillar framed no-hd neutral"><h3>{{t.pillar_format_title}}</h3><p>{{t.pillar_format_desc}}</p><a class="button" href="{{site.baseurl}}/formats/">{{t.pillar_format_cta}}</a></article>
+  <article class="pillar framed no-hd neutral"><h3>{{t.pillar_dex_title}}</h3><p>{{t.pillar_dex_desc}}</p><a class="button" href="{{site.baseurl}}/databases/">{{t.pillar_dex_cta}}</a></article>
+  <article class="pillar framed no-hd neutral"><h3>{{t.pillar_map_title}}</h3><p>{{t.pillar_map_desc}}</p><a class="button" href="{{site.baseurl}}/romhacks/">{{t.pillar_map_cta}}</a></article>
+</div>
+{% elsif page.section == 'formats' %}
+{{content}}
+<h2 class="section-title">{{t.official_formats}}</h2>
+<div class="cards">{% for id in d.official_formats %}{% assign f = d.layouts[id] %}{% assign pct = f.stored | times: 100 | divided_by: f.party %}<a class="card framed no-hd neutral" href="{{site.baseurl}}/formats/{{id}}/"><span class="card-top"><span class="card-id">{{id}} · v{{f.format_version}}</span><span class="card-arrow">↗</span></span><strong class="card-title">{{f.name}}</strong><span class="card-bytes">{{f.stored}} / {{f.party}} B</span><span class="card-bar progress-bar-container"><progress class="p{{pct}} primary" value="{{pct}}" max="100">{{pct}}%</progress></span></a>{% endfor %}</div>
+{% if d.custom_formats.size > 0 %}
+<h2 class="section-title custom">{{t.custom_formats}}</h2>
+<div class="cards">{% for id in d.custom_formats %}{% assign f = d.layouts[id] %}{% assign pct = f.stored | times: 100 | divided_by: f.party %}<a class="card card-custom framed no-hd neutral" href="{{site.baseurl}}/formats/{{id}}/"><span class="card-top"><span class="card-id">{{id}} · v{{f.format_version}}</span><span class="card-arrow">↗</span></span><strong class="card-title">{{f.name}}</strong><span class="card-bytes">{{f.stored}} / {{f.party}} B · {{f.romhack}}</span><span class="card-bar progress-bar-container"><progress class="p{{pct}} primary" value="{{pct}}" max="100">{{pct}}%</progress></span></a>{% endfor %}</div>
+{% endif %}
 {% elsif page.format %}
+{{content}}
 {% assign f = d.layouts[page.format] %}
-<p>{{t.stored}} {{f.stored}} B · {{t.party}} {{f.party}} B · {{f.byte_order}} {{f.codec}}</p>
-{% for w in f.wrappers %}<p>{{w[0]}} · {{w[1].size}} B</p>{% endfor %}
-<p>{{f.storage[lang]}}</p>
-{% for pair in f.segments %}<code>{{pair[0]}} {{pair[1] | jsonify}}</code><br>{% endfor %}
-<p><a href="{{f.evidence}}">{{t.source}}</a> · <a href="{{site.baseurl}}/registry/formats/{{page.format}}.json">JSON</a> · {{t.draft}}</p>
+<section class="meta-box framed no-hd neutral">
+  <div class="meta-row">
+    {% if f.category == 'custom' %}<span class="badge badge-custom">{{t.category_custom}}</span><span>{{t.romhack}} <code>{{f.romhack}}</code></span>{% else %}<span class="badge badge-official">{{t.category_official}}</span>{% endif %}
+    <span class="badge badge-neutral">v{{f.format_version}}</span>
+    <span>{{t.stored}} {{f.stored}} B · {{t.party}} {{f.party}} B · {{f.byte_order}} · <code>{{f.codec}}</code></span>
+  </div>
+  {% if f.romhack_versions %}<p>{{t.releases}}: {% for rel in f.romhack_versions %}<code>{{rel}}</code> {% endfor %}</p>{% endif %}
+  {% for w in f.wrappers %}<p>{{w[0]}} · {{w[1].size}} B</p>{% endfor %}
+  <p>{{f.storage[lang]}}</p>
+  {% if f.segments.size > 0 %}<div class="segments-list">{% for pair in f.segments %}<code>{{pair[0]}} {{pair[1] | jsonify}}</code>{% endfor %}</div>{% endif %}
+  <div class="meta-links"><a href="{{f.evidence}}">{{t.source}} ↗</a><a href="{{site.baseurl}}/registry/formats/{{page.format}}.json">JSON</a><a href="{{site.baseurl}}/schemas/layout-v2.json">{{t.schema_link}}</a><span>{{t.draft}}</span></div>
+</section>
 <div class="bytes">{% for field in f.fields %}<a style="flex:{{field.size}}" href="#b{{field.offset}}" title="{{field.label[lang]}}" aria-label="{{field.label[lang]}}"></a>{% endfor %}</div>
-<table><thead><tr><th>HEX</th><th>DEC</th><th>Bytes</th><th>{{t.field}}</th></tr></thead>
-{% for field in f.fields %}<tr id="b{{field.offset}}"><td data-hex="{{field.offset}}"></td><td>{{field.offset}}</td><td>{{field.size}}</td><td>{{field.label[lang]}}<br><code>{{field.id}} {{field.type}} {{field.catalog}}</code></td></tr>{% endfor %}</table>
+<div class="table-wrap"><table><thead><tr><th>HEX</th><th>DEC</th><th>Bytes</th><th>{{t.field}}</th></tr></thead>
+<tbody>{% for field in f.fields %}<tr id="b{{field.offset}}"><td data-hex="{{field.offset}}"></td><td>{{field.offset}}</td><td>{{field.size}}</td><td><span class="field-label">{{field.label[lang]}}</span><br><code>{{field.id}} {{field.type}}{% if field.catalog %} {{field.catalog}}{% endif %}</code></td></tr>{% endfor %}</tbody></table></div>
+{% if f.changelog %}
+<section class="changelog-box framed no-hd neutral">
+  <h2>{{t.changelog}}</h2>
+  <ul>{% for entry in f.changelog %}<li><strong>v{{entry.version}}</strong> — {{entry.summary[lang]}}</li>{% endfor %}</ul>
+</section>
+{% endif %}
+{% assign has_fm = false %}{% for pair in d.format_mappings %}{% if pair[1].source_format == page.format or pair[1].target_format == page.format %}{% assign has_fm = true %}{% endif %}{% endfor %}
+{% if has_fm %}
+<h2 class="section-title">{{t.format_mappings}}</h2>
+{% for pair in d.format_mappings %}{% assign m = pair[1] %}{% if m.source_format == page.format or m.target_format == page.format %}
+<h3><a href="{{site.baseurl}}/formats/{{m.source_format}}/">{{m.source_format}}</a> → <a href="{{site.baseurl}}/formats/{{m.target_format}}/">{{m.target_format}}</a> · <a href="{{site.baseurl}}/registry/format-mappings/{{pair[0]}}.json">JSON</a></h3>
+<p>{{m.summary[lang]}}</p>
+<div class="table-wrap"><table><thead><tr><th>{{t.source_fields}}</th><th>{{t.target_fields}}</th><th>{{t.mode}}</th><th>{{t.rule}}</th><th>{{t.lossy}}</th></tr></thead>
+<tbody>{% for row in m.fields %}<tr><td><code>{{row.source | join: ", "}}</code></td><td><code>{{row.target | join: ", "}}</code></td><td>{{row.mode}}{% if row.catalog %} (<code>{{row.catalog}}</code>){% endif %}</td><td><code>{{row.rule}}</code><br><span class="note-prose">{{row.notes[lang]}}</span></td><td class="{% if row.lossy %}lossy-yes{% else %}lossy-no{% endif %}">{% if row.lossy %}{{t.lossy_yes}}{% else %}{{t.lossy_no}}{% endif %}</td></tr>{% endfor %}</tbody></table></div>
+{% endif %}{% endfor %}
+{% endif %}
 {% elsif page.section == 'compare' %}
-<div class="filters">
-<label>{{t.from}}<select id="from">{% for pair in d.routes %}<option>{{pair[0]}}</option>{% endfor %}</select></label>
-<label>{{t.to}}<select id="to">{% for name in d.targets %}<option>{{name}}</option>{% endfor %}</select></label>
-<label>{{t.search}}<input id="q" type="search"></label>
-<label>{{t.action}}<select id="action"><option value="">{{t.all}}</option>{% for item in t.actions %}<option value="{{item[0]}}">{{item[1]}}</option>{% endfor %}</select></label>
+{{content}}
+<div class="filters framed no-hd neutral">
+  <label>{{t.from}}<select id="from">{% for pair in d.routes %}<option>{{pair[0]}}</option>{% endfor %}</select></label>
+  <label>{{t.to}}<select id="to">{% for name in d.targets %}<option>{{name}}</option>{% endfor %}</select></label>
+  <label>{{t.search}}<input id="q" type="search"></label>
+  <label>{{t.action}}<select id="action"><option value="">{{t.all}}</option>{% for item in t.actions %}<option value="{{item[0]}}">{{item[1]}}</option>{% endfor %}</select></label>
 </div>
 <p id="count" role="status"></p>
-<table><thead><tr><th>{{t.field}}</th><th>{{t.from}}</th><th>{{t.action}}</th><th>{{t.to}}</th></tr></thead><tbody id="results"></tbody></table>
+<div class="table-wrap"><table><thead><tr><th>{{t.field}}</th><th>{{t.from}}</th><th>{{t.action}}</th><th>{{t.to}}</th></tr></thead><tbody id="results"></tbody></table></div>
 <script type="application/json" id="config">{"routes":{{d.routes|jsonify}},"ui":{{t|jsonify}}}</script>
 {% elsif page.section == 'databases' %}
-<label>{{t.from}} <select id="profile">{% for pair in d.profiles %}<option value="{{site.baseurl}}/registry/{{pair[1].path}}">{{pair[0]}}</option>{% endfor %}</select></label>
-<label>{{t.field}} <select id="kind">{% for pair in t.kinds %}<option value="{{pair[0]}}">{{pair[1]}}</option>{% endfor %}</select></label>
-<label>{{t.search}} <input id="filter" type="search"></label>
-<a id="download">JSON</a><p role="status" id="status" data-error="{{t.error}}"></p>
-<table><thead><tr><th>ID</th><th>{{t.field}}</th><th>{{t.identity}}</th></tr></thead><tbody id="entries"></tbody></table>
+{{content}}
+<div class="filters framed no-hd neutral">
+  <label>{{t.from}}<select id="profile">{% for pair in d.profiles %}<option value="{{site.baseurl}}/registry/{{pair[1].path}}">{{pair[0]}}</option>{% endfor %}</select></label>
+  <label>{{t.field}}<select id="kind">{% for pair in t.kinds %}<option value="{{pair[0]}}">{{pair[1]}}</option>{% endfor %}</select></label>
+  <label>{{t.search}}<input id="filter" type="search"></label>
+</div>
+<div class="toolbar-meta"><span role="status" id="status" data-error="{{t.error}}"></span><a class="button" id="download">JSON</a></div>
+<div class="table-wrap"><table><thead><tr><th>ID</th><th>{{t.field}}</th><th>{{t.identity}}</th></tr></thead><tbody id="entries"></tbody></table></div>
 {% elsif page.section == 'romhacks' %}
-{% for pair in d.routes %}<h2>{{pair[0]}}</h2>{% for target in pair[1] %}<p><a href="{{site.baseurl}}/compare/?from={{pair[0]}}&to={{target[0]}}">→ {{target[0]}}</a></p>{% endfor %}{% endfor %}
+{{content}}
+<div class="hack-grid">{% for pair in d.routes %}{% assign name = pair[0] %}{% assign prof = d.profiles[name] %}<article class="hack-card framed no-hd neutral"><h2>{{name}}</h2><p class="hack-meta">{{t.format_label}}: <a href="{{site.baseurl}}/formats/{{prof.format}}/"><code>{{prof.format}}</code></a> · <a href="{{site.baseurl}}/databases/">{{t.dex_schema}}</a></p><ul class="buttons">{% for target in pair[1] %}<li><a class="button" href="{{site.baseurl}}/compare/?from={{name}}&to={{target[0]}}">→ {{target[0]}}</a></li>{% endfor %}</ul></article>{% endfor %}</div>
 {% elsif page.section == 'developers' %}
-<p><a href="{{site.baseurl}}/downloads/pkfmt.zip">pkfmt.zip</a> · <a href="{{site.baseurl}}/registry/index.json">Index</a> · <a href="{{site.baseurl}}/schemas/profile-v3.json">Profile v3</a> · <a href="{{site.baseurl}}/schemas/layout-v2.json">Layout v2</a> · <a href="{{site.baseurl}}/downloads/pkfmt.lock.json">SHA-256</a> · <a href="{{site.baseurl}}/schemas/archive.json">JSON Schema</a></p>
+{{content}}
+<nav class="dev-links framed no-hd neutral" aria-label="Registry artifacts">
+  <ul class="buttons compact">
+    <li><a class="button" href="{{site.baseurl}}/downloads/pkfmt.zip">pkfmt.zip</a></li>
+    <li><a class="button" href="{{site.baseurl}}/registry/index.json">registry/index.json</a></li>
+    <li><a class="button" href="{{site.baseurl}}/schemas/layout-v2.json">schemas/layout-v2.json</a></li>
+    <li><a class="button" href="{{site.baseurl}}/schemas/profile-v3.json">schemas/profile-v3.json</a></li>
+    <li><a class="button" href="{{site.baseurl}}/schemas/format-mapping-v1.json">schemas/format-mapping-v1.json</a></li>
+    <li><a class="button" href="{{site.baseurl}}/schemas/archive.json">schemas/archive.json</a></li>
+    <li><a class="button" href="{{site.baseurl}}/downloads/pkfmt.lock.json">pkfmt.lock.json (SHA-256)</a></li>
+  </ul>
+</nav>
+{% else %}
+{{content}}
 {% endif %}
 </main>
-<footer>{{t.footer}} · <a href="https://github.com/untra/pkfmt">GitHub ↗</a></footer>
+<footer class="site-footer">
+  <span>{{t.footer}} · <a href="https://github.com/luttje/css-pokemon-gameboy/releases/tag/v0.6.1">{{t.theme_credit}}</a></span>
+  <span class="site-footer-links"><a href="{{site.baseurl}}/credits/">{{t.credits}}</a> · <a href="https://github.com/untra/pkfmt">GitHub ↗</a></span>
+</footer>
+</div>
 </body></html>

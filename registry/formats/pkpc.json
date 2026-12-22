@@ -1,13 +1,37 @@
 {
-  "name": "Polished Crystal · Flipper",
+  "$schema": "../../schemas/layout-v2.json",
+  "name": "Polished Crystal",
+  "category": "custom",
+  "romhack": "polished-crystal",
+  "format_version": "2",
+  "romhack_versions": [
+    "3.1.1",
+    "3.2.1"
+  ],
+  "changelog": [
+    {
+      "version": "1",
+      "summary": {
+        "en": "Initial 94-byte PKPC standalone container wrapping the native 48-byte big-endian party_struct (bytes 20–67), 11-byte OT, 11-byte nickname and trailing CRC-32.",
+        "es": "Contenedor independiente PKPC inicial de 94 bytes con el registro nativo party_struct de 48 bytes en big endian (bytes 20–67), EO de 11 bytes, mote de 11 bytes y CRC-32 final."
+      }
+    },
+    {
+      "version": "2",
+      "summary": {
+        "en": "Assigns header byte 14 to export_preference_v2 while keeping the 94-byte size and embedded party_struct offsets unchanged.",
+        "es": "Asigna el byte 14 de la cabecera a export_preference_v2 manteniendo sin cambios el tamaño de 94 bytes y los desplazamientos del registro party_struct."
+      }
+    }
+  ],
   "stored": 94,
   "party": 94,
   "evidence": "https://github.com/untra/Flipper-Zero-Game-Boy-Pokemon-Trading/blob/polished-crystal/docs/pkpc-format.md",
-  "revision": 2,
+  "revision": 3,
   "status": "draft",
   "storage": {
-    "en": "Little-endian v1/v2 envelope. CRC-32 covers bytes 0–89. The embedded party record retains native byte order.",
-    "es": "Contenedor v1/v2 little endian. CRC-32 cubre los bytes 0–89. El registro de equipo conserva su orden original."
+    "en": "Standalone 94-byte little-endian v1/v2 container. CRC-32 covers bytes 0–89. Bytes 20–67 inline the native big-endian Polished Crystal party_struct (48 bytes), followed by 11-byte OT and 11-byte nickname strings. Save-internal SRAM newbox storage is separate from standalone .pkpc files.",
+    "es": "Contenedor independiente v1/v2 little endian de 94 bytes. CRC-32 cubre los bytes 0–89. Los bytes 20–67 integran el registro nativo party_struct de Polished Crystal en big endian (48 bytes), seguido del EO y el mote de 11 bytes. El almacenamiento interno newbox en SRAM es independiente de los archivos .pkpc."
   },
   "fields": [
     {
@@ -112,15 +136,181 @@
       "type": "uint"
     },
     {
-      "size": 48,
+      "size": 1,
       "offset": 20,
       "label": {
-        "en": "Party record",
-        "es": "Registro de equipo"
+        "en": "Species",
+        "es": "Especie"
       },
-      "id": "party_record",
-      "type": "record",
-      "layout": "pc"
+      "id": "species_low",
+      "type": "uint",
+      "catalog": "species_forms"
+    },
+    {
+      "size": 1,
+      "offset": 21,
+      "label": {
+        "en": "Item",
+        "es": "Objeto"
+      },
+      "id": "held_item",
+      "type": "uint",
+      "catalog": "items"
+    },
+    {
+      "size": 4,
+      "offset": 22,
+      "label": {
+        "en": "Moves",
+        "es": "Movimientos"
+      },
+      "id": "moves",
+      "type": "uint",
+      "count": 4,
+      "catalog": "moves"
+    },
+    {
+      "size": 2,
+      "offset": 26,
+      "label": {
+        "en": "OT ID",
+        "es": "ID del EO"
+      },
+      "id": "ot_id",
+      "type": "uint"
+    },
+    {
+      "size": 3,
+      "offset": 28,
+      "label": {
+        "en": "Experience",
+        "es": "Experiencia"
+      },
+      "id": "experience",
+      "type": "uint"
+    },
+    {
+      "size": 6,
+      "offset": 31,
+      "label": {
+        "en": "EVs",
+        "es": "PE"
+      },
+      "id": "evs",
+      "type": "uint",
+      "count": 6
+    },
+    {
+      "size": 3,
+      "offset": 37,
+      "label": {
+        "en": "DVs",
+        "es": "VD"
+      },
+      "id": "dvs",
+      "type": "uint"
+    },
+    {
+      "size": 1,
+      "offset": 40,
+      "label": {
+        "en": "Shiny 80 / ability 60 / nature 1F",
+        "es": "Variocolor 80 / habilidad 60 / naturaleza 1F"
+      },
+      "id": "traits",
+      "type": "uint"
+    },
+    {
+      "size": 1,
+      "offset": 41,
+      "label": {
+        "en": "Gender 80 / egg 40 / extended 20 / form 1F",
+        "es": "Sexo 80 / huevo 40 / extensión 20 / forma 1F"
+      },
+      "id": "flags",
+      "type": "uint"
+    },
+    {
+      "size": 4,
+      "offset": 42,
+      "label": {
+        "en": "PP",
+        "es": "PP"
+      },
+      "id": "pp",
+      "type": "uint",
+      "count": 4
+    },
+    {
+      "size": 1,
+      "offset": 46,
+      "label": {
+        "en": "Friendship",
+        "es": "Amistad"
+      },
+      "id": "friendship",
+      "type": "uint"
+    },
+    {
+      "size": 1,
+      "offset": 47,
+      "label": {
+        "en": "Pokérus",
+        "es": "Pokérus"
+      },
+      "id": "pok_rus",
+      "type": "uint"
+    },
+    {
+      "size": 3,
+      "offset": 48,
+      "label": {
+        "en": "Encounter",
+        "es": "Encuentro"
+      },
+      "id": "encounter",
+      "type": "bytes"
+    },
+    {
+      "size": 1,
+      "offset": 51,
+      "label": {
+        "en": "Level",
+        "es": "Nivel"
+      },
+      "id": "level",
+      "type": "uint"
+    },
+    {
+      "size": 2,
+      "offset": 52,
+      "label": {
+        "en": "Status and padding",
+        "es": "Estado y relleno"
+      },
+      "id": "status_and_padding",
+      "type": "uint"
+    },
+    {
+      "size": 2,
+      "offset": 54,
+      "label": {
+        "en": "HP",
+        "es": "PS"
+      },
+      "id": "hp",
+      "type": "uint"
+    },
+    {
+      "size": 12,
+      "offset": 56,
+      "label": {
+        "en": "Stats",
+        "es": "Estadísticas"
+      },
+      "id": "stats",
+      "type": "uint",
+      "count": 6
     },
     {
       "size": 11,
@@ -160,5 +350,68 @@
   "byte_order": "little",
   "codec": "pkpc-v1",
   "offset_basis": "decoded",
-  "segments": {}
+  "segments": {
+    "species": [
+      [
+        20,
+        0,
+        8,
+        0
+      ],
+      [
+        41,
+        5,
+        1,
+        8
+      ]
+    ],
+    "form": [
+      [
+        41,
+        0,
+        5,
+        0
+      ]
+    ],
+    "ability_slot": [
+      [
+        40,
+        5,
+        2,
+        0
+      ]
+    ],
+    "nature": [
+      [
+        40,
+        0,
+        5,
+        0
+      ]
+    ],
+    "shiny": [
+      [
+        40,
+        7,
+        1,
+        0
+      ]
+    ],
+    "gender": [
+      [
+        41,
+        7,
+        1,
+        0
+      ]
+    ],
+    "egg": [
+      [
+        41,
+        6,
+        1,
+        0
+      ]
+    ]
+  }
 }

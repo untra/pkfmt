@@ -7,6 +7,7 @@ from jsonschema import validate
 from tools.romhack.pack import _decode
 
 ROOT = Path(__file__).resolve().parents[2]
+OFFICIAL_FORMATS = ('pk1', 'pk2', 'pk3', 'pk4', 'pk5')
 KINDS = ('species_forms', 'moves', 'items', 'abilities', 'balls', 'locations')
 LOSS = {'drop', 'replace', 'collapse', 'fallback', 'synthesize'}
 
@@ -53,6 +54,59 @@ def layout(doc):
             raise ValueError(name)
 
 
+def validate_registry_formats(layouts):
+    official = [k for k, v in layouts.items() if v['category'] == 'official']
+    if set(official) != set(OFFICIAL_FORMATS):
+        raise ValueError(f'official formats must be {OFFICIAL_FORMATS}, got {tuple(sorted(official))}')
+    owners = {}
+    for fmt_id, doc in layouts.items():
+        if doc['format_id'] != fmt_id:
+            raise ValueError(f'{fmt_id}: format_id mismatch {doc["format_id"]!r}')
+        if doc['category'] == 'custom':
+            owner = doc['romhack']
+            if owner in owners:
+                raise ValueError(f'duplicate custom format for romhack {owner}: {owners[owner]}, {fmt_id}')
+            owners[owner] = fmt_id
+
+
+def validate_format_mapping(doc, layouts):
+    validate(doc, read(ROOT / 'schemas/format-mapping-v1.json'))
+    src_id, dst_id = doc['source_format'], doc['target_format']
+    if doc['mapping_id'] != f'{src_id}--{dst_id}':
+        raise ValueError(f'mapping_id mismatch: {doc["mapping_id"]}')
+    if src_id not in layouts or dst_id not in layouts:
+        raise ValueError(f'unknown format in mapping {doc["mapping_id"]}')
+    src_fmt, dst_fmt = layouts[src_id], layouts[dst_id]
+    if src_fmt['format_version'] != doc['source_format_version']:
+        raise ValueError(f'{doc["mapping_id"]}: source_format_version mismatch')
+    if dst_fmt['format_version'] != doc['target_format_version']:
+        raise ValueError(f'{doc["mapping_id"]}: target_format_version mismatch')
+    src_keys = {f['id'] for f in src_fmt['fields']} | set(src_fmt['segments'])
+    dst_keys = {f['id'] for f in dst_fmt['fields']} | set(dst_fmt['segments'])
+    for row in doc['fields']:
+        for name in row['source']:
+            if name not in src_keys:
+                raise ValueError(f'{doc["mapping_id"]}: unknown source field {name!r}')
+        for name in row['target']:
+            if name not in dst_keys:
+                raise ValueError(f'{doc["mapping_id"]}: unknown target field {name!r}')
+
+
+def check_romhack_targets(profile, profiles):
+    if profile['kind'] != 'romhack':
+        return
+    official_targets = [
+        target for target in profile['translations']
+        if target in profiles
+        and profiles[target].get('kind') == 'official'
+        and profiles[target].get('format') in OFFICIAL_FORMATS
+    ]
+    if not official_targets:
+        raise ValueError(
+            f'{profile["profile_id"]}: romhack profile must map to at least one official .pkx profile'
+        )
+
+
 def unpack_segments(doc, data):
     layout(doc)
     if len(data) not in (doc['stored'], doc['party']):
@@ -69,8 +123,14 @@ def resolve(raw, profiles, layouts, stack=()):
     fmt = raw['format']
     if isinstance(fmt, dict):
         layout(fmt)
+        if raw['kind'] == 'romhack' and fmt['category'] == 'custom' and fmt['romhack'] != raw['romhack']:
+            raise ValueError('custom format romhack mismatch')
     elif fmt not in layouts:
         raise ValueError('unknown layout ' + fmt)
+    elif isinstance(layouts[fmt], dict):
+        fmt_doc = layouts[fmt]
+        if raw['kind'] == 'romhack' and fmt_doc.get('category') == 'custom' and fmt_doc.get('romhack') != raw['romhack']:
+            raise ValueError('custom format romhack mismatch')
     tables = {}
     if 'base' in raw:
         pin = raw['base']

@@ -45,7 +45,7 @@ def extract(root, profile):
         names = re.findall(r'li "([^"]+)"', source("data/items/names.asm"))
         catalogs["items"] = {str(i): dict(id=i, name=name) for i, name in enumerate(names, 1)
                              if i < 256 and name not in ("TERU-SAMA", "?")}
-    doc = dict(schema_version=3, profile_id=profile, revision=1, format=profile[:3],
+    doc = dict(schema_version=3, profile_id=profile, kind="official", revision=1, format=profile[:3],
                provenance=f"https://github.com/untra/{repo}/tree/{revision}",
                catalogs=catalogs, translations={})
     Path(f"registry/profiles/{profile}.json").write_text(json.dumps(doc, indent=2) + "\n")

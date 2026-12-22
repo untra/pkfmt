@@ -1,6 +1,7 @@
 {
   "schema_version": 3,
   "profile_id": "pk2-crystal",
+  "kind": "official",
   "revision": 1,
   "format": "pk2",
   "provenance": "https://github.com/untra/pokecrystal/tree/d138ed1bd4db80cf8caa549878600448fedf674e",

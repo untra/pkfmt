@@ -1,6 +1,7 @@
 {
   "schema_version": 3,
   "profile_id": "pk1-rb",
+  "kind": "official",
   "revision": 1,
   "format": "pk1",
   "provenance": "https://github.com/untra/pokered/tree/bf7ecb0c34cb6de46fb7c1ffc4ddd1d6cacce7d8",

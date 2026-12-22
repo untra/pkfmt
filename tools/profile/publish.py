@@ -1,5 +1,15 @@
 from pathlib import Path
-from tools.profile import KINDS, check_route, digest, layout, read, resolve
+from tools.profile import (
+    KINDS,
+    check_romhack_targets,
+    check_route,
+    digest,
+    layout,
+    read,
+    resolve,
+    validate_format_mapping,
+    validate_registry_formats,
+)
 
 PC = Path('data/polished-crystal')
 
@@ -21,8 +31,8 @@ def retail(path):
                 row['available'] = data['id']==0 or data['usable']
             rows[key] = row
         tables[kind] = rows
-    return dict(profile_id=m['catalog_id'], schema_version=3, revision=m['revision'], format=m['format'],
-                provenance=str(path), catalogs=tables, translations={})
+    return dict(profile_id=m['catalog_id'], kind='official', schema_version=3, revision=m['revision'],
+                format=m['format'], provenance=str(path), catalogs=tables, translations={})
 
 
 def rule(data):
@@ -68,14 +78,29 @@ def polished(m, profiles):
                 rules[kind] = {k:rule(r) for k,r in rows.items()}
         routes[target] = dict(target_sha256=digest(profiles[target]['catalogs']),identity=False,
                               rules=rules,by_species=slots,policy=read(PC/d['policy']))
-    return dict(profile_id=m['pack_id'], format='pkpc', schema_version=3, revision=m['pack_revision'],
-                catalogs=tables, provenance=m['source']['provenance']['revision'], translations=routes)
+    return dict(profile_id=m['pack_id'], kind='romhack', romhack=m['source']['hack_id'], format='pkpc',
+                schema_version=3, revision=m['pack_revision'], catalogs=tables,
+                provenance=m['source']['provenance']['revision'], translations=routes)
+
+
+def load_format_mappings(layouts):
+    mappings = {}
+    root = Path('registry/format-mappings')
+    if root.is_dir():
+        for path in sorted(root.glob('*.json')):
+            doc = read(path)
+            if path.stem != doc.get('mapping_id'):
+                raise ValueError(f'{path}: filename does not match mapping_id')
+            validate_format_mapping(doc, layouts)
+            mappings[path.stem] = doc
+    return mappings
 
 
 def publish(layouts, packs, write):
     for doc in layouts.values():
-        if doc.get('schema_version') == 2:
-            layout(doc)
+        layout(doc)
+    validate_registry_formats(layouts)
+    format_mappings = load_format_mappings(layouts)
     profiles = {}
     def add(doc):
         key = doc['profile_id']
@@ -91,14 +116,30 @@ def publish(layouts, packs, write):
     resolved = {k:resolve(v, profiles, layouts) for k,v in profiles.items()}
     index = {}
     for key, profile in resolved.items():
+        check_romhack_targets(profile, resolved)
+        src_fmt = profile['format'] if isinstance(profile['format'], str) else profile['format']['format_id']
         for target, route in profile['translations'].items():
             check_route(profile, resolved[target], route)
+            dst_fmt = resolved[target]['format']
+            dst_fmt = dst_fmt if isinstance(dst_fmt, str) else dst_fmt['format_id']
+            if src_fmt != dst_fmt and src_fmt in layouts and dst_fmt in layouts:
+                pair = f'{src_fmt}--{dst_fmt}'
+                if pair not in format_mappings:
+                    raise ValueError(f'{key} -> {target}: missing format mapping {pair}')
         path = Path('registry/generated')/(key+'.json')
         if 'base' in profile:
             profile['provenance'] += ' | base ' + profile['base']['profile_id'] + '@' + profile['base']['sha256']
             profile.pop('base')
         write(path, profile)
-        index[key] = dict(path='generated/'+path.name, sha256=digest(profile),
-                          database_sha256=digest(profile['catalogs']), targets=sorted(profile['translations']))
-    write(Path('registry/index.json'),dict(profiles=index,formats={k:f'formats/{k}.json' for k in layouts}))
-    return index
+        entry = dict(path='generated/'+path.name, kind=profile['kind'], format=src_fmt,
+                     sha256=digest(profile), database_sha256=digest(profile['catalogs']),
+                     targets=sorted(profile['translations']))
+        if 'romhack' in profile:
+            entry['romhack'] = profile['romhack']
+        index[key] = entry
+    write(Path('registry/index.json'), dict(
+        profiles=index,
+        formats={k: f'formats/{k}.json' for k in layouts},
+        format_mappings={k: f'format-mappings/{k}.json' for k in format_mappings},
+    ))
+    return index, format_mappings

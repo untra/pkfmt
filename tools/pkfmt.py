@@ -9,7 +9,7 @@ from urllib.request import build_opener, HTTPRedirectHandler
 from urllib.parse import urlsplit
 
 from jsonschema import validate, ValidationError
-from tools.profile import ROOT, read, digest, resolve, assess, check_route
+from tools.profile import ROOT, read, digest, resolve, assess, check_route, check_romhack_targets
 from tools.romhack.pack import _decode
 
 LIMIT = 8 * 1024 * 1024
@@ -69,6 +69,7 @@ def run(args):
 
     src = profile(args.profile)
     if args.command == 'validate':
+        check_romhack_targets(src, profiles)
         for key, route in src['translations'].items():
             check_route(src, profiles[key], route)
         return dict(profile_id=src['profile_id'], database_sha256=digest(src['catalogs']))

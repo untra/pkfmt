@@ -3,7 +3,7 @@ import json
 import zipfile
 from pathlib import Path
 
-from jsonschema import Draft202012Validator
+from tools.profile import OFFICIAL_FORMATS, layout as validate_layout, validate_registry_formats
 from tools.romhack.pack import load_pack, _decode
 
 PACKS = Path("data/polished-crystal")
@@ -21,21 +21,20 @@ def write(path, obj):
 
 
 def layouts():
-    schema = read(Path('schemas/layout.json'))
-    validator = Draft202012Validator(schema)
-    result = {}
+    expected_schema = Path('schemas/layout-v2.json').resolve()
+    loaded = {}
     for path in sorted(Path('registry/formats').glob('*.json')):
         doc = read(path)
-        validator.validate(doc)
-        position = 0
-        for field in doc['fields']:
-            if field['offset'] != position:
-                raise ValueError(f'{path}: gap or overlap at {position}')
-            position += field['size']
-        if position != doc['party'] or doc['stored'] > position:
-            raise ValueError(path)
-        result[path.stem] = doc
-    return result
+        schema_ref = doc.get('$schema')
+        if not isinstance(schema_ref, str) or (path.parent / schema_ref).resolve() != expected_schema:
+            raise ValueError(f'{path}: $schema must resolve to schemas/layout-v2.json')
+        validate_layout(doc)
+        loaded[path.stem] = doc
+    validate_registry_formats(loaded)
+    ordered = {k: loaded[k] for k in OFFICIAL_FORMATS}
+    for k in sorted(k for k in loaded if k not in ordered):
+        ordered[k] = loaded[k]
+    return ordered
 
 
 def catalogs(manifest):
@@ -115,7 +114,8 @@ def main():
     write(OUT/'variants.json',rows)
     from tools.profile.publish import publish
     from tools.profile import assess
-    profiles = publish(layouts(), packs, write)
+    all_layouts = layouts()
+    profiles, format_mappings = publish(all_layouts, packs, write)
     for key, spec in profiles.items():
         if key in routes or not spec['targets']:
             continue
@@ -134,8 +134,16 @@ def main():
             routes[key][target] = filename
             write(OUT/filename,rows)
     write(OUT/'routes.json',routes)
-    write(Path('_data/generated.json'),dict(layouts=layouts(),routes=routes,version=VERSION,profiles=profiles,
-        targets=sorted({dest for row in routes.values() for dest in row})))
+    write(Path('_data/generated.json'), dict(
+        layouts=all_layouts,
+        official_formats=list(OFFICIAL_FORMATS),
+        custom_formats=[k for k, v in all_layouts.items() if v['category'] == 'custom'],
+        format_mappings=format_mappings,
+        routes=routes,
+        version=VERSION,
+        profiles=profiles,
+        targets=sorted({dest for row in routes.values() for dest in row}),
+    ))
     load_pack(Path('examples/romhack-pack/manifest.json'))
     bundle(profiles)
 

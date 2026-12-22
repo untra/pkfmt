@@ -1,5 +1,8 @@
 {
+  "$schema": "../../schemas/layout-v2.json",
   "name": "Emerald",
+  "category": "official",
+  "format_version": "1",
   "stored": 80,
   "party": 100,
   "evidence": "https://github.com/pret/pokeemerald/blob/master/include/pokemon.h",

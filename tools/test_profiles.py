@@ -4,7 +4,19 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from types import SimpleNamespace
 
-from tools.profile import read, assess, resolve, unpack_segments, digest
+from jsonschema import ValidationError
+from tools.profile import (
+    OFFICIAL_FORMATS,
+    read,
+    assess,
+    resolve,
+    unpack_segments,
+    digest,
+    layout,
+    check_romhack_targets,
+    validate_registry_formats,
+    validate_format_mapping,
+)
 from tools.pkfmt import run, recover
 
 INDEX = read(Path('registry/index.json'))
@@ -15,15 +27,86 @@ def profile(key):
     return read(Path('registry') / INDEX['profiles'][key]['path'])
 
 
+def synthetic_pk3_pair():
+    base = profile('pk3-emerald')
+    base_sha = digest(base)
+    base_db = digest(base['catalogs'])
+    bulba = copy.deepcopy(base['catalogs']['species_forms']['1:0'])
+    char = copy.deepcopy(base['catalogs']['species_forms']['4:0'])
+    squirt = copy.deepcopy(base['catalogs']['species_forms']['7:0'])
+
+    a_raw = {
+        'schema_version': 3,
+        'profile_id': 'synth-a',
+        'kind': 'romhack',
+        'romhack': 'synth-a',
+        'revision': 1,
+        'format': 'pk3',
+        'provenance': 'Synthetic unit test',
+        'base': {'profile_id': 'pk3-emerald', 'sha256': base_sha},
+        'catalogs': {
+            'species_forms': {
+                '1:0': dict(bulba, id=4, internal_id=4),
+                '4:0': dict(char, id=1, internal_id=1),
+            },
+        },
+        'translations': {
+            'pk3-emerald': {'identity': True, 'target_sha256': base_db, 'rules': {}},
+        },
+    }
+    b_raw = {
+        'schema_version': 3,
+        'profile_id': 'synth-b',
+        'kind': 'romhack',
+        'romhack': 'synth-b',
+        'revision': 1,
+        'format': 'pk3',
+        'provenance': 'Synthetic unit test',
+        'base': {'profile_id': 'pk3-emerald', 'sha256': base_sha},
+        'catalogs': {
+            'species_forms': {
+                '1:0': dict(bulba, id=7, internal_id=7),
+                '7:0': dict(squirt, id=1, internal_id=1),
+            },
+        },
+        'translations': {
+            'pk3-emerald': {'identity': True, 'target_sha256': base_db, 'rules': {}},
+        },
+    }
+    a = resolve(a_raw, {'pk3-emerald': base}, INDEX['formats'])
+    b = resolve(b_raw, {'pk3-emerald': base}, INDEX['formats'])
+    a['translations']['synth-b'] = {'identity': True, 'target_sha256': digest(b['catalogs']), 'rules': {}}
+    b['translations']['synth-a'] = {'identity': True, 'target_sha256': digest(a['catalogs']), 'rules': {}}
+    return a_raw, a, b, base
+
+
 class Profiles(unittest.TestCase):
     def test_published(self):
-        self.assertTrue({"example-leaf", "pk1-rb", PC} <= INDEX["profiles"].keys())
+        self.assertTrue({'pk1-rb', 'pk2-crystal', 'pk3-emerald', 'pk4-hgss', 'pk5-b2w2', PC} <= INDEX['profiles'].keys())
+        for removed in ('example-leaf', 'example-river'):
+            self.assertNotIn(removed, INDEX['profiles'])
+            self.assertFalse(Path(f'registry/profiles/{removed}.json').exists())
+            self.assertFalse(Path(f'registry/generated/{removed}.json').exists())
+        self.assertFalse(Path('fixtures/leaf.json').exists())
         for key, entry in INDEX['profiles'].items():
             self.assertEqual(digest(profile(key)), entry['sha256'])
+        expected_schema = Path('schemas/layout-v2.json').resolve()
+        for path in sorted(Path('registry/formats').glob('*.json')):
+            doc = read(path)
+            self.assertEqual(doc.get('$schema'), '../../schemas/layout-v2.json')
+            self.assertEqual((path.parent / doc['$schema']).resolve(), expected_schema)
         for fmt, sizes in zip(('pk1','pk2','pk3','pk4','pk5'),
                               [(33,44),(32,48),(80,100),(136,236),(136,220)]):
             doc = read(Path(f'registry/formats/{fmt}.json'))
             self.assertEqual((doc['stored'],doc['party']), sizes)
+            self.assertEqual(doc['category'], 'official')
+        self.assertEqual(sorted(INDEX['formats']), sorted((*OFFICIAL_FORMATS, 'pkpc')))
+        for removed in ('pc', 'pcbox', 'pk2-party-v1'):
+            self.assertNotIn(removed, INDEX['formats'])
+            self.assertFalse(Path(f'registry/formats/{removed}.json').exists())
+        pkpc = read(Path('registry/formats/pkpc.json'))
+        self.assertEqual((pkpc['category'], pkpc['romhack'], pkpc['format_version']), ('custom', 'polished-crystal', '2'))
+        self.assertEqual(sorted(INDEX['format_mappings']), ['pkpc--pk3', 'pkpc--pk4', 'pkpc--pk5'])
         for key,entry in INDEX['profiles'].items():
             if key.startswith('polished-crystal-'):
                 for target in entry['targets']:
@@ -31,17 +114,17 @@ class Profiles(unittest.TestCase):
         self.assertEqual(profile('pk1-rb')['catalogs']['species_forms']['1']['id'],153)
 
     def test_split(self):
-        layout = read(Path('registry/formats/pc.json'))
-        data = bytearray(48)
-        data[0], data[21] = 3, 0xa1
-        values = unpack_segments(layout, data)
+        doc = read(Path('registry/formats/pkpc.json'))
+        data = bytearray(94)
+        data[20], data[41] = 3, 0xa1
+        values = unpack_segments(doc, data)
         self.assertEqual((values['species'],values['form'],values['gender']), (259,1,1))
-        layout['segments']['form'][0][2] = 6
+        doc['segments']['form'][0][2] = 6
         with self.assertRaises(ValueError):
-            unpack_segments(layout,data)
+            unpack_segments(doc,data)
 
     def test_same_format(self):
-        a,b = profile('example-leaf'),profile('example-river')
+        _, a, b, _ = synthetic_pk3_pair()
         for src, dst, name in [(a,b,'Charmander'),(b,a,'Squirtle')]:
             result = assess(src,dst,dict(species_forms=dict(id=1)))
             self.assertEqual(result['decisions'][0]['destination']['name'],name)
@@ -63,10 +146,9 @@ class Profiles(unittest.TestCase):
         self.assertTrue(assess(src,profile('pk5-b2w2'),dict(species_forms=dict(id=291,form=1)))['refused'])
 
     def test_pins_and_ids(self):
-        a = read(Path('registry/profiles/example-leaf.json'))
-        base = profile('pk3-emerald')
+        a_raw, _, _, base = synthetic_pk3_pair()
         for invalid in ('duplicate','stale'):
-            bad = copy.deepcopy(a)
+            bad = copy.deepcopy(a_raw)
             if invalid == 'duplicate':
                 bad['catalogs']['species_forms']['1:0']['id'] = 2
             else:
@@ -75,16 +157,57 @@ class Profiles(unittest.TestCase):
                 resolve(bad,{'pk3-emerald':base},INDEX['formats'])
 
     def test_custom_layout_and_refusal(self):
-        a,b = profile('example-leaf'),profile('example-river')
+        _, a, b, base = synthetic_pk3_pair()
+        a.pop('base', None)
         a['format'] = read(Path('registry/formats/pk3.json'))
         a['format']['format_id'] = 'custom'
-        a = resolve(a, {}, INDEX['formats'])
-        a['translations']['example-river']['rules']['moves'] = {
+        a['format']['category'] = 'custom'
+        a['format']['romhack'] = 'synth-a'
+        a = resolve(a, {'pk3-emerald': base}, INDEX['formats'])
+        a['translations']['synth-b']['rules']['moves'] = {
             '1':dict(action='refuse', reason='disabled')}
         self.assertTrue(assess(a,b,dict(species_forms='1:0', moves=['1']),True)['refused'])
         b['catalogs']['moves']['1']['id'] = 9
         with self.assertRaises(ValueError):
             assess(a,b,dict(species_forms='1:0'))
+
+    def test_three_pillar_invariants(self):
+        layouts = {k: read(Path('registry') / v) for k, v in INDEX['formats'].items()}
+        validate_registry_formats(layouts)
+
+        # Duplicate custom format for the same romhack must fail
+        dup = copy.deepcopy(layouts)
+        other = copy.deepcopy(layouts['pkpc'])
+        other['format_id'] = 'pkpc-alt'
+        dup['pkpc-alt'] = other
+        with self.assertRaises(ValueError):
+            validate_registry_formats(dup)
+
+        # Custom format without romhack or official format with romhack must fail schema
+        bad_custom = copy.deepcopy(layouts['pkpc'])
+        bad_custom.pop('romhack')
+        with self.assertRaises(ValidationError):
+            layout(bad_custom)
+        bad_official = copy.deepcopy(layouts['pk3'])
+        bad_official['romhack'] = 'polished-crystal'
+        with self.assertRaises(ValidationError):
+            layout(bad_official)
+
+        # Romhack profile without any official .pkx target must fail
+        all_profiles = {k: profile(k) for k in INDEX['profiles']}
+        pc_only = copy.deepcopy(all_profiles[PC])
+        pc_only['translations'] = {}
+        with self.assertRaises(ValueError):
+            check_romhack_targets(pc_only, all_profiles)
+
+        # Format mappings must reference existing fields/segments
+        for name, rel in INDEX['format_mappings'].items():
+            doc = read(Path('registry') / rel)
+            validate_format_mapping(doc, layouts)
+        bad_map = read(Path('registry/format-mappings/pkpc--pk4.json'))
+        bad_map['fields'][0]['source'].append('nonexistent_field')
+        with self.assertRaises(ValueError):
+            validate_format_mapping(bad_map, layouts)
 
     def test_private_archive(self):
         with TemporaryDirectory() as folder:

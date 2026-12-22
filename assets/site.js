@@ -21,10 +21,12 @@ if (byId('config')) {
       if (state.action && state.action !== action) continue;
       if (!(ui.kinds[kind]+' '+key).toLowerCase().includes(state.q.trim().toLowerCase())) continue;
       const tr = document.createElement('tr');
-      for (const value of [ui.kinds[kind],key,ui.actions[action],dest == null ? '—' : JSON.stringify(dest)]) {
+      const cols = [ui.kinds[kind], key, ui.actions[action], dest == null ? '—' : JSON.stringify(dest)];
+      cols.forEach((value, index) => {
         const cell = tr.insertCell();
         cell.textContent = value;
-      }
+        if (index === 2) cell.className = 'outcome-' + action;
+      });
       fragment.append(tr);
     }
     byId('count').textContent = fragment.childElementCount;
