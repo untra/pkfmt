@@ -20,7 +20,7 @@
   "targets/3.2.x/pk3/moves.json": "aa0e2195d645ed7d7b590c9723dd2925216efec1bdd7d7fce3c757c9254af446",
   "targets/3.2.x/pk3/policy.json": "47bc207cc4185ba0375afcfc5e5f448d6cd4ef6143da534644770d4995b84d6a",
   "targets/3.2.x/pk3/species-forms.json": "5402782a855226f16c98b7ccd740308f76b98190a2b274ab54572db4afc15d02",
-  "targets/3.2.x/pk3/target.json": "8f0e1968fef929ad7f3462f734b348d1b7802361dc7da5bf982904ff89a97cbf",
+  "targets/3.2.x/pk3/target.json": "07c43576fd07ba2fd938915e124f65931930ebb4e90cac5be4fb8bb7b12ed86e",
   "targets/3.2.x/pk4/abilities.json": "8f4a7d6d37723058f7d5d004184f84514683b17b95aaaadb2c5af0c10fa626c6",
   "targets/3.2.x/pk4/balls.json": "1d786580571f3c1e6e770ef01128a64bb8883408a37be6d1481675f59850c5f7",
   "targets/3.2.x/pk4/items.json": "9900ffae7dd12af15a7c2e479deaf8fb1c01c6be5d1f666cce555ae9b37cf9b6",
@@ -28,7 +28,7 @@
   "targets/3.2.x/pk4/moves.json": "ceed75b65f2aad94693b66503c60accc823990f3eb63e665436430da25c4ea3e",
   "targets/3.2.x/pk4/policy.json": "83f400b382a200dc5465e6f186bc536a937b5e027fb83ba49b9b62d8958be0d2",
   "targets/3.2.x/pk4/species-forms.json": "81076ebc133f3b3bc400714a55ef14e7c18248c442fddfd6326fe7d3b5b402f4",
-  "targets/3.2.x/pk4/target.json": "e5187810bf8a605ef7c26482335be11597e4c22ff14b277add545166f29a1ff6",
+  "targets/3.2.x/pk4/target.json": "0a98f3ef03b2b2b44bbeec16da7facb6157657c077c820338b8276aebd032e17",
   "targets/3.2.x/pk5/abilities.json": "9217fa22813621d08e9ad0afdec04c1ecd2339cc1850c89ad5b1a60d6bff3f5a",
   "targets/3.2.x/pk5/balls.json": "1d786580571f3c1e6e770ef01128a64bb8883408a37be6d1481675f59850c5f7",
   "targets/3.2.x/pk5/items.json": "60e789bb71804a126ce1c493920af1ae92e2a823511021f1b9d9a52901889626",
@@ -36,7 +36,7 @@
   "targets/3.2.x/pk5/moves.json": "4e7f13d820967243ec3922b55fea7c5223d74a4c99341e770c8b665bee62336c",
   "targets/3.2.x/pk5/policy.json": "403b8333f0bd11a21d90f8cf311b5dad963157ebc10ee5610abbc9314a0dc081",
   "targets/3.2.x/pk5/species-forms.json": "81076ebc133f3b3bc400714a55ef14e7c18248c442fddfd6326fe7d3b5b402f4",
-  "targets/3.2.x/pk5/target.json": "8ff068f1c194f1686bda813abc7e1e8b7c0095da2a711fc2f5797da729b94c52"
+  "targets/3.2.x/pk5/target.json": "f5270d33326fe38a1beb0a6b2522a84433333c123a7f063ef1b53470f3f88195"
  },
  "outputs": {
   "pk3": "targets/3.2.x/pk3/target.json",
