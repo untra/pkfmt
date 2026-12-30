@@ -11,12 +11,18 @@ ENDIAN = {'big': 'be', 'little': 'le'}
 INTEGER_WIDTHS = (1, 2, 4, 8)
 
 
-def region(key, offset, size, en, es):
-    return dict(id=key, offset=offset, size=size, label=dict(en=en, es=es))
+def region(key, offset, size, label):
+    return dict(id=key, offset=offset, size=size, label=label)
 
 
 def example(doc):
     data = bytearray(i % 256 for i in range(doc['party']))
+    if doc['format_id'] == 'pkjl':
+        data = bytearray(doc['party'])
+        data[0:4] = bytes([1, 1, 0, 2])
+        data[24], data[32] = 30, 50
+        data[49:71] = bytes([0x50]) * 22
+        data[71:75] = bytes.fromhex('00 01 01 01')
     if doc['format_id'] == 'newbox':
         data[0], data[21] = 3, 0xa1
         checksum = 127
@@ -34,7 +40,7 @@ def example(doc):
 
 def variants(doc):
     data = example(doc)
-    regions = doc.get('regions') or [region('record', 0, len(data), 'Record', 'Registro')]
+    regions = doc.get('regions') or [region('record', 0, len(data), 'Record')]
     yield 'party' if doc['stored'] != len(data) else 'record', data, doc['fields'], regions
     if doc['stored'] != len(data):
         size = doc['stored']
@@ -45,10 +51,10 @@ def variants(doc):
         length = wrapper.get('name_length')
         if start != 3 or not length or wrapper['size'] != start + len(data) + 2 * length:
             raise ValueError(f'unsupported list wrapper {name}')
-        header = region('list_header', 0, start, 'List header', 'Cabecera de lista')
+        header = region('list_header', 0, start, 'List header')
         end = start + len(data)
-        names = [region('ot_name', end, length, 'Trainer', 'Entrenador'),
-                 region('nickname', end+length, length, 'Nickname', 'Mote')]
+        names = [region('ot_name', end, length, 'Trainer'),
+                 region('nickname', end+length, length, 'Nickname')]
         fields = [dict(header, type='bytes'), *(dict(f, offset=start+f['offset']) for f in doc['fields']),
                   *(dict(n, type='bytes') for n in names)]
         yield name, bytes([1, data[0], 255])+data+bytes(length*2), fields, [
@@ -67,7 +73,7 @@ def reference(doc, variant, data, fields, regions):
         count = field.get('count', 1)
         width = field['size']//count
         endian = ENDIAN[field.get('byte_order', order)] if width > 1 else ''
-        attr = dict(id=key, doc=field['label']['en'])
+        attr = dict(id=key, doc=field['label'])
         display = kind
         if kind in ('uint','int'):
             sign = 'u' if kind == 'uint' else 's'

@@ -39,12 +39,11 @@ nav:
   databases: Bases de datos
   compare: Comparar
   romhacks: ROM hacks
-  preservation: Preservación
   developers: Desarrollo
-  contribute: Contribuir
 from: Origen
 to: Destino
 search: Buscar
+any: Cualquiera
 all: Todos
 field: Campo
 action: Resultado
@@ -109,32 +108,14 @@ bytes: Bytes
 reference: Juego de referencia
 pages:
   compare:
+    outcomes_title: Cómo leer una transferencia
+    outcomes: >-
+      Los valores conservados mantienen su significado. Los recodificados cambian de representación. Los derivados se calculan a partir del origen y los sintetizados completan requisitos del destino. Las sustituciones, las pérdidas y los lugares alternativos requieren consentimiento expreso. Un rechazo impide la exportación incluso con consentimiento.
     title: Comparar transferencias
     intro: Busca por clave del catálogo, por ejemplo cyndaquil. Una correspondencia
       puede cambiar la codificación. Los resultados describen campos individuales
       sin garantizar la legalidad del encuentro. Las variantes requieren que coincidan
       las posiciones de habilidad.
-  contribute:
-    title: Documenta un juego
-    intro: 'Un ROM hack puede aportar hasta tres elementos:
-
-
-      1. **Formato de archivo propio (opcional, máximo uno por ROM hack)** — Registra
-      un archivo `layout-v2` en `registry/formats/` con `category: "custom"`, `romhack`
-      y `format_version`, o reutiliza un formato oficial `.pkx` (`pk1`–`pk5`).
-
-      2. **Esquema de Pokédex del ROM hack** — Define especies, movimientos, objetos,
-      habilidades, Balls y lugares mediante un perfil [profile-v3](%baseurl%/schemas/profile-v3.json)
-      o un paquete versionado `romhack-v2` (ver [el paquete de ejemplo](%baseurl%/examples/romhack-pack/manifest.json)).
-
-      3. **Correspondencias** — Aporta transformaciones `format-mapping-v1` cuando
-      cambie el formato binario y traducciones de Pokédex hacia **al menos un perfil
-      oficial `.pkx`** (y opcionalmente otros ROM hacks).
-
-
-      Envía una solicitud de cambios con versión, variante, revisión de origen, licencia,
-      pruebas sintéticas y los cuatro idiomas del sitio. No envíes ROM ni partidas
-      personales.'
   credits:
     title: Créditos
     intro: '`pkfmt` se apoya en el arte, la tipografía, la ingeniería inversa y las
@@ -147,8 +128,10 @@ pages:
 
       - **[luttje](https://github.com/luttje)** — Creador de [css-pokemon-gameboy](https://github.com/luttje/css-pokemon-gameboy/releases/tag/v0.6.1)
       (v0.6.1, [Licencia MIT](%baseurl%/LICENSE.css-pokemon-gameboy)), incluidos los
-      marcos pixelados de Game Boy Color, cursores de menú, barras de progreso y paleta
+      marcos pixelados de Game Boy Color, cursores de menú, y paleta
       que dan forma a este sitio.
+
+      - **LitRitt** — Iconos de cartuchos de Game Boy, Game Boy Advance y Nintendo DS · [Cartridge Art (Logo Alt)](https://design.litritt.com/graphics/cartridge-art) · [GPL-3.0](%baseurl%/assets/icons/cartridges/LICENSE) · [SVG](%baseurl%/assets/icons/cartridges/cartridge-art.svg)
 
       - **Cody Boisclair ([CodeMan38](https://www.zone38.net/))** — Diseñador de la
       tipografía pixelada **Press Start 2P** (SIL Open Font License 1.1).
@@ -201,7 +184,14 @@ pages:
       locales. Busca por número, clave, nombre o identidad compartida. Sin identidad
       hace falta una traducción explícita.
   developers:
-    title: Descargas del registro
+    title: Guía para desarrolladores y descargas
+    submission: >-
+      Envía una solicitud de cambios con versión, variante, revisión de origen, licencia, pruebas sintéticas y los cuatro idiomas del sitio. No envíes ROM ni partidas personales.
+    archive_title: Conserva el original
+    archive: |-
+      Un archivo `.pkfmt.json` guarda los bytes originales en Base64 y su resumen SHA-256. Guárdalo en privado junto al Pokémon exportado.
+
+      Tras exportar, usa `archive` para guardar el informe y ambos resúmenes. Usa `recover` con el archivo exportado sin modificar para restaurar el nivel, los movimientos y los demás datos originales.
   formats:
     title: Estructuras de datos
     intro: Formatos oficiales `.pkx` (`pk1`–`pk5`) junto con formatos propios versionados
@@ -211,7 +201,7 @@ pages:
   home:
     title: Conserva los Pokémon que atrapaste.
     intro: '[Compara transferencias](compare/) para saber qué cambia, qué se pierde
-      y qué transferencias se rechazan. [Conserva el original](preservation/) antes
+      y qué transferencias se rechazan. [Conserva el original](developers/#preservation) antes
       de mover un Pokémon.
 
 
@@ -221,26 +211,6 @@ pages:
       (`pk3e`)](formats/pk3e/), esquemas de Pokédex y correspondencias direccionales
       que permiten ajustar y transformar registros Pokémon entre distintos sistemas.
       [Explora los formatos](formats/), revisa [ROM hacks](romhacks/) o [compara transferencias](compare/).'
-  preservation:
-    title: Conserva el original
-    intro: 'Un archivo .pkfmt.json guarda los bytes originales en Base64 y su resumen
-      SHA-256. Guárdalo en privado junto al Pokémon exportado.
-
-
-      Cada transferencia añade los resúmenes de entrada y salida, perfil, revisión,
-      decisiones y consentimiento. Si el Pokémon cambia al jugar, revisa los cambios
-      antes de continuar. Recuperar la captura original restaura también el nivel
-      y los movimientos anteriores.
-
-
-      ## Cómo leer una transferencia
-
-
-      Los valores conservados mantienen su significado. Los recodificados cambian
-      de representación. Los derivados se calculan a partir del origen y los sintetizados
-      completan requisitos del destino. Las sustituciones, las pérdidas y los lugares
-      alternativos requieren consentimiento expreso. Un rechazo impide la exportación
-      incluso con consentimiento.'
   romhacks:
     title: Juegos modificados
     intro: 'Cada ROM hack puede definir hasta tres capas: (1) como máximo un formato
@@ -273,6 +243,9 @@ formats:
   newbox:
     title: Newbox · Polished Crystal
     name: Polished Crystal (Newbox)
+  pkjl:
+    title: PKJL · Johto Legends (Original)
+    name: Johto Legends (Original)
   pk3e:
     title: PK3E · pokeemerald-expansion
     name: pokeemerald-expansion
@@ -303,3 +276,4 @@ medium_labels:
 universal_transfers: Gestores y bóvedas multigeneración (no oficiales)
 universal_transfers_desc: Herramientas de código abierto capaces de mover Pokémon
   entre casi todas las generaciones sin conexión (haz siempre copia de seguridad).
+extensions: Extensiones de archivo

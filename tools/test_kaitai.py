@@ -101,6 +101,8 @@ class KaitaiTests(unittest.TestCase):
                     if doc['segments']:
                         for key,value in unpack_segments(doc,data).items():
                             self.assertEqual(getattr(record,key), value)
+                    if name == 'pkjl_record':
+                        self.assertEqual((record.species, record.moves), (256, [257, 0, 0, 0]))
                     if name == 'newbox_record':
                         self.assertEqual((record.species,record.form,record.gender),(259,1,1))
                         self.assertEqual(record.ot_id,0x0607)

@@ -16,38 +16,19 @@
     "en": "Official one-way Gen 3 → Gen 4 migration using the Nintendo DS / DS Lite dual GBA + DS cartridge slots.",
     "es": "Migración oficial unidireccional de 3.ª → 4.ª generación mediante la doble ranura GBA y DS de Nintendo DS / DS Lite."
   },
-  "description": {
-    "en": [
-      "Pal Park reads six boxed 80-byte pk3 Pokémon directly from an inserted Gen 3 GBA cartridge's flash save, removes them from the GBA save, and migrates them into Diamond, Pearl, Platinum, HeartGold, or SoulSilver as 136-byte pk4 records.",
-      "PID, OT IDs, IVs, EVs, moves, held items, and ribbons carry forward while met location is overwritten with Pal Park (0x0037), met level becomes current level, and text is transcoded from Gen 3 encoding to Gen 4 16-bit encoding. Famously, there is no official predecessor mechanism from pk2 to pk3."
-    ],
-    "es": [
-      "Parque Compi lee seis Pokémon de caja de 80 bytes (pk3) directamente desde el guardado flash del cartucho GBA insertado, los elimina del cartucho GBA y los migra a Diamante, Perla, Platino, HeartGold o SoulSilver como registros pk4 de 136 bytes.",
-      "PID, IDs del EO, IV, PE, movimientos, objetos y cintas se conservan, mientras que el lugar de encuentro pasa a ser Parque Compi (0x0037), el nivel de encuentro es el nivel actual y el texto se recodifica a 16 bits. Cabe destacar que no existe mecanismo oficial de pk2 a pk3."
-    ]
-  },
-  "requirements": {
-    "en": [
-      "Original Nintendo DS or Nintendo DS Lite (with Slot-2 GBA port)",
-      "Gen 3 GBA cartridge and Gen 4 DS cartridge of matching language region",
-      "Pal Park unlocked in the Gen 4 save"
-    ],
-    "es": [
-      "Nintendo DS original o Nintendo DS Lite (con ranura GBA Slot-2)",
-      "Cartucho GBA de 3.ª gen. y cartucho DS de 4.ª gen. de la misma región lingüística",
-      "Parque Compi desbloqueado en la partida de 4.ª gen."
-    ]
-  },
-  "limitations": {
-    "en": [
-      "Strictly one-way (pk3 → pk4); Pokémon cannot return to Gen 3.",
-      "Refuses Eggs and Pokémon knowing HM moves; original Gen 3 met location is replaced by Pal Park."
-    ],
-    "es": [
-      "Estrictamente unidireccional (pk3 → pk4); los Pokémon no pueden volver a 3.ª gen.",
-      "Rechaza huevos y Pokémon con movimientos MO; el lugar original de 3.ª gen. se reemplaza por Parque Compi."
-    ]
-  },
+  "description": [
+    "Pal Park reads six boxed 80-byte pk3 Pokémon directly from an inserted Gen 3 GBA cartridge's flash save, removes them from the GBA save, and migrates them into Diamond, Pearl, Platinum, HeartGold, or SoulSilver as 136-byte pk4 records.",
+    "PID, OT IDs, IVs, EVs, moves, held items, and ribbons carry forward while met location is overwritten with Pal Park (0x0037), met level becomes current level, and text is transcoded from Gen 3 encoding to Gen 4 16-bit encoding. Famously, there is no official predecessor mechanism from pk2 to pk3."
+  ],
+  "requirements": [
+    "Original Nintendo DS or Nintendo DS Lite (with Slot-2 GBA port)",
+    "Gen 3 GBA cartridge and Gen 4 DS cartridge of matching language region",
+    "Pal Park unlocked in the Gen 4 save"
+  ],
+  "limitations": [
+    "Strictly one-way (pk3 → pk4); Pokémon cannot return to Gen 3.",
+    "Refuses Eggs and Pokémon knowing HM moves; original Gen 3 met location is replaced by Pal Park."
+  ],
   "evidence": "https://bulbapedia.bulbagarden.net/wiki/Pal_Park",
   "revision": 1,
   "status": "draft",
@@ -57,12 +38,15 @@
       "target_format": "pk4",
       "lossy": true,
       "format_mapping": null,
-      "note": {
-        "en": "One-way migration; overwrites met location with Pal Park and disallows HM moves and Eggs.",
-        "es": "Migración unidireccional; sobrescribe el lugar de encuentro con Parque Compi y prohíbe MO y huevos."
-      }
+      "note": "One-way migration; overwrites met location with Pal Park and disallows HM moves and Eggs."
     }
   ],
   "license": "Official",
-  "scope": "route-specific"
+  "scope": "route-specific",
+  "links": [
+    {
+      "label": "Bulbapedia · Pal Park",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Pal_Park"
+    }
+  ]
 }

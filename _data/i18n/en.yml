@@ -38,12 +38,11 @@ nav:
   databases: Databases
   compare: Compare
   romhacks: ROM hacks
-  preservation: Preservation
   developers: Developers
-  contribute: Contribute
 from: Source
 to: Target
 search: Search
+any: Any
 all: All
 field: Field
 action: Outcome
@@ -108,31 +107,13 @@ bytes: Bytes
 reference: Reference ruleset
 pages:
   compare:
+    outcomes_title: Reading a transfer
+    outcomes: >-
+      Preserved values keep their meaning. Re-encoded values use a different representation. Derived values follow from source attributes, while synthesized values fill destination requirements. Replacements, dropped fields and fallback locations need explicit acknowledgement. A refusal blocks export even with consent.
     title: Compare transfers
     intro: Search by catalog key, e.g. cyndaquil. A mapped value can still change
       encoding. Results describe individual fields, without guaranteeing encounter
       legality. Variant comparisons require matching ability slots.
-  contribute:
-    title: Document a game
-    intro: 'ROM hacks may contribute up to three pieces:
-
-
-      1. **Custom file format (optional, max one per ROM hack)** — Register a `layout-v2`
-      file under `registry/formats/` with `category: "custom"`, `romhack`, and `format_version`,
-      or reuse an official `.pkx` format (`pk1`–`pk5`).
-
-      2. **ROM hack dex schema** — Define your Pokédex, moves, items, abilities, balls,
-      and locations via a [profile-v3](%baseurl%/schemas/profile-v3.json) profile
-      or a versioned `romhack-v2` pack (see [the example pack](%baseurl%/examples/romhack-pack/manifest.json)).
-
-      3. **Mappings** — Provide `format-mapping-v1` field transformations whenever
-      crossing binary formats, plus dex translations targeting **at least one official
-      `.pkx` profile** (and optionally other ROM hacks).
-
-
-      Submit a pull request with release, variant, upstream revision, licensing, synthetic
-      tests, and translations for all four site languages. Do not submit ROMs or personal
-      saves.'
   credits:
     title: Credits
     intro: '`pkfmt` builds on the craft, art, typography, reverse engineering, and
@@ -145,8 +126,10 @@ pages:
 
       - **[luttje](https://github.com/luttje)** — Creator of [css-pokemon-gameboy](https://github.com/luttje/css-pokemon-gameboy/releases/tag/v0.6.1)
       (v0.6.1, [MIT License](%baseurl%/LICENSE.css-pokemon-gameboy)), including the
-      Game Boy Color pixel frames, menu selection cursors, progress bars, and palette
+      Game Boy Color pixel frames, menu selection cursors, and palette
       that shape this site.
+
+      - **LitRitt** — Game Boy, Game Boy Advance and Nintendo DS cartridge icons · [Cartridge Art (Logo Alt)](https://design.litritt.com/graphics/cartridge-art) · [GPL-3.0](%baseurl%/assets/icons/cartridges/LICENSE) · [SVG](%baseurl%/assets/icons/cartridges/cartridge-art.svg)
 
       - **Cody Boisclair ([CodeMan38](https://www.zone38.net/))** — Designer of the
       **Press Start 2P** pixel typeface (SIL Open Font License 1.1).
@@ -199,7 +182,14 @@ pages:
       by local ID, key, name or shared identity. Blank identities require explicit
       translations.
   developers:
-    title: Registry downloads
+    title: Developer guide and downloads
+    submission: >-
+      Submit a pull request with release, variant, upstream revision, licensing, synthetic tests, and translations for all four site languages. Do not submit ROMs or personal saves.
+    archive_title: Keep the original
+    archive: |-
+      A `.pkfmt.json` archive stores the original bytes in Base64 with their SHA-256 digest. Keep it private alongside your exported Pokémon.
+
+      Run `archive` after export to save the transfer report and both file digests. Use `recover` with the unchanged export to restore the original level, moves and other data.
   formats:
     title: Record layouts
     intro: Official `.pkx` record formats (`pk1`–`pk5`) alongside versioned custom
@@ -209,7 +199,7 @@ pages:
   home:
     title: Keep the Pokémon you caught.
     intro: '[Compare transfers](compare/) to see what changes, what is lost, and which
-      transfers are refused. [Keep your original](preservation/) before moving a Pokémon.
+      transfers are refused. [Keep your original](developers/#preservation) before moving a Pokémon.
 
 
       Shared technical documentation and JSON-schema-validated definitions for official
@@ -218,25 +208,6 @@ pages:
       Pokédex schemas, and directional mappings that let Pokémon records be adjusted
       and transformed cleanly across different systems. [Browse all formats](formats/),
       inspect [ROM hacks](romhacks/), or [compare transfers](compare/).'
-  preservation:
-    title: Keep the original
-    intro: 'A .pkfmt.json archive stores the original bytes in Base64 with their SHA-256
-      digest. Keep it private alongside your exported Pokémon.
-
-
-      Each transfer appends the input and output digests, profile, mapping revision,
-      decisions and consent. If gameplay changes the output, reconcile the changes
-      before continuing. Recovering the original restores the capture as it was, including
-      its old level and moves.
-
-
-      ## Reading a transfer
-
-
-      Preserved values keep their meaning. Re-encoded values use a different representation.
-      Derived values follow from source attributes, while synthesized values fill
-      destination requirements. Replacements, dropped fields and fallback locations
-      need explicit acknowledgement. A refusal blocks export even with consent.'
   romhacks:
     title: ROM hacks
     intro: 'Each ROM hack may specify up to three layers: (1) at most one versioned
@@ -268,6 +239,9 @@ formats:
   newbox:
     title: Newbox · Polished Crystal
     name: Polished Crystal (Newbox)
+  pkjl:
+    title: PKJL · Johto Legends (Original)
+    name: Johto Legends (Original)
   pk3e:
     title: PK3E · pokeemerald-expansion
     name: pokeemerald-expansion
@@ -298,3 +272,4 @@ medium_labels:
 universal_transfers: All-generation save managers & vaults (unofficial)
 universal_transfers_desc: Open-source tools capable of moving Pokémon across most
   or all generations offline (always back up saves before use).
+extensions: File extensions

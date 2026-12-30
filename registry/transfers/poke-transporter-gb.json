@@ -12,45 +12,25 @@
     "es": "Poké Transporter GB (Multiboot GBA)"
   },
   "short_label": {
-    "en": "Transporter GB",
-    "es": "Transporter GB"
+    "en": "Transporter GB"
   },
   "summary": {
     "en": "MIT-licensed GBA multiboot homebrew that transfers Pokémon from original Gen 1/2 cartridges to Gen 3 over a Game Boy Color Link Cable using the Pokémon Community Conversion Standard.",
     "es": "Homebrew multiboot para GBA con licencia MIT que transfiere Pokémon desde cartuchos originales de 1.ª/2.ª gen. a 3.ª gen. con Cable Link GBC siguiendo el estándar PCCS."
   },
-  "description": {
-    "en": [
-      "Created by Striaton-Lab-Team / GearsProgress to feel like an official Game Freak migration tool, Poké Transporter GB boots on a Game Boy Advance (via GameCube/Wii multiboot sender or flash cart swap) and reads Pokémon directly from Red, Blue, Yellow, Gold, Silver, or Crystal over a Game Boy Color Link Cable.",
-      "Transferred Pokémon are removed from the Gen 1/2 save, converted using the LEGAL method of the Pokémon Community Conversion Standard (PCCS), and delivered to Ruby, Sapphire, Emerald, FireRed, or LeafGreen via a Mystery Event-style redemption designed to pass onward through official Pal Park and Poké Transfer pipelines."
-    ],
-    "es": [
-      "Creado por Striaton-Lab-Team / GearsProgress para imitar una herramienta oficial de Game Freak, Poké Transporter GB arranca en Game Boy Advance (por multiboot desde GameCube/Wii o intercambio de flashcart) y lee Pokémon directamente de Rojo, Azul, Amarillo, Oro, Plata o Cristal mediante un Cable Link de Game Boy Color.",
-      "Los Pokémon transferidos se eliminan de la partida de 1.ª/2.ª gen., se convierten mediante el método LEGAL del Pokémon Community Conversion Standard (PCCS) y se entregan en Rubí, Zafiro, Esmeralda, Rojo Fuego o Verde Hoja como evento misterioso pensado para continuar por Parque Compi y Pokétransfer."
-    ]
-  },
-  "requirements": {
-    "en": [
-      "Game Boy Advance running Poke_Transporter_GB_mb.gba (or standalone loader) + GB/GBC or second GBA",
-      "Game Boy Color Link Cable (GBA Link Cables do NOT work for GBC protocol)",
-      "Original Gen 1/2 and Gen 3 cartridges (or EZ-Flash Omega Definitive Edition in Mode B)"
-    ],
-    "es": [
-      "Game Boy Advance ejecutando Poke_Transporter_GB_mb.gba (o cargador) + GB/GBC o segunda GBA",
-      "Cable Link de Game Boy Color (los cables Link de GBA NO funcionan)",
-      "Cartuchos originales de 1.ª/2.ª y 3.ª gen. (o EZ-Flash Omega Definitive Edition en Modo B)"
-    ]
-  },
-  "limitations": {
-    "en": [
-      "Strictly one-way and destructive on the source save (removes Pokémon from Gen 1/2). Back up both saves beforehand.",
-      "Incompatible with bootleg cartridges (using bootlegs will lose Pokémon). Unofficial conversion despite PCCS legal-style output."
-    ],
-    "es": [
-      "Estrictamente unidireccional y destructivo en la partida origen (elimina el Pokémon de 1.ª/2.ª gen.). Respalda ambas partidas antes.",
-      "Incompatible con cartuchos piratas (provoca pérdida de Pokémon). Conversión no oficial pese a seguir PCCS."
-    ]
-  },
+  "description": [
+    "Created by Striaton-Lab-Team / GearsProgress to feel like an official Game Freak migration tool, Poké Transporter GB boots on a Game Boy Advance (via GameCube/Wii multiboot sender or flash cart swap) and reads Pokémon directly from Red, Blue, Yellow, Gold, Silver, or Crystal over a Game Boy Color Link Cable.",
+    "Transferred Pokémon are removed from the Gen 1/2 save, converted using the LEGAL method of the Pokémon Community Conversion Standard (PCCS), and delivered to Ruby, Sapphire, Emerald, FireRed, or LeafGreen via a Mystery Event-style redemption designed to pass onward through official Pal Park and Poké Transfer pipelines."
+  ],
+  "requirements": [
+    "Game Boy Advance running Poke_Transporter_GB_mb.gba (or standalone loader) + GB/GBC or second GBA",
+    "Game Boy Color Link Cable (GBA Link Cables do NOT work for GBC protocol)",
+    "Original Gen 1/2 and Gen 3 cartridges (or EZ-Flash Omega Definitive Edition in Mode B)"
+  ],
+  "limitations": [
+    "Strictly one-way and destructive on the source save (removes Pokémon from Gen 1/2). Back up both saves beforehand.",
+    "Incompatible with bootleg cartridges (using bootlegs will lose Pokémon). Unofficial conversion despite PCCS legal-style output."
+  ],
   "evidence": "https://github.com/Striaton-Lab-Team/Poke_Transporter_GB",
   "revision": 1,
   "status": "draft",
@@ -60,20 +40,24 @@
       "target_format": "pk3",
       "lossy": true,
       "format_mapping": null,
-      "note": {
-        "en": "Hardware GBC Link Cable transfer from RBY to RSE/FRLG using PCCS LEGAL conversion.",
-        "es": "Transferencia por Cable Link GBC desde RAA a RZE/RFVH usando conversión PCCS LEGAL."
-      }
+      "note": "Hardware GBC Link Cable transfer from RBY to RSE/FRLG using PCCS LEGAL conversion."
     },
     {
       "source_format": "pk2",
       "target_format": "pk3",
       "lossy": true,
       "format_mapping": null,
-      "note": {
-        "en": "Hardware GBC Link Cable transfer from GSC to RSE/FRLG using PCCS LEGAL conversion.",
-        "es": "Transferencia por Cable Link GBC desde OPC a RZE/RFVH usando conversión PCCS LEGAL."
-      }
+      "note": "Hardware GBC Link Cable transfer from GSC to RSE/FRLG using PCCS LEGAL conversion."
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub · Poké Transporter GB",
+      "url": "https://github.com/Striaton-Lab-Team/Poke_Transporter_GB"
+    },
+    {
+      "label": "Pokémon Community Conversion Standard",
+      "url": "https://github.com/GearsProgress/Pokemon-Community-Conversion-Standard"
     }
   ]
 }

@@ -98,7 +98,7 @@ code {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.35rem 0.95rem;
+  gap: 0.35rem 0.25rem;
   flex: 1;
 }
 
@@ -311,13 +311,31 @@ h3 {
   color: var(--gb-muted);
 }
 
-.card-bar {
-  margin-top: 0.25rem;
+.cartridge {
+  flex: 0 0 40px;
+  height: 40px;
+  background: var(--gb-green-deep);
+  /* Keep the cartridge inside the mask and the artwork's outer frame outside. */
+  mask: var(--art) center / 140% no-repeat;
 }
 
-.card-bar.progress-bar-container progress {
-  width: 100%;
-  height: 6px;
+.card-custom .cartridge {
+  background: var(--gb-amber-deep);
+}
+
+@each $kind in gbc, gba, nds {
+  .cartridge-#{$kind} {
+    --art: url("icons/cartridges/#{$kind}.png");
+  }
+}
+
+.outcome-guide {
+  margin: 1rem 0;
+
+  summary {
+    cursor: pointer;
+    font-weight: 650;
+  }
 }
 
 /* Three-Pillar Summary Grid on Home */
@@ -945,4 +963,31 @@ h1, h2, h3, main p, main li, .button { overflow-wrap: anywhere; }
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
+}
+
+.transfer-card-page {
+  max-width: 720px;
+}
+
+.transfer-ext-links {
+  margin: 0.9rem 0;
+}
+
+.transfer-routes-compact {
+  margin: 0.75rem 0 0.9rem;
+  font-size: 0.88rem;
+}
+
+.route-chips {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.65rem;
+  margin-left: 0.35rem;
+}
+
+.route-chip {
+  background: var(--gb-paper);
+  border: 1px solid var(--gb-rule);
+  padding: 0.1rem 0.4rem;
+  border-radius: 2px;
 }

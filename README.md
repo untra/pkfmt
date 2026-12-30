@@ -23,6 +23,8 @@ Open `/pkfmt/` (English), `/pkfmt/es/`, `/pkfmt/fr/` or `/pkfmt/ja/`. Restart Je
 
 Original tooling is MIT licensed. Original prose and specification data are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The site theme uses [css-pokemon-gameboy](https://github.com/luttje/css-pokemon-gameboy/releases/tag/v0.6.1) (v0.6.1, MIT License, by **luttje**; see `LICENSE.css-pokemon-gameboy`), bundling **Press Start 2P** by **Cody Boisclair (CodeMan38)** (SIL OFL 1.1) and **Pokemon GB** by **Jackster Productions (Jackster3000)**, inspired by **NES.css**. The imported loaders, schemas, example and mapping packs originate in [Flipper Pokémon Trading](https://github.com/untra/Flipper-Zero-Game-Boy-Pokemon-Trading/tree/polished-crystal) (**Esteban Fuentealba**, **KBEmbedded**, **untra**; see `LICENSE.flipper` and the source revisions in each manifest). PKHeX-derived catalogs retain their upstream license in `data/vanilla/LICENSE.PKHeX` (**Kurt / kwsch** & PKHeX contributors). See `/credits/` for full human artist and community attributions. Game Boy visual style and Pokémon trademarks belong to Nintendo / Game Freak / Creatures Inc.; no license is granted for third-party trademarks.
 
+The Game Boy family, Game Boy Advance and Nintendo DS cartridge icons are [LitRitt’s Cartridge Art, Icons with Logo Alt](https://design.litritt.com/graphics/cartridge-art). The [pinned source](https://github.com/LitRitt/emuskins.litritt.com/tree/8f788c6ea9c0cadb15ce700fc4208507c463131c/Graphics/Cartridge-Art) includes the original PNGs and [SVG artwork](assets/icons/cartridges/cartridge-art.svg). These assets retain the [upstream GPL-3.0 license](assets/icons/cartridges/LICENSE). CSS colors the icons for official and custom formats.
+
 ## Game profiles • preview 0.2
 
 A layout turns bytes into local numbers. A game database assigns those numbers meaning. A translation chooses the destination keys for a particular ordered pair of profiles. A file extension alone never selects a database.
@@ -86,3 +88,25 @@ Each of the five [generation specifications](data/ksy/) accepts a single record 
 | PK5 | 136 | 220 | — | [PKHeX PK5](https://github.com/kwsch/PKHeX/blob/master/PKHeX.Core/PKM/PK5.cs) |
 
 Sizes are bytes. Select the generation before parsing. PK4 and PK5 share a stored length. PK3–PK5 expect decoded records in canonical block order. Text, mail and trailing payloads retain their game representation. Parsing checks the record length and does not establish legality or checksum validity.
+
+### Johto Legends Original
+
+PKJL v1 represents one decoded trade slot from the Original edition. The 81-byte
+file is a pkfmt convention. The game exchanges a six-member party and a separate
+index block. Use `tools.jl_trade.extract_slot(party, indexes, slot)` with the
+441-byte restored party payload, the 63-byte staged index block through its
+checksum, and a zero-based occupied slot from the same exchange. The indexes
+at offset 71 determine species and moves. Sender-local IDs cannot identify
+a Pokémon on another cartridge.
+
+The Original profile targets only Crystal and HGSS. Rebuild from the pinned
+Git object and explicit equivalents in `data/johto-legends`. Remove `--check`
+to regenerate the source profile after reviewing changes.
+
+    git clone https://github.com/aforward9600/JohtoLegends.git ../JohtoLegends
+    python -m tools.johto_legends ../JohtoLegends --check
+    python -m tools.build
+    python -m unittest tools.test_johto_legends
+
+Polished Crystal and Johto Legends refuse forms that cannot be preserved.
+Loss consent never authorizes reverting those forms to their base species.

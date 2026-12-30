@@ -95,6 +95,29 @@ for event in doc['history']:
 print(f'{len(pages)*len(PREFIXES)} pages checked')
 
 index = read('registry/index.json')
+cartridges = yaml.safe_load(Path('_data/cartridges.yml').read_text())
+assert cartridges.keys() == index['formats'].keys()
+artwork = {kind + '.png' for kind in cartridges.values()}
+for asset in artwork | {'LICENSE', 'cartridge-art.svg'}:
+    path = Path('assets/icons/cartridges') / asset
+    assert path.read_bytes() == (SITE / path).read_bytes(), path
+for lang, prefix in PREFIXES.items():
+    root = SITE / prefix
+    for removed in ('contribute', 'preservation'):
+        assert removed not in translations[lang]['nav']
+        assert not (root / removed / 'index.html').exists()
+    developer = (root / 'developers/index.html').read_text()
+    assert 'id="contributing"' in developer and 'id="preservation"' in developer
+    assert 'developers/#preservation' in (root / 'index.html').read_text()
+    assert 'class="outcome-guide"' in (root / 'compare/index.html').read_text()
+    assert 'LitRitt' in (root / 'credits/index.html').read_text()
+    for page in (root / 'index.html', root / 'formats/index.html'):
+        html = page.read_text()
+        assert '<progress' not in html and 'card-bar' not in html, page
+        for card in html.split('<div class="cards">')[1:]:
+            for link in card.split('</div>', 1)[0].split('<a ')[1:]:
+                fmt = link.split('/formats/')[1].split('/')[0]
+                assert f'class="cartridge cartridge-{cartridges[fmt]}"' in link, (page, fmt)
 for path in [
     *index['formats'].values(),
     *index['format_mappings'].values(),
@@ -109,7 +132,11 @@ for prefix in PREFIXES.values():
     fmts_html = (SITE / prefix / 'formats/index.html').read_text()
     assert 'id="transfer-matrix"' in fmts_html and 'id="matrix-custom-format"' in fmts_html, (prefix, 'missing transfer matrix')
     for mid in index['transfers']:
-        assert (SITE / prefix / 'transfers' / mid / 'index.html').is_file(), (prefix, mid)
+        tr_page = SITE / prefix / 'transfers' / mid / 'index.html'
+        assert tr_page.is_file(), (prefix, mid)
+        tr_html = tr_page.read_text()
+        assert 'class="transfer-card-page' in tr_html, (tr_page, 'expected distinct transfer card page')
+        assert '<div class="transfer-cards">' not in tr_html, (tr_page, 'should not render all-transfers index')
 
 for removed in ('pc', 'pcbox', 'pkpc', 'pk2-party-v1'):
     assert not (SITE / 'formats' / removed).exists(), removed
@@ -120,7 +147,7 @@ for prefix in PREFIXES.values():
     cards = text.split('<div class="cards">', 1)[1].split('</div>', 1)[0]
     for fmt in ('pk1', 'pk2', 'pk3', 'pk4', 'pk5'):
         assert f'/formats/{fmt}/' in cards, (home, fmt)
-    for custom in ('newbox', 'pk3e'):
+    for custom in ('newbox', 'pk3e', 'pkjl'):
         assert f'/formats/{custom}/' not in cards, (home, f'{custom} should not be in homepage cards')
 
 for removed_profile in ('example-leaf', 'example-river'):
@@ -130,17 +157,26 @@ for prefix in PREFIXES.values():
     romhacks = SITE / prefix / 'romhacks/index.html'
     text = romhacks.read_text()
     assert '/formats//' not in text, romhacks
-    assert '/formats/newbox/' in text, romhacks
+    assert '/formats/newbox/' in text and '/formats/pkjl/' in text, romhacks
     assert 'example-leaf' not in text and 'example-river' not in text, romhacks
 
 for lang, prefix in PREFIXES.items():
-    for custom in ('newbox', 'pk3e'):
+    for custom in ('newbox', 'pk3e', 'pkjl'):
         page = SITE / prefix / 'formats' / custom / 'index.html'
         text = page.read_text()
         for key in ('lossy_yes', 'lossy_no'):
             assert '>' + translations[lang][key] + '</td>' in text, (page, key)
-        storage = read(f'registry/formats/{custom}.json')['storage']
+        fmt_doc = read(f'registry/formats/{custom}.json')
+        storage = fmt_doc['storage']
         assert escape(storage.get(lang, storage[DEFAULT]), quote=False) in text, page
+        assert escape(fmt_doc['fields'][0]['label'], quote=False) in text, page
+        if fmt_doc.get('regions'):
+            assert escape(fmt_doc['regions'][0]['label'], quote=False) in text, page
+        if fmt_doc.get('changelog'):
+            assert escape(fmt_doc['changelog'][0]['summary'], quote=False) in text, page
+    fm_doc = read('registry/format-mappings/newbox--pk4.json')
+    newbox_html = (SITE / prefix / 'formats/newbox/index.html').read_text()
+    assert escape(fm_doc['fields'][0]['notes'], quote=False) in newbox_html, (lang, 'newbox--pk4 notes')
 
 assert (SITE / 'assets' / 'css-pokemon-gameboy.css').is_file(), 'missing vendored css-pokemon-gameboy.css'
 for prefix in PREFIXES.values():

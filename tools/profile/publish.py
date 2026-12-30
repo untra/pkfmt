@@ -76,6 +76,13 @@ def polished(m, profiles):
             if kind == 'abilities':
                 slots = {k:{s:rule(r) for s,r in values.items()} for k,values in rows.items()}
             else:
+                if kind == 'species_forms':
+                    for key, entry in tables[kind].items():
+                        decision = rows[key]
+                        if 'collapse_option' in decision or decision['action'] == 'collapse':
+                            raise ValueError(f'{key}: form loss is forbidden')
+                        if entry['kind'] in ('cosmetic', 'regional', 'custom') and decision['action'] != 'refuse':
+                            raise ValueError(f'{key}: unsupported form must be refused')
                 rules[kind] = {k:rule(r) for k,r in rows.items()}
         routes[target] = dict(target_sha256=digest(profiles[target]['catalogs']),identity=False,
                               rules=rules,by_species=slots,policy=read(PC/d['policy']))

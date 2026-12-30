@@ -1,0 +1,409 @@
+{
+  "$schema": "../../schemas/layout-v2.json",
+  "schema_version": 2,
+  "format_id": "pkjl",
+  "name": "Johto Legends (Original)",
+  "category": "custom",
+  "romhack": "johto-legends",
+  "romhack_versions": [
+    "0.8.9.1-original"
+  ],
+  "format_version": "1",
+  "revision": 1,
+  "status": "draft",
+  "extensions": [
+    ".pkjl"
+  ],
+  "codec": "pkjl-v1",
+  "offset_basis": "decoded",
+  "stored": 81,
+  "party": 81,
+  "byte_order": "big",
+  "fields": [
+    {
+      "id": "list_species",
+      "size": 1,
+      "offset": 0,
+      "type": "uint",
+      "label": "Species list marker"
+    },
+    {
+      "id": "species_ref",
+      "size": 1,
+      "offset": 1,
+      "type": "uint",
+      "label": "Sender species ID"
+    },
+    {
+      "id": "held_item",
+      "size": 1,
+      "offset": 2,
+      "type": "uint",
+      "label": "Held item",
+      "catalog": "items"
+    },
+    {
+      "id": "move_refs",
+      "size": 4,
+      "offset": 3,
+      "type": "uint",
+      "label": "Sender move IDs",
+      "count": 4
+    },
+    {
+      "id": "ot_id",
+      "size": 2,
+      "offset": 7,
+      "type": "uint",
+      "label": "Trainer ID"
+    },
+    {
+      "id": "experience",
+      "size": 3,
+      "offset": 9,
+      "type": "uint",
+      "label": "Experience"
+    },
+    {
+      "id": "evs",
+      "size": 6,
+      "offset": 12,
+      "type": "uint",
+      "label": "EVs (HP, Atk, Def, Spe, SpA, SpD)",
+      "count": 6
+    },
+    {
+      "id": "traits",
+      "size": 1,
+      "offset": 18,
+      "type": "uint",
+      "label": "Time and traits"
+    },
+    {
+      "id": "caught_ability",
+      "size": 1,
+      "offset": 19,
+      "type": "uint",
+      "label": "Ability flags"
+    },
+    {
+      "id": "reserved",
+      "size": 2,
+      "offset": 20,
+      "type": "uint",
+      "label": "Padding"
+    },
+    {
+      "id": "dvs",
+      "size": 2,
+      "offset": 22,
+      "type": "uint",
+      "label": "DVs"
+    },
+    {
+      "id": "packed_pp",
+      "size": 4,
+      "offset": 24,
+      "type": "uint",
+      "label": "PP and PP Ups",
+      "count": 4
+    },
+    {
+      "id": "friendship",
+      "size": 1,
+      "offset": 28,
+      "type": "uint",
+      "label": "Friendship"
+    },
+    {
+      "id": "pokerus",
+      "size": 1,
+      "offset": 29,
+      "type": "uint",
+      "label": "Pokérus"
+    },
+    {
+      "id": "caught_level",
+      "size": 1,
+      "offset": 30,
+      "type": "uint",
+      "label": "Met level"
+    },
+    {
+      "id": "encounter",
+      "size": 1,
+      "offset": 31,
+      "type": "uint",
+      "label": "OT gender and location"
+    },
+    {
+      "id": "level",
+      "size": 1,
+      "offset": 32,
+      "type": "uint",
+      "label": "Level"
+    },
+    {
+      "id": "status",
+      "size": 1,
+      "offset": 33,
+      "type": "uint",
+      "label": "Status"
+    },
+    {
+      "id": "unused",
+      "size": 1,
+      "offset": 34,
+      "type": "uint",
+      "label": "Unused"
+    },
+    {
+      "id": "hp",
+      "size": 2,
+      "offset": 35,
+      "type": "uint",
+      "label": "Current HP"
+    },
+    {
+      "id": "max_hp",
+      "size": 2,
+      "offset": 37,
+      "type": "uint",
+      "label": "Maximum HP"
+    },
+    {
+      "id": "stats",
+      "size": 10,
+      "offset": 39,
+      "type": "uint",
+      "label": "Calculated stats",
+      "count": 5
+    },
+    {
+      "id": "trainer_name",
+      "size": 11,
+      "offset": 49,
+      "type": "text",
+      "label": "OT name",
+      "encoding": "Johto Legends English"
+    },
+    {
+      "id": "nickname",
+      "size": 11,
+      "offset": 60,
+      "type": "text",
+      "label": "Nickname",
+      "encoding": "Johto Legends English"
+    },
+    {
+      "id": "species",
+      "size": 2,
+      "offset": 71,
+      "type": "uint",
+      "label": "Species index",
+      "byte_order": "little",
+      "catalog": "species_forms"
+    },
+    {
+      "id": "moves",
+      "size": 8,
+      "offset": 73,
+      "type": "uint",
+      "label": "Move indexes",
+      "count": 4,
+      "byte_order": "little",
+      "catalog": "moves"
+    }
+  ],
+  "segments": {
+    "time": [
+      [
+        18,
+        6,
+        2,
+        0
+      ]
+    ],
+    "gender": [
+      [
+        18,
+        5,
+        1,
+        0
+      ]
+    ],
+    "shiny": [
+      [
+        18,
+        4,
+        1,
+        0
+      ]
+    ],
+    "form": [
+      [
+        18,
+        2,
+        2,
+        0
+      ]
+    ],
+    "ability_code": [
+      [
+        19,
+        0,
+        5,
+        0
+      ]
+    ],
+    "attack_dv": [
+      [
+        22,
+        4,
+        4,
+        0
+      ]
+    ],
+    "defense_dv": [
+      [
+        22,
+        0,
+        4,
+        0
+      ]
+    ],
+    "speed_dv": [
+      [
+        23,
+        4,
+        4,
+        0
+      ]
+    ],
+    "special_dv": [
+      [
+        23,
+        0,
+        4,
+        0
+      ]
+    ],
+    "ot_gender": [
+      [
+        31,
+        7,
+        1,
+        0
+      ]
+    ],
+    "location": [
+      [
+        31,
+        0,
+        7,
+        0
+      ]
+    ],
+    "pp_1": [
+      [
+        24,
+        0,
+        6,
+        0
+      ]
+    ],
+    "pp_ups_1": [
+      [
+        24,
+        6,
+        2,
+        0
+      ]
+    ],
+    "pp_2": [
+      [
+        25,
+        0,
+        6,
+        0
+      ]
+    ],
+    "pp_ups_2": [
+      [
+        25,
+        6,
+        2,
+        0
+      ]
+    ],
+    "pp_3": [
+      [
+        26,
+        0,
+        6,
+        0
+      ]
+    ],
+    "pp_ups_3": [
+      [
+        26,
+        6,
+        2,
+        0
+      ]
+    ],
+    "pp_4": [
+      [
+        27,
+        0,
+        6,
+        0
+      ]
+    ],
+    "pp_ups_4": [
+      [
+        27,
+        6,
+        2,
+        0
+      ]
+    ]
+  },
+  "regions": [
+    {
+      "id": "marker",
+      "offset": 0,
+      "size": 1,
+      "label": "Party list"
+    },
+    {
+      "id": "core",
+      "offset": 1,
+      "size": 32,
+      "label": "Native core"
+    },
+    {
+      "id": "party",
+      "offset": 33,
+      "size": 16,
+      "label": "Party stats"
+    },
+    {
+      "id": "names",
+      "offset": 49,
+      "size": 22,
+      "label": "Names"
+    },
+    {
+      "id": "indexes",
+      "offset": 71,
+      "size": 10,
+      "label": "Link indexes"
+    }
+  ],
+  "evidence": "https://github.com/aforward9600/JohtoLegends/blob/2eaecf670af24ccf1deca7f8ecfc39cca86257ec/engine/link/link.asm",
+  "storage": {
+    "en": "pkfmt convention for one decoded Original link trade slot. Keep the list marker, 48-byte big-endian party record and two raw names. The five little-endian link indexes override sender-local IDs. Serial framing, checksums and mail belong to the session.",
+    "es": "Convención de pkfmt para un Pokémon intercambiado en Original. Conserva la marca de lista, los 48 bytes del equipo en big endian y dos nombres. Los cinco índices en little endian prevalecen sobre los ID del emisor. El protocolo, las sumas de control y el correo pertenecen a la sesión."
+  }
+}

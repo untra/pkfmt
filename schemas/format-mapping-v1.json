@@ -49,11 +49,18 @@
         "es": {
           "type": "string",
           "minLength": 1
+        },
+        "fr": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ja": {
+          "type": "string",
+          "minLength": 1
         }
       },
       "required": [
-        "en",
-        "es"
+        "en"
       ],
       "additionalProperties": false
     },
@@ -105,22 +112,8 @@
             "type": "boolean"
           },
           "notes": {
-            "type": "object",
-            "properties": {
-              "en": {
-                "type": "string",
-                "minLength": 1
-              },
-              "es": {
-                "type": "string",
-                "minLength": 1
-              }
-            },
-            "required": [
-              "en",
-              "es"
-            ],
-            "additionalProperties": false
+            "type": "string",
+            "minLength": 1
           }
         },
         "required": [

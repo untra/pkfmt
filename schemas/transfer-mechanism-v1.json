@@ -41,17 +41,50 @@
       "$ref": "#/$defs/localized_string"
     },
     "description": {
-      "$ref": "#/$defs/localized_list"
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
     },
     "requirements": {
-      "$ref": "#/$defs/localized_list"
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
     },
     "limitations": {
-      "$ref": "#/$defs/localized_list"
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
     },
     "evidence": {
       "type": "string",
       "minLength": 1
+    },
+    "links": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": ["label", "url"],
+        "additionalProperties": false
+      }
     },
     "revision": {
       "type": "integer",
@@ -81,7 +114,8 @@
             "type": ["string", "null"]
           },
           "note": {
-            "$ref": "#/$defs/localized_string"
+            "type": "string",
+            "minLength": 1
           }
         },
         "required": ["source_format", "target_format", "lossy", "note"],
@@ -111,26 +145,11 @@
       "type": "object",
       "properties": {
         "en": { "type": "string", "minLength": 1 },
-        "es": { "type": "string", "minLength": 1 }
+        "es": { "type": "string", "minLength": 1 },
+        "fr": { "type": "string", "minLength": 1 },
+        "ja": { "type": "string", "minLength": 1 }
       },
-      "required": ["en", "es"],
-      "additionalProperties": false
-    },
-    "localized_list": {
-      "type": "object",
-      "properties": {
-        "en": {
-          "type": "array",
-          "minItems": 1,
-          "items": { "type": "string", "minLength": 1 }
-        },
-        "es": {
-          "type": "array",
-          "minItems": 1,
-          "items": { "type": "string", "minLength": 1 }
-        }
-      },
-      "required": ["en", "es"],
+      "required": ["en"],
       "additionalProperties": false
     }
   }

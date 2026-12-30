@@ -16,36 +16,18 @@
     "en": "Official bidirectional Gen 1 ↔ Gen 2 trade link built into Gold, Silver, and Crystal over a Game Boy Link Cable.",
     "es": "Enlace oficial bidireccional entre 1.ª y 2.ª generación integrado en Oro, Plata y Cristal mediante Cable Link de Game Boy."
   },
-  "description": {
-    "en": [
-      "Unlocked in Ecruteak City, the Time Capsule lets Gold, Silver, and Crystal trade directly with Red, Blue, and Yellow over a standard Game Boy Link Cable by speaking the Gen 1 wire protocol.",
-      "Going pk1 → pk2 converts internal Gen 1 species IDs to Pokédex order, preserves catch_rate as a Gen 2 held item (enabling exclusive items like Berserk Gene or Berry), resets friendship to 70, and splits the single Gen 1 Special stat into Sp. Attack and Sp. Defense. Going pk2 → pk1 is strictly gated to Gen 1 species and Gen 1 moves only, dropping Gen 2-only fields."
-    ],
-    "es": [
-      "Desbloqueada en Ciudad Iris, la Cápsula del Tiempo permite intercambiar entre Oro, Plata y Cristal y Rojo, Azul y Amarillo usando el protocolo de 1.ª generación por Cable Link.",
-      "Al pasar de pk1 → pk2 convierte los ID internos de especie al orden de Pokédex, conserva catch_rate como objeto equipado de 2.ª gen., fija amistad a 70 y separa Especial en At. Esp. y Def. Esp. El regreso pk2 → pk1 exige solo especies y movimientos de 1.ª gen. y descarta campos exclusivos de 2.ª gen."
-    ]
-  },
-  "requirements": {
-    "en": [
-      "One Gen 1 cartridge and one Gen 2 cartridge with the Time Capsule unlocked",
-      "Two Game Boy / Game Boy Color consoles and a Game Boy Link Cable"
-    ],
-    "es": [
-      "Un cartucho de 1.ª gen. y uno de 2.ª gen. con la Cápsula del Tiempo desbloqueada",
-      "Dos consolas Game Boy / Game Boy Color y un Cable Link de Game Boy"
-    ]
-  },
-  "limitations": {
-    "en": [
-      "Gen 2 → Gen 1 refuses any species #152–251, eggs, or any Pokémon knowing a Gen 2 move.",
-      "Gen 2 held items, friendship, Pokérus, and Crystal encounter metadata are discarded when sent back to Gen 1."
-    ],
-    "es": [
-      "De 2.ª → 1.ª gen. rechaza especies #152–251, huevos y cualquier Pokémon que conozca movimientos de 2.ª gen.",
-      "Objetos equipados, amistad, Pokérus y datos de encuentro de Cristal se pierden al volver a 1.ª gen."
-    ]
-  },
+  "description": [
+    "Unlocked in Ecruteak City, the Time Capsule lets Gold, Silver, and Crystal trade directly with Red, Blue, and Yellow over a standard Game Boy Link Cable by speaking the Gen 1 wire protocol.",
+    "Going pk1 → pk2 converts internal Gen 1 species IDs to Pokédex order, preserves catch_rate as a Gen 2 held item (enabling exclusive items like Berserk Gene or Berry), resets friendship to 70, and splits the single Gen 1 Special stat into Sp. Attack and Sp. Defense. Going pk2 → pk1 is strictly gated to Gen 1 species and Gen 1 moves only, dropping Gen 2-only fields."
+  ],
+  "requirements": [
+    "One Gen 1 cartridge and one Gen 2 cartridge with the Time Capsule unlocked",
+    "Two Game Boy / Game Boy Color consoles and a Game Boy Link Cable"
+  ],
+  "limitations": [
+    "Gen 2 → Gen 1 refuses any species #152–251, eggs, or any Pokémon knowing a Gen 2 move.",
+    "Gen 2 held items, friendship, Pokérus, and Crystal encounter metadata are discarded when sent back to Gen 1."
+  ],
   "evidence": "https://github.com/pret/pokecrystal/blob/master/engine/link/time_capsule.asm",
   "revision": 1,
   "status": "draft",
@@ -55,22 +37,26 @@
       "target_format": "pk2",
       "lossy": false,
       "format_mapping": null,
-      "note": {
-        "en": "Converts Gen 1 species indices to Pokédex numbers and maps catch_rate to a Gen 2 held item.",
-        "es": "Convierte los índices de especie de 1.ª gen. a números de Pokédex y transforma catch_rate en objeto equipado."
-      }
+      "note": "Converts Gen 1 species indices to Pokédex numbers and maps catch_rate to a Gen 2 held item."
     },
     {
       "source_format": "pk2",
       "target_format": "pk1",
       "lossy": true,
       "format_mapping": null,
-      "note": {
-        "en": "Gen 1 species (#1–151) and Gen 1 moves only; drops held item, friendship, Pokérus, and encounter data.",
-        "es": "Solo especies (#1–151) y movimientos de 1.ª gen.; descarta objeto, amistad, Pokérus y datos de encuentro."
-      }
+      "note": "Gen 1 species (#1–151) and Gen 1 moves only; drops held item, friendship, Pokérus, and encounter data."
     }
   ],
   "license": "Official",
-  "scope": "route-specific"
+  "scope": "route-specific",
+  "links": [
+    {
+      "label": "pokecrystal time_capsule.asm",
+      "url": "https://github.com/pret/pokecrystal/blob/master/engine/link/time_capsule.asm"
+    },
+    {
+      "label": "Bulbapedia · Time Capsule",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Time_Capsule"
+    }
+  ]
 }

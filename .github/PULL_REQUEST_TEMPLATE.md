@@ -5,5 +5,5 @@
 ## Changes and possible losses / Cambios y pérdidas posibles
 
 - [ ] Synthetic fixtures / Pruebas sintéticas
-- [ ] English and Spanish / Inglés y español
+- [ ] Localization: site UI in en/es/fr/ja (if changed); English required for specs/docs (translations optional for reader-facing fields)
 - [ ] Local validation / Validación local

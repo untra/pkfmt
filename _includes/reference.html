@@ -27,7 +27,7 @@
     {% include ksy-diagram.html src=official_path root_type=root_type title=t.ksy.detailed %}
   {% endif %}
   <div class="region-bar">
-    {% for r in v.regions %}<a style="flex-grow:{{r.size}}" href="#{{prefix}}b{{r.offset}}">{% include localized.html text=r.label %} <small>{{r.size}} B</small></a>{% endfor %}
+    {% for r in v.regions %}<a style="flex-grow:{{r.size}}" href="#{{prefix}}b{{r.offset}}">{% if lang != site.default_lang %}<span lang="{{site.default_lang}}">{{ r.label | escape }}</span>{% else %}{{ r.label | escape }}{% endif %} <small>{{r.size}} B</small></a>{% endfor %}
   </div>
   <div class="hex-scroll">
     <div class="hex-map">
@@ -60,7 +60,7 @@
     <tr id="{{prefix}}field-{{field.id}}" data-key="{{field.id}}">
       <td id="{{prefix}}b{{field.offset}}">{{field.hex}}</td><td>{{field.offset}}</td><td>{{field.size}}</td>
       <td>{{field.display}} {{field.encoding | escape}}</td>
-      <td><a href="#{{prefix}}field-{{field.id}}">{{field.id}}</a> {{field.catalog}}<br>{% include localized.html text=field.label %}</td>
+      <td><a href="#{{prefix}}field-{{field.id}}">{{field.id}}</a> {{field.catalog}}<br>{% if lang != site.default_lang %}<span lang="{{site.default_lang}}">{{ field.label | escape }}</span>{% else %}{{ field.label | escape }}{% endif %}</td>
     </tr>{% endfor %}</tbody>
   </table></div>
 </section>

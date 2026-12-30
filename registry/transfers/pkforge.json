@@ -1,0 +1,108 @@
+{
+  "$schema": "../../schemas/transfer-mechanism-v1.json",
+  "schema_version": 1,
+  "mechanism_id": "pkforge",
+  "category": "unofficial",
+  "scope": "universal",
+  "medium": "software",
+  "icon": "home-vault",
+  "license": "GPL-3.0",
+  "name": {
+    "en": "PKForge Save Manager and Bank for Android",
+    "es": "PKForge para Android (gestor de partidas y banco)"
+  },
+  "short_label": {
+    "en": "PKForge"
+  },
+  "summary": {
+    "en": "Manage saves on Android, store Pokémon in a shared Bank and preview transfers in either direction across Gen 1–9 games and supported ROM hacks.",
+    "es": "Gestiona partidas en Android, guarda Pokémon en un banco compartido y revisa las transferencias en ambos sentidos entre juegos de la 1.ª a la 9.ª generación y ROM hacks compatibles."
+  },
+  "description": [
+    "PKForge uses PKHeX.Core to edit saves on Android. You can move or copy Pokémon directly between saves or deposit them in the Bank for later withdrawal.",
+    "Before you confirm a transfer, PKForge previews the changes and checks legality. It creates a restore point before writing to the destination save."
+  ],
+  "requirements": [
+    "Android phone, tablet or handheld running PKForge",
+    "Access to supported save files through a linked emulator or the Android file picker"
+  ],
+  "limitations": [
+    "PKForge refuses transfers if the destination game lacks the species. Other conversions can produce records that fail legality checks.",
+    "Pokémon History can restore some lost attributes on a return trip. It is off by default and only works when both games are Gen 3 or later."
+  ],
+  "evidence": "https://github.com/sofianeelhor/PKForge/wiki/Transfers",
+  "revision": 1,
+  "status": "draft",
+  "routes": [
+    {
+      "source_format": "pk1",
+      "target_format": "pk2",
+      "lossy": false,
+      "format_mapping": null,
+      "note": "Converts a Gen 1 record for a Gen 2 save."
+    },
+    {
+      "source_format": "pk2",
+      "target_format": "pk3",
+      "lossy": true,
+      "format_mapping": null,
+      "note": "Bridges Gen 2 and Gen 3 in software. Gen 3 uses IVs and EVs in place of DVs and stat experience."
+    },
+    {
+      "source_format": "pk3",
+      "target_format": "pk4",
+      "lossy": true,
+      "format_mapping": null,
+      "note": "Converts a Gen 3 record for a Gen 4 save. Review the encounter details in the preview."
+    },
+    {
+      "source_format": "pk4",
+      "target_format": "pk5",
+      "lossy": true,
+      "format_mapping": null,
+      "note": "Converts a Gen 4 record for a Gen 5 save. Review any move changes before confirming."
+    },
+    {
+      "source_format": "pk5",
+      "target_format": "pk4",
+      "lossy": true,
+      "format_mapping": null,
+      "note": "Gen 4 cannot store Hidden Abilities."
+    },
+    {
+      "source_format": "pk4",
+      "target_format": "pk3",
+      "lossy": true,
+      "format_mapping": null,
+      "note": "Gen 3 cannot store ribbons introduced in Gen 4."
+    },
+    {
+      "source_format": "pk3",
+      "target_format": "pk2",
+      "lossy": true,
+      "format_mapping": null,
+      "note": "Gen 2 cannot store abilities or natures. Pokémon History does not cover this transfer."
+    },
+    {
+      "source_format": "pk2",
+      "target_format": "pk1",
+      "lossy": true,
+      "format_mapping": null,
+      "note": "Only Gen 1 species can return. Gen 1 has no friendship or Pokérus fields."
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub · PKForge",
+      "url": "https://github.com/sofianeelhor/PKForge"
+    },
+    {
+      "label": "PKForge transfer guide",
+      "url": "https://github.com/sofianeelhor/PKForge/wiki/Transfers"
+    },
+    {
+      "label": "PKForge releases",
+      "url": "https://github.com/sofianeelhor/PKForge/releases"
+    }
+  ]
+}

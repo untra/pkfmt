@@ -16,40 +16,28 @@
     {
       "size": 4,
       "offset": 0,
-      "label": {
-        "en": "PID",
-        "es": "PID"
-      },
+      "label": "PID",
       "id": "pid",
       "type": "uint"
     },
     {
       "size": 2,
       "offset": 4,
-      "label": {
-        "en": "Sanity",
-        "es": "Control"
-      },
+      "label": "Sanity",
       "id": "sanity",
       "type": "uint"
     },
     {
       "size": 2,
       "offset": 6,
-      "label": {
-        "en": "Checksum",
-        "es": "Suma de control"
-      },
+      "label": "Checksum",
       "id": "checksum",
       "type": "uint"
     },
     {
       "size": 2,
       "offset": 8,
-      "label": {
-        "en": "Species",
-        "es": "Especie"
-      },
+      "label": "Species",
       "id": "species",
       "type": "uint",
       "catalog": "species_forms"
@@ -57,10 +45,7 @@
     {
       "size": 2,
       "offset": 10,
-      "label": {
-        "en": "Item",
-        "es": "Objeto"
-      },
+      "label": "Item",
       "id": "held_item",
       "type": "uint",
       "catalog": "items"
@@ -68,40 +53,28 @@
     {
       "size": 4,
       "offset": 12,
-      "label": {
-        "en": "Trainer IDs",
-        "es": "ID de entrenador"
-      },
+      "label": "Trainer IDs",
       "id": "trainer_ids",
       "type": "uint"
     },
     {
       "size": 4,
       "offset": 16,
-      "label": {
-        "en": "Experience",
-        "es": "Experiencia"
-      },
+      "label": "Experience",
       "id": "experience",
       "type": "uint"
     },
     {
       "size": 1,
       "offset": 20,
-      "label": {
-        "en": "Friendship",
-        "es": "Amistad"
-      },
+      "label": "Friendship",
       "id": "friendship",
       "type": "uint"
     },
     {
       "size": 1,
       "offset": 21,
-      "label": {
-        "en": "Ability",
-        "es": "Habilidad"
-      },
+      "label": "Ability",
       "id": "ability",
       "type": "uint",
       "catalog": "abilities"
@@ -109,30 +82,21 @@
     {
       "size": 1,
       "offset": 22,
-      "label": {
-        "en": "Markings",
-        "es": "Marcas"
-      },
+      "label": "Markings",
       "id": "markings",
       "type": "uint"
     },
     {
       "size": 1,
       "offset": 23,
-      "label": {
-        "en": "Language",
-        "es": "Idioma"
-      },
+      "label": "Language",
       "id": "language",
       "type": "uint"
     },
     {
       "size": 6,
       "offset": 24,
-      "label": {
-        "en": "EVs",
-        "es": "PE"
-      },
+      "label": "EVs",
       "id": "evs",
       "type": "uint",
       "count": 6
@@ -140,10 +104,7 @@
     {
       "size": 6,
       "offset": 30,
-      "label": {
-        "en": "Contest stats",
-        "es": "Concurso"
-      },
+      "label": "Contest stats",
       "id": "contest_stats",
       "type": "uint",
       "count": 6
@@ -151,20 +112,14 @@
     {
       "size": 4,
       "offset": 36,
-      "label": {
-        "en": "Ribbons",
-        "es": "Cintas"
-      },
+      "label": "Ribbons",
       "id": "ribbons",
       "type": "bytes"
     },
     {
       "size": 8,
       "offset": 40,
-      "label": {
-        "en": "Moves",
-        "es": "Movimientos"
-      },
+      "label": "Moves",
       "id": "moves",
       "type": "uint",
       "count": 4,
@@ -173,10 +128,7 @@
     {
       "size": 4,
       "offset": 48,
-      "label": {
-        "en": "PP",
-        "es": "PP"
-      },
+      "label": "PP",
       "id": "pp",
       "type": "uint",
       "count": 4
@@ -184,10 +136,7 @@
     {
       "size": 4,
       "offset": 52,
-      "label": {
-        "en": "PP Ups",
-        "es": "Aumentos de PP"
-      },
+      "label": "PP Ups",
       "id": "pp_ups",
       "type": "uint",
       "count": 4
@@ -195,70 +144,49 @@
     {
       "size": 4,
       "offset": 56,
-      "label": {
-        "en": "IVs and flags",
-        "es": "IV e indicadores"
-      },
+      "label": "IVs and flags",
       "id": "ivs_and_flags",
       "type": "uint"
     },
     {
       "size": 4,
       "offset": 60,
-      "label": {
-        "en": "Ribbons",
-        "es": "Cintas"
-      },
+      "label": "Ribbons",
       "id": "ribbons_60",
       "type": "bytes"
     },
     {
       "size": 1,
       "offset": 64,
-      "label": {
-        "en": "Form and gender",
-        "es": "Forma y sexo"
-      },
+      "label": "Form and gender",
       "id": "form_and_gender",
       "type": "uint"
     },
     {
       "size": 1,
       "offset": 65,
-      "label": {
-        "en": "Nature",
-        "es": "Naturaleza"
-      },
+      "label": "Nature",
       "id": "nature",
       "type": "uint"
     },
     {
       "size": 1,
       "offset": 66,
-      "label": {
-        "en": "Ability flags",
-        "es": "Indicadores de habilidad"
-      },
+      "label": "Ability flags",
       "id": "ability_flags",
       "type": "uint"
     },
     {
       "size": 5,
       "offset": 67,
-      "label": {
-        "en": "Reserved",
-        "es": "Reservado"
-      },
+      "label": "Reserved",
       "id": "reserved",
       "type": "bytes"
     },
     {
       "size": 22,
       "offset": 72,
-      "label": {
-        "en": "Nickname",
-        "es": "Mote"
-      },
+      "label": "Nickname",
       "id": "nickname",
       "type": "text",
       "encoding": "gen5"
@@ -266,40 +194,28 @@
     {
       "size": 1,
       "offset": 94,
-      "label": {
-        "en": "Extra",
-        "es": "Extra"
-      },
+      "label": "Extra",
       "id": "extra",
       "type": "uint"
     },
     {
       "size": 1,
       "offset": 95,
-      "label": {
-        "en": "Origin game",
-        "es": "Juego de origen"
-      },
+      "label": "Origin game",
       "id": "origin_game",
       "type": "uint"
     },
     {
       "size": 8,
       "offset": 96,
-      "label": {
-        "en": "Ribbons and padding",
-        "es": "Cintas y relleno"
-      },
+      "label": "Ribbons and padding",
       "id": "ribbons_and_padding",
       "type": "bytes"
     },
     {
       "size": 16,
       "offset": 104,
-      "label": {
-        "en": "OT",
-        "es": "EO"
-      },
+      "label": "OT",
       "id": "trainer_name",
       "type": "text",
       "encoding": "gen5"
@@ -307,10 +223,7 @@
     {
       "size": 3,
       "offset": 120,
-      "label": {
-        "en": "Egg date (year, month, day)",
-        "es": "Fecha del huevo (año, mes, día)"
-      },
+      "label": "Egg date (year, month, day)",
       "id": "egg_date",
       "type": "uint",
       "count": 3
@@ -318,10 +231,7 @@
     {
       "size": 3,
       "offset": 123,
-      "label": {
-        "en": "Met date (year, month, day)",
-        "es": "Fecha de encuentro (año, mes, día)"
-      },
+      "label": "Met date (year, month, day)",
       "id": "met_date",
       "type": "uint",
       "count": 3
@@ -329,40 +239,28 @@
     {
       "size": 2,
       "offset": 126,
-      "label": {
-        "en": "Egg location",
-        "es": "Lugar del huevo"
-      },
+      "label": "Egg location",
       "id": "egg_location",
       "type": "uint"
     },
     {
       "size": 2,
       "offset": 128,
-      "label": {
-        "en": "Met location",
-        "es": "Lugar de encuentro"
-      },
+      "label": "Met location",
       "id": "met_location",
       "type": "uint"
     },
     {
       "size": 1,
       "offset": 130,
-      "label": {
-        "en": "Pokérus",
-        "es": "Pokérus"
-      },
+      "label": "Pokérus",
       "id": "pok_rus",
       "type": "uint"
     },
     {
       "size": 1,
       "offset": 131,
-      "label": {
-        "en": "Ball",
-        "es": "Ball"
-      },
+      "label": "Ball",
       "id": "ball",
       "type": "uint",
       "catalog": "balls"
@@ -370,30 +268,21 @@
     {
       "size": 1,
       "offset": 132,
-      "label": {
-        "en": "Level and OT gender",
-        "es": "Nivel y sexo del EO"
-      },
+      "label": "Level and OT gender",
       "id": "level_and_ot_gender",
       "type": "uint"
     },
     {
       "size": 3,
       "offset": 133,
-      "label": {
-        "en": "Encounter details",
-        "es": "Datos de encuentro"
-      },
+      "label": "Encounter details",
       "id": "encounter_details",
       "type": "bytes"
     },
     {
       "size": 84,
       "offset": 136,
-      "label": {
-        "en": "Party data",
-        "es": "Datos de equipo"
-      },
+      "label": "Party data",
       "id": "party_data",
       "type": "bytes"
     }
@@ -434,28 +323,24 @@
       "id": "header",
       "offset": 0,
       "size": 8,
-      "label": {
-        "en": "Header",
-        "es": "Cabecera"
-      }
+      "label": "Header"
     },
     {
       "id": "blocks",
       "offset": 8,
       "size": 128,
-      "label": {
-        "en": "Decoded blocks",
-        "es": "Bloques decodificados"
-      }
+      "label": "Decoded blocks"
     },
     {
       "id": "party",
       "offset": 136,
       "size": 84,
-      "label": {
-        "en": "Party extras",
-        "es": "Datos de equipo"
-      }
+      "label": "Party extras"
     }
+  ],
+  "extensions": [
+    ".pk5",
+    ".pkm",
+    ".ek5"
   ]
 }

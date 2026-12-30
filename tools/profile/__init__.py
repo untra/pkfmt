@@ -221,6 +221,13 @@ def check_route(src, dst, route):
             if rule['action'] in ('drop', 'refuse'):
                 continue
             dest = dst['catalogs'][kind][rule['key']]
+            if (kind == 'species_forms' and src.get('romhack') == 'johto-legends'
+                    and rule['action'] == 'map' and dst['profile_id'] == 'pk2-crystal'
+                    and dest.get('identity') == 'species:201:0' and 'preserve_dv_form' in rule):
+                letter = rule['preserve_dv_form']
+                if type(letter) is not int or not 0 <= letter < 26 or source.get('identity') != f'species:201:{letter}':
+                    raise ValueError('invalid Unown letter')
+                continue
             if rule['action'] == 'map' and source.get('identity') and source['identity'] != dest.get('identity'):
                 raise ValueError('identity mismatch')
 

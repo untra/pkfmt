@@ -19,7 +19,7 @@
   "targets/3.2.x/pk3/locations.json": "e892cbd7eb6d30eb459a7154585c58ba4da4508387b10809796ced6dca484cee",
   "targets/3.2.x/pk3/moves.json": "aa0e2195d645ed7d7b590c9723dd2925216efec1bdd7d7fce3c757c9254af446",
   "targets/3.2.x/pk3/policy.json": "47bc207cc4185ba0375afcfc5e5f448d6cd4ef6143da534644770d4995b84d6a",
-  "targets/3.2.x/pk3/species-forms.json": "c0575dff5452b5b4dad9e348b4fb9e6115c35f7f084f22866a9fb881fe6d7249",
+  "targets/3.2.x/pk3/species-forms.json": "5402782a855226f16c98b7ccd740308f76b98190a2b274ab54572db4afc15d02",
   "targets/3.2.x/pk3/target.json": "8f0e1968fef929ad7f3462f734b348d1b7802361dc7da5bf982904ff89a97cbf",
   "targets/3.2.x/pk4/abilities.json": "8f4a7d6d37723058f7d5d004184f84514683b17b95aaaadb2c5af0c10fa626c6",
   "targets/3.2.x/pk4/balls.json": "1d786580571f3c1e6e770ef01128a64bb8883408a37be6d1481675f59850c5f7",
@@ -27,7 +27,7 @@
   "targets/3.2.x/pk4/locations.json": "cfe8821171670b9cbc7b7f4cee355085cde47e7eb9bcf50c8fa5c5f5b7ac0930",
   "targets/3.2.x/pk4/moves.json": "ceed75b65f2aad94693b66503c60accc823990f3eb63e665436430da25c4ea3e",
   "targets/3.2.x/pk4/policy.json": "83f400b382a200dc5465e6f186bc536a937b5e027fb83ba49b9b62d8958be0d2",
-  "targets/3.2.x/pk4/species-forms.json": "c6e9fb7bfcddc9c0228a2452c30ce23f3e68b7c096b62093fced61ca2e8aaa24",
+  "targets/3.2.x/pk4/species-forms.json": "81076ebc133f3b3bc400714a55ef14e7c18248c442fddfd6326fe7d3b5b402f4",
   "targets/3.2.x/pk4/target.json": "e5187810bf8a605ef7c26482335be11597e4c22ff14b277add545166f29a1ff6",
   "targets/3.2.x/pk5/abilities.json": "9217fa22813621d08e9ad0afdec04c1ecd2339cc1850c89ad5b1a60d6bff3f5a",
   "targets/3.2.x/pk5/balls.json": "1d786580571f3c1e6e770ef01128a64bb8883408a37be6d1481675f59850c5f7",
@@ -35,7 +35,7 @@
   "targets/3.2.x/pk5/locations.json": "e1e8665349c93eecfdff6ab330ea2db6d6dd44415325f132b8cc6a5d5ca1f1a8",
   "targets/3.2.x/pk5/moves.json": "4e7f13d820967243ec3922b55fea7c5223d74a4c99341e770c8b665bee62336c",
   "targets/3.2.x/pk5/policy.json": "403b8333f0bd11a21d90f8cf311b5dad963157ebc10ee5610abbc9314a0dc081",
-  "targets/3.2.x/pk5/species-forms.json": "c6e9fb7bfcddc9c0228a2452c30ce23f3e68b7c096b62093fced61ca2e8aaa24",
+  "targets/3.2.x/pk5/species-forms.json": "81076ebc133f3b3bc400714a55ef14e7c18248c442fddfd6326fe7d3b5b402f4",
   "targets/3.2.x/pk5/target.json": "8ff068f1c194f1686bda813abc7e1e8b7c0095da2a711fc2f5797da729b94c52"
  },
  "outputs": {
@@ -44,7 +44,7 @@
   "pk5": "targets/3.2.x/pk5/target.json"
  },
  "pack_id": "polished-crystal-3.2.x",
- "pack_revision": 3,
+ "pack_revision": 4,
  "schema_version": 2,
  "source": {
   "compatibility": [

@@ -16,38 +16,19 @@
     "en": "Official same-generation serial trade cable connecting two Game Boy / Game Boy Color consoles for live party swaps.",
     "es": "Cable serie oficial de intercambio dentro de la misma generación que conecta dos consolas Game Boy o Game Boy Color."
   },
-  "description": {
-    "en": [
-      "The Game Boy Game Link Cable performs a synchronous 8-bit serial exchange of full party blocks (including OT names, nicknames, and RNG seed) inside the Cable Club Trade Center.",
-      "Within Gen 1 (pk1 ↔ pk1) and within Gen 2 (pk2 ↔ pk2), records transfer losslessly in their native big-endian format with no field translation."
-    ],
-    "es": [
-      "El Cable Game Link de Game Boy realiza un intercambio serie síncrono de 8 bits de bloques completos de equipo (incluidos nombres del EO, motes y semilla RNG) en el Centro de Cambio del Club del Cable.",
-      "Dentro de la 1.ª generación (pk1 ↔ pk1) y la 2.ª generación (pk2 ↔ pk2), los registros se transfieren sin pérdida en su formato big endian nativo."
-    ]
-  },
-  "requirements": {
-    "en": [
-      "Two Game Boy / Game Boy Pocket / Game Boy Color consoles (or GBA running in GBC mode)",
-      "Universal Game Link Cable (MGB-010 / CGB-003)",
-      "Same-generation cartridges (matching language region for Gen 1/2 character tables)"
-    ],
-    "es": [
-      "Dos consolas Game Boy / Game Boy Pocket / Game Boy Color (o GBA en modo GBC)",
-      "Cable Game Link universal (MGB-010 / CGB-003)",
-      "Cartuchos de la misma generación (misma región lingüística para tablas de caracteres)"
-    ]
-  },
-  "limitations": {
-    "en": [
-      "Cannot bridge Gen 2 directly to Gen 3 due to the incompatible GBA serial protocol and record overhaul.",
-      "Japanese and international Gen 1/2 games use different string lengths and character tables and cannot safely trade directly."
-    ],
-    "es": [
-      "No puede enlazar la 2.ª generación directamente con la 3.ª debido al protocolo serie incompatible y al rediseño de registros en GBA.",
-      "Las versiones japonesas e internacionales de 1.ª y 2.ª gen. usan longitudes y tablas de texto distintas y no pueden intercambiar directamente."
-    ]
-  },
+  "description": [
+    "The Game Boy Game Link Cable performs a synchronous 8-bit serial exchange of full party blocks (including OT names, nicknames, and RNG seed) inside the Cable Club Trade Center.",
+    "Within Gen 1 (pk1 ↔ pk1) and within Gen 2 (pk2 ↔ pk2), records transfer losslessly in their native big-endian format with no field translation."
+  ],
+  "requirements": [
+    "Two Game Boy / Game Boy Pocket / Game Boy Color consoles (or GBA running in GBC mode)",
+    "Universal Game Link Cable (MGB-010 / CGB-003)",
+    "Same-generation cartridges (matching language region for Gen 1/2 character tables)"
+  ],
+  "limitations": [
+    "Cannot bridge Gen 2 directly to Gen 3 due to the incompatible GBA serial protocol and record overhaul.",
+    "Japanese and international Gen 1/2 games use different string lengths and character tables and cannot safely trade directly."
+  ],
   "evidence": "https://github.com/pret/pokecrystal/blob/master/engine/link/link.asm",
   "revision": 1,
   "status": "draft",
@@ -57,22 +38,26 @@
       "target_format": "pk1",
       "lossy": false,
       "format_mapping": null,
-      "note": {
-        "en": "Lossless Gen 1 party-block trade between Red, Blue, Green, and Yellow.",
-        "es": "Intercambio sin pérdida de bloques de equipo de 1.ª gen. entre Rojo, Azul, Verde y Amarillo."
-      }
+      "note": "Lossless Gen 1 party-block trade between Red, Blue, Green, and Yellow."
     },
     {
       "source_format": "pk2",
       "target_format": "pk2",
       "lossy": false,
       "format_mapping": null,
-      "note": {
-        "en": "Lossless Gen 2 party-block trade between Gold, Silver, and Crystal.",
-        "es": "Intercambio sin pérdida de bloques de equipo de 2.ª gen. entre Oro, Plata y Cristal."
-      }
+      "note": "Lossless Gen 2 party-block trade between Gold, Silver, and Crystal."
     }
   ],
   "license": "Official",
-  "scope": "route-specific"
+  "scope": "route-specific",
+  "links": [
+    {
+      "label": "pokecrystal link.asm",
+      "url": "https://github.com/pret/pokecrystal/blob/master/engine/link/link.asm"
+    },
+    {
+      "label": "Bulbapedia · Game Link Cable",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Game_Link_Cable"
+    }
+  ]
 }

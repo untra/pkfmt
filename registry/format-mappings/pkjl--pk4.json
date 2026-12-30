@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "mapping_id": "pkjl--pk4",
+  "source_format": "pkjl",
+  "target_format": "pk4",
+  "source_format_version": "1",
+  "target_format_version": "1",
+  "revision": 1,
+  "status": "draft",
+  "evidence": "https://github.com/aforward9600/JohtoLegends/blob/2eaecf670af24ccf1deca7f8ecfc39cca86257ec/engine/link/link.asm",
+  "summary": {
+    "en": "Original trade slot to PK4 with exact form preservation.",
+    "es": "Intercambio Original a PK4 conservando la forma."
+  },
+  "fields": [
+    {
+      "source": [
+        "species",
+        "form",
+        "list_species",
+        "dvs"
+      ],
+      "target": [
+        "species",
+        "form_and_gender"
+      ],
+      "mode": "catalog",
+      "rule": "exact-form",
+      "lossy": true,
+      "notes": "Use the link index and preserve form, including DV-derived Unown. Refuse eggs and unsupported forms.",
+      "catalog": "species_forms"
+    },
+    {
+      "source": [
+        "moves"
+      ],
+      "target": [
+        "moves"
+      ],
+      "mode": "catalog",
+      "rule": "link-moves",
+      "lossy": true,
+      "notes": "Translate each nonzero link index in order. Refuse missing moves.",
+      "catalog": "moves"
+    },
+    {
+      "source": [
+        "held_item"
+      ],
+      "target": [
+        "held_item"
+      ],
+      "mode": "catalog",
+      "rule": "item",
+      "lossy": true,
+      "notes": "Map verified held items only. Zero means empty.",
+      "catalog": "items"
+    },
+    {
+      "source": [
+        "species_ref",
+        "move_refs",
+        "reserved",
+        "unused"
+      ],
+      "target": [],
+      "mode": "drop",
+      "rule": "sender-local",
+      "lossy": true,
+      "notes": "Discard temporary IDs and padding."
+    },
+    {
+      "source": [
+        "packed_pp",
+        "moves"
+      ],
+      "target": [
+        "pp",
+        "pp_ups"
+      ],
+      "mode": "convert",
+      "rule": "clamp-pp",
+      "lossy": true,
+      "notes": "Keep PP Ups and clamp current PP to destination maximum."
+    },
+    {
+      "source": [
+        "friendship",
+        "pokerus"
+      ],
+      "target": [
+        "friendship",
+        "pok_rus"
+      ],
+      "mode": "direct",
+      "rule": "copy",
+      "lossy": false,
+      "notes": "Copy in order."
+    },
+    {
+      "source": [
+        "experience",
+        "level"
+      ],
+      "target": [
+        "experience"
+      ],
+      "mode": "convert",
+      "rule": "growth",
+      "lossy": true,
+      "notes": "Preserve experience only for compatible growth curves. Otherwise refuse."
+    },
+    {
+      "source": [
+        "status",
+        "hp",
+        "max_hp",
+        "stats"
+      ],
+      "target": [
+        "party_data"
+      ],
+      "mode": "derive",
+      "rule": "party",
+      "lossy": false,
+      "notes": "Recalculate party stats and clamp HP."
+    },
+    {
+      "source": [
+        "trainer_name",
+        "nickname"
+      ],
+      "target": [
+        "trainer_name",
+        "nickname"
+      ],
+      "mode": "convert",
+      "rule": "names",
+      "lossy": true,
+      "notes": "Transcode names to Gen IV."
+    },
+    {
+      "source": [
+        "caught_level",
+        "location",
+        "time",
+        "ot_gender"
+      ],
+      "target": [
+        "level_and_ot_gender",
+        "met_location",
+        "met_location_128"
+      ],
+      "mode": "convert",
+      "rule": "encounter",
+      "lossy": true,
+      "notes": "Preserve OT gender. Use unknown location when unmapped. Refuse levels exceeding field width."
+    },
+    {
+      "source": [
+        "ability_code",
+        "species"
+      ],
+      "target": [
+        "ability"
+      ],
+      "mode": "catalog",
+      "rule": "slot",
+      "lossy": true,
+      "notes": "Codes 0, 1 and 2+ select slots 1, 2 and 3. Require a compatible HGSS slot.",
+      "catalog": "abilities"
+    },
+    {
+      "source": [
+        "evs"
+      ],
+      "target": [
+        "evs"
+      ],
+      "mode": "direct",
+      "rule": "evs",
+      "lossy": false,
+      "notes": "Preserve legal EVs."
+    },
+    {
+      "source": [
+        "dvs",
+        "shiny",
+        "gender",
+        "ot_id"
+      ],
+      "target": [
+        "ivs_and_flags",
+        "pid",
+        "trainer_ids",
+        "form_and_gender"
+      ],
+      "mode": "convert",
+      "rule": "dv-iv",
+      "lossy": true,
+      "notes": "Derive HP from DV parity and duplicate Special. IV = 2 × DV + 1. Preserve OT ID and constrain PID and SID to preserve gender, slot and shininess."
+    },
+    {
+      "source": [],
+      "target": [
+        "checksum",
+        "sanity",
+        "markings",
+        "language",
+        "contest_stats",
+        "ribbons",
+        "ribbons_60",
+        "shiny_leaf",
+        "reserved",
+        "egg_location",
+        "extra",
+        "origin_game",
+        "ribbons_and_padding",
+        "egg_date",
+        "met_date",
+        "egg_location_126",
+        "ball",
+        "encounter_details"
+      ],
+      "mode": "synthesize",
+      "rule": "writer",
+      "lossy": true,
+      "notes": "Writer supplies synthetic origin, language and ball, clears unused fields and computes checksum."
+    }
+  ]
+}

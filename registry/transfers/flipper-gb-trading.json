@@ -9,43 +9,24 @@
     "es": "Flipper Zero GB Trading y Puente Newbox"
   },
   "short_label": {
-    "en": "Flipper GB",
-    "es": "Flipper GB"
+    "en": "Flipper GB"
   },
   "summary": {
     "en": "Open-source Flipper Zero GPIO Game Link adapter and schema-driven converter bridging Game Boy cartridges and Polished Crystal (newbox) to .pk2–.pk5.",
     "es": "Adaptador abierto Game Link por GPIO para Flipper Zero y conversor basado en esquemas que conecta cartuchos Game Boy y Polished Crystal (newbox) con .pk2–.pk5."
   },
-  "description": {
-    "en": [
-      "Flipper Pokémon Trading emulates a Game Boy Link Cable peer over GPIO pins to trade directly with Gen 1 (pk1), Gen 2 (pk2), and Polished Crystal cartridges, capturing records offline without requiring a cartridge dumper.",
-      "Paired with pkfmt's versioned Polished Crystal dex profiles (3.1.x / 3.2.x) and explicit format mappings, Polished Crystal newbox records can be evaluated and converted to vanilla Crystal (.pk2, Gen 1–2 subset), Emerald (.pk3), HGSS (.pk4), or B2W2 (.pk5) with auditable consent for lossy fields and private .pkfmt.json recovery archives."
-    ],
-    "es": [
-      "Flipper Pokémon Trading emula un extremo de Cable Link de Game Boy mediante GPIO para intercambiar directamente con cartuchos de 1.ª gen. (pk1), 2.ª gen. (pk2) y Polished Crystal sin necesitar un volcador de cartuchos.",
-      "Combinado con los perfiles de Pokédex de Polished Crystal en pkfmt (3.1.x / 3.2.x) y sus correspondencias de formato, permite evaluar y convertir registros newbox a Cristal (.pk2, subconjunto de 1.ª–2.ª gen.), Esmeralda (.pk3), HGSS (.pk4) o N2B2 (.pk5) con consentimiento explícito y archivos privados de recuperación .pkfmt.json."
-    ]
-  },
-  "requirements": {
-    "en": [
-      "Flipper Zero with Game Boy Link Cable GPIO breakout (or extracted Polished Crystal .sav / newbox record)",
-      "Matching pkfmt release profile (polished-crystal-3.1.x or 3.2.x; apply faithful delta when game_id == 1)"
-    ],
-    "es": [
-      "Flipper Zero con adaptador GPIO de Cable Link Game Boy (o archivo .sav / registro newbox extraído)",
-      "Perfil pkfmt correspondiente a la versión (polished-crystal-3.1.x o 3.2.x; aplicar delta faithful si game_id == 1)"
-    ]
-  },
-  "limitations": {
-    "en": [
-      "Unofficial community bridge; transfers to pk2/pk3/pk4/pk5 are lossy for Polished Crystal-exclusive species, regional forms, moves, items, or Hyper Training.",
-      "Converting to pk2 is restricted to Gen 1–2 species and moves and drops abilities, natures, and caught Poké Ball."
-    ],
-    "es": [
-      "Puente comunitario no oficial; las conversiones a pk2/pk3/pk4/pk5 tienen pérdida para especies, formas regionales, movimientos, objetos o Entrenamiento Extremo exclusivos.",
-      "La conversión a pk2 se limita a especies y movimientos de 1.ª–2.ª gen. y descarta habilidades, naturalezas y Poké Ball."
-    ]
-  },
+  "description": [
+    "Flipper Pokémon Trading emulates a Game Boy Link Cable peer over GPIO pins to trade directly with Gen 1 (pk1), Gen 2 (pk2), and Polished Crystal cartridges, capturing records offline without requiring a cartridge dumper.",
+    "Paired with pkfmt's versioned Polished Crystal dex profiles (3.1.x / 3.2.x) and explicit format mappings, Polished Crystal newbox records can be evaluated and converted to vanilla Crystal (.pk2, Gen 1–2 subset), Emerald (.pk3), HGSS (.pk4), or B2W2 (.pk5) with auditable consent for lossy fields and private .pkfmt.json recovery archives."
+  ],
+  "requirements": [
+    "Flipper Zero with Game Boy Link Cable GPIO breakout (or extracted Polished Crystal .sav / newbox record)",
+    "Matching pkfmt release profile (polished-crystal-3.1.x or 3.2.x; apply faithful delta when game_id == 1)"
+  ],
+  "limitations": [
+    "Unofficial community bridge; transfers to pk2/pk3/pk4/pk5 are lossy for Polished Crystal-exclusive species, regional forms, moves, items, or Hyper Training.",
+    "Converting to pk2 is restricted to Gen 1–2 species and moves and drops abilities, natures, and caught Poké Ball."
+  ],
   "evidence": "https://github.com/untra/Flipper-Zero-Game-Boy-Pokemon-Trading/tree/polished-crystal",
   "revision": 1,
   "status": "draft",
@@ -55,72 +36,61 @@
       "target_format": "pk1",
       "lossy": false,
       "format_mapping": null,
-      "note": {
-        "en": "Live GPIO Link Cable capture and injection of Gen 1 party records.",
-        "es": "Captura e inyección en vivo por Cable Link GPIO de registros de 1.ª gen."
-      }
+      "note": "Live GPIO Link Cable capture and injection of Gen 1 party records."
     },
     {
       "source_format": "pk2",
       "target_format": "pk2",
       "lossy": false,
       "format_mapping": null,
-      "note": {
-        "en": "Live GPIO Link Cable capture and injection of Gen 2 party records.",
-        "es": "Captura e inyección en vivo por Cable Link GPIO de registros de 2.ª gen."
-      }
+      "note": "Live GPIO Link Cable capture and injection of Gen 2 party records."
     },
     {
       "source_format": "newbox",
       "target_format": "newbox",
       "lossy": false,
       "format_mapping": null,
-      "note": {
-        "en": "Lossless exchange between compatible Polished Crystal builds (verify 3.1.x vs 3.2.x and faithful game_id).",
-        "es": "Intercambio sin pérdida entre compilaciones compatibles de Polished Crystal (comprobar 3.1.x/3.2.x y game_id faithful)."
-      }
+      "note": "Lossless exchange between compatible Polished Crystal builds (verify 3.1.x vs 3.2.x and faithful game_id)."
     },
     {
       "source_format": "newbox",
       "target_format": "pk2",
       "lossy": true,
       "format_mapping": "newbox--pk2",
-      "note": {
-        "en": "Partial Gen 1–2 subset transfer to vanilla Crystal; collapses EVs/DVs and drops abilities, natures, and balls.",
-        "es": "Transferencia parcial del subconjunto de 1.ª–2.ª gen. a Cristal original; reduce PE/VD y descarta habilidades, naturalezas y Balls."
-      }
+      "note": "Partial Gen 1–2 subset transfer to vanilla Crystal; collapses EVs/DVs and drops abilities, natures, and balls."
     },
     {
       "source_format": "newbox",
       "target_format": "pk3",
       "lossy": true,
       "format_mapping": "newbox--pk3",
-      "note": {
-        "en": "Schema-driven conversion to Emerald (.pk3); synthesizes PID/SID and scales 4-bit DVs to 5-bit IVs.",
-        "es": "Conversión guiada por esquemas a Esmeralda (.pk3); sintetiza PID/SID y escala VD de 4 bits a IV de 5 bits."
-      }
+      "note": "Schema-driven conversion to Emerald (.pk3); synthesizes PID/SID and scales 4-bit DVs to 5-bit IVs."
     },
     {
       "source_format": "newbox",
       "target_format": "pk4",
       "lossy": true,
       "format_mapping": "newbox--pk4",
-      "note": {
-        "en": "Schema-driven conversion to HGSS (.pk4); preserves Gen 4 species/forms while replacing hidden abilities.",
-        "es": "Conversión guiada por esquemas a HGSS (.pk4); conserva especies/formas de 4.ª gen. y sustituye habilidades ocultas."
-      }
+      "note": "Schema-driven conversion to HGSS (.pk4); preserves Gen 4 species/forms while replacing hidden abilities."
     },
     {
       "source_format": "newbox",
       "target_format": "pk5",
       "lossy": true,
       "format_mapping": "newbox--pk5",
-      "note": {
-        "en": "Schema-driven conversion to B2W2 (.pk5); preserves hidden abilities and dedicated nature byte.",
-        "es": "Conversión guiada por esquemas a N2B2 (.pk5); conserva habilidades ocultas y byte dedicado de naturaleza."
-      }
+      "note": "Schema-driven conversion to B2W2 (.pk5); preserves hidden abilities and dedicated nature byte."
     }
   ],
   "license": "MIT",
-  "scope": "route-specific"
+  "scope": "route-specific",
+  "links": [
+    {
+      "label": "GitHub · Flipper Pokémon Trading",
+      "url": "https://github.com/untra/Flipper-Zero-Game-Boy-Pokemon-Trading/tree/polished-crystal"
+    },
+    {
+      "label": "Polished Crystal newbox docs",
+      "url": "https://github.com/Rangi42/polishedcrystal/blob/master/docs/newbox_format.md"
+    }
+  ]
 }

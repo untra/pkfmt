@@ -45,44 +45,24 @@
    "reason": "Species does not exist in the destination"
   },
   "arbok-agatha-pattern": {
-   "action": "collapse",
-   "destination": {
-    "form": 0,
-    "national": 24
-   },
-   "reason": "Cosmetic form has no separate destination form"
+   "action": "refuse",
+   "reason": "This form does not persist in the destination"
   },
   "arbok-ariana-pattern": {
-   "action": "collapse",
-   "destination": {
-    "form": 0,
-    "national": 24
-   },
-   "reason": "Cosmetic form has no separate destination form"
+   "action": "refuse",
+   "reason": "This form does not persist in the destination"
   },
   "arbok-johto-pattern": {
-   "action": "collapse",
-   "destination": {
-    "form": 0,
-    "national": 24
-   },
-   "reason": "Cosmetic form has no separate destination form"
+   "action": "refuse",
+   "reason": "This form does not persist in the destination"
   },
   "arbok-kanto-pattern": {
-   "action": "collapse",
-   "destination": {
-    "form": 0,
-    "national": 24
-   },
-   "reason": "Cosmetic form has no separate destination form"
+   "action": "refuse",
+   "reason": "This form does not persist in the destination"
   },
   "arbok-koga-pattern": {
-   "action": "collapse",
-   "destination": {
-    "form": 0,
-    "national": 24
-   },
-   "reason": "Cosmetic form has no separate destination form"
+   "action": "refuse",
+   "reason": "This form does not persist in the destination"
   },
   "arcanine": {
    "action": "map",
@@ -93,13 +73,6 @@
   },
   "arcanine-hisuian": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 59
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "ariados": {
@@ -118,13 +91,6 @@
   },
   "articuno-galarian": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 144
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "azumarill": {
@@ -298,13 +264,6 @@
   },
   "corsola-galarian": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 222
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "crobat": {
@@ -362,13 +321,6 @@
   },
   "diglett-alolan": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 50
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "ditto": {
@@ -444,13 +396,6 @@
   },
   "dugtrio-alolan": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 51
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "dunsparce": {
@@ -494,13 +439,6 @@
   },
   "electrode-hisuian": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 101
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "elekid": {
@@ -540,13 +478,6 @@
   },
   "exeggutor-alolan": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 103
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "farfetch-d": {
@@ -558,13 +489,6 @@
   },
   "farfetch-d-galarian": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 83
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "farigiraf": {
@@ -636,13 +560,6 @@
   },
   "geodude-alolan": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 74
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "girafarig": {
@@ -704,13 +621,6 @@
   },
   "golem-alolan": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 76
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "granbull": {
@@ -729,13 +639,6 @@
   },
   "graveler-alolan": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 75
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "grimer": {
@@ -747,13 +650,6 @@
   },
   "grimer-alolan": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 88
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "growlithe": {
@@ -765,13 +661,6 @@
   },
   "growlithe-hisuian": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 58
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "gyarados": {
@@ -782,11 +671,8 @@
    }
   },
   "gyarados-form-21": {
-   "action": "map",
-   "destination": {
-    "form": 0,
-    "national": 130
-   }
+   "action": "refuse",
+   "reason": "This form does not persist in the destination"
   },
   "happiny": {
    "action": "refuse",
@@ -1089,156 +975,80 @@
    }
   },
   "magikarp-bubbles": {
-   "action": "collapse",
-   "destination": {
-    "form": 0,
-    "national": 129
-   },
-   "reason": "Cosmetic form has no separate destination form"
+   "action": "refuse",
+   "reason": "This form does not persist in the destination"
   },
   "magikarp-calico-1": {
-   "action": "collapse",
-   "destination": {
-    "form": 0,
-    "national": 129
-   },
-   "reason": "Cosmetic form has no separate destination form"
+   "action": "refuse",
+   "reason": "This form does not persist in the destination"
   },
   "magikarp-calico-2": {
-   "action": "collapse",
-   "destination": {
-    "form": 0,
-    "national": 129
-   },
-   "reason": "Cosmetic form has no separate destination form"
+   "action": "refuse",
+   "reason": "This form does not persist in the destination"
   },
   "magikarp-calico-3": {
-   "action": "collapse",
-   "destination": {
-    "form": 0,
-    "national": 129
-   },
-   "reason": "Cosmetic form has no separate destination form"
+   "action": "refuse",
+   "reason": "This form does not persist in the destination"
   },
   "magikarp-dapples": {
-   "action": "collapse",
-   "destination": {
-    "form": 0,
-    "national": 129
-   },
-   "reason": "Cosmetic form has no separate destination form"
+   "action": "refuse",
+   "reason": "This form does not persist in the destination"
   },
   "magikarp-diamonds": {
-   "action": "collapse",
-   "destination": {
-    "form": 0,
-    "national": 129
-   },
-   "reason": "Cosmetic form has no separate destination form"
+   "action": "refuse",
+   "reason": "This form does not persist in the destination"
   },
   "magikarp-forehead-1": {
-   "action": "collapse",
-   "destination": {
-    "form": 0,
-    "national": 129
-   },
-   "reason": "Cosmetic form has no separate destination form"
+   "action": "refuse",
+   "reason": "This form does not persist in the destination"
   },
   "magikarp-forehead-2": {
-   "action": "collapse",
-   "destination": {
-    "form": 0,
-    "national": 129
-   },
-   "reason": "Cosmetic form has no separate destination form"
+   "action": "refuse",
+   "reason": "This form does not persist in the destination"
   },
   "magikarp-mask-1": {
-   "action": "collapse",
-   "destination": {
-    "form": 0,
-    "national": 129
-   },
-   "reason": "Cosmetic form has no separate destination form"
+   "action": "refuse",
+   "reason": "This form does not persist in the destination"
   },
   "magikarp-mask-2": {
-   "action": "collapse",
-   "destination": {
-    "form": 0,
-    "national": 129
-   },
-   "reason": "Cosmetic form has no separate destination form"
+   "action": "refuse",
+   "reason": "This form does not persist in the destination"
   },
   "magikarp-orca": {
-   "action": "collapse",
-   "destination": {
-    "form": 0,
-    "national": 129
-   },
-   "reason": "Cosmetic form has no separate destination form"
+   "action": "refuse",
+   "reason": "This form does not persist in the destination"
   },
   "magikarp-patches": {
-   "action": "collapse",
-   "destination": {
-    "form": 0,
-    "national": 129
-   },
-   "reason": "Cosmetic form has no separate destination form"
+   "action": "refuse",
+   "reason": "This form does not persist in the destination"
   },
   "magikarp-raindrop": {
-   "action": "collapse",
-   "destination": {
-    "form": 0,
-    "national": 129
-   },
-   "reason": "Cosmetic form has no separate destination form"
+   "action": "refuse",
+   "reason": "This form does not persist in the destination"
   },
   "magikarp-saucy": {
-   "action": "collapse",
-   "destination": {
-    "form": 0,
-    "national": 129
-   },
-   "reason": "Cosmetic form has no separate destination form"
+   "action": "refuse",
+   "reason": "This form does not persist in the destination"
   },
   "magikarp-skelly": {
-   "action": "collapse",
-   "destination": {
-    "form": 0,
-    "national": 129
-   },
-   "reason": "Cosmetic form has no separate destination form"
+   "action": "refuse",
+   "reason": "This form does not persist in the destination"
   },
   "magikarp-stripe": {
-   "action": "collapse",
-   "destination": {
-    "form": 0,
-    "national": 129
-   },
-   "reason": "Cosmetic form has no separate destination form"
+   "action": "refuse",
+   "reason": "This form does not persist in the destination"
   },
   "magikarp-tiger": {
-   "action": "collapse",
-   "destination": {
-    "form": 0,
-    "national": 129
-   },
-   "reason": "Cosmetic form has no separate destination form"
+   "action": "refuse",
+   "reason": "This form does not persist in the destination"
   },
   "magikarp-two-tone": {
-   "action": "collapse",
-   "destination": {
-    "form": 0,
-    "national": 129
-   },
-   "reason": "Cosmetic form has no separate destination form"
+   "action": "refuse",
+   "reason": "This form does not persist in the destination"
   },
   "magikarp-zebra": {
-   "action": "collapse",
-   "destination": {
-    "form": 0,
-    "national": 129
-   },
-   "reason": "Cosmetic form has no separate destination form"
+   "action": "refuse",
+   "reason": "This form does not persist in the destination"
   },
   "magmar": {
    "action": "map",
@@ -1314,13 +1124,6 @@
   },
   "marowak-alolan": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 105
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "meganium": {
@@ -1339,24 +1142,10 @@
   },
   "meowth-alolan": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 52
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "meowth-galarian": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 52
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "metapod": {
@@ -1381,12 +1170,8 @@
    }
   },
   "mewtwo-armored": {
-   "action": "collapse",
-   "destination": {
-    "form": 0,
-    "national": 150
-   },
-   "reason": "Cosmetic form has no separate destination form"
+   "action": "refuse",
+   "reason": "This form does not persist in the destination"
   },
   "miltank": {
    "action": "map",
@@ -1419,13 +1204,6 @@
   },
   "moltres-galarian": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 146
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "mr-mime": {
@@ -1437,13 +1215,6 @@
   },
   "mr-mime-galarian": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 122
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "mr-rime": {
@@ -1459,13 +1230,6 @@
   },
   "muk-alolan": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 89
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "munchlax": {
@@ -1537,13 +1301,6 @@
   },
   "ninetales-alolan": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 38
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "noctowl": {
@@ -1619,13 +1376,6 @@
   },
   "persian-alolan": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 53
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "phanpy": {
@@ -1643,12 +1393,8 @@
    }
   },
   "pichu-spiky-eared": {
-   "action": "collapse",
-   "destination": {
-    "form": 0,
-    "national": 172
-   },
-   "reason": "Cosmetic form has no separate destination form"
+   "action": "refuse",
+   "reason": "This form does not persist in the destination"
   },
   "pidgeot": {
    "action": "map",
@@ -1679,44 +1425,24 @@
    }
   },
   "pikachu-flying": {
-   "action": "collapse",
-   "destination": {
-    "form": 0,
-    "national": 25
-   },
-   "reason": "Cosmetic form has no separate destination form"
+   "action": "refuse",
+   "reason": "This form does not persist in the destination"
   },
   "pikachu-red": {
-   "action": "collapse",
-   "destination": {
-    "form": 0,
-    "national": 25
-   },
-   "reason": "Cosmetic form has no separate destination form"
+   "action": "refuse",
+   "reason": "This form does not persist in the destination"
   },
   "pikachu-spark": {
-   "action": "collapse",
-   "destination": {
-    "form": 0,
-    "national": 25
-   },
-   "reason": "Cosmetic form has no separate destination form"
+   "action": "refuse",
+   "reason": "This form does not persist in the destination"
   },
   "pikachu-surfing": {
-   "action": "collapse",
-   "destination": {
-    "form": 0,
-    "national": 25
-   },
-   "reason": "Cosmetic form has no separate destination form"
+   "action": "refuse",
+   "reason": "This form does not persist in the destination"
   },
   "pikachu-yellow": {
-   "action": "collapse",
-   "destination": {
-    "form": 0,
-    "national": 25
-   },
-   "reason": "Cosmetic form has no separate destination form"
+   "action": "refuse",
+   "reason": "This form does not persist in the destination"
   },
   "piloswine": {
    "action": "map",
@@ -1776,13 +1502,6 @@
   },
   "ponyta-galarian": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 77
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "porygon": {
@@ -1847,13 +1566,6 @@
   },
   "qwilfish-hisuian": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 211
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "raichu": {
@@ -1865,13 +1577,6 @@
   },
   "raichu-alolan": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 26
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "raikou": {
@@ -1890,13 +1595,6 @@
   },
   "rapidash-galarian": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 78
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "raticate": {
@@ -1908,13 +1606,6 @@
   },
   "raticate-alolan": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 20
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "rattata": {
@@ -1926,13 +1617,6 @@
   },
   "rattata-alolan": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 19
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "remoraid": {
@@ -1969,13 +1653,6 @@
   },
   "sandshrew-alolan": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 27
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "sandslash": {
@@ -1987,13 +1664,6 @@
   },
   "sandslash-alolan": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 28
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "scizor": {
@@ -2079,13 +1749,6 @@
   },
   "slowbro-galarian": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 80
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "slowking": {
@@ -2097,13 +1760,6 @@
   },
   "slowking-galarian": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 199
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "slowpoke": {
@@ -2115,13 +1771,6 @@
   },
   "slowpoke-galarian": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 79
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "slugma": {
@@ -2154,13 +1803,6 @@
   },
   "sneasel-hisuian": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 215
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "sneasler": {
@@ -2289,35 +1931,14 @@
   },
   "tauros-paldean-aqua": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 128
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "tauros-paldean-blaze": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 128
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "tauros-paldean-combat": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 128
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "teddiursa": {
@@ -2375,13 +1996,6 @@
   },
   "typhlosion-hisuian": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 157
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "tyranitar": {
@@ -2667,13 +2281,6 @@
   },
   "voltorb-hisuian": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 100
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "vulpix": {
@@ -2685,13 +2292,6 @@
   },
   "vulpix-alolan": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 37
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "wartortle": {
@@ -2728,13 +2328,6 @@
   },
   "weezing-galarian": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 110
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "wigglytuff": {
@@ -2760,13 +2353,6 @@
   },
   "wooper-paldean": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 194
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "wynaut": {
@@ -2807,13 +2393,6 @@
   },
   "zapdos-galarian": {
    "action": "refuse",
-   "collapse_option": {
-    "destination": {
-     "form": 0,
-     "national": 145
-    },
-    "reason": "Explicit opt-in uses the base form"
-   },
    "reason": "This form does not persist in the destination"
   },
   "zubat": {

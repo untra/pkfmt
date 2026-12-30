@@ -31,12 +31,47 @@ try {
     await page.locator('.lang-switch:not([aria-current])').first().click();
     assert.equal(await page.inputValue('#filter'),'cyndaquil');
     assert.equal(await page.locator('#profile').evaluate(el=>el.selectedIndex),2);
-    await page.goto(root+lang+'compare/');
+    const compare = root+lang+'compare/?from=polished-crystal-3.1.x&to=pk3-emerald';
+    await page.goto(compare+'&field=unknown');
+    await page.locator('#results tr').first().waitFor();
+    assert.equal(await page.locator('#field').evaluate(el=>el.selectedIndex),0);
+    if (width === 1200) {
+      const positions = await page.locator('.filters label').evaluateAll(labels=>labels.map(el=>el.offsetTop));
+      assert.equal(new Set(positions).size,1);
+    }
+    const downloads = () => page.evaluate(()=>performance.getEntriesByType('resource')
+      .filter(entry=>entry.name.includes('/downloads/')).length);
+    const initialLoads = await downloads();
+    for (const [field,count] of [['moves',256],['species_forms',391],['',2249],['abilities',1173]]) {
+      await page.selectOption('#field',field);
+      assert.equal(await page.locator('#count').textContent(),String(count));
+      assert.equal(await page.locator('#results tr').count(),count);
+    }
+    await page.selectOption('#action','replace');
     await page.locator('#q').fill('cyndaquil');
+    assert.equal(await page.locator('#results tr').count(),2);
+    assert.equal(await downloads(),initialLoads);
     await page.locator('#results tr').first().waitFor();
     await page.locator('.languages summary').click();
     await page.locator('.lang-switch:not([aria-current])').first().click();
     assert.equal(await page.locator('#q').inputValue(),'cyndaquil');
+    assert.equal(await page.inputValue('#field'),'abilities');
+    await page.locator('#results tr').first().waitFor();
+    assert.equal(await page.locator('#results tr').count(),2);
+    await page.fill('#q','');
+    await page.selectOption('#action','');
+    await page.selectOption('#field','balls');
+    const loaded = page.waitForResponse('**/downloads/variants.json');
+    await page.selectOption('#to','polished-crystal-3.2.x');
+    await loaded;
+    assert.equal(await page.inputValue('#field'),'balls');
+    await page.selectOption('#field','moves');
+    await page.locator('#results tr').first().waitFor();
+    await page.selectOption('#field','balls');
+    assert.equal(await page.inputValue('#field'),'balls');
+    assert.equal(await page.locator('#count').textContent(),'0');
+    await page.selectOption('#field','moves');
+    assert.equal(await page.locator('#results tr').count(),256);
     await page.goto(root+lang+'formats/pk1/');
     const nested = page.locator('.reference:visible .ksy[data-root^=pokemon]');
     for (const variant of ['party','stored']) {

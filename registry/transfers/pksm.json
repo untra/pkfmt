@@ -12,45 +12,25 @@
     "es": "PKSM (Gestor homebrew de partidas para 3DS)"
   },
   "short_label": {
-    "en": "PKSM",
-    "es": "PKSM"
+    "en": "PKSM"
   },
   "summary": {
     "en": "Open-source C++ Nintendo 3DS homebrew save manager and resizable offline bank supporting transfers across Gen 1–8 saves.",
     "es": "Gestor de partidas homebrew en C++ para Nintendo 3DS con banco sin conexión redimensionable compatible con partidas de 1.ª–8.ª gen."
   },
-  "description": {
-    "en": [
-      "Developed by FlagBrew, PKSM runs natively on a modded Nintendo 3DS (CFW .cia or Rosalina .3dsx) and provides an offline multi-bank storage system to move Pokémon across Gen 1–8 saves directly on console.",
-      "It reads original DS/3DS cartridges, Virtual Console / digital titles, and SD card save backups, automatically backing up saves to /3ds/PKSM/backups and supporting QR code .pkx/wondercard injection."
-    ],
-    "es": [
-      "Desarrollado por FlagBrew, PKSM se ejecuta de forma nativa en una Nintendo 3DS modificada (CFW .cia o Rosalina .3dsx) y ofrece un sistema de bancos sin conexión para mover Pokémon entre partidas de 1.ª–8.ª gen. directamente en consola.",
-      "Lee cartuchos originales de DS/3DS, títulos digitales/Consola Virtual y copias en tarjeta SD, creando respaldos automáticos en /3ds/PKSM/backups y admitiendo inyección de .pkx/tarjetas misteriosas por QR."
-    ]
-  },
-  "requirements": {
-    "en": [
-      "Modded Nintendo 3DS family console (CFW / Rosalina Homebrew Launcher)",
-      "Internet connection on initial launch to download required assets",
-      "Cartridges, digital titles, or backed-up save files on the 3DS SD card"
-    ],
-    "es": [
-      "Consola de la familia Nintendo 3DS modificada (CFW / Rosalina Homebrew Launcher)",
-      "Conexión a internet en el primer inicio para descargar recursos",
-      "Cartuchos, títulos digitales o copias de partidas en la tarjeta SD"
-    ]
-  },
-  "limitations": {
-    "en": [
-      "Unofficial homebrew editor/bank; cross-generation conversions do not guarantee official online or Pokémon HOME legality.",
-      "Gen 1–3 access on 3DS relies on Virtual Console titles or external save backups; always back up saves before writing."
-    ],
-    "es": [
-      "Editor/banco homebrew no oficial; las conversiones entre generaciones no garantizan legalidad oficial en línea ni en Pokémon HOME.",
-      "El acceso a 1.ª–3.ª gen. en 3DS depende de Consola Virtual o respaldos externos; haz siempre copia de seguridad."
-    ]
-  },
+  "description": [
+    "Developed by FlagBrew, PKSM runs natively on a modded Nintendo 3DS (CFW .cia or Rosalina .3dsx) and provides an offline multi-bank storage system to move Pokémon across Gen 1–8 saves directly on console.",
+    "It reads original DS/3DS cartridges, Virtual Console / digital titles, and SD card save backups, automatically backing up saves to /3ds/PKSM/backups and supporting QR code .pkx/wondercard injection."
+  ],
+  "requirements": [
+    "Modded Nintendo 3DS family console (CFW / Rosalina Homebrew Launcher)",
+    "Internet connection on initial launch to download required assets",
+    "Cartridges, digital titles, or backed-up save files on the 3DS SD card"
+  ],
+  "limitations": [
+    "Unofficial homebrew editor/bank; cross-generation conversions do not guarantee official online or Pokémon HOME legality.",
+    "Gen 1–3 access on 3DS relies on Virtual Console titles or external save backups; always back up saves before writing."
+  ],
   "evidence": "https://github.com/FlagBrew/PKSM",
   "revision": 1,
   "status": "draft",
@@ -60,40 +40,38 @@
       "target_format": "pk2",
       "lossy": false,
       "format_mapping": null,
-      "note": {
-        "en": "On-console bank transfer from Gen 1 Virtual Console / backup saves to Gen 2.",
-        "es": "Transferencia mediante banco en consola de 1.ª gen. (Consola Virtual o respaldo) a 2.ª gen."
-      }
+      "note": "On-console bank transfer from Gen 1 Virtual Console / backup saves to Gen 2."
     },
     {
       "source_format": "pk2",
       "target_format": "pk3",
       "lossy": true,
       "format_mapping": null,
-      "note": {
-        "en": "Unofficial bank conversion bridging Gen 2 saves to Gen 3 backups on 3DS.",
-        "es": "Conversión no oficial mediante banco desde partidas de 2.ª gen. a respaldos de 3.ª gen. en 3DS."
-      }
+      "note": "Unofficial bank conversion bridging Gen 2 saves to Gen 3 backups on 3DS."
     },
     {
       "source_format": "pk3",
       "target_format": "pk4",
       "lossy": true,
       "format_mapping": null,
-      "note": {
-        "en": "On-console bank transfer from Gen 3 backups into Gen 4 DS cartridges/saves.",
-        "es": "Transferencia mediante banco desde respaldos de 3.ª gen. a cartuchos/partidas de 4.ª gen."
-      }
+      "note": "On-console bank transfer from Gen 3 backups into Gen 4 DS cartridges/saves."
     },
     {
       "source_format": "pk4",
       "target_format": "pk5",
       "lossy": true,
       "format_mapping": null,
-      "note": {
-        "en": "On-console bank transfer from Gen 4 to Gen 5 (and onward to Gen 6–8).",
-        "es": "Transferencia mediante banco de 4.ª a 5.ª gen. (y hacia 6.ª–8.ª gen.)."
-      }
+      "note": "On-console bank transfer from Gen 4 to Gen 5 (and onward to Gen 6–8)."
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub · PKSM",
+      "url": "https://github.com/FlagBrew/PKSM"
+    },
+    {
+      "label": "PKSM Wiki",
+      "url": "https://github.com/FlagBrew/PKSM/wiki"
     }
   ]
 }

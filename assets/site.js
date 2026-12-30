@@ -25,18 +25,21 @@ for (const cell of document.querySelectorAll('[data-hex]')) {
 }
 if (byId('config')) {
   const {routes,ui} = JSON.parse(byId('config').textContent);
-  const fields = ['from','to','action','q'];
+  const fields = ['from','to','field','action','q'];
   const params = new URLSearchParams(location.search);
   let controller;
   let rows = [];
+  let routeMessage;
   function render() {
     const state = Object.fromEntries(fields.map(key => [key,byId(key).value]));
     history.replaceState(null,'','?' + new URLSearchParams(state) + location.hash);
     syncLanguageLinks();
     const fragment = document.createDocumentFragment();
+    const query = state.q.trim().toLowerCase();
     for (const [kind,key,action,dest] of rows) {
+      if (state.field && state.field !== kind) continue;
       if (state.action && state.action !== action) continue;
-      if (!(ui.kinds[kind]+' '+key).toLowerCase().includes(state.q.trim().toLowerCase())) continue;
+      if (!(ui.kinds[kind]+' '+key).toLowerCase().includes(query)) continue;
       const tr = document.createElement('tr');
       const cols = [ui.kinds[kind], key, ui.actions[action], dest == null ? '—' : JSON.stringify(dest)];
       cols.forEach((value, index) => {
@@ -46,7 +49,7 @@ if (byId('config')) {
       });
       fragment.append(tr);
     }
-    byId('count').textContent = fragment.childElementCount;
+    byId('count').textContent = routeMessage ?? fragment.childElementCount;
     byId('results').replaceChildren(fragment);
   }
   async function load() {
@@ -54,9 +57,10 @@ if (byId('config')) {
     controller = new AbortController();
     const signal = controller.signal;
     rows = [];
-    render();
     const path = routes[byId('from').value]?.[byId('to').value];
-    if (!path) return byId('count').textContent = ui.missing;
+    routeMessage = path ? null : ui.missing;
+    render();
+    if (!path) return;
     try {
       const response = await fetch(document.body.dataset.root+'/downloads/'+path,{signal});
       if (!response.ok) throw Error();
@@ -65,12 +69,15 @@ if (byId('config')) {
       rows = next;
       render();
     } catch {
-      if (!signal.aborted) byId('count').textContent = ui.error;
+      if (signal.aborted) return;
+      routeMessage = ui.error;
+      render();
     }
   }
   for (const key of fields) {
     const input = byId(key);
     if (params.has(key)) input.value = params.get(key);
+    if (key === 'field' && input.selectedIndex < 0) input.value = '';
     input.addEventListener('input', ['from','to'].includes(key) ? load : render);
   }
   load();

@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "mapping_id": "pkjl--pk2",
+  "source_format": "pkjl",
+  "target_format": "pk2",
+  "source_format_version": "1",
+  "target_format_version": "1",
+  "revision": 1,
+  "status": "draft",
+  "evidence": "https://github.com/aforward9600/JohtoLegends/blob/2eaecf670af24ccf1deca7f8ecfc39cca86257ec/engine/link/link.asm",
+  "summary": {
+    "en": "Original trade slot to PK2 with exact form preservation.",
+    "es": "Intercambio Original a PK2 conservando la forma."
+  },
+  "fields": [
+    {
+      "source": [
+        "species",
+        "form",
+        "list_species",
+        "dvs"
+      ],
+      "target": [
+        "species",
+        "dvs"
+      ],
+      "mode": "catalog",
+      "rule": "exact-form",
+      "lossy": true,
+      "notes": "Use the link index and preserve form, including DV-derived Unown. Refuse eggs and unsupported forms.",
+      "catalog": "species_forms"
+    },
+    {
+      "source": [
+        "moves"
+      ],
+      "target": [
+        "moves"
+      ],
+      "mode": "catalog",
+      "rule": "link-moves",
+      "lossy": true,
+      "notes": "Translate each nonzero link index in order. Refuse missing moves.",
+      "catalog": "moves"
+    },
+    {
+      "source": [
+        "held_item"
+      ],
+      "target": [
+        "held_item"
+      ],
+      "mode": "catalog",
+      "rule": "item",
+      "lossy": true,
+      "notes": "Map verified held items only. Zero means empty.",
+      "catalog": "items"
+    },
+    {
+      "source": [
+        "species_ref",
+        "move_refs",
+        "reserved",
+        "unused"
+      ],
+      "target": [],
+      "mode": "drop",
+      "rule": "sender-local",
+      "lossy": true,
+      "notes": "Discard temporary IDs and padding."
+    },
+    {
+      "source": [
+        "packed_pp",
+        "moves"
+      ],
+      "target": [
+        "packed_pp"
+      ],
+      "mode": "convert",
+      "rule": "clamp-pp",
+      "lossy": true,
+      "notes": "Keep PP Ups and clamp current PP to destination maximum."
+    },
+    {
+      "source": [
+        "friendship",
+        "pokerus"
+      ],
+      "target": [
+        "friendship",
+        "pok_rus"
+      ],
+      "mode": "direct",
+      "rule": "copy",
+      "lossy": false,
+      "notes": "Copy in order."
+    },
+    {
+      "source": [
+        "experience",
+        "level"
+      ],
+      "target": [
+        "experience",
+        "level"
+      ],
+      "mode": "convert",
+      "rule": "growth",
+      "lossy": true,
+      "notes": "Preserve experience only for compatible growth curves. Otherwise refuse."
+    },
+    {
+      "source": [
+        "status",
+        "hp",
+        "max_hp",
+        "stats"
+      ],
+      "target": [
+        "status_and_padding",
+        "hp",
+        "stats"
+      ],
+      "mode": "derive",
+      "rule": "party",
+      "lossy": false,
+      "notes": "Recalculate party stats and clamp HP."
+    },
+    {
+      "source": [
+        "trainer_name",
+        "nickname"
+      ],
+      "target": [],
+      "mode": "drop",
+      "rule": "names",
+      "lossy": true,
+      "notes": "Use the PK2 list wrapper for names omitted from the core."
+    },
+    {
+      "source": [
+        "caught_level",
+        "location",
+        "time",
+        "ot_gender"
+      ],
+      "target": [
+        "encounter"
+      ],
+      "mode": "convert",
+      "rule": "encounter",
+      "lossy": true,
+      "notes": "Preserve OT gender. Use unknown location when unmapped. Refuse levels exceeding field width."
+    },
+    {
+      "source": [
+        "ot_id"
+      ],
+      "target": [
+        "trainer_id"
+      ],
+      "mode": "direct",
+      "rule": "trainer",
+      "lossy": false,
+      "notes": "Copy OT ID."
+    },
+    {
+      "source": [
+        "caught_ability"
+      ],
+      "target": [],
+      "mode": "drop",
+      "rule": "no-ability",
+      "lossy": true,
+      "notes": "Crystal lacks abilities."
+    },
+    {
+      "source": [
+        "evs"
+      ],
+      "target": [
+        "stat_experience"
+      ],
+      "mode": "convert",
+      "rule": "stat-exp",
+      "lossy": true,
+      "notes": "Average Special EVs rounding down, then multiply each EV by 257."
+    },
+    {
+      "source": [
+        "dvs",
+        "gender",
+        "shiny"
+      ],
+      "target": [
+        "dvs"
+      ],
+      "mode": "convert",
+      "rule": "dv-check",
+      "lossy": true,
+      "notes": "Keep DVs. Refuse inconsistent shiny status or gender."
+    }
+  ]
+}

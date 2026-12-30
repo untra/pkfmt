@@ -37,12 +37,11 @@ nav:
   databases: データベース
   compare: 比較
   romhacks: ROM ハック
-  preservation: 保存
   developers: 開発者向け
-  contribute: 参加方法
 from: 送り元
 to: 送り先
 search: 検索
+any: すべて
 all: すべて
 field: フィールド
 action: 結果
@@ -105,12 +104,15 @@ reference: 基準となるゲーム
 pages:
   home:
     title: 捕まえたポケモンを、これからも。
-    intro: '[移動結果を比較](compare/)して、何が変わるか、何が失われるか、移動できない場合があるかを確認しましょう。移動前に[元のデータを保存](preservation/)してください。
+    intro: '[移動結果を比較](compare/)して、何が変わるか、何が失われるか、移動できない場合があるかを確認しましょう。移動前に[元のデータを保存](developers/#preservation)してください。
 
 
       開発者向けに、公式形式（`pk1`～`pk5`）と [Polished Crystal](formats/newbox/) や [pokeemerald-expansion](formats/pk3e/)
       の独自形式をまとめた[形式一覧](formats/)、図鑑スキーマ、[ROM ハック](romhacks/)と公式ゲームの間の対応表を公開しています。'
   compare:
+    outcomes_title: 結果の見方
+    outcomes: >-
+      保持された値は意味が変わりません。再符号化では表現が変わります。元の属性から計算する値と、送り先の要件に合わせて生成する値もあります。置換、削除、場所の代替には明示的な同意が必要です。移動不可の場合は同意しても書き出せません。
     title: 移動結果を比較
     intro: カタログのキー（例：`cyndaquil`）で検索できます。対応する値でも符号化が変わることがあります。結果は各フィールドについての情報で、出会い方が正規のものかどうかは保証しません。派生版同士の比較には特性スロットの一致が必要です。
   databases:
@@ -122,38 +124,15 @@ pages:
   romhacks:
     title: ROM ハック
     intro: バージョンと送り先を選んでください。各作品では公式形式またはバージョン付きの独自形式を1つ使い、図鑑が変わるたびにスキーマを更新します。形式と図鑑の対応表には少なくとも1つの公式プロファイルへの経路を定義します。派生版ごとの差分も指定できます。
-  preservation:
-    title: 元のデータを保存
-    intro: '繰り返し移動する場合に備え、元のバイト列を Base64 で記録し、SHA-256 のダイジェストとともに格納した `.pkfmt.json`
-      を、書き出したポケモンと一緒に非公開で保管してください。
-
-
-      移動のたびに入出力のダイジェスト、プロファイル、対応表の版、判断と同意が追記されます。ゲーム内で変更があった場合は次の移動前に差分を確認してください。元のデータを復元するとレベルや技も当時の状態に戻ります。
-
-
-      ## 結果の見方
-
-
-      保持された値は意味が変わりません。再符号化では表現が変わります。元の属性から計算する値と、送り先の要件に合わせて生成する値もあります。置換、削除、場所の代替には明示的な同意が必要です。移動不可の場合は同意しても書き出せません。'
-  contribute:
-    title: ゲーム情報を提供する
-    intro: 'ROM ハックの情報は次の項目に分けて提供できます。
-
-
-      1. **ファイル形式（任意）** 公式形式を再利用するか、`category: "custom"`、`romhack`、`format_version`
-      を指定した `layout-v2` を1つだけ `registry/formats/` に登録します。
-
-
-      2. **図鑑** 種類、技、道具、特性、ボール、場所を [profile-v3](%baseurl%/schemas/profile-v3.json)
-      または [サンプル](%baseurl%/examples/romhack-pack/manifest.json)のような `romhack-v2` パックで定義します。
-
-
-      3. **対応表** 形式が変わる場合は `format-mapping-v1` で変換を定義し、図鑑には少なくとも1つの公式 `.pkx` プロファイルへの対応表を用意します。
-
-
-      プルリクエストにはバージョン、派生版、元のリビジョン、ライセンス、合成データによるテスト、4言語の翻訳を含めてください。ROM や個人のセーブデータは送らないでください。'
   developers:
-    title: レジストリのダウンロード
+    title: 開発者ガイドとダウンロード
+    submission: >-
+      プルリクエストにはバージョン、派生版、元のリビジョン、ライセンス、合成データによるテスト、4言語の翻訳を含めてください。ROM や個人のセーブデータは送らないでください。
+    archive_title: 元のデータを保存
+    archive: |-
+      繰り返し移動する場合に備え、元のバイト列を Base64 で記録し、SHA-256 のダイジェストとともに格納した `.pkfmt.json` を、書き出したポケモンと一緒に非公開で保管してください。
+
+      書き出し後に `archive` で移動結果と両ファイルのダイジェストを記録します。変更していない出力ファイルと `recover` を使うと、元のレベルや技などを復元できます。
   credits:
     title: クレジット
     intro: 'このプロジェクトは、ドット絵やポケモンのデータ保存に関わる多くの方々の成果に支えられています。
@@ -163,7 +142,9 @@ pages:
 
 
       - **[luttje](https://github.com/luttje)** — [css-pokemon-gameboy](https://github.com/luttje/css-pokemon-gameboy/releases/tag/v0.6.1)（[MIT
-      ライセンス](%baseurl%/LICENSE.css-pokemon-gameboy)）の枠、カーソル、進捗バー、配色を制作。
+      ライセンス](%baseurl%/LICENSE.css-pokemon-gameboy)）の枠、カーソル、配色を制作。
+
+      - **LitRitt** — ゲームボーイ、ゲームボーイアドバンス、ニンテンドーDS のカートリッジアイコン · [Cartridge Art (Logo Alt)](https://design.litritt.com/graphics/cartridge-art) · [GPL-3.0](%baseurl%/assets/icons/cartridges/LICENSE) · [SVG](%baseurl%/assets/icons/cartridges/cartridge-art.svg)
 
       - **Cody Boisclair ([CodeMan38](https://www.zone38.net/))** — **Press Start
       2P**（SIL Open Font License 1.1）を制作。
@@ -226,6 +207,9 @@ formats:
   newbox:
     title: Newbox · Polished Crystal
     name: Polished Crystal (Newbox)
+  pkjl:
+    title: PKJL · Johto Legends (オリジナル)
+    name: Johto Legends (オリジナル)
   pk3e:
     title: PK3E · pokeemerald-expansion
     name: pokeemerald-expansion
@@ -253,3 +237,4 @@ medium_labels:
   software: ソフトウェア
 universal_transfers: 全世代対応セーブ管理・保管ツール（非公式）
 universal_transfers_desc: ほぼすべての世代間でオフライン転送を行えるオープンソースツール（使用前に必ずセーブデータをバックアップしてください）。
+extensions: ファイル拡張子

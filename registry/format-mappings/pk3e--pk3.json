@@ -14,151 +14,210 @@
   },
   "fields": [
     {
-      "source": ["personality", "ot_id", "ot_name"],
-      "target": ["pid", "trainer_ids", "trainer_name"],
+      "source": [
+        "personality",
+        "ot_id",
+        "ot_name"
+      ],
+      "target": [
+        "pid",
+        "trainer_ids",
+        "trainer_name"
+      ],
       "mode": "direct",
       "rule": "copy-header-identity",
       "lossy": false,
-      "notes": {
-        "en": "Copy 32-bit PID, 32-bit OT ID (TID/SID), and 7-byte Gen 3 OT name directly.",
-        "es": "Copia directamente el PID de 32 bits, el ID del EO de 32 bits y el nombre del EO de 7 bytes."
-      }
+      "notes": "Copy 32-bit PID, 32-bit OT ID (TID/SID), and 7-byte Gen 3 OT name directly."
     },
     {
-      "source": ["nickname", "nickname11", "nickname12"],
-      "target": ["nickname"],
+      "source": [
+        "nickname",
+        "nickname11",
+        "nickname12"
+      ],
+      "target": [
+        "nickname"
+      ],
       "mode": "convert",
       "rule": "truncate-12char-nickname-to-10",
       "lossy": true,
-      "notes": {
-        "en": "Copy the 10-byte base nickname; drop characters 11 and 12 stored in Substruct 0 when present.",
-        "es": "Copia los 10 bytes base del mote y descarta los caracteres 11 y 12 almacenados en Substruct 0 si existen."
-      }
+      "notes": "Copy the 10-byte base nickname; drop characters 11 and 12 stored in Substruct 0 when present."
     },
     {
-      "source": ["language", "is_bad_egg", "has_species", "sanity_is_egg", "block_box_rs", "markings"],
-      "target": ["language_and_flags", "markings"],
+      "source": [
+        "language",
+        "is_bad_egg",
+        "has_species",
+        "sanity_is_egg",
+        "block_box_rs",
+        "markings"
+      ],
+      "target": [
+        "language_and_flags",
+        "markings"
+      ],
       "mode": "convert",
       "rule": "repack-vanilla-pk3-header-flags",
       "lossy": false,
-      "notes": {
-        "en": "Write 3-bit language, 4 sanity/RS-box flags, and 4-bit markings into vanilla pk3 header fields.",
-        "es": "Escribe idioma de 3 bits, 4 indicadores de validez y marcas de 4 bits en la cabecera de pk3."
-      }
+      "notes": "Write 3-bit language, 4 sanity/RS-box flags, and 4-bit markings into vanilla pk3 header fields."
     },
     {
-      "source": ["species"],
-      "target": ["species"],
+      "source": [
+        "species"
+      ],
+      "target": [
+        "species"
+      ],
       "mode": "catalog",
       "catalog": "species_forms",
       "rule": "unpack-11bit-species-to-pk3",
       "lossy": true,
-      "notes": {
-        "en": "Unpack 11-bit species ID from Substruct 0 and translate via a hack species catalog; Gen 4–9 species and regional forms refuse or collapse per policy.",
-        "es": "Desempaqueta la especie de 11 bits de Substruct 0 y tradúcela por catálogo; las especies de 4.ª–9.ª gen. o formas regionales se rechazan o reducen."
-      }
+      "notes": "Unpack 11-bit species ID from Substruct 0 and translate via a hack species catalog; Gen 4–9 species and regional forms refuse or collapse per policy."
     },
     {
-      "source": ["held_item"],
-      "target": ["held_item"],
+      "source": [
+        "held_item"
+      ],
+      "target": [
+        "held_item"
+      ],
       "mode": "catalog",
       "catalog": "items",
       "rule": "unpack-10bit-item-to-pk3",
       "lossy": true,
-      "notes": {
-        "en": "Unpack 10-bit held item from Substruct 0 and translate via catalog; expansion-only items drop or refuse.",
-        "es": "Desempaqueta el objeto de 10 bits de Substruct 0 y tradúcelo por catálogo; los objetos exclusivos de la expansión se descartan o rechazan."
-      }
+      "notes": "Unpack 10-bit held item from Substruct 0 and translate via catalog; expansion-only items drop or refuse."
     },
     {
-      "source": ["experience"],
-      "target": ["experience"],
+      "source": [
+        "experience"
+      ],
+      "target": [
+        "experience"
+      ],
       "mode": "direct",
       "rule": "widen-21bit-exp-to-u32",
       "lossy": false,
-      "notes": {
-        "en": "Zero-extend 21-bit experience from Substruct 0 into 32-bit pk3 experience.",
-        "es": "Extiende con ceros la experiencia de 21 bits de Substruct 0 a 32 bits en pk3."
-      }
+      "notes": "Zero-extend 21-bit experience from Substruct 0 into 32-bit pk3 experience."
     },
     {
-      "source": ["pp_bonuses", "friendship", "evs", "contest_stats", "pokerus", "met_location"],
-      "target": ["pp_ups", "friendship", "evs", "contest_stats", "pok_rus", "location"],
+      "source": [
+        "pp_bonuses",
+        "friendship",
+        "evs",
+        "contest_stats",
+        "pokerus",
+        "met_location"
+      ],
+      "target": [
+        "pp_ups",
+        "friendship",
+        "evs",
+        "contest_stats",
+        "pok_rus",
+        "location"
+      ],
       "mode": "direct",
       "rule": "copy-identical-substruct-bytes",
       "lossy": false,
-      "notes": {
-        "en": "Copy PP bonuses, friendship, 6 EVs, 6 contest stats, Pokérus, and met location directly.",
-        "es": "Copia directamente aumentos de PP, amistad, 6 PE, 6 estadísticas de concurso, Pokérus y lugar de encuentro."
-      }
+      "notes": "Copy PP bonuses, friendship, 6 EVs, 6 contest stats, Pokérus, and met location directly."
     },
     {
-      "source": ["move1", "move2", "move3", "move4", "pp1", "pp2", "pp3", "pp4"],
-      "target": ["moves", "pp"],
+      "source": [
+        "move1",
+        "move2",
+        "move3",
+        "move4",
+        "pp1",
+        "pp2",
+        "pp3",
+        "pp4"
+      ],
+      "target": [
+        "moves",
+        "pp"
+      ],
       "mode": "catalog",
       "catalog": "moves",
       "rule": "unpack-11bit-moves-and-7bit-pp",
       "lossy": true,
-      "notes": {
-        "en": "Unpack four 11-bit moves and four 7-bit PP values from Substruct 1 into 16-bit pk3 moves and 8-bit PP; expansion-only moves drop or replace per catalog.",
-        "es": "Desempaqueta los cuatro movimientos de 11 bits y PP de 7 bits de Substruct 1 a 16 y 8 bits en pk3; los movimientos exclusivos se descartan o sustituyen."
-      }
+      "notes": "Unpack four 11-bit moves and four 7-bit PP values from Substruct 1 into 16-bit pk3 moves and 8-bit PP; expansion-only moves drop or replace per catalog."
     },
     {
-      "source": ["met_level", "met_game", "pokeball", "ot_gender"],
-      "target": ["origins"],
+      "source": [
+        "met_level",
+        "met_game",
+        "pokeball",
+        "ot_gender"
+      ],
+      "target": [
+        "origins"
+      ],
       "mode": "catalog",
       "catalog": "balls",
       "rule": "repack-6bit-ball-into-4bit-origins",
       "lossy": true,
-      "notes": {
-        "en": "Relocate Poké Ball from Substruct 0 (6 bits) back into vanilla pk3 origins bits 11–14 (4 bits); Gen 4–9 balls require replacement.",
-        "es": "Reubica la Poké Ball desde Substruct 0 (6 bits) a los bits 11–14 de origins en pk3 (4 bits); las Balls de 4.ª–9.ª gen. requieren sustitución."
-      }
+      "notes": "Relocate Poké Ball from Substruct 0 (6 bits) back into vanilla pk3 origins bits 11–14 (4 bits); Gen 4–9 balls require replacement."
     },
     {
-      "source": ["hp_iv", "attack_iv", "defense_iv", "speed_iv", "sp_attack_iv", "sp_defense_iv", "is_egg", "ability_num"],
-      "target": ["ivs_and_flags"],
+      "source": [
+        "hp_iv",
+        "attack_iv",
+        "defense_iv",
+        "speed_iv",
+        "sp_attack_iv",
+        "sp_defense_iv",
+        "is_egg",
+        "ability_num"
+      ],
+      "target": [
+        "ivs_and_flags"
+      ],
       "mode": "convert",
       "rule": "repack-ivs-egg-and-1bit-ability",
       "lossy": true,
-      "notes": {
-        "en": "Pack six 5-bit IVs and isEgg into ivs_and_flags; relocate 2-bit abilityNum from Substruct 3 ribbons to bit 31 (1-bit; hidden ability slot 2 cannot be stored in vanilla pk3).",
-        "es": "Empaqueta seis IV de 5 bits e isEgg en ivs_and_flags; reubica abilityNum de 2 bits al bit 31 (1 bit; las habilidades ocultas no caben en pk3)."
-      }
+      "notes": "Pack six 5-bit IVs and isEgg into ivs_and_flags; relocate 2-bit abilityNum from Substruct 3 ribbons to bit 31 (1-bit; hidden ability slot 2 cannot be stored in vanilla pk3)."
     },
     {
-      "source": ["ribbons_and_ability", "modern_fateful_encounter"],
-      "target": ["ribbons_and_flags"],
+      "source": [
+        "ribbons_and_ability",
+        "modern_fateful_encounter"
+      ],
+      "target": [
+        "ribbons_and_flags"
+      ],
       "mode": "convert",
       "rule": "copy-ribbons-clear-shadow-and-ability",
       "lossy": true,
-      "notes": {
-        "en": "Copy 27 ribbon bits and bit 31 fateful-encounter flag; clear bits 27–30 (isShadow and 2-bit abilityNum).",
-        "es": "Copia los 27 bits de cintas y el bit 31 de encuentro fatídico; limpia los bits 27–30 (isShadow y abilityNum de 2 bits)."
-      }
+      "notes": "Copy 27 ribbon bits and bit 31 fateful-encounter flag; clear bits 27–30 (isShadow and 2-bit abilityNum)."
     },
     {
-      "source": ["status", "level", "mail", "hp", "max_hp", "stats"],
-      "target": ["party_data"],
+      "source": [
+        "status",
+        "level",
+        "mail",
+        "hp",
+        "max_hp",
+        "stats"
+      ],
+      "target": [
+        "party_data"
+      ],
       "mode": "direct",
       "rule": "copy-party-extension-or-omit-stored",
       "lossy": false,
-      "notes": {
-        "en": "Copy the 20-byte party extension directly for 100-byte party records, or omit for 80-byte stored records.",
-        "es": "Copia directamente la extensión de equipo de 20 bytes para registros de 100 bytes u omítela para registros almacenados de 80 bytes."
-      }
+      "notes": "Copy the 20-byte party extension directly for 100-byte party records, or omit for 80-byte stored records."
     },
     {
-      "source": ["checksum"],
-      "target": ["checksum"],
+      "source": [
+        "checksum"
+      ],
+      "target": [
+        "checksum"
+      ],
       "mode": "derive",
       "rule": "recompute-16bit-substruct-checksum",
       "lossy": false,
-      "notes": {
-        "en": "Recompute the 16-bit word sum over the repacked 48-byte decoded substructs before re-shuffling and XOR encryption.",
-        "es": "Recalcula la suma de palabras de 16 bits sobre las 4 subestructuras de 48 bytes antes de permutar y cifrar con XOR."
-      }
+      "notes": "Recompute the 16-bit word sum over the repacked 48-byte decoded substructs before re-shuffling and XOR encryption."
     },
     {
       "source": [
@@ -183,10 +242,7 @@
       "mode": "drop",
       "rule": "drop-expansion-only-mechanics",
       "lossy": true,
-      "notes": {
-        "en": "Drop Gen 4–9 expansion fields unsupported by vanilla Gen 3 (mints/hidden nature, form timer, boxed status/HP lost, shiny modifier, Tera Type, evolution tracker, Hyper Training, Dynamax/Gigantamax, Shadow flag).",
-        "es": "Descarta campos de la expansión de 4.ª–9.ª gen. no soportados en 3.ª gen. (mentas, temporizador de forma, estado/PS en caja, modificador variocolor, Teratipo, rastreador de evolución, Entrenamiento Extremo, Dinamax/Gigamax, indicador oscuro)."
-      }
+      "notes": "Drop Gen 4–9 expansion fields unsupported by vanilla Gen 3 (mints/hidden nature, form timer, boxed status/HP lost, shiny modifier, Tera Type, evolution tracker, Hyper Training, Dynamax/Gigantamax, Shadow flag)."
     }
   ]
 }

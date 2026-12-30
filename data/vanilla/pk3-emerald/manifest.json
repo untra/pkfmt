@@ -19,7 +19,7 @@
   "schema_version": 1,
   "source": {
     "input_tree_sha256": "dc06a32c85f5cda9eaa9eeafa748c80825cd23c548480d2f588f03fe55233fe3",
-    "license": "GPL-3.0-or-later",
+    "license": "GPL-3.0",
     "repository": "https://github.com/kwsch/PKHeX",
     "revision": "74b88906e935e4a52d6d9243b8e373056409c738"
   }

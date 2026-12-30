@@ -96,12 +96,13 @@ class Profiles(unittest.TestCase):
             doc = read(path)
             self.assertEqual(doc.get('$schema'), '../../schemas/layout-v2.json')
             self.assertEqual((path.parent / doc['$schema']).resolve(), expected_schema)
+            self.assertTrue(doc.get('extensions') and all(e.startswith('.') for e in doc['extensions']))
         for fmt, sizes in zip(('pk1','pk2','pk3','pk4','pk5'),
                               [(33,44),(32,48),(80,100),(136,236),(136,220)]):
             doc = read(Path(f'registry/formats/{fmt}.json'))
             self.assertEqual((doc['stored'],doc['party']), sizes)
             self.assertEqual(doc['category'], 'official')
-        self.assertEqual(sorted(INDEX['formats']), sorted((*OFFICIAL_FORMATS, 'newbox', 'pk3e')))
+        self.assertEqual(sorted(INDEX['formats']), sorted((*OFFICIAL_FORMATS, 'newbox', 'pk3e', 'pkjl')))
         for removed in ('pc', 'pcbox', 'pkpc', 'pk2-party-v1'):
             self.assertNotIn(removed, INDEX['formats'])
             self.assertFalse(Path(f'registry/formats/{removed}.json').exists())
@@ -110,8 +111,8 @@ class Profiles(unittest.TestCase):
         pk3e = read(Path('registry/formats/pk3e.json'))
         self.assertEqual((pk3e['category'], pk3e['romhack'], pk3e['format_version']), ('custom', 'pokeemerald-expansion', '1'))
         self.assertEqual((pk3e['stored'], pk3e['party']), (80, 100))
-        self.assertEqual(sorted(INDEX['format_mappings']), ['newbox--pk2', 'newbox--pk3', 'newbox--pk4', 'newbox--pk5', 'pk3e--pk3'])
-        self.assertTrue({'gb-link-cable', 'time-capsule', 'gba-link-cable', 'pal-park', 'ds-wireless', 'poke-transfer', 'flipper-gb-trading', 'pkhex', 'pk3e-bridge', 'openhome', 'pksm', 'poke-transporter-gb'} <= INDEX['transfers'].keys())
+        self.assertEqual(sorted(INDEX['format_mappings']), ['newbox--pk2', 'newbox--pk3', 'newbox--pk4', 'newbox--pk5', 'pk3e--pk3', 'pkjl--pk2', 'pkjl--pk4'])
+        self.assertTrue({'gb-link-cable', 'time-capsule', 'gba-link-cable', 'pal-park', 'ds-wireless', 'poke-transfer', 'flipper-gb-trading', 'pkhex', 'pk3e-bridge', 'openhome', 'pkforge', 'pksm', 'poke-transporter-gb'} <= INDEX['transfers'].keys())
         self.assertNotIn('pokebridge', INDEX['transfers'])
         for key,entry in INDEX['profiles'].items():
             if key.startswith('polished-crystal-'):
@@ -244,6 +245,42 @@ class Profiles(unittest.TestCase):
         bad_tr['routes'][0]['source_format'] = 'nonexistent'
         with self.assertRaises(ValueError):
             validate_transfer_mechanism(bad_tr, layouts, fms)
+
+        # Tiered i18n schema constraints: English-only optional translations allowed; technical fields plain English
+        en_only_layout = copy.deepcopy(layouts['newbox'])
+        en_only_layout['storage'] = {'en': en_only_layout['storage']['en']}
+        layout(en_only_layout)
+        for bad_key, mutator in (
+            ('field label', lambda d: d['fields'][0].__setitem__('label', {'en': 'Species', 'es': 'Especie'})),
+            ('region label', lambda d: d['regions'][0].__setitem__('label', {'en': 'Header', 'es': 'Cabecera'})),
+            ('changelog summary', lambda d: d['changelog'][0].__setitem__('summary', {'en': 'v1', 'es': 'v1'})),
+        ):
+            bad_doc = copy.deepcopy(layouts['newbox'])
+            mutator(bad_doc)
+            with self.subTest(invalid=bad_key), self.assertRaises(ValidationError):
+                layout(bad_doc)
+
+        en_only_fm = copy.deepcopy(fms['newbox--pk4'])
+        en_only_fm['summary'] = {'en': en_only_fm['summary']['en']}
+        validate_format_mapping(en_only_fm, layouts)
+        bad_fm_notes = copy.deepcopy(fms['newbox--pk4'])
+        bad_fm_notes['fields'][0]['notes'] = {'en': 'Note', 'es': 'Nota'}
+        with self.assertRaises(ValidationError):
+            validate_format_mapping(bad_fm_notes, layouts)
+
+        en_only_tr = read(Path('registry/transfers/time-capsule.json'))
+        for field_name in ('name', 'short_label', 'summary'):
+            en_only_tr[field_name] = {'en': en_only_tr[field_name]['en']}
+        validate_transfer_mechanism(en_only_tr, layouts, fms)
+        for bad_key, mutator in (
+            ('route note', lambda d: d['routes'][0].__setitem__('note', {'en': 'Note', 'es': 'Nota'})),
+            ('link label', lambda d: d['links'][0].__setitem__('label', {'en': 'Link', 'es': 'Enlace'})),
+            ('description list', lambda d: d.__setitem__('description', {'en': ['Desc'], 'es': ['Desc']})),
+        ):
+            bad_tr_i18n = copy.deepcopy(en_only_tr)
+            mutator(bad_tr_i18n)
+            with self.subTest(invalid=bad_key), self.assertRaises(ValidationError):
+                validate_transfer_mechanism(bad_tr_i18n, layouts, fms)
 
     def test_private_archive(self):
         with TemporaryDirectory() as folder:
