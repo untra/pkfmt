@@ -1,6 +1,6 @@
 title: pkfmt
-url: https://untra.github.io
-baseurl: /pkfmt
+url: https://pkfmt.untra.io
+baseurl: ""
 plugins: [jekyll-polyglot]
 languages: [en, es, fr, ja]
 default_lang: en

@@ -12,10 +12,10 @@ try {
     const errors = [];
     page.on('pageerror',error => errors.push(error.message));
     page.on('console',message => {if(!page.url().includes("pk3/") && message.type()==='error') console.error(message.text());});
-    const root = 'http://localhost/pkfmt/';
+    const root = 'http://localhost/';
     let loads = 0;
     await page.route(root+'**',route => {
-      const path = new URL(route.request().url()).pathname.slice('/pkfmt/'.length);
+      const path = new URL(route.request().url()).pathname.slice(new URL(root).pathname.length);
       if (path === 'data/ksy/pk1.ksy') loads++;
       return route.fulfill({path:resolve(process.env.PKFMT_SITE || '_site',path,!path || path.endsWith('/')?'index.html':'')});
     });
