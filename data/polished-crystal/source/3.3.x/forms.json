@@ -1,0 +1,737 @@
+{
+ "ARBOK:1": {
+  "ability_key": "ARBOK",
+  "kind": "cosmetic",
+  "label": "Johto pattern",
+  "pk4": 0,
+  "pk9": 0
+ },
+ "ARBOK:2": {
+  "ability_key": "ARBOK",
+  "kind": "cosmetic",
+  "label": "Kanto pattern",
+  "pk4": null,
+  "pk9": 0
+ },
+ "ARBOK:3": {
+  "ability_key": "ARBOK",
+  "kind": "cosmetic",
+  "label": "Koga pattern",
+  "pk4": null,
+  "pk9": 0
+ },
+ "ARBOK:4": {
+  "ability_key": "ARBOK",
+  "kind": "cosmetic",
+  "label": "Agatha pattern",
+  "pk4": null,
+  "pk9": 0
+ },
+ "ARBOK:5": {
+  "ability_key": "ARBOK",
+  "kind": "cosmetic",
+  "label": "Ariana pattern",
+  "pk4": null,
+  "pk9": 0
+ },
+ "ARCANINE:4": {
+  "ability_key": "ARCANINE_HISUIAN",
+  "kind": "regional",
+  "label": "Hisuian",
+  "pk4": null,
+  "pk9": 1
+ },
+ "ARTICUNO:3": {
+  "ability_key": "ARTICUNO_GALARIAN",
+  "kind": "regional",
+  "label": "Galarian",
+  "pk4": null,
+  "pk9": 1
+ },
+ "CORSOLA:3": {
+  "ability_key": "CORSOLA_GALARIAN",
+  "kind": "regional",
+  "label": "Galarian",
+  "pk4": null,
+  "pk9": 1
+ },
+ "DIGLETT:2": {
+  "ability_key": "DIGLETT_ALOLAN",
+  "kind": "regional",
+  "label": "Alolan",
+  "pk4": null,
+  "pk9": 1
+ },
+ "DUDUNSPARCE:1": {
+  "ability_key": "DUDUNSPARCE",
+  "kind": "official",
+  "label": "Two-Segment",
+  "pk4": null,
+  "pk9": 0
+ },
+ "DUDUNSPARCE:2": {
+  "ability_key": "DUDUNSPARCE",
+  "kind": "official",
+  "label": "Three-Segment",
+  "pk4": null,
+  "pk9": 1
+ },
+ "DUGTRIO:2": {
+  "ability_key": "DUGTRIO_ALOLAN",
+  "kind": "regional",
+  "label": "Alolan",
+  "pk4": null,
+  "pk9": 1
+ },
+ "ELECTRODE:4": {
+  "ability_key": "ELECTRODE_HISUIAN",
+  "kind": "regional",
+  "label": "Hisuian",
+  "pk4": null,
+  "pk9": 1
+ },
+ "EXEGGUTOR:2": {
+  "ability_key": "EXEGGUTOR_ALOLAN",
+  "kind": "regional",
+  "label": "Alolan",
+  "pk4": null,
+  "pk9": 1
+ },
+ "FARFETCH_D:3": {
+  "ability_key": "FARFETCH_D_GALARIAN",
+  "kind": "regional",
+  "label": "Galarian",
+  "pk4": null,
+  "pk9": 1
+ },
+ "GEODUDE:2": {
+  "ability_key": "GEODUDE_ALOLAN",
+  "kind": "regional",
+  "label": "Alolan",
+  "pk4": null,
+  "pk9": 1
+ },
+ "GOLEM:2": {
+  "ability_key": "GOLEM_ALOLAN",
+  "kind": "regional",
+  "label": "Alolan",
+  "pk4": null,
+  "pk9": 1
+ },
+ "GRAVELER:2": {
+  "ability_key": "GRAVELER_ALOLAN",
+  "kind": "regional",
+  "label": "Alolan",
+  "pk4": null,
+  "pk9": 1
+ },
+ "GRIMER:2": {
+  "ability_key": "GRIMER_ALOLAN",
+  "kind": "regional",
+  "label": "Alolan",
+  "pk4": null,
+  "pk9": 1
+ },
+ "GROWLITHE:4": {
+  "ability_key": "GROWLITHE_HISUIAN",
+  "kind": "regional",
+  "label": "Hisuian",
+  "pk4": null,
+  "pk9": 1
+ },
+ "GYARADOS:15": {
+  "ability_key": "GYARADOS",
+  "kind": "cosmetic",
+  "label": "Red",
+  "pk4": null,
+  "pk9": 0
+ },
+ "MAGIKARP:10": {
+  "ability_key": "MAGIKARP",
+  "kind": "cosmetic",
+  "label": "Zebra",
+  "pk4": null,
+  "pk9": 0
+ },
+ "MAGIKARP:11": {
+  "ability_key": "MAGIKARP",
+  "kind": "cosmetic",
+  "label": "Stripe",
+  "pk4": null,
+  "pk9": 0
+ },
+ "MAGIKARP:12": {
+  "ability_key": "MAGIKARP",
+  "kind": "cosmetic",
+  "label": "Bubbles",
+  "pk4": null,
+  "pk9": 0
+ },
+ "MAGIKARP:13": {
+  "ability_key": "MAGIKARP",
+  "kind": "cosmetic",
+  "label": "Diamonds",
+  "pk4": null,
+  "pk9": 0
+ },
+ "MAGIKARP:14": {
+  "ability_key": "MAGIKARP",
+  "kind": "cosmetic",
+  "label": "Patches",
+  "pk4": null,
+  "pk9": 0
+ },
+ "MAGIKARP:15": {
+  "ability_key": "MAGIKARP",
+  "kind": "cosmetic",
+  "label": "Forehead 1",
+  "pk4": null,
+  "pk9": 0
+ },
+ "MAGIKARP:16": {
+  "ability_key": "MAGIKARP",
+  "kind": "cosmetic",
+  "label": "Mask 1",
+  "pk4": null,
+  "pk9": 0
+ },
+ "MAGIKARP:17": {
+  "ability_key": "MAGIKARP",
+  "kind": "cosmetic",
+  "label": "Forehead 2",
+  "pk4": null,
+  "pk9": 0
+ },
+ "MAGIKARP:18": {
+  "ability_key": "MAGIKARP",
+  "kind": "cosmetic",
+  "label": "Mask 2",
+  "pk4": null,
+  "pk9": 0
+ },
+ "MAGIKARP:19": {
+  "ability_key": "MAGIKARP",
+  "kind": "cosmetic",
+  "label": "Saucy",
+  "pk4": null,
+  "pk9": 0
+ },
+ "MAGIKARP:2": {
+  "ability_key": "MAGIKARP",
+  "kind": "cosmetic",
+  "label": "Skelly",
+  "pk4": null,
+  "pk9": 0
+ },
+ "MAGIKARP:20": {
+  "ability_key": "MAGIKARP",
+  "kind": "cosmetic",
+  "label": "Raindrop",
+  "pk4": null,
+  "pk9": 0
+ },
+ "MAGIKARP:3": {
+  "ability_key": "MAGIKARP",
+  "kind": "cosmetic",
+  "label": "Calico 1",
+  "pk4": null,
+  "pk9": 0
+ },
+ "MAGIKARP:4": {
+  "ability_key": "MAGIKARP",
+  "kind": "cosmetic",
+  "label": "Calico 2",
+  "pk4": null,
+  "pk9": 0
+ },
+ "MAGIKARP:5": {
+  "ability_key": "MAGIKARP",
+  "kind": "cosmetic",
+  "label": "Calico 3",
+  "pk4": null,
+  "pk9": 0
+ },
+ "MAGIKARP:6": {
+  "ability_key": "MAGIKARP",
+  "kind": "cosmetic",
+  "label": "Two-tone",
+  "pk4": null,
+  "pk9": 0
+ },
+ "MAGIKARP:7": {
+  "ability_key": "MAGIKARP",
+  "kind": "cosmetic",
+  "label": "Orca",
+  "pk4": null,
+  "pk9": 0
+ },
+ "MAGIKARP:8": {
+  "ability_key": "MAGIKARP",
+  "kind": "cosmetic",
+  "label": "Dapples",
+  "pk4": null,
+  "pk9": 0
+ },
+ "MAGIKARP:9": {
+  "ability_key": "MAGIKARP",
+  "kind": "cosmetic",
+  "label": "Tiger",
+  "pk4": null,
+  "pk9": 0
+ },
+ "MAROWAK:2": {
+  "ability_key": "MAROWAK_ALOLAN",
+  "kind": "regional",
+  "label": "Alolan",
+  "pk4": null,
+  "pk9": 1
+ },
+ "MEOWTH:2": {
+  "ability_key": "MEOWTH_ALOLAN",
+  "kind": "regional",
+  "label": "Alolan",
+  "pk4": null,
+  "pk9": 1
+ },
+ "MEOWTH:3": {
+  "ability_key": "MEOWTH_GALARIAN",
+  "kind": "regional",
+  "label": "Galarian",
+  "pk4": null,
+  "pk9": 2
+ },
+ "MEWTWO:2": {
+  "ability_key": "MEWTWO_ARMORED",
+  "kind": "cosmetic",
+  "label": "Armored",
+  "pk4": null,
+  "pk9": 0
+ },
+ "MOLTRES:3": {
+  "ability_key": "MOLTRES_GALARIAN",
+  "kind": "regional",
+  "label": "Galarian",
+  "pk4": null,
+  "pk9": 1
+ },
+ "MR__MIME:3": {
+  "ability_key": "MR__MIME_GALARIAN",
+  "kind": "regional",
+  "label": "Galarian",
+  "pk4": null,
+  "pk9": 1
+ },
+ "MUK:2": {
+  "ability_key": "MUK_ALOLAN",
+  "kind": "regional",
+  "label": "Alolan",
+  "pk4": null,
+  "pk9": 1
+ },
+ "NINETALES:2": {
+  "ability_key": "NINETALES_ALOLAN",
+  "kind": "regional",
+  "label": "Alolan",
+  "pk4": null,
+  "pk9": 1
+ },
+ "PERSIAN:2": {
+  "ability_key": "PERSIAN_ALOLAN",
+  "kind": "regional",
+  "label": "Alolan",
+  "pk4": null,
+  "pk9": 1
+ },
+ "PICHU:2": {
+  "ability_key": "PICHU",
+  "kind": "cosmetic",
+  "label": "Spiky-eared",
+  "pk4": 1,
+  "pk9": 0
+ },
+ "PIKACHU:2": {
+  "ability_key": "PIKACHU",
+  "kind": "cosmetic",
+  "label": "Flying",
+  "pk4": null,
+  "pk9": 0
+ },
+ "PIKACHU:3": {
+  "ability_key": "PIKACHU",
+  "kind": "cosmetic",
+  "label": "Surfing",
+  "pk4": null,
+  "pk9": 0
+ },
+ "PIKACHU:4": {
+  "ability_key": "PIKACHU",
+  "kind": "cosmetic",
+  "label": "Red",
+  "pk4": null,
+  "pk9": 0
+ },
+ "PIKACHU:5": {
+  "ability_key": "PIKACHU",
+  "kind": "cosmetic",
+  "label": "Yellow",
+  "pk4": null,
+  "pk9": 0
+ },
+ "PIKACHU:6": {
+  "ability_key": "PIKACHU",
+  "kind": "cosmetic",
+  "label": "Spark",
+  "pk4": null,
+  "pk9": 0
+ },
+ "PONYTA:3": {
+  "ability_key": "PONYTA_GALARIAN",
+  "kind": "regional",
+  "label": "Galarian",
+  "pk4": null,
+  "pk9": 1
+ },
+ "QWILFISH:4": {
+  "ability_key": "QWILFISH_HISUIAN",
+  "kind": "regional",
+  "label": "Hisuian",
+  "pk4": null,
+  "pk9": 1
+ },
+ "RAICHU:2": {
+  "ability_key": "RAICHU_ALOLAN",
+  "kind": "regional",
+  "label": "Alolan",
+  "pk4": null,
+  "pk9": 1
+ },
+ "RAPIDASH:3": {
+  "ability_key": "RAPIDASH_GALARIAN",
+  "kind": "regional",
+  "label": "Galarian",
+  "pk4": null,
+  "pk9": 1
+ },
+ "RATICATE:2": {
+  "ability_key": "RATICATE_ALOLAN",
+  "kind": "regional",
+  "label": "Alolan",
+  "pk4": null,
+  "pk9": 1
+ },
+ "RATTATA:2": {
+  "ability_key": "RATTATA_ALOLAN",
+  "kind": "regional",
+  "label": "Alolan",
+  "pk4": null,
+  "pk9": 1
+ },
+ "SANDSHREW:2": {
+  "ability_key": "SANDSHREW_ALOLAN",
+  "kind": "regional",
+  "label": "Alolan",
+  "pk4": null,
+  "pk9": 1
+ },
+ "SANDSLASH:2": {
+  "ability_key": "SANDSLASH_ALOLAN",
+  "kind": "regional",
+  "label": "Alolan",
+  "pk4": null,
+  "pk9": 1
+ },
+ "SLOWBRO:3": {
+  "ability_key": "SLOWBRO_GALARIAN",
+  "kind": "regional",
+  "label": "Galarian",
+  "pk4": null,
+  "pk9": 1
+ },
+ "SLOWKING:3": {
+  "ability_key": "SLOWKING_GALARIAN",
+  "kind": "regional",
+  "label": "Galarian",
+  "pk4": null,
+  "pk9": 1
+ },
+ "SLOWPOKE:3": {
+  "ability_key": "SLOWPOKE_GALARIAN",
+  "kind": "regional",
+  "label": "Galarian",
+  "pk4": null,
+  "pk9": 1
+ },
+ "SNEASEL:4": {
+  "ability_key": "SNEASEL_HISUIAN",
+  "kind": "regional",
+  "label": "Hisuian",
+  "pk4": null,
+  "pk9": 1
+ },
+ "TAUROS:2": {
+  "ability_key": "TAUROS_PALDEAN_FIRE",
+  "kind": "regional",
+  "label": "Paldean Blaze",
+  "pk4": null,
+  "pk9": 2
+ },
+ "TAUROS:3": {
+  "ability_key": "TAUROS_PALDEAN_WATER",
+  "kind": "regional",
+  "label": "Paldean Aqua",
+  "pk4": null,
+  "pk9": 3
+ },
+ "TAUROS:5": {
+  "ability_key": "TAUROS_PALDEAN",
+  "kind": "regional",
+  "label": "Paldean Combat",
+  "pk4": null,
+  "pk9": 1
+ },
+ "TYPHLOSION:4": {
+  "ability_key": "TYPHLOSION_HISUIAN",
+  "kind": "regional",
+  "label": "Hisuian",
+  "pk4": null,
+  "pk9": 1
+ },
+ "UNOWN:1": {
+  "ability_key": "UNOWN",
+  "kind": "official",
+  "label": "Unown A",
+  "pk4": 0,
+  "pk9": 0
+ },
+ "UNOWN:10": {
+  "ability_key": "UNOWN",
+  "kind": "official",
+  "label": "Unown J",
+  "pk4": 9,
+  "pk9": 9
+ },
+ "UNOWN:11": {
+  "ability_key": "UNOWN",
+  "kind": "official",
+  "label": "Unown K",
+  "pk4": 10,
+  "pk9": 10
+ },
+ "UNOWN:12": {
+  "ability_key": "UNOWN",
+  "kind": "official",
+  "label": "Unown L",
+  "pk4": 11,
+  "pk9": 11
+ },
+ "UNOWN:13": {
+  "ability_key": "UNOWN",
+  "kind": "official",
+  "label": "Unown M",
+  "pk4": 12,
+  "pk9": 12
+ },
+ "UNOWN:14": {
+  "ability_key": "UNOWN",
+  "kind": "official",
+  "label": "Unown N",
+  "pk4": 13,
+  "pk9": 13
+ },
+ "UNOWN:15": {
+  "ability_key": "UNOWN",
+  "kind": "official",
+  "label": "Unown O",
+  "pk4": 14,
+  "pk9": 14
+ },
+ "UNOWN:16": {
+  "ability_key": "UNOWN",
+  "kind": "official",
+  "label": "Unown P",
+  "pk4": 15,
+  "pk9": 15
+ },
+ "UNOWN:17": {
+  "ability_key": "UNOWN",
+  "kind": "official",
+  "label": "Unown Q",
+  "pk4": 16,
+  "pk9": 16
+ },
+ "UNOWN:18": {
+  "ability_key": "UNOWN",
+  "kind": "official",
+  "label": "Unown R",
+  "pk4": 17,
+  "pk9": 17
+ },
+ "UNOWN:19": {
+  "ability_key": "UNOWN",
+  "kind": "official",
+  "label": "Unown S",
+  "pk4": 18,
+  "pk9": 18
+ },
+ "UNOWN:2": {
+  "ability_key": "UNOWN",
+  "kind": "official",
+  "label": "Unown B",
+  "pk4": 1,
+  "pk9": 1
+ },
+ "UNOWN:20": {
+  "ability_key": "UNOWN",
+  "kind": "official",
+  "label": "Unown T",
+  "pk4": 19,
+  "pk9": 19
+ },
+ "UNOWN:21": {
+  "ability_key": "UNOWN",
+  "kind": "official",
+  "label": "Unown U",
+  "pk4": 20,
+  "pk9": 20
+ },
+ "UNOWN:22": {
+  "ability_key": "UNOWN",
+  "kind": "official",
+  "label": "Unown V",
+  "pk4": 21,
+  "pk9": 21
+ },
+ "UNOWN:23": {
+  "ability_key": "UNOWN",
+  "kind": "official",
+  "label": "Unown W",
+  "pk4": 22,
+  "pk9": 22
+ },
+ "UNOWN:24": {
+  "ability_key": "UNOWN",
+  "kind": "official",
+  "label": "Unown X",
+  "pk4": 23,
+  "pk9": 23
+ },
+ "UNOWN:25": {
+  "ability_key": "UNOWN",
+  "kind": "official",
+  "label": "Unown Y",
+  "pk4": 24,
+  "pk9": 24
+ },
+ "UNOWN:26": {
+  "ability_key": "UNOWN",
+  "kind": "official",
+  "label": "Unown Z",
+  "pk4": 25,
+  "pk9": 25
+ },
+ "UNOWN:27": {
+  "ability_key": "UNOWN",
+  "kind": "official",
+  "label": "Unown !",
+  "pk4": 26,
+  "pk9": 26
+ },
+ "UNOWN:28": {
+  "ability_key": "UNOWN",
+  "kind": "official",
+  "label": "Unown ?",
+  "pk4": 27,
+  "pk9": 27
+ },
+ "UNOWN:3": {
+  "ability_key": "UNOWN",
+  "kind": "official",
+  "label": "Unown C",
+  "pk4": 2,
+  "pk9": 2
+ },
+ "UNOWN:4": {
+  "ability_key": "UNOWN",
+  "kind": "official",
+  "label": "Unown D",
+  "pk4": 3,
+  "pk9": 3
+ },
+ "UNOWN:5": {
+  "ability_key": "UNOWN",
+  "kind": "official",
+  "label": "Unown E",
+  "pk4": 4,
+  "pk9": 4
+ },
+ "UNOWN:6": {
+  "ability_key": "UNOWN",
+  "kind": "official",
+  "label": "Unown F",
+  "pk4": 5,
+  "pk9": 5
+ },
+ "UNOWN:7": {
+  "ability_key": "UNOWN",
+  "kind": "official",
+  "label": "Unown G",
+  "pk4": 6,
+  "pk9": 6
+ },
+ "UNOWN:8": {
+  "ability_key": "UNOWN",
+  "kind": "official",
+  "label": "Unown H",
+  "pk4": 7,
+  "pk9": 7
+ },
+ "UNOWN:9": {
+  "ability_key": "UNOWN",
+  "kind": "official",
+  "label": "Unown I",
+  "pk4": 8,
+  "pk9": 8
+ },
+ "URSALUNA:2": {
+  "ability_key": "URSALUNA_BLOODMOON",
+  "kind": "official",
+  "label": "Bloodmoon",
+  "pk4": null,
+  "pk9": 1
+ },
+ "VOLTORB:4": {
+  "ability_key": "VOLTORB_HISUIAN",
+  "kind": "regional",
+  "label": "Hisuian",
+  "pk4": null,
+  "pk9": 1
+ },
+ "VULPIX:2": {
+  "ability_key": "VULPIX_ALOLAN",
+  "kind": "regional",
+  "label": "Alolan",
+  "pk4": null,
+  "pk9": 1
+ },
+ "WEEZING:3": {
+  "ability_key": "WEEZING_GALARIAN",
+  "kind": "regional",
+  "label": "Galarian",
+  "pk4": null,
+  "pk9": 1
+ },
+ "WOOPER:5": {
+  "ability_key": "WOOPER_PALDEAN",
+  "kind": "regional",
+  "label": "Paldean",
+  "pk4": null,
+  "pk9": 1
+ },
+ "ZAPDOS:3": {
+  "ability_key": "ZAPDOS_GALARIAN",
+  "kind": "regional",
+  "label": "Galarian",
+  "pk4": null,
+  "pk9": 1
+ }
+}

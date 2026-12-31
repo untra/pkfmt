@@ -1,0 +1,7206 @@
+{
+ "schema_version": 3,
+ "profile_id": "polished-crystal-3.3.x",
+ "kind": "romhack",
+ "romhack": "polished-crystal",
+ "format": "pkpc",
+ "revision": 1,
+ "provenance": "d5c619df5facf0b6d8ea0ce1480cc5601b00a00d",
+ "catalogs": {
+  "abilities": {
+   "0": {
+    "id": 0,
+    "name": "---"
+   },
+   "1": {
+    "id": 1,
+    "name": "Stench"
+   },
+   "2": {
+    "id": 2,
+    "name": "Drizzle"
+   },
+   "3": {
+    "id": 3,
+    "name": "Speed Boost"
+   },
+   "4": {
+    "id": 4,
+    "name": "Battle Armor"
+   },
+   "5": {
+    "id": 5,
+    "name": "Sturdy"
+   },
+   "6": {
+    "id": 6,
+    "name": "Damp"
+   },
+   "7": {
+    "id": 7,
+    "name": "Limber"
+   },
+   "8": {
+    "id": 8,
+    "name": "Sand Veil"
+   },
+   "9": {
+    "id": 9,
+    "name": "Static"
+   },
+   "10": {
+    "id": 10,
+    "name": "Volt Absorb"
+   },
+   "11": {
+    "id": 11,
+    "name": "Water Absorb"
+   },
+   "12": {
+    "id": 12,
+    "name": "Oblivious"
+   },
+   "13": {
+    "id": 13,
+    "name": "Cloud Nine"
+   },
+   "14": {
+    "id": 14,
+    "name": "Compound Eyes"
+   },
+   "15": {
+    "id": 15,
+    "name": "Insomnia"
+   },
+   "16": {
+    "id": 16,
+    "name": "Immunity"
+   },
+   "17": {
+    "id": 17,
+    "name": "Flash Fire"
+   },
+   "18": {
+    "id": 18,
+    "name": "Shield Dust"
+   },
+   "19": {
+    "id": 19,
+    "name": "Own Tempo"
+   },
+   "20": {
+    "id": 20,
+    "name": "Suction Cups"
+   },
+   "21": {
+    "id": 21,
+    "name": "Intimidate"
+   },
+   "22": {
+    "id": 22,
+    "name": "Shadow Tag"
+   },
+   "23": {
+    "id": 23,
+    "name": "Levitate"
+   },
+   "24": {
+    "id": 24,
+    "name": "Effect Spore"
+   },
+   "25": {
+    "id": 25,
+    "name": "Synchronize"
+   },
+   "26": {
+    "id": 26,
+    "name": "Clear Body"
+   },
+   "27": {
+    "id": 27,
+    "name": "Natural Cure"
+   },
+   "28": {
+    "id": 28,
+    "name": "Lightning Rod"
+   },
+   "29": {
+    "id": 29,
+    "name": "Serene Grace"
+   },
+   "30": {
+    "id": 30,
+    "name": "Swift Swim"
+   },
+   "31": {
+    "id": 31,
+    "name": "Chlorophyll"
+   },
+   "32": {
+    "id": 32,
+    "name": "Illuminate"
+   },
+   "33": {
+    "id": 33,
+    "name": "Trace"
+   },
+   "34": {
+    "id": 34,
+    "name": "Huge Power"
+   },
+   "35": {
+    "id": 35,
+    "name": "Poison Point"
+   },
+   "36": {
+    "id": 36,
+    "name": "Inner Focus"
+   },
+   "37": {
+    "id": 37,
+    "name": "Magma Armor"
+   },
+   "38": {
+    "id": 38,
+    "name": "Water Veil"
+   },
+   "39": {
+    "id": 39,
+    "name": "Magnet Pull"
+   },
+   "40": {
+    "id": 40,
+    "name": "Soundproof"
+   },
+   "41": {
+    "id": 41,
+    "name": "Rain Dish"
+   },
+   "42": {
+    "id": 42,
+    "name": "Sand Stream"
+   },
+   "43": {
+    "id": 43,
+    "name": "Pressure"
+   },
+   "44": {
+    "id": 44,
+    "name": "Thick Fat"
+   },
+   "45": {
+    "id": 45,
+    "name": "Early Bird"
+   },
+   "46": {
+    "id": 46,
+    "name": "Flame Body"
+   },
+   "47": {
+    "id": 47,
+    "name": "Run Away"
+   },
+   "48": {
+    "id": 48,
+    "name": "Keen Eye"
+   },
+   "49": {
+    "id": 49,
+    "name": "Hyper Cutter"
+   },
+   "50": {
+    "id": 50,
+    "name": "Pickup"
+   },
+   "51": {
+    "id": 51,
+    "name": "Hustle"
+   },
+   "52": {
+    "id": 52,
+    "name": "Cute Charm"
+   },
+   "53": {
+    "id": 53,
+    "name": "Sticky Hold"
+   },
+   "54": {
+    "id": 54,
+    "name": "Shed Skin"
+   },
+   "55": {
+    "id": 55,
+    "name": "Guts"
+   },
+   "56": {
+    "id": 56,
+    "name": "Marvel Scale"
+   },
+   "57": {
+    "id": 57,
+    "name": "Liquid Ooze"
+   },
+   "58": {
+    "id": 58,
+    "name": "Overgrow"
+   },
+   "59": {
+    "id": 59,
+    "name": "Blaze"
+   },
+   "60": {
+    "id": 60,
+    "name": "Torrent"
+   },
+   "61": {
+    "id": 61,
+    "name": "Swarm"
+   },
+   "62": {
+    "id": 62,
+    "name": "Rock Head"
+   },
+   "63": {
+    "id": 63,
+    "name": "Drought"
+   },
+   "64": {
+    "id": 64,
+    "name": "Arena Trap"
+   },
+   "65": {
+    "id": 65,
+    "name": "Vital Spirit"
+   },
+   "66": {
+    "id": 66,
+    "name": "White Smoke"
+   },
+   "67": {
+    "id": 67,
+    "name": "Shell Armor"
+   },
+   "68": {
+    "id": 68,
+    "name": "Tangled Feet"
+   },
+   "69": {
+    "id": 69,
+    "name": "Motor Drive"
+   },
+   "70": {
+    "id": 70,
+    "name": "Rivalry"
+   },
+   "71": {
+    "id": 71,
+    "name": "Steadfast"
+   },
+   "72": {
+    "id": 72,
+    "name": "Snow Cloak"
+   },
+   "73": {
+    "id": 73,
+    "name": "Gluttony"
+   },
+   "74": {
+    "id": 74,
+    "name": "Anger Point"
+   },
+   "75": {
+    "id": 75,
+    "name": "Unburden"
+   },
+   "76": {
+    "id": 76,
+    "name": "Dry Skin"
+   },
+   "77": {
+    "id": 77,
+    "name": "Download"
+   },
+   "78": {
+    "id": 78,
+    "name": "Iron Fist"
+   },
+   "79": {
+    "id": 79,
+    "name": "Poison Heal"
+   },
+   "80": {
+    "id": 80,
+    "name": "Adaptability"
+   },
+   "81": {
+    "id": 81,
+    "name": "Skill Link"
+   },
+   "82": {
+    "id": 82,
+    "name": "Hydration"
+   },
+   "83": {
+    "id": 83,
+    "name": "Solar Power"
+   },
+   "84": {
+    "id": 84,
+    "name": "Quick Feet"
+   },
+   "85": {
+    "id": 85,
+    "name": "Sniper"
+   },
+   "86": {
+    "id": 86,
+    "name": "Magic Guard"
+   },
+   "87": {
+    "id": 87,
+    "name": "No Guard"
+   },
+   "88": {
+    "id": 88,
+    "name": "Technician"
+   },
+   "89": {
+    "id": 89,
+    "name": "Leaf Guard"
+   },
+   "90": {
+    "id": 90,
+    "name": "Mold Breaker"
+   },
+   "91": {
+    "id": 91,
+    "name": "Super Luck"
+   },
+   "92": {
+    "id": 92,
+    "name": "Aftermath"
+   },
+   "93": {
+    "id": 93,
+    "name": "Anticipation"
+   },
+   "94": {
+    "id": 94,
+    "name": "Forewarn"
+   },
+   "95": {
+    "id": 95,
+    "name": "Unaware"
+   },
+   "96": {
+    "id": 96,
+    "name": "Tinted Lens"
+   },
+   "97": {
+    "id": 97,
+    "name": "Filter"
+   },
+   "98": {
+    "id": 98,
+    "name": "Scrappy"
+   },
+   "99": {
+    "id": 99,
+    "name": "Ice Body"
+   },
+   "100": {
+    "id": 100,
+    "name": "Solid Rock"
+   },
+   "101": {
+    "id": 101,
+    "name": "Snow Warning"
+   },
+   "102": {
+    "id": 102,
+    "name": "Honey Gather"
+   },
+   "103": {
+    "id": 103,
+    "name": "Frisk"
+   },
+   "104": {
+    "id": 104,
+    "name": "Reckless"
+   },
+   "105": {
+    "id": 105,
+    "name": "Bad Dreams"
+   },
+   "106": {
+    "id": 106,
+    "name": "Pickpocket"
+   },
+   "107": {
+    "id": 107,
+    "name": "Sheer Force"
+   },
+   "108": {
+    "id": 108,
+    "name": "Contrary"
+   },
+   "109": {
+    "id": 109,
+    "name": "Unnerve"
+   },
+   "110": {
+    "id": 110,
+    "name": "Defiant"
+   },
+   "111": {
+    "id": 111,
+    "name": "Cursed Body"
+   },
+   "112": {
+    "id": 112,
+    "name": "Weak Armor"
+   },
+   "113": {
+    "id": 113,
+    "name": "Light Metal"
+   },
+   "114": {
+    "id": 114,
+    "name": "Multiscale"
+   },
+   "115": {
+    "id": 115,
+    "name": "Harvest"
+   },
+   "116": {
+    "id": 116,
+    "name": "Moody"
+   },
+   "117": {
+    "id": 117,
+    "name": "Overcoat"
+   },
+   "118": {
+    "id": 118,
+    "name": "Poison Touch"
+   },
+   "119": {
+    "id": 119,
+    "name": "Regenerator"
+   },
+   "120": {
+    "id": 120,
+    "name": "Big Pecks"
+   },
+   "121": {
+    "id": 121,
+    "name": "Sand Rush"
+   },
+   "122": {
+    "id": 122,
+    "name": "Wonder Skin"
+   },
+   "123": {
+    "id": 123,
+    "name": "Analytic"
+   },
+   "124": {
+    "id": 124,
+    "name": "Imposter"
+   },
+   "125": {
+    "id": 125,
+    "name": "Infiltrator"
+   },
+   "126": {
+    "id": 126,
+    "name": "Moxie"
+   },
+   "127": {
+    "id": 127,
+    "name": "Justified"
+   },
+   "128": {
+    "id": 128,
+    "name": "Rattled"
+   },
+   "129": {
+    "id": 129,
+    "name": "Magic Bounce"
+   },
+   "130": {
+    "id": 130,
+    "name": "Sap Sipper"
+   },
+   "131": {
+    "id": 131,
+    "name": "Prankster"
+   },
+   "132": {
+    "id": 132,
+    "name": "Sand Force"
+   },
+   "133": {
+    "id": 133,
+    "name": "Iron Barbs"
+   },
+   "134": {
+    "id": 134,
+    "name": "Fur Coat"
+   },
+   "135": {
+    "id": 135,
+    "name": "Bulletproof"
+   },
+   "136": {
+    "id": 136,
+    "name": "Competitive"
+   },
+   "137": {
+    "id": 137,
+    "name": "Mega Launcher"
+   },
+   "138": {
+    "id": 138,
+    "name": "Tough Claws"
+   },
+   "139": {
+    "id": 139,
+    "name": "Pixilate"
+   },
+   "140": {
+    "id": 140,
+    "name": "Parental Bond"
+   },
+   "141": {
+    "id": 141,
+    "name": "Berserk"
+   },
+   "142": {
+    "id": 142,
+    "name": "Slush Rush"
+   },
+   "143": {
+    "id": 143,
+    "name": "Galvanize"
+   },
+   "144": {
+    "id": 144,
+    "name": "Corrosion"
+   },
+   "145": {
+    "id": 145,
+    "name": "Fluffy"
+   },
+   "146": {
+    "id": 146,
+    "name": "Tangling Hair"
+   },
+   "147": {
+    "id": 147,
+    "name": "Screen Cleaner"
+   },
+   "148": {
+    "id": 148,
+    "name": "Steely Spirit"
+   },
+   "149": {
+    "id": 149,
+    "name": "Perish Body"
+   },
+   "150": {
+    "id": 150,
+    "name": "Gorilla Tactics"
+   },
+   "151": {
+    "id": 151,
+    "name": "Neutralizing Gas"
+   },
+   "152": {
+    "id": 152,
+    "name": "Pastel Veil"
+   },
+   "153": {
+    "id": 153,
+    "name": "Quick Draw"
+   },
+   "154": {
+    "id": 154,
+    "name": "Wind Rider"
+   },
+   "155": {
+    "id": 155,
+    "name": "Cud Chew"
+   },
+   "156": {
+    "id": 156,
+    "name": "Sharpness"
+   },
+   "157": {
+    "id": 157,
+    "name": "Armor Tail"
+   },
+   "158": {
+    "id": 158,
+    "name": "Mind's Eye"
+   },
+   "159": {
+    "id": 159,
+    "name": "Mega Sol"
+   }
+  },
+  "items": {
+   "0": {
+    "id": 0,
+    "name": "No Item"
+   },
+   "1": {
+    "id": 1,
+    "name": "Poké Ball"
+   },
+   "2": {
+    "id": 2,
+    "name": "Great Ball"
+   },
+   "3": {
+    "id": 3,
+    "name": "Ultra Ball"
+   },
+   "4": {
+    "id": 4,
+    "name": "Master Ball"
+   },
+   "5": {
+    "id": 5,
+    "name": "Safari Ball"
+   },
+   "6": {
+    "id": 6,
+    "name": "Level Ball"
+   },
+   "7": {
+    "id": 7,
+    "name": "Lure Ball"
+   },
+   "8": {
+    "id": 8,
+    "name": "Moon Ball"
+   },
+   "9": {
+    "id": 9,
+    "name": "Friend Ball"
+   },
+   "10": {
+    "id": 10,
+    "name": "Fast Ball"
+   },
+   "11": {
+    "id": 11,
+    "name": "Heavy Ball"
+   },
+   "12": {
+    "id": 12,
+    "name": "Love Ball"
+   },
+   "13": {
+    "id": 13,
+    "name": "Repeat Ball"
+   },
+   "14": {
+    "id": 14,
+    "name": "Timer Ball"
+   },
+   "15": {
+    "id": 15,
+    "name": "Nest Ball"
+   },
+   "16": {
+    "id": 16,
+    "name": "Net Ball"
+   },
+   "17": {
+    "id": 17,
+    "name": "Dive Ball"
+   },
+   "18": {
+    "id": 18,
+    "name": "Luxury Ball"
+   },
+   "19": {
+    "id": 19,
+    "name": "Heal Ball"
+   },
+   "20": {
+    "id": 20,
+    "name": "Quick Ball"
+   },
+   "21": {
+    "id": 21,
+    "name": "Dusk Ball"
+   },
+   "22": {
+    "id": 22,
+    "name": "Dream Ball"
+   },
+   "23": {
+    "id": 23,
+    "name": "Premier Ball"
+   },
+   "24": {
+    "id": 24,
+    "name": "Cherish Ball"
+   },
+   "25": {
+    "id": 25,
+    "name": "Potion"
+   },
+   "26": {
+    "id": 26,
+    "name": "Super Potion"
+   },
+   "27": {
+    "id": 27,
+    "name": "Hyper Potion"
+   },
+   "28": {
+    "id": 28,
+    "name": "Max Potion"
+   },
+   "29": {
+    "id": 29,
+    "name": "Antidote"
+   },
+   "30": {
+    "id": 30,
+    "name": "Burn Heal"
+   },
+   "31": {
+    "id": 31,
+    "name": "ParalyzeHeal"
+   },
+   "32": {
+    "id": 32,
+    "name": "Awakening"
+   },
+   "33": {
+    "id": 33,
+    "name": "Ice Heal"
+   },
+   "34": {
+    "id": 34,
+    "name": "Full Heal"
+   },
+   "35": {
+    "id": 35,
+    "name": "Full Restore"
+   },
+   "36": {
+    "id": 36,
+    "name": "Revive"
+   },
+   "37": {
+    "id": 37,
+    "name": "Max Revive"
+   },
+   "38": {
+    "id": 38,
+    "name": "Ether"
+   },
+   "39": {
+    "id": 39,
+    "name": "Max Ether"
+   },
+   "40": {
+    "id": 40,
+    "name": "Elixir"
+   },
+   "41": {
+    "id": 41,
+    "name": "Max Elixir"
+   },
+   "42": {
+    "id": 42,
+    "name": "HP Up"
+   },
+   "43": {
+    "id": 43,
+    "name": "Protein"
+   },
+   "44": {
+    "id": 44,
+    "name": "Iron"
+   },
+   "45": {
+    "id": 45,
+    "name": "Carbos"
+   },
+   "46": {
+    "id": 46,
+    "name": "Calcium"
+   },
+   "47": {
+    "id": 47,
+    "name": "Zinc"
+   },
+   "48": {
+    "id": 48,
+    "name": "Rare Candy"
+   },
+   "49": {
+    "id": 49,
+    "name": "PP Up"
+   },
+   "50": {
+    "id": 50,
+    "name": "PP Max"
+   },
+   "51": {
+    "id": 51,
+    "name": "Fresh Water"
+   },
+   "52": {
+    "id": 52,
+    "name": "Soda Pop"
+   },
+   "53": {
+    "id": 53,
+    "name": "Lemonade"
+   },
+   "54": {
+    "id": 54,
+    "name": "Moomoo Milk"
+   },
+   "55": {
+    "id": 55,
+    "name": "Cake of Rage"
+   },
+   "56": {
+    "id": 56,
+    "name": "PewterCrunch"
+   },
+   "57": {
+    "id": 57,
+    "name": "EnergyPowder"
+   },
+   "58": {
+    "id": 58,
+    "name": "Energy Root"
+   },
+   "59": {
+    "id": 59,
+    "name": "Heal Powder"
+   },
+   "60": {
+    "id": 60,
+    "name": "Revival Herb"
+   },
+   "61": {
+    "id": 61,
+    "name": "Sacred Ash"
+   },
+   "62": {
+    "id": 62,
+    "name": "Cheri Berry"
+   },
+   "63": {
+    "id": 63,
+    "name": "Chesto Berry"
+   },
+   "64": {
+    "id": 64,
+    "name": "Pecha Berry"
+   },
+   "65": {
+    "id": 65,
+    "name": "Rawst Berry"
+   },
+   "66": {
+    "id": 66,
+    "name": "Aspear Berry"
+   },
+   "67": {
+    "id": 67,
+    "name": "Leppa Berry"
+   },
+   "68": {
+    "id": 68,
+    "name": "Oran Berry"
+   },
+   "69": {
+    "id": 69,
+    "name": "Persim Berry"
+   },
+   "70": {
+    "id": 70,
+    "name": "Lum Berry"
+   },
+   "71": {
+    "id": 71,
+    "name": "Sitrus Berry"
+   },
+   "72": {
+    "id": 72,
+    "name": "Figy Berry"
+   },
+   "73": {
+    "id": 73,
+    "name": "Pomeg Berry"
+   },
+   "74": {
+    "id": 74,
+    "name": "Kelpsy Berry"
+   },
+   "75": {
+    "id": 75,
+    "name": "Qualot Berry"
+   },
+   "76": {
+    "id": 76,
+    "name": "Hondew Berry"
+   },
+   "77": {
+    "id": 77,
+    "name": "Grepa Berry"
+   },
+   "78": {
+    "id": 78,
+    "name": "Tamato Berry"
+   },
+   "79": {
+    "id": 79,
+    "name": "Liechi Berry"
+   },
+   "80": {
+    "id": 80,
+    "name": "Ganlon Berry"
+   },
+   "81": {
+    "id": 81,
+    "name": "Salac Berry"
+   },
+   "82": {
+    "id": 82,
+    "name": "Petaya Berry"
+   },
+   "83": {
+    "id": 83,
+    "name": "Apicot Berry"
+   },
+   "84": {
+    "id": 84,
+    "name": "Lansat Berry"
+   },
+   "85": {
+    "id": 85,
+    "name": "Starf Berry"
+   },
+   "86": {
+    "id": 86,
+    "name": "Enigma Berry"
+   },
+   "87": {
+    "id": 87,
+    "name": "Custap Berry"
+   },
+   "88": {
+    "id": 88,
+    "name": "Jaboca Berry"
+   },
+   "89": {
+    "id": 89,
+    "name": "Rowap Berry"
+   },
+   "90": {
+    "id": 90,
+    "name": "Kee Berry"
+   },
+   "91": {
+    "id": 91,
+    "name": "MarangaBerry"
+   },
+   "92": {
+    "id": 92,
+    "name": "Berry Juice"
+   },
+   "93": {
+    "id": 93,
+    "name": "Repel"
+   },
+   "94": {
+    "id": 94,
+    "name": "Super Repel"
+   },
+   "95": {
+    "id": 95,
+    "name": "Max Repel"
+   },
+   "96": {
+    "id": 96,
+    "name": "Escape Rope"
+   },
+   "97": {
+    "id": 97,
+    "name": "Poké Doll"
+   },
+   "98": {
+    "id": 98,
+    "name": "Mulch"
+   },
+   "99": {
+    "id": 99,
+    "name": "Sweet Honey"
+   },
+   "100": {
+    "id": 100,
+    "name": "X Attack"
+   },
+   "101": {
+    "id": 101,
+    "name": "X Defend"
+   },
+   "102": {
+    "id": 102,
+    "name": "X Speed"
+   },
+   "103": {
+    "id": 103,
+    "name": "X Sp.Atk"
+   },
+   "104": {
+    "id": 104,
+    "name": "X Sp.Def"
+   },
+   "105": {
+    "id": 105,
+    "name": "X Accuracy"
+   },
+   "106": {
+    "id": 106,
+    "name": "Dire Hit"
+   },
+   "107": {
+    "id": 107,
+    "name": "Guard Stats"
+   },
+   "108": {
+    "id": 108,
+    "name": "Ability Cap"
+   },
+   "109": {
+    "id": 109,
+    "name": "AbilityPatch"
+   },
+   "110": {
+    "id": 110,
+    "name": "Leaf Stone"
+   },
+   "111": {
+    "id": 111,
+    "name": "Fire Stone"
+   },
+   "112": {
+    "id": 112,
+    "name": "Water Stone"
+   },
+   "113": {
+    "id": 113,
+    "name": "ThunderStone"
+   },
+   "114": {
+    "id": 114,
+    "name": "Ice Stone"
+   },
+   "115": {
+    "id": 115,
+    "name": "Moon Stone"
+   },
+   "116": {
+    "id": 116,
+    "name": "Sun Stone"
+   },
+   "117": {
+    "id": 117,
+    "name": "Dusk Stone"
+   },
+   "118": {
+    "id": 118,
+    "name": "Shiny Stone"
+   },
+   "119": {
+    "id": 119,
+    "name": "Everstone"
+   },
+   "120": {
+    "id": 120,
+    "name": "Exp.Share"
+   },
+   "121": {
+    "id": 121,
+    "name": "Silk Scarf"
+   },
+   "122": {
+    "id": 122,
+    "name": "Black Belt"
+   },
+   "123": {
+    "id": 123,
+    "name": "Sharp Beak"
+   },
+   "124": {
+    "id": 124,
+    "name": "Poison Barb"
+   },
+   "125": {
+    "id": 125,
+    "name": "Soft Sand"
+   },
+   "126": {
+    "id": 126,
+    "name": "Hard Stone"
+   },
+   "127": {
+    "id": 127,
+    "name": "SilverPowder"
+   },
+   "128": {
+    "id": 128,
+    "name": "Spell Tag"
+   },
+   "129": {
+    "id": 129,
+    "name": "Metal Coat"
+   },
+   "130": {
+    "id": 130,
+    "name": "Charcoal"
+   },
+   "131": {
+    "id": 131,
+    "name": "Mystic Water"
+   },
+   "132": {
+    "id": 132,
+    "name": "Miracle Seed"
+   },
+   "133": {
+    "id": 133,
+    "name": "Magnet"
+   },
+   "134": {
+    "id": 134,
+    "name": "TwistedSpoon"
+   },
+   "135": {
+    "id": 135,
+    "name": "NeverMeltIce"
+   },
+   "136": {
+    "id": 136,
+    "name": "Dragon Fang"
+   },
+   "137": {
+    "id": 137,
+    "name": "BlackGlasses"
+   },
+   "138": {
+    "id": 138,
+    "name": "FairyFeather"
+   },
+   "139": {
+    "id": 139,
+    "name": "Berserk Gene"
+   },
+   "140": {
+    "id": 140,
+    "name": "BrightPowder"
+   },
+   "141": {
+    "id": 141,
+    "name": "Quick Claw"
+   },
+   "142": {
+    "id": 142,
+    "name": "King's Rock"
+   },
+   "143": {
+    "id": 143,
+    "name": "Amulet Coin"
+   },
+   "144": {
+    "id": 144,
+    "name": "Cleanse Tag"
+   },
+   "145": {
+    "id": 145,
+    "name": "Smoke Ball"
+   },
+   "146": {
+    "id": 146,
+    "name": "Focus Band"
+   },
+   "147": {
+    "id": 147,
+    "name": "Lucky Egg"
+   },
+   "148": {
+    "id": 148,
+    "name": "Leftovers"
+   },
+   "149": {
+    "id": 149,
+    "name": "Soothe Bell"
+   },
+   "150": {
+    "id": 150,
+    "name": "Shell Bell"
+   },
+   "151": {
+    "id": 151,
+    "name": "Muscle Band"
+   },
+   "152": {
+    "id": 152,
+    "name": "Wise Glasses"
+   },
+   "153": {
+    "id": 153,
+    "name": "Expert Belt"
+   },
+   "154": {
+    "id": 154,
+    "name": "Light Clay"
+   },
+   "155": {
+    "id": 155,
+    "name": "Life Orb"
+   },
+   "156": {
+    "id": 156,
+    "name": "Focus Sash"
+   },
+   "157": {
+    "id": 157,
+    "name": "Metronome"
+   },
+   "158": {
+    "id": 158,
+    "name": "Iron Ball"
+   },
+   "159": {
+    "id": 159,
+    "name": "Lagging Tail"
+   },
+   "160": {
+    "id": 160,
+    "name": "Destiny Knot"
+   },
+   "161": {
+    "id": 161,
+    "name": "Grip Claw"
+   },
+   "162": {
+    "id": 162,
+    "name": "Shed Shell"
+   },
+   "163": {
+    "id": 163,
+    "name": "Big Root"
+   },
+   "164": {
+    "id": 164,
+    "name": "Eviolite"
+   },
+   "165": {
+    "id": 165,
+    "name": "Rocky Helmet"
+   },
+   "166": {
+    "id": 166,
+    "name": "Air Balloon"
+   },
+   "167": {
+    "id": 167,
+    "name": "Red Card"
+   },
+   "168": {
+    "id": 168,
+    "name": "Binding Band"
+   },
+   "169": {
+    "id": 169,
+    "name": "Eject Button"
+   },
+   "170": {
+    "id": 170,
+    "name": "Weak Policy"
+   },
+   "171": {
+    "id": 171,
+    "name": "Assault Vest"
+   },
+   "172": {
+    "id": 172,
+    "name": "Safe Goggles"
+   },
+   "173": {
+    "id": 173,
+    "name": "Protect Pads"
+   },
+   "174": {
+    "id": 174,
+    "name": "Throat Spray"
+   },
+   "175": {
+    "id": 175,
+    "name": "Eject Pack"
+   },
+   "176": {
+    "id": 176,
+    "name": "Heavy Boots"
+   },
+   "177": {
+    "id": 177,
+    "name": "BlundrPolicy"
+   },
+   "178": {
+    "id": 178,
+    "name": "Room Service"
+   },
+   "179": {
+    "id": 179,
+    "name": "Clear Amulet"
+   },
+   "180": {
+    "id": 180,
+    "name": "Mirror Herb"
+   },
+   "181": {
+    "id": 181,
+    "name": "PunchinGlove"
+   },
+   "182": {
+    "id": 182,
+    "name": "Covert Cloak"
+   },
+   "183": {
+    "id": 183,
+    "name": "Loaded Dice"
+   },
+   "184": {
+    "id": 184,
+    "name": "Light Ball"
+   },
+   "185": {
+    "id": 185,
+    "name": "Leek"
+   },
+   "186": {
+    "id": 186,
+    "name": "Thick Club"
+   },
+   "187": {
+    "id": 187,
+    "name": "Lucky Punch"
+   },
+   "188": {
+    "id": 188,
+    "name": "Metal Powder"
+   },
+   "189": {
+    "id": 189,
+    "name": "Quick Powder"
+   },
+   "190": {
+    "id": 190,
+    "name": "Armor Suit"
+   },
+   "191": {
+    "id": 191,
+    "name": "Scope Lens"
+   },
+   "192": {
+    "id": 192,
+    "name": "Wide Lens"
+   },
+   "193": {
+    "id": 193,
+    "name": "Zoom Lens"
+   },
+   "194": {
+    "id": 194,
+    "name": "Mental Herb"
+   },
+   "195": {
+    "id": 195,
+    "name": "Power Herb"
+   },
+   "196": {
+    "id": 196,
+    "name": "White Herb"
+   },
+   "197": {
+    "id": 197,
+    "name": "Damp Rock"
+   },
+   "198": {
+    "id": 198,
+    "name": "Heat Rock"
+   },
+   "199": {
+    "id": 199,
+    "name": "Smooth Rock"
+   },
+   "200": {
+    "id": 200,
+    "name": "Icy Rock"
+   },
+   "201": {
+    "id": 201,
+    "name": "Choice Band"
+   },
+   "202": {
+    "id": 202,
+    "name": "Choice Scarf"
+   },
+   "203": {
+    "id": 203,
+    "name": "Choice Specs"
+   },
+   "204": {
+    "id": 204,
+    "name": "Flame Orb"
+   },
+   "205": {
+    "id": 205,
+    "name": "Toxic Orb"
+   },
+   "206": {
+    "id": 206,
+    "name": "Black Sludge"
+   },
+   "207": {
+    "id": 207,
+    "name": "Macho Brace"
+   },
+   "208": {
+    "id": 208,
+    "name": "Power Weight"
+   },
+   "209": {
+    "id": 209,
+    "name": "Power Bracer"
+   },
+   "210": {
+    "id": 210,
+    "name": "Power Belt"
+   },
+   "211": {
+    "id": 211,
+    "name": "Power Lens"
+   },
+   "212": {
+    "id": 212,
+    "name": "Power Band"
+   },
+   "213": {
+    "id": 213,
+    "name": "Power Anklet"
+   },
+   "214": {
+    "id": 214,
+    "name": "Dragon Scale"
+   },
+   "215": {
+    "id": 215,
+    "name": "Upgrade"
+   },
+   "216": {
+    "id": 216,
+    "name": "Dubious Disc"
+   },
+   "217": {
+    "id": 217,
+    "name": "Protector"
+   },
+   "218": {
+    "id": 218,
+    "name": "Electirizer"
+   },
+   "219": {
+    "id": 219,
+    "name": "Magmarizer"
+   },
+   "220": {
+    "id": 220,
+    "name": "Razor Fang"
+   },
+   "221": {
+    "id": 221,
+    "name": "Razor Claw"
+   },
+   "222": {
+    "id": 222,
+    "name": "Oval Stone"
+   },
+   "223": {
+    "id": 223,
+    "name": "Odd Souvenir"
+   },
+   "224": {
+    "id": 224,
+    "name": "Linking Cord"
+   },
+   "225": {
+    "id": 225,
+    "name": "Silver Leaf"
+   },
+   "226": {
+    "id": 226,
+    "name": "Gold Leaf"
+   },
+   "227": {
+    "id": 227,
+    "name": "Mint Leaf"
+   },
+   "228": {
+    "id": 228,
+    "name": "Bottle Cap"
+   },
+   "229": {
+    "id": 229,
+    "name": "Nugget"
+   },
+   "230": {
+    "id": 230,
+    "name": "Big Nugget"
+   },
+   "231": {
+    "id": 231,
+    "name": "TinyMushroom"
+   },
+   "232": {
+    "id": 232,
+    "name": "Big Mushroom"
+   },
+   "233": {
+    "id": 233,
+    "name": "BalmMushroom"
+   },
+   "234": {
+    "id": 234,
+    "name": "Pearl"
+   },
+   "235": {
+    "id": 235,
+    "name": "Big Pearl"
+   },
+   "236": {
+    "id": 236,
+    "name": "Pearl String"
+   },
+   "237": {
+    "id": 237,
+    "name": "Stardust"
+   },
+   "238": {
+    "id": 238,
+    "name": "Star Piece"
+   },
+   "239": {
+    "id": 239,
+    "name": "Brick Piece"
+   },
+   "240": {
+    "id": 240,
+    "name": "Rare Bone"
+   },
+   "241": {
+    "id": 241,
+    "name": "SlowpokeTail"
+   },
+   "242": {
+    "id": 242,
+    "name": "Helix Fossil"
+   },
+   "243": {
+    "id": 243,
+    "name": "Dome Fossil"
+   },
+   "244": {
+    "id": 244,
+    "name": "Old Amber"
+   },
+   "245": {
+    "id": 245,
+    "name": "Flower Mail"
+   },
+   "246": {
+    "id": 246,
+    "name": "Surf Mail"
+   },
+   "247": {
+    "id": 247,
+    "name": "LiteBlueMail"
+   },
+   "248": {
+    "id": 248,
+    "name": "PortraitMail"
+   },
+   "249": {
+    "id": 249,
+    "name": "Lovely Mail"
+   },
+   "250": {
+    "id": 250,
+    "name": "Eon Mail"
+   },
+   "251": {
+    "id": 251,
+    "name": "Morph Mail"
+   },
+   "252": {
+    "id": 252,
+    "name": "BlueSky Mail"
+   },
+   "253": {
+    "id": 253,
+    "name": "Music Mail"
+   },
+   "254": {
+    "id": 254,
+    "name": "Mirage Mail"
+   }
+  },
+  "moves": {
+   "0": {
+    "id": 0,
+    "name": "No Move"
+   },
+   "1": {
+    "id": 1,
+    "name": "Acrobatics"
+   },
+   "2": {
+    "id": 2,
+    "name": "Karate Chop"
+   },
+   "3": {
+    "id": 3,
+    "name": "DoubleSlap"
+   },
+   "4": {
+    "id": 4,
+    "name": "Aerial Ace"
+   },
+   "5": {
+    "id": 5,
+    "name": "Dragon Claw"
+   },
+   "6": {
+    "id": 6,
+    "name": "Pay Day"
+   },
+   "7": {
+    "id": 7,
+    "name": "Fire Punch"
+   },
+   "8": {
+    "id": 8,
+    "name": "Ice Punch"
+   },
+   "9": {
+    "id": 9,
+    "name": "ThunderPunch"
+   },
+   "10": {
+    "id": 10,
+    "name": "Scratch"
+   },
+   "11": {
+    "id": 11,
+    "name": "X-Scissor"
+   },
+   "12": {
+    "id": 12,
+    "name": "Night Slash"
+   },
+   "13": {
+    "id": 13,
+    "name": "Air Slash"
+   },
+   "14": {
+    "id": 14,
+    "name": "Swords Dance"
+   },
+   "15": {
+    "id": 15,
+    "name": "Cut"
+   },
+   "16": {
+    "id": 16,
+    "name": "Gust"
+   },
+   "17": {
+    "id": 17,
+    "name": "Wing Attack"
+   },
+   "18": {
+    "id": 18,
+    "name": "Sucker Punch"
+   },
+   "19": {
+    "id": 19,
+    "name": "Fly"
+   },
+   "20": {
+    "id": 20,
+    "name": "DazzlinGleam"
+   },
+   "21": {
+    "id": 21,
+    "name": "Volt Switch"
+   },
+   "22": {
+    "id": 22,
+    "name": "Vine Whip"
+   },
+   "23": {
+    "id": 23,
+    "name": "Stomp"
+   },
+   "24": {
+    "id": 24,
+    "name": "Double Kick"
+   },
+   "25": {
+    "id": 25,
+    "name": "Flare Blitz"
+   },
+   "26": {
+    "id": 26,
+    "name": "Stone Edge"
+   },
+   "27": {
+    "id": 27,
+    "name": "Focus Blast"
+   },
+   "28": {
+    "id": 28,
+    "name": "Toxic Spikes"
+   },
+   "29": {
+    "id": 29,
+    "name": "Headbutt"
+   },
+   "30": {
+    "id": 30,
+    "name": "Horn Attack"
+   },
+   "31": {
+    "id": 31,
+    "name": "Trick"
+   },
+   "32": {
+    "id": 32,
+    "name": "Hex"
+   },
+   "33": {
+    "id": 33,
+    "name": "Tackle"
+   },
+   "34": {
+    "id": 34,
+    "name": "Body Slam"
+   },
+   "35": {
+    "id": 35,
+    "name": "Wrap"
+   },
+   "36": {
+    "id": 36,
+    "name": "Take Down"
+   },
+   "37": {
+    "id": 37,
+    "name": "Thrash"
+   },
+   "38": {
+    "id": 38,
+    "name": "Double-Edge"
+   },
+   "39": {
+    "id": 39,
+    "name": "Hail"
+   },
+   "40": {
+    "id": 40,
+    "name": "Poison Sting"
+   },
+   "41": {
+    "id": 41,
+    "name": "U-turn"
+   },
+   "42": {
+    "id": 42,
+    "name": "Pin Missile"
+   },
+   "43": {
+    "id": 43,
+    "name": "Leer"
+   },
+   "44": {
+    "id": 44,
+    "name": "Bite"
+   },
+   "45": {
+    "id": 45,
+    "name": "Growl"
+   },
+   "46": {
+    "id": 46,
+    "name": "Roar"
+   },
+   "47": {
+    "id": 47,
+    "name": "Sing"
+   },
+   "48": {
+    "id": 48,
+    "name": "Supersonic"
+   },
+   "49": {
+    "id": 49,
+    "name": "Sonic Boom"
+   },
+   "50": {
+    "id": 50,
+    "name": "Disable"
+   },
+   "51": {
+    "id": 51,
+    "name": "Acid"
+   },
+   "52": {
+    "id": 52,
+    "name": "Ember"
+   },
+   "53": {
+    "id": 53,
+    "name": "Flamethrower"
+   },
+   "54": {
+    "id": 54,
+    "name": "Calm Mind"
+   },
+   "55": {
+    "id": 55,
+    "name": "Water Gun"
+   },
+   "56": {
+    "id": 56,
+    "name": "Hydro Pump"
+   },
+   "57": {
+    "id": 57,
+    "name": "Surf"
+   },
+   "58": {
+    "id": 58,
+    "name": "Ice Beam"
+   },
+   "59": {
+    "id": 59,
+    "name": "Blizzard"
+   },
+   "60": {
+    "id": 60,
+    "name": "Psybeam"
+   },
+   "61": {
+    "id": 61,
+    "name": "Bubble Beam"
+   },
+   "62": {
+    "id": 62,
+    "name": "Aurora Beam"
+   },
+   "63": {
+    "id": 63,
+    "name": "Hyper Beam"
+   },
+   "64": {
+    "id": 64,
+    "name": "Peck"
+   },
+   "65": {
+    "id": 65,
+    "name": "Drill Peck"
+   },
+   "66": {
+    "id": 66,
+    "name": "Close Combat"
+   },
+   "67": {
+    "id": 67,
+    "name": "Low Kick"
+   },
+   "68": {
+    "id": 68,
+    "name": "Counter"
+   },
+   "69": {
+    "id": 69,
+    "name": "Seismic Toss"
+   },
+   "70": {
+    "id": 70,
+    "name": "Strength"
+   },
+   "71": {
+    "id": 71,
+    "name": "Absorb"
+   },
+   "72": {
+    "id": 72,
+    "name": "Mega Drain"
+   },
+   "73": {
+    "id": 73,
+    "name": "Leech Seed"
+   },
+   "74": {
+    "id": 74,
+    "name": "Growth"
+   },
+   "75": {
+    "id": 75,
+    "name": "Razor Leaf"
+   },
+   "76": {
+    "id": 76,
+    "name": "Solar Beam"
+   },
+   "77": {
+    "id": 77,
+    "name": "PoisonPowder"
+   },
+   "78": {
+    "id": 78,
+    "name": "Stun Spore"
+   },
+   "79": {
+    "id": 79,
+    "name": "Sleep Powder"
+   },
+   "80": {
+    "id": 80,
+    "name": "Petal Dance"
+   },
+   "81": {
+    "id": 81,
+    "name": "String Shot"
+   },
+   "82": {
+    "id": 82,
+    "name": "Dragon Rage"
+   },
+   "83": {
+    "id": 83,
+    "name": "Fire Spin"
+   },
+   "84": {
+    "id": 84,
+    "name": "ThunderShock"
+   },
+   "85": {
+    "id": 85,
+    "name": "Thunderbolt"
+   },
+   "86": {
+    "id": 86,
+    "name": "Thunder Wave"
+   },
+   "87": {
+    "id": 87,
+    "name": "Thunder"
+   },
+   "88": {
+    "id": 88,
+    "name": "Rock Throw"
+   },
+   "89": {
+    "id": 89,
+    "name": "Earthquake"
+   },
+   "90": {
+    "id": 90,
+    "name": "Avalanche"
+   },
+   "91": {
+    "id": 91,
+    "name": "Dig"
+   },
+   "92": {
+    "id": 92,
+    "name": "Toxic"
+   },
+   "93": {
+    "id": 93,
+    "name": "Confusion"
+   },
+   "94": {
+    "id": 94,
+    "name": "Psychic"
+   },
+   "95": {
+    "id": 95,
+    "name": "Hypnosis"
+   },
+   "96": {
+    "id": 96,
+    "name": "Hone Claws"
+   },
+   "97": {
+    "id": 97,
+    "name": "Agility"
+   },
+   "98": {
+    "id": 98,
+    "name": "Quick Attack"
+   },
+   "99": {
+    "id": 99,
+    "name": "Rage"
+   },
+   "100": {
+    "id": 100,
+    "name": "Teleport"
+   },
+   "101": {
+    "id": 101,
+    "name": "Night Shade"
+   },
+   "102": {
+    "id": 102,
+    "name": "Dragon Pulse"
+   },
+   "103": {
+    "id": 103,
+    "name": "Screech"
+   },
+   "104": {
+    "id": 104,
+    "name": "Double Team"
+   },
+   "105": {
+    "id": 105,
+    "name": "Recover"
+   },
+   "106": {
+    "id": 106,
+    "name": "Rock Blast"
+   },
+   "107": {
+    "id": 107,
+    "name": "Minimize"
+   },
+   "108": {
+    "id": 108,
+    "name": "Smokescreen"
+   },
+   "109": {
+    "id": 109,
+    "name": "Confuse Ray"
+   },
+   "110": {
+    "id": 110,
+    "name": "Aqua Tail"
+   },
+   "111": {
+    "id": 111,
+    "name": "Defense Curl"
+   },
+   "112": {
+    "id": 112,
+    "name": "Barrier"
+   },
+   "113": {
+    "id": 113,
+    "name": "Light Screen"
+   },
+   "114": {
+    "id": 114,
+    "name": "Haze"
+   },
+   "115": {
+    "id": 115,
+    "name": "Reflect"
+   },
+   "116": {
+    "id": 116,
+    "name": "Focus Energy"
+   },
+   "117": {
+    "id": 117,
+    "name": "Flash Cannon"
+   },
+   "118": {
+    "id": 118,
+    "name": "Metronome"
+   },
+   "119": {
+    "id": 119,
+    "name": "Scald"
+   },
+   "120": {
+    "id": 120,
+    "name": "Trick Room"
+   },
+   "121": {
+    "id": 121,
+    "name": "Skill Swap"
+   },
+   "122": {
+    "id": 122,
+    "name": "Lick"
+   },
+   "123": {
+    "id": 123,
+    "name": "Gunk Shot"
+   },
+   "124": {
+    "id": 124,
+    "name": "Venoshock"
+   },
+   "125": {
+    "id": 125,
+    "name": "Earth Power"
+   },
+   "126": {
+    "id": 126,
+    "name": "Fire Blast"
+   },
+   "127": {
+    "id": 127,
+    "name": "Waterfall"
+   },
+   "128": {
+    "id": 128,
+    "name": "Icicle Crash"
+   },
+   "129": {
+    "id": 129,
+    "name": "Swift"
+   },
+   "130": {
+    "id": 130,
+    "name": "Iron Head"
+   },
+   "131": {
+    "id": 131,
+    "name": "Icicle Spear"
+   },
+   "132": {
+    "id": 132,
+    "name": "Bulldoze"
+   },
+   "133": {
+    "id": 133,
+    "name": "Amnesia"
+   },
+   "134": {
+    "id": 134,
+    "name": "Roost"
+   },
+   "135": {
+    "id": 135,
+    "name": "Fresh Snack"
+   },
+   "136": {
+    "id": 136,
+    "name": "Hi Jump Kick"
+   },
+   "137": {
+    "id": 137,
+    "name": "Glare"
+   },
+   "138": {
+    "id": 138,
+    "name": "Dream Eater"
+   },
+   "139": {
+    "id": 139,
+    "name": "Poison Jab"
+   },
+   "140": {
+    "id": 140,
+    "name": "Bullet Punch"
+   },
+   "141": {
+    "id": 141,
+    "name": "Leech Life"
+   },
+   "142": {
+    "id": 142,
+    "name": "DrainingKiss"
+   },
+   "143": {
+    "id": 143,
+    "name": "Brave Bird"
+   },
+   "144": {
+    "id": 144,
+    "name": "Transform"
+   },
+   "145": {
+    "id": 145,
+    "name": "Water Pulse"
+   },
+   "146": {
+    "id": 146,
+    "name": "Dizzy Punch"
+   },
+   "147": {
+    "id": 147,
+    "name": "Spore"
+   },
+   "148": {
+    "id": 148,
+    "name": "Flash"
+   },
+   "149": {
+    "id": 149,
+    "name": "Extrasensory"
+   },
+   "150": {
+    "id": 150,
+    "name": "Splash"
+   },
+   "151": {
+    "id": 151,
+    "name": "Dragon Dance"
+   },
+   "152": {
+    "id": 152,
+    "name": "Crabhammer"
+   },
+   "153": {
+    "id": 153,
+    "name": "Explosion"
+   },
+   "154": {
+    "id": 154,
+    "name": "Fury Strikes"
+   },
+   "155": {
+    "id": 155,
+    "name": "Bonemerang"
+   },
+   "156": {
+    "id": 156,
+    "name": "Rest"
+   },
+   "157": {
+    "id": 157,
+    "name": "Rock Slide"
+   },
+   "158": {
+    "id": 158,
+    "name": "Hyper Fang"
+   },
+   "159": {
+    "id": 159,
+    "name": "Bulk Up"
+   },
+   "160": {
+    "id": 160,
+    "name": "Conversion"
+   },
+   "161": {
+    "id": 161,
+    "name": "Tri Attack"
+   },
+   "162": {
+    "id": 162,
+    "name": "Super Fang"
+   },
+   "163": {
+    "id": 163,
+    "name": "Slash"
+   },
+   "164": {
+    "id": 164,
+    "name": "Substitute"
+   },
+   "165": {
+    "id": 165,
+    "name": "Giga Impact"
+   },
+   "166": {
+    "id": 166,
+    "name": "Sketch"
+   },
+   "167": {
+    "id": 167,
+    "name": "Drain Punch"
+   },
+   "168": {
+    "id": 168,
+    "name": "Thief"
+   },
+   "169": {
+    "id": 169,
+    "name": "Will-O-Wisp"
+   },
+   "170": {
+    "id": 170,
+    "name": "Zen Headbutt"
+   },
+   "171": {
+    "id": 171,
+    "name": "Facade"
+   },
+   "172": {
+    "id": 172,
+    "name": "Flame Charge"
+   },
+   "173": {
+    "id": 173,
+    "name": "Hyper Voice"
+   },
+   "174": {
+    "id": 174,
+    "name": "Curse"
+   },
+   "175": {
+    "id": 175,
+    "name": "Gyro Ball"
+   },
+   "176": {
+    "id": 176,
+    "name": "Energy Ball"
+   },
+   "177": {
+    "id": 177,
+    "name": "Aeroblast"
+   },
+   "178": {
+    "id": 178,
+    "name": "Seed Bomb"
+   },
+   "179": {
+    "id": 179,
+    "name": "Reversal"
+   },
+   "180": {
+    "id": 180,
+    "name": "Astonish"
+   },
+   "181": {
+    "id": 181,
+    "name": "Ice Shard"
+   },
+   "182": {
+    "id": 182,
+    "name": "Protect"
+   },
+   "183": {
+    "id": 183,
+    "name": "Mach Punch"
+   },
+   "184": {
+    "id": 184,
+    "name": "Scary Face"
+   },
+   "185": {
+    "id": 185,
+    "name": "Feint Attack"
+   },
+   "186": {
+    "id": 186,
+    "name": "Sweet Kiss"
+   },
+   "187": {
+    "id": 187,
+    "name": "Belly Drum"
+   },
+   "188": {
+    "id": 188,
+    "name": "Sludge Bomb"
+   },
+   "189": {
+    "id": 189,
+    "name": "Mud-Slap"
+   },
+   "190": {
+    "id": 190,
+    "name": "Octazooka"
+   },
+   "191": {
+    "id": 191,
+    "name": "Spikes"
+   },
+   "192": {
+    "id": 192,
+    "name": "Zap Cannon"
+   },
+   "193": {
+    "id": 193,
+    "name": "Foresight"
+   },
+   "194": {
+    "id": 194,
+    "name": "Destiny Bond"
+   },
+   "195": {
+    "id": 195,
+    "name": "Perish Song"
+   },
+   "196": {
+    "id": 196,
+    "name": "Icy Wind"
+   },
+   "197": {
+    "id": 197,
+    "name": "Power Gem"
+   },
+   "198": {
+    "id": 198,
+    "name": "Wild Charge"
+   },
+   "199": {
+    "id": 199,
+    "name": "Power Whip"
+   },
+   "200": {
+    "id": 200,
+    "name": "Outrage"
+   },
+   "201": {
+    "id": 201,
+    "name": "Sandstorm"
+   },
+   "202": {
+    "id": 202,
+    "name": "Giga Drain"
+   },
+   "203": {
+    "id": 203,
+    "name": "Endure"
+   },
+   "204": {
+    "id": 204,
+    "name": "Charm"
+   },
+   "205": {
+    "id": 205,
+    "name": "Rollout"
+   },
+   "206": {
+    "id": 206,
+    "name": "False Swipe"
+   },
+   "207": {
+    "id": 207,
+    "name": "Swagger"
+   },
+   "208": {
+    "id": 208,
+    "name": "Shell Smash"
+   },
+   "209": {
+    "id": 209,
+    "name": "Spark"
+   },
+   "210": {
+    "id": 210,
+    "name": "Bug Bite"
+   },
+   "211": {
+    "id": 211,
+    "name": "Steel Wing"
+   },
+   "212": {
+    "id": 212,
+    "name": "Mean Look"
+   },
+   "213": {
+    "id": 213,
+    "name": "Attract"
+   },
+   "214": {
+    "id": 214,
+    "name": "Sleep Talk"
+   },
+   "215": {
+    "id": 215,
+    "name": "Heal Bell"
+   },
+   "216": {
+    "id": 216,
+    "name": "Return"
+   },
+   "217": {
+    "id": 217,
+    "name": "Psystrike"
+   },
+   "218": {
+    "id": 218,
+    "name": "Bug Buzz"
+   },
+   "219": {
+    "id": 219,
+    "name": "Safeguard"
+   },
+   "220": {
+    "id": 220,
+    "name": "Pain Split"
+   },
+   "221": {
+    "id": 221,
+    "name": "Sacred Fire"
+   },
+   "222": {
+    "id": 222,
+    "name": "Magnitude"
+   },
+   "223": {
+    "id": 223,
+    "name": "DynamicPunch"
+   },
+   "224": {
+    "id": 224,
+    "name": "Megahorn"
+   },
+   "225": {
+    "id": 225,
+    "name": "DragonBreath"
+   },
+   "226": {
+    "id": 226,
+    "name": "Baton Pass"
+   },
+   "227": {
+    "id": 227,
+    "name": "Encore"
+   },
+   "228": {
+    "id": 228,
+    "name": "Pursuit"
+   },
+   "229": {
+    "id": 229,
+    "name": "Rapid Spin"
+   },
+   "230": {
+    "id": 230,
+    "name": "Shadow Claw"
+   },
+   "231": {
+    "id": 231,
+    "name": "Iron Tail"
+   },
+   "232": {
+    "id": 232,
+    "name": "Metal Claw"
+   },
+   "233": {
+    "id": 233,
+    "name": "Aura Sphere"
+   },
+   "234": {
+    "id": 234,
+    "name": "HealingLight"
+   },
+   "235": {
+    "id": 235,
+    "name": "Hurricane"
+   },
+   "236": {
+    "id": 236,
+    "name": "Knock Off"
+   },
+   "237": {
+    "id": 237,
+    "name": "Hidden Power"
+   },
+   "238": {
+    "id": 238,
+    "name": "Cross Chop"
+   },
+   "239": {
+    "id": 239,
+    "name": "Aqua Jet"
+   },
+   "240": {
+    "id": 240,
+    "name": "Rain Dance"
+   },
+   "241": {
+    "id": 241,
+    "name": "Sunny Day"
+   },
+   "242": {
+    "id": 242,
+    "name": "Crunch"
+   },
+   "243": {
+    "id": 243,
+    "name": "Mirror Coat"
+   },
+   "244": {
+    "id": 244,
+    "name": "Nasty Plot"
+   },
+   "245": {
+    "id": 245,
+    "name": "ExtremeSpeed"
+   },
+   "246": {
+    "id": 246,
+    "name": "AncientPower"
+   },
+   "247": {
+    "id": 247,
+    "name": "Shadow Ball"
+   },
+   "248": {
+    "id": 248,
+    "name": "Future Sight"
+   },
+   "249": {
+    "id": 249,
+    "name": "Brick Break"
+   },
+   "250": {
+    "id": 250,
+    "name": "Whirlpool"
+   },
+   "251": {
+    "id": 251,
+    "name": "Dark Pulse"
+   },
+   "252": {
+    "id": 252,
+    "name": "Moonblast"
+   },
+   "253": {
+    "id": 253,
+    "name": "Play Rough"
+   },
+   "254": {
+    "id": 254,
+    "name": "Disarm Voice"
+   },
+   "255": {
+    "id": 255,
+    "name": "Struggle"
+   }
+  },
+  "locations": {
+   "0": {
+    "id": 0,
+    "name": "SpecialMapName"
+   },
+   "1": {
+    "id": 1,
+    "name": "NewBarkTownName"
+   },
+   "2": {
+    "id": 2,
+    "name": "Route29Name"
+   },
+   "3": {
+    "id": 3,
+    "name": "CherrygroveCityName"
+   },
+   "4": {
+    "id": 4,
+    "name": "CherrygroveBayName"
+   },
+   "5": {
+    "id": 5,
+    "name": "Route30Name"
+   },
+   "6": {
+    "id": 6,
+    "name": "Route31Name"
+   },
+   "7": {
+    "id": 7,
+    "name": "VioletCityName"
+   },
+   "8": {
+    "id": 8,
+    "name": "SproutTowerName"
+   },
+   "9": {
+    "id": 9,
+    "name": "VioletOutskirtsName"
+   },
+   "10": {
+    "id": 10,
+    "name": "RuinsOfAlphName"
+   },
+   "11": {
+    "id": 11,
+    "name": "Route32Name"
+   },
+   "12": {
+    "id": 12,
+    "name": "Route32CoastName"
+   },
+   "13": {
+    "id": 13,
+    "name": "UnionCaveName"
+   },
+   "14": {
+    "id": 14,
+    "name": "Route33Name"
+   },
+   "15": {
+    "id": 15,
+    "name": "AzaleaTownName"
+   },
+   "16": {
+    "id": 16,
+    "name": "SlowpokeWellName"
+   },
+   "17": {
+    "id": 17,
+    "name": "IlexForestName"
+   },
+   "18": {
+    "id": 18,
+    "name": "Route34Name"
+   },
+   "19": {
+    "id": 19,
+    "name": "Route34CoastName"
+   },
+   "20": {
+    "id": 20,
+    "name": "StormyBeachName"
+   },
+   "21": {
+    "id": 21,
+    "name": "MurkySwampName"
+   },
+   "22": {
+    "id": 22,
+    "name": "GoldenrodCityName"
+   },
+   "23": {
+    "id": 23,
+    "name": "RadioTowerName"
+   },
+   "24": {
+    "id": 24,
+    "name": "GoldenrodHarborName"
+   },
+   "25": {
+    "id": 25,
+    "name": "MagnetTunnelName"
+   },
+   "26": {
+    "id": 26,
+    "name": "Route35Name"
+   },
+   "27": {
+    "id": 27,
+    "name": "Route35CoastName"
+   },
+   "28": {
+    "id": 28,
+    "name": "NationalParkName"
+   },
+   "29": {
+    "id": 29,
+    "name": "Route36Name"
+   },
+   "30": {
+    "id": 30,
+    "name": "Route37Name"
+   },
+   "31": {
+    "id": 31,
+    "name": "EcruteakCityName"
+   },
+   "32": {
+    "id": 32,
+    "name": "BellchimeTrailName"
+   },
+   "33": {
+    "id": 33,
+    "name": "TinTowerName"
+   },
+   "34": {
+    "id": 34,
+    "name": "BurnedTowerName"
+   },
+   "35": {
+    "id": 35,
+    "name": "Route38Name"
+   },
+   "36": {
+    "id": 36,
+    "name": "Route39Name"
+   },
+   "37": {
+    "id": 37,
+    "name": "RuggedRoadName"
+   },
+   "38": {
+    "id": 38,
+    "name": "SnowtopMountainName"
+   },
+   "39": {
+    "id": 39,
+    "name": "OlivineCityName"
+   },
+   "40": {
+    "id": 40,
+    "name": "LighthouseName"
+   },
+   "41": {
+    "id": 41,
+    "name": "Route40Name"
+   },
+   "42": {
+    "id": 42,
+    "name": "BattleTowerName"
+   },
+   "43": {
+    "id": 43,
+    "name": "WhirlIslandsName"
+   },
+   "44": {
+    "id": 44,
+    "name": "Route41Name"
+   },
+   "45": {
+    "id": 45,
+    "name": "CianwoodCityName"
+   },
+   "46": {
+    "id": 46,
+    "name": "CliffEdgeGateName"
+   },
+   "47": {
+    "id": 47,
+    "name": "Route47Name"
+   },
+   "48": {
+    "id": 48,
+    "name": "CliffCaveName"
+   },
+   "49": {
+    "id": 49,
+    "name": "Route48Name"
+   },
+   "50": {
+    "id": 50,
+    "name": "YellowForestName"
+   },
+   "51": {
+    "id": 51,
+    "name": "QuietCaveName"
+   },
+   "52": {
+    "id": 52,
+    "name": "Route42Name"
+   },
+   "53": {
+    "id": 53,
+    "name": "MtMortarName"
+   },
+   "54": {
+    "id": 54,
+    "name": "MahoganyTownName"
+   },
+   "55": {
+    "id": 55,
+    "name": "Route43Name"
+   },
+   "56": {
+    "id": 56,
+    "name": "LakeOfRageName"
+   },
+   "57": {
+    "id": 57,
+    "name": "Route44Name"
+   },
+   "58": {
+    "id": 58,
+    "name": "IcePathName"
+   },
+   "59": {
+    "id": 59,
+    "name": "BlackthornCityName"
+   },
+   "60": {
+    "id": 60,
+    "name": "DragonsDenName"
+   },
+   "61": {
+    "id": 61,
+    "name": "Route45Name"
+   },
+   "62": {
+    "id": 62,
+    "name": "DarkCaveName"
+   },
+   "63": {
+    "id": 63,
+    "name": "Route46Name"
+   },
+   "64": {
+    "id": 64,
+    "name": "SilverCaveName"
+   },
+   "65": {
+    "id": 65,
+    "name": "FastShipName"
+   },
+   "66": {
+    "id": 66,
+    "name": "SinjohRuinsName"
+   },
+   "67": {
+    "id": 67,
+    "name": "MystriStageName"
+   },
+   "68": {
+    "id": 68,
+    "name": "PalletTownName"
+   },
+   "69": {
+    "id": 69,
+    "name": "Route1Name"
+   },
+   "70": {
+    "id": 70,
+    "name": "ViridianCityName"
+   },
+   "71": {
+    "id": 71,
+    "name": "Route2Name"
+   },
+   "72": {
+    "id": 72,
+    "name": "ViridianForestName"
+   },
+   "73": {
+    "id": 73,
+    "name": "PewterCityName"
+   },
+   "74": {
+    "id": 74,
+    "name": "Route3Name"
+   },
+   "75": {
+    "id": 75,
+    "name": "MtMoonName"
+   },
+   "76": {
+    "id": 76,
+    "name": "Route4Name"
+   },
+   "77": {
+    "id": 77,
+    "name": "CeruleanCityName"
+   },
+   "78": {
+    "id": 78,
+    "name": "CeruleanCaveName"
+   },
+   "79": {
+    "id": 79,
+    "name": "Route24Name"
+   },
+   "80": {
+    "id": 80,
+    "name": "Route25Name"
+   },
+   "81": {
+    "id": 81,
+    "name": "CeruleanCapeName"
+   },
+   "82": {
+    "id": 82,
+    "name": "Route5Name"
+   },
+   "83": {
+    "id": 83,
+    "name": "UndergroundPathName"
+   },
+   "84": {
+    "id": 84,
+    "name": "Route6Name"
+   },
+   "85": {
+    "id": 85,
+    "name": "VermilionCityName"
+   },
+   "86": {
+    "id": 86,
+    "name": "DiglettsCaveName"
+   },
+   "87": {
+    "id": 87,
+    "name": "Route7Name"
+   },
+   "88": {
+    "id": 88,
+    "name": "Route8Name"
+   },
+   "89": {
+    "id": 89,
+    "name": "Route9Name"
+   },
+   "90": {
+    "id": 90,
+    "name": "Route10Name"
+   },
+   "91": {
+    "id": 91,
+    "name": "RockTunnelName"
+   },
+   "92": {
+    "id": 92,
+    "name": "PowerPlantName"
+   },
+   "93": {
+    "id": 93,
+    "name": "DimCaveName"
+   },
+   "94": {
+    "id": 94,
+    "name": "LavenderTownName"
+   },
+   "95": {
+    "id": 95,
+    "name": "LavRadioTowerName"
+   },
+   "96": {
+    "id": 96,
+    "name": "SoulHouseName"
+   },
+   "97": {
+    "id": 97,
+    "name": "CeladonCityName"
+   },
+   "98": {
+    "id": 98,
+    "name": "CeladonUniversityName"
+   },
+   "99": {
+    "id": 99,
+    "name": "SaffronCityName"
+   },
+   "100": {
+    "id": 100,
+    "name": "Route11Name"
+   },
+   "101": {
+    "id": 101,
+    "name": "Route12Name"
+   },
+   "102": {
+    "id": 102,
+    "name": "Route13Name"
+   },
+   "103": {
+    "id": 103,
+    "name": "Route14Name"
+   },
+   "104": {
+    "id": 104,
+    "name": "Route15Name"
+   },
+   "105": {
+    "id": 105,
+    "name": "LuckyIslandName"
+   },
+   "106": {
+    "id": 106,
+    "name": "Route16Name"
+   },
+   "107": {
+    "id": 107,
+    "name": "Route17Name"
+   },
+   "108": {
+    "id": 108,
+    "name": "Route18Name"
+   },
+   "109": {
+    "id": 109,
+    "name": "FuchsiaCityName"
+   },
+   "110": {
+    "id": 110,
+    "name": "SafariZoneName"
+   },
+   "111": {
+    "id": 111,
+    "name": "UragaChannelName"
+   },
+   "112": {
+    "id": 112,
+    "name": "ScaryCaveName"
+   },
+   "113": {
+    "id": 113,
+    "name": "Route19Name"
+   },
+   "114": {
+    "id": 114,
+    "name": "Route20Name"
+   },
+   "115": {
+    "id": 115,
+    "name": "SeafoamIslandsName"
+   },
+   "116": {
+    "id": 116,
+    "name": "CinnabarIslandName"
+   },
+   "117": {
+    "id": 117,
+    "name": "PokemonMansionName"
+   },
+   "118": {
+    "id": 118,
+    "name": "CinnabarVolcanoName"
+   },
+   "119": {
+    "id": 119,
+    "name": "Route21Name"
+   },
+   "120": {
+    "id": 120,
+    "name": "Route22Name"
+   },
+   "121": {
+    "id": 121,
+    "name": "Route27Name"
+   },
+   "122": {
+    "id": 122,
+    "name": "TohjoFallsName"
+   },
+   "123": {
+    "id": 123,
+    "name": "Route26Name"
+   },
+   "124": {
+    "id": 124,
+    "name": "PokemonLeagueName"
+   },
+   "125": {
+    "id": 125,
+    "name": "Route23Name"
+   },
+   "126": {
+    "id": 126,
+    "name": "VictoryRoadName"
+   },
+   "127": {
+    "id": 127,
+    "name": "IndigoPlateauName"
+   },
+   "128": {
+    "id": 128,
+    "name": "Route28Name"
+   },
+   "129": {
+    "id": 129,
+    "name": "CinnabarLabName"
+   },
+   "130": {
+    "id": 130,
+    "name": "ShamoutiIslandName"
+   },
+   "131": {
+    "id": 131,
+    "name": "BeautifulBeachName"
+   },
+   "132": {
+    "id": 132,
+    "name": "RockyBeachName"
+   },
+   "133": {
+    "id": 133,
+    "name": "NoisyForestName"
+   },
+   "134": {
+    "id": 134,
+    "name": "ShrineRuinsName"
+   },
+   "135": {
+    "id": 135,
+    "name": "ShamoutiTunnelName"
+   },
+   "136": {
+    "id": 136,
+    "name": "WarmBeachName"
+   },
+   "137": {
+    "id": 137,
+    "name": "ShamoutiCoastName"
+   },
+   "138": {
+    "id": 138,
+    "name": "FireIslandName"
+   },
+   "139": {
+    "id": 139,
+    "name": "IceIslandName"
+   },
+   "140": {
+    "id": 140,
+    "name": "LightningIslandName"
+   },
+   "141": {
+    "id": 141,
+    "name": "Route49Name"
+   },
+   "142": {
+    "id": 142,
+    "name": "ValenciaIslandName"
+   },
+   "143": {
+    "id": 143,
+    "name": "NavelRockName"
+   },
+   "144": {
+    "id": 144,
+    "name": "FarawayIslandName"
+   }
+  },
+  "species_forms": {
+   "ABRA:1": {
+    "id": 63,
+    "form": 1,
+    "name": "Abra",
+    "slots": {
+     "1": "25",
+     "2": "86",
+     "3": "33"
+    }
+   },
+   "AERODACTYL:1": {
+    "id": 142,
+    "form": 1,
+    "name": "Aerodactyl",
+    "slots": {
+     "1": "62",
+     "2": "109",
+     "3": "138"
+    }
+   },
+   "AIPOM:1": {
+    "id": 190,
+    "form": 1,
+    "name": "Aipom",
+    "slots": {
+     "1": "47",
+     "2": "50",
+     "3": "81"
+    }
+   },
+   "ALAKAZAM:1": {
+    "id": 65,
+    "form": 1,
+    "name": "Alakazam",
+    "slots": {
+     "1": "25",
+     "2": "86",
+     "3": "33"
+    }
+   },
+   "AMBIPOM:1": {
+    "id": 254,
+    "form": 1,
+    "name": "Ambipom",
+    "slots": {
+     "1": "88",
+     "2": "50",
+     "3": "81"
+    }
+   },
+   "AMPHAROS:1": {
+    "id": 181,
+    "form": 1,
+    "name": "Ampharos",
+    "slots": {
+     "1": "9",
+     "2": "9",
+     "3": "90"
+    }
+   },
+   "ANNIHILAPE:1": {
+    "id": 291,
+    "form": 1,
+    "name": "Annihilape",
+    "slots": {
+     "1": "150",
+     "2": "36",
+     "3": "110"
+    }
+   },
+   "ARBOK:1": {
+    "id": 24,
+    "form": 1,
+    "name": "Arbok",
+    "slots": {
+     "1": "21",
+     "2": "54",
+     "3": "109"
+    }
+   },
+   "ARBOK:2": {
+    "id": 24,
+    "form": 2,
+    "name": "Arbok",
+    "slots": {
+     "1": "21",
+     "2": "54",
+     "3": "109"
+    }
+   },
+   "ARBOK:3": {
+    "id": 24,
+    "form": 3,
+    "name": "Arbok",
+    "slots": {
+     "1": "21",
+     "2": "54",
+     "3": "109"
+    }
+   },
+   "ARBOK:4": {
+    "id": 24,
+    "form": 4,
+    "name": "Arbok",
+    "slots": {
+     "1": "21",
+     "2": "54",
+     "3": "109"
+    }
+   },
+   "ARBOK:5": {
+    "id": 24,
+    "form": 5,
+    "name": "Arbok",
+    "slots": {
+     "1": "21",
+     "2": "54",
+     "3": "109"
+    }
+   },
+   "ARBOK:6": {
+    "id": 24,
+    "form": 6,
+    "name": "Arbok",
+    "slots": {
+     "1": "21",
+     "2": "54",
+     "3": "109"
+    }
+   },
+   "ARCANINE:1": {
+    "id": 59,
+    "form": 1,
+    "name": "Arcanine",
+    "slots": {
+     "1": "21",
+     "2": "17",
+     "3": "127"
+    }
+   },
+   "ARCANINE:4": {
+    "id": 59,
+    "form": 4,
+    "name": "Arcanine",
+    "slots": {
+     "1": "21",
+     "2": "17",
+     "3": "62"
+    }
+   },
+   "ARIADOS:1": {
+    "id": 168,
+    "form": 1,
+    "name": "Ariados",
+    "slots": {
+     "1": "61",
+     "2": "15",
+     "3": "85"
+    }
+   },
+   "ARTICUNO:1": {
+    "id": 144,
+    "form": 1,
+    "name": "Articuno",
+    "slots": {
+     "1": "43",
+     "2": "101",
+     "3": "72"
+    }
+   },
+   "ARTICUNO:3": {
+    "id": 144,
+    "form": 3,
+    "name": "Articuno",
+    "slots": {
+     "1": "136",
+     "2": "136",
+     "3": "136"
+    }
+   },
+   "AZUMARILL:1": {
+    "id": 184,
+    "form": 1,
+    "name": "Azumarill",
+    "slots": {
+     "1": "44",
+     "2": "34",
+     "3": "130"
+    }
+   },
+   "AZURILL:1": {
+    "id": 252,
+    "form": 1,
+    "name": "Azurill",
+    "slots": {
+     "1": "44",
+     "2": "34",
+     "3": "130"
+    }
+   },
+   "BAYLEEF:1": {
+    "id": 153,
+    "form": 1,
+    "name": "Bayleef",
+    "slots": {
+     "1": "58",
+     "2": "27",
+     "3": "89"
+    }
+   },
+   "BEEDRILL:1": {
+    "id": 15,
+    "form": 1,
+    "name": "Beedrill",
+    "slots": {
+     "1": "61",
+     "2": "85",
+     "3": "80"
+    }
+   },
+   "BELLOSSOM:1": {
+    "id": 182,
+    "form": 1,
+    "name": "Bellossom",
+    "slots": {
+     "1": "31",
+     "2": "31",
+     "3": "19"
+    }
+   },
+   "BELLSPROUT:1": {
+    "id": 69,
+    "form": 1,
+    "name": "Bellsprout",
+    "slots": {
+     "1": "31",
+     "2": "31",
+     "3": "73"
+    }
+   },
+   "BLASTOISE:1": {
+    "id": 9,
+    "form": 1,
+    "name": "Blastoise",
+    "slots": {
+     "1": "60",
+     "2": "41",
+     "3": "137"
+    }
+   },
+   "BLISSEY:1": {
+    "id": 242,
+    "form": 1,
+    "name": "Blissey",
+    "slots": {
+     "1": "27",
+     "2": "29",
+     "3": "27"
+    }
+   },
+   "BONSLY:1": {
+    "id": 259,
+    "form": 1,
+    "name": "Bonsly",
+    "slots": {
+     "1": "5",
+     "2": "62",
+     "3": "128"
+    }
+   },
+   "BULBASAUR:1": {
+    "id": 1,
+    "form": 1,
+    "name": "Bulbasaur",
+    "slots": {
+     "1": "58",
+     "2": "31",
+     "3": "24"
+    }
+   },
+   "BUTTERFREE:1": {
+    "id": 12,
+    "form": 1,
+    "name": "Butterfree",
+    "slots": {
+     "1": "14",
+     "2": "23",
+     "3": "96"
+    }
+   },
+   "CATERPIE:1": {
+    "id": 10,
+    "form": 1,
+    "name": "Caterpie",
+    "slots": {
+     "1": "18",
+     "2": "18",
+     "3": "47"
+    }
+   },
+   "CELEBI:1": {
+    "id": 251,
+    "form": 1,
+    "name": "Celebi",
+    "slots": {
+     "1": "27",
+     "2": "27",
+     "3": "86"
+    }
+   },
+   "CHANSEY:1": {
+    "id": 113,
+    "form": 1,
+    "name": "Chansey",
+    "slots": {
+     "1": "27",
+     "2": "29",
+     "3": "27"
+    }
+   },
+   "CHARIZARD:1": {
+    "id": 6,
+    "form": 1,
+    "name": "Charizard",
+    "slots": {
+     "1": "59",
+     "2": "83",
+     "3": "138"
+    }
+   },
+   "CHARMANDER:1": {
+    "id": 4,
+    "form": 1,
+    "name": "Charmander",
+    "slots": {
+     "1": "59",
+     "2": "83",
+     "3": "46"
+    }
+   },
+   "CHARMELEON:1": {
+    "id": 5,
+    "form": 1,
+    "name": "Charmeleon",
+    "slots": {
+     "1": "59",
+     "2": "83",
+     "3": "46"
+    }
+   },
+   "CHIKORITA:1": {
+    "id": 152,
+    "form": 1,
+    "name": "Chikorita",
+    "slots": {
+     "1": "58",
+     "2": "27",
+     "3": "89"
+    }
+   },
+   "CHINCHOU:1": {
+    "id": 170,
+    "form": 1,
+    "name": "Chinchou",
+    "slots": {
+     "1": "10",
+     "2": "32",
+     "3": "11"
+    }
+   },
+   "CLEFABLE:1": {
+    "id": 36,
+    "form": 1,
+    "name": "Clefable",
+    "slots": {
+     "1": "52",
+     "2": "86",
+     "3": "95"
+    }
+   },
+   "CLEFAIRY:1": {
+    "id": 35,
+    "form": 1,
+    "name": "Clefairy",
+    "slots": {
+     "1": "52",
+     "2": "86",
+     "3": "52"
+    }
+   },
+   "CLEFFA:1": {
+    "id": 173,
+    "form": 1,
+    "name": "Cleffa",
+    "slots": {
+     "1": "52",
+     "2": "86",
+     "3": "52"
+    }
+   },
+   "CLODSIRE:1": {
+    "id": 290,
+    "form": 1,
+    "name": "Clodsire",
+    "slots": {
+     "1": "35",
+     "2": "11",
+     "3": "95"
+    }
+   },
+   "CLOYSTER:1": {
+    "id": 91,
+    "form": 1,
+    "name": "Cloyster",
+    "slots": {
+     "1": "67",
+     "2": "81",
+     "3": "117"
+    }
+   },
+   "CORSOLA:1": {
+    "id": 222,
+    "form": 1,
+    "name": "Corsola",
+    "slots": {
+     "1": "51",
+     "2": "27",
+     "3": "119"
+    }
+   },
+   "CORSOLA:3": {
+    "id": 222,
+    "form": 3,
+    "name": "Corsola",
+    "slots": {
+     "1": "112",
+     "2": "112",
+     "3": "111"
+    }
+   },
+   "CROBAT:1": {
+    "id": 169,
+    "form": 1,
+    "name": "Crobat",
+    "slots": {
+     "1": "36",
+     "2": "93",
+     "3": "125"
+    }
+   },
+   "CROCONAW:1": {
+    "id": 159,
+    "form": 1,
+    "name": "Croconaw",
+    "slots": {
+     "1": "60",
+     "2": "55",
+     "3": "107"
+    }
+   },
+   "CUBONE:1": {
+    "id": 104,
+    "form": 1,
+    "name": "Cubone",
+    "slots": {
+     "1": "62",
+     "2": "111",
+     "3": "4"
+    }
+   },
+   "CURSOLA:1": {
+    "id": 280,
+    "form": 1,
+    "name": "Cursola",
+    "slots": {
+     "1": "112",
+     "2": "112",
+     "3": "149"
+    }
+   },
+   "CYNDAQUIL:1": {
+    "id": 155,
+    "form": 1,
+    "name": "Cyndaquil",
+    "slots": {
+     "1": "59",
+     "2": "46",
+     "3": "17"
+    }
+   },
+   "DELIBIRD:1": {
+    "id": 225,
+    "form": 1,
+    "name": "Delibird",
+    "slots": {
+     "1": "65",
+     "2": "51",
+     "3": "15"
+    }
+   },
+   "DEWGONG:1": {
+    "id": 87,
+    "form": 1,
+    "name": "Dewgong",
+    "slots": {
+     "1": "44",
+     "2": "82",
+     "3": "99"
+    }
+   },
+   "DIGLETT:1": {
+    "id": 50,
+    "form": 1,
+    "name": "Diglett",
+    "slots": {
+     "1": "8",
+     "2": "64",
+     "3": "132"
+    }
+   },
+   "DIGLETT:2": {
+    "id": 50,
+    "form": 2,
+    "name": "Diglett",
+    "slots": {
+     "1": "8",
+     "2": "146",
+     "3": "132"
+    }
+   },
+   "DITTO:1": {
+    "id": 132,
+    "form": 1,
+    "name": "Ditto",
+    "slots": {
+     "1": "7",
+     "2": "7",
+     "3": "124"
+    }
+   },
+   "DODRIO:1": {
+    "id": 85,
+    "form": 1,
+    "name": "Dodrio",
+    "slots": {
+     "1": "47",
+     "2": "45",
+     "3": "68"
+    }
+   },
+   "DODUO:1": {
+    "id": 84,
+    "form": 1,
+    "name": "Doduo",
+    "slots": {
+     "1": "47",
+     "2": "45",
+     "3": "68"
+    }
+   },
+   "DONPHAN:1": {
+    "id": 232,
+    "form": 1,
+    "name": "Donphan",
+    "slots": {
+     "1": "5",
+     "2": "5",
+     "3": "8"
+    }
+   },
+   "DRAGONAIR:1": {
+    "id": 148,
+    "form": 1,
+    "name": "Dragonair",
+    "slots": {
+     "1": "54",
+     "2": "54",
+     "3": "56"
+    }
+   },
+   "DRAGONITE:1": {
+    "id": 149,
+    "form": 1,
+    "name": "Dragonite",
+    "slots": {
+     "1": "36",
+     "2": "56",
+     "3": "114"
+    }
+   },
+   "DRATINI:1": {
+    "id": 147,
+    "form": 1,
+    "name": "Dratini",
+    "slots": {
+     "1": "54",
+     "2": "54",
+     "3": "56"
+    }
+   },
+   "DROWZEE:1": {
+    "id": 96,
+    "form": 1,
+    "name": "Drowzee",
+    "slots": {
+     "1": "15",
+     "2": "105",
+     "3": "36"
+    }
+   },
+   "DUDUNSPARCE:1": {
+    "id": 288,
+    "form": 1,
+    "name": "Dudunsparc",
+    "slots": {
+     "1": "29",
+     "2": "47",
+     "3": "42"
+    }
+   },
+   "DUDUNSPARCE:2": {
+    "id": 288,
+    "form": 2,
+    "name": "Dudunsparc",
+    "slots": {
+     "1": "29",
+     "2": "47",
+     "3": "42"
+    }
+   },
+   "DUGTRIO:1": {
+    "id": 51,
+    "form": 1,
+    "name": "Dugtrio",
+    "slots": {
+     "1": "8",
+     "2": "64",
+     "3": "132"
+    }
+   },
+   "DUGTRIO:2": {
+    "id": 51,
+    "form": 2,
+    "name": "Dugtrio",
+    "slots": {
+     "1": "8",
+     "2": "146",
+     "3": "132"
+    }
+   },
+   "DUNSPARCE:1": {
+    "id": 206,
+    "form": 1,
+    "name": "Dunsparce",
+    "slots": {
+     "1": "29",
+     "2": "47",
+     "3": "42"
+    }
+   },
+   "EEVEE:1": {
+    "id": 133,
+    "form": 1,
+    "name": "Eevee",
+    "slots": {
+     "1": "47",
+     "2": "80",
+     "3": "93"
+    }
+   },
+   "EKANS:1": {
+    "id": 23,
+    "form": 1,
+    "name": "Ekans",
+    "slots": {
+     "1": "21",
+     "2": "54",
+     "3": "109"
+    }
+   },
+   "ELECTABUZZ:1": {
+    "id": 125,
+    "form": 1,
+    "name": "Electabuzz",
+    "slots": {
+     "1": "9",
+     "2": "9",
+     "3": "65"
+    }
+   },
+   "ELECTIVIRE:1": {
+    "id": 269,
+    "form": 1,
+    "name": "Electivire",
+    "slots": {
+     "1": "69",
+     "2": "69",
+     "3": "65"
+    }
+   },
+   "ELECTRODE:1": {
+    "id": 101,
+    "form": 1,
+    "name": "Electrode",
+    "slots": {
+     "1": "40",
+     "2": "9",
+     "3": "92"
+    }
+   },
+   "ELECTRODE:4": {
+    "id": 101,
+    "form": 4,
+    "name": "Electrode",
+    "slots": {
+     "1": "40",
+     "2": "9",
+     "3": "92"
+    }
+   },
+   "ELEKID:1": {
+    "id": 239,
+    "form": 1,
+    "name": "Elekid",
+    "slots": {
+     "1": "9",
+     "2": "9",
+     "3": "65"
+    }
+   },
+   "ENTEI:1": {
+    "id": 244,
+    "form": 1,
+    "name": "Entei",
+    "slots": {
+     "1": "43",
+     "2": "36",
+     "3": "17"
+    }
+   },
+   "ESPEON:1": {
+    "id": 196,
+    "form": 1,
+    "name": "Espeon",
+    "slots": {
+     "1": "25",
+     "2": "86",
+     "3": "129"
+    }
+   },
+   "EXEGGCUTE:1": {
+    "id": 102,
+    "form": 1,
+    "name": "Exeggcute",
+    "slots": {
+     "1": "31",
+     "2": "31",
+     "3": "115"
+    }
+   },
+   "EXEGGUTOR:1": {
+    "id": 103,
+    "form": 1,
+    "name": "Exeggutor",
+    "slots": {
+     "1": "31",
+     "2": "31",
+     "3": "115"
+    }
+   },
+   "EXEGGUTOR:2": {
+    "id": 103,
+    "form": 2,
+    "name": "Exeggutor",
+    "slots": {
+     "1": "103",
+     "2": "103",
+     "3": "115"
+    }
+   },
+   "FARFETCH_D:1": {
+    "id": 83,
+    "form": 1,
+    "name": "Farfetch'd",
+    "slots": {
+     "1": "48",
+     "2": "36",
+     "3": "110"
+    }
+   },
+   "FARFETCH_D:3": {
+    "id": 83,
+    "form": 3,
+    "name": "Farfetch'd",
+    "slots": {
+     "1": "71",
+     "2": "71",
+     "3": "98"
+    }
+   },
+   "FARIGIRAF:1": {
+    "id": 289,
+    "form": 1,
+    "name": "Farigiraf",
+    "slots": {
+     "1": "155",
+     "2": "157",
+     "3": "130"
+    }
+   },
+   "FEAROW:1": {
+    "id": 22,
+    "form": 1,
+    "name": "Fearow",
+    "slots": {
+     "1": "48",
+     "2": "48",
+     "3": "85"
+    }
+   },
+   "FERALIGATR:1": {
+    "id": 160,
+    "form": 1,
+    "name": "Feraligatr",
+    "slots": {
+     "1": "60",
+     "2": "21",
+     "3": "107"
+    }
+   },
+   "FLAAFFY:1": {
+    "id": 180,
+    "form": 1,
+    "name": "Flaaffy",
+    "slots": {
+     "1": "9",
+     "2": "145",
+     "3": "69"
+    }
+   },
+   "FLAREON:1": {
+    "id": 136,
+    "form": 1,
+    "name": "Flareon",
+    "slots": {
+     "1": "17",
+     "2": "63",
+     "3": "55"
+    }
+   },
+   "FORRETRESS:1": {
+    "id": 205,
+    "form": 1,
+    "name": "Forretress",
+    "slots": {
+     "1": "5",
+     "2": "5",
+     "3": "117"
+    }
+   },
+   "FURRET:1": {
+    "id": 162,
+    "form": 1,
+    "name": "Furret",
+    "slots": {
+     "1": "47",
+     "2": "48",
+     "3": "103"
+    }
+   },
+   "GASTLY:1": {
+    "id": 92,
+    "form": 1,
+    "name": "Gastly",
+    "slots": {
+     "1": "23",
+     "2": "23",
+     "3": "23"
+    }
+   },
+   "GENGAR:1": {
+    "id": 94,
+    "form": 1,
+    "name": "Gengar",
+    "slots": {
+     "1": "111",
+     "2": "23",
+     "3": "22"
+    }
+   },
+   "GEODUDE:1": {
+    "id": 74,
+    "form": 1,
+    "name": "Geodude",
+    "slots": {
+     "1": "62",
+     "2": "5",
+     "3": "8"
+    }
+   },
+   "GEODUDE:2": {
+    "id": 74,
+    "form": 2,
+    "name": "Geodude",
+    "slots": {
+     "1": "39",
+     "2": "5",
+     "3": "143"
+    }
+   },
+   "GIRAFARIG:1": {
+    "id": 203,
+    "form": 1,
+    "name": "Girafarig",
+    "slots": {
+     "1": "36",
+     "2": "45",
+     "3": "130"
+    }
+   },
+   "GLACEON:1": {
+    "id": 274,
+    "form": 1,
+    "name": "Glaceon",
+    "slots": {
+     "1": "72",
+     "2": "101",
+     "3": "99"
+    }
+   },
+   "GLIGAR:1": {
+    "id": 207,
+    "form": 1,
+    "name": "Gligar",
+    "slots": {
+     "1": "49",
+     "2": "8",
+     "3": "16"
+    }
+   },
+   "GLISCOR:1": {
+    "id": 275,
+    "form": 1,
+    "name": "Gliscor",
+    "slots": {
+     "1": "49",
+     "2": "8",
+     "3": "79"
+    }
+   },
+   "GLOOM:1": {
+    "id": 44,
+    "form": 1,
+    "name": "Gloom",
+    "slots": {
+     "1": "31",
+     "2": "31",
+     "3": "1"
+    }
+   },
+   "GOLBAT:1": {
+    "id": 42,
+    "form": 1,
+    "name": "Golbat",
+    "slots": {
+     "1": "36",
+     "2": "93",
+     "3": "125"
+    }
+   },
+   "GOLDEEN:1": {
+    "id": 118,
+    "form": 1,
+    "name": "Goldeen",
+    "slots": {
+     "1": "30",
+     "2": "38",
+     "3": "28"
+    }
+   },
+   "GOLDUCK:1": {
+    "id": 55,
+    "form": 1,
+    "name": "Golduck",
+    "slots": {
+     "1": "6",
+     "2": "13",
+     "3": "30"
+    }
+   },
+   "GOLEM:1": {
+    "id": 76,
+    "form": 1,
+    "name": "Golem",
+    "slots": {
+     "1": "62",
+     "2": "5",
+     "3": "8"
+    }
+   },
+   "GOLEM:2": {
+    "id": 76,
+    "form": 2,
+    "name": "Golem",
+    "slots": {
+     "1": "39",
+     "2": "5",
+     "3": "143"
+    }
+   },
+   "GRANBULL:1": {
+    "id": 210,
+    "form": 1,
+    "name": "Granbull",
+    "slots": {
+     "1": "21",
+     "2": "84",
+     "3": "128"
+    }
+   },
+   "GRAVELER:1": {
+    "id": 75,
+    "form": 1,
+    "name": "Graveler",
+    "slots": {
+     "1": "62",
+     "2": "5",
+     "3": "8"
+    }
+   },
+   "GRAVELER:2": {
+    "id": 75,
+    "form": 2,
+    "name": "Graveler",
+    "slots": {
+     "1": "39",
+     "2": "5",
+     "3": "143"
+    }
+   },
+   "GRIMER:1": {
+    "id": 88,
+    "form": 1,
+    "name": "Grimer",
+    "slots": {
+     "1": "1",
+     "2": "53",
+     "3": "118"
+    }
+   },
+   "GRIMER:2": {
+    "id": 88,
+    "form": 2,
+    "name": "Grimer",
+    "slots": {
+     "1": "118",
+     "2": "73",
+     "3": "144"
+    }
+   },
+   "GROWLITHE:1": {
+    "id": 58,
+    "form": 1,
+    "name": "Growlithe",
+    "slots": {
+     "1": "21",
+     "2": "17",
+     "3": "127"
+    }
+   },
+   "GROWLITHE:4": {
+    "id": 58,
+    "form": 4,
+    "name": "Growlithe",
+    "slots": {
+     "1": "21",
+     "2": "17",
+     "3": "62"
+    }
+   },
+   "GYARADOS:1": {
+    "id": 130,
+    "form": 1,
+    "name": "Gyarados",
+    "slots": {
+     "1": "21",
+     "2": "126",
+     "3": "90"
+    }
+   },
+   "GYARADOS:21": {
+    "id": 130,
+    "form": 21,
+    "name": "Gyarados",
+    "slots": {
+     "1": "21",
+     "2": "126",
+     "3": "90"
+    }
+   },
+   "HAPPINY:1": {
+    "id": 261,
+    "form": 1,
+    "name": "Happiny",
+    "slots": {
+     "1": "27",
+     "2": "29",
+     "3": "27"
+    }
+   },
+   "HAUNTER:1": {
+    "id": 93,
+    "form": 1,
+    "name": "Haunter",
+    "slots": {
+     "1": "23",
+     "2": "23",
+     "3": "23"
+    }
+   },
+   "HERACROSS:1": {
+    "id": 214,
+    "form": 1,
+    "name": "Heracross",
+    "slots": {
+     "1": "126",
+     "2": "55",
+     "3": "81"
+    }
+   },
+   "HITMONCHAN:1": {
+    "id": 107,
+    "form": 1,
+    "name": "Hitmonchan",
+    "slots": {
+     "1": "48",
+     "2": "78",
+     "3": "36"
+    }
+   },
+   "HITMONLEE:1": {
+    "id": 106,
+    "form": 1,
+    "name": "Hitmonlee",
+    "slots": {
+     "1": "7",
+     "2": "104",
+     "3": "75"
+    }
+   },
+   "HITMONTOP:1": {
+    "id": 237,
+    "form": 1,
+    "name": "Hitmontop",
+    "slots": {
+     "1": "21",
+     "2": "88",
+     "3": "71"
+    }
+   },
+   "HONCHKROW:1": {
+    "id": 258,
+    "form": 1,
+    "name": "Honchkrow",
+    "slots": {
+     "1": "15",
+     "2": "91",
+     "3": "126"
+    }
+   },
+   "HOOTHOOT:1": {
+    "id": 163,
+    "form": 1,
+    "name": "Hoothoot",
+    "slots": {
+     "1": "15",
+     "2": "48",
+     "3": "96"
+    }
+   },
+   "HOPPIP:1": {
+    "id": 187,
+    "form": 1,
+    "name": "Hoppip",
+    "slots": {
+     "1": "31",
+     "2": "154",
+     "3": "125"
+    }
+   },
+   "HORSEA:1": {
+    "id": 116,
+    "form": 1,
+    "name": "Horsea",
+    "slots": {
+     "1": "30",
+     "2": "85",
+     "3": "6"
+    }
+   },
+   "HOUNDOOM:1": {
+    "id": 229,
+    "form": 1,
+    "name": "Houndoom",
+    "slots": {
+     "1": "45",
+     "2": "17",
+     "3": "83"
+    }
+   },
+   "HOUNDOUR:1": {
+    "id": 228,
+    "form": 1,
+    "name": "Houndour",
+    "slots": {
+     "1": "45",
+     "2": "17",
+     "3": "109"
+    }
+   },
+   "HO_OH:1": {
+    "id": 250,
+    "form": 1,
+    "name": "Ho-Oh",
+    "slots": {
+     "1": "43",
+     "2": "63",
+     "3": "119"
+    }
+   },
+   "HYPNO:1": {
+    "id": 97,
+    "form": 1,
+    "name": "Hypno",
+    "slots": {
+     "1": "15",
+     "2": "105",
+     "3": "36"
+    }
+   },
+   "IGGLYBUFF:1": {
+    "id": 174,
+    "form": 1,
+    "name": "Igglybuff",
+    "slots": {
+     "1": "52",
+     "2": "136",
+     "3": "40"
+    }
+   },
+   "IVYSAUR:1": {
+    "id": 2,
+    "form": 1,
+    "name": "Ivysaur",
+    "slots": {
+     "1": "58",
+     "2": "31",
+     "3": "24"
+    }
+   },
+   "JIGGLYPUFF:1": {
+    "id": 39,
+    "form": 1,
+    "name": "Jigglypuff",
+    "slots": {
+     "1": "52",
+     "2": "136",
+     "3": "40"
+    }
+   },
+   "JOLTEON:1": {
+    "id": 135,
+    "form": 1,
+    "name": "Jolteon",
+    "slots": {
+     "1": "10",
+     "2": "9",
+     "3": "84"
+    }
+   },
+   "JUMPLUFF:1": {
+    "id": 189,
+    "form": 1,
+    "name": "Jumpluff",
+    "slots": {
+     "1": "31",
+     "2": "154",
+     "3": "125"
+    }
+   },
+   "JYNX:1": {
+    "id": 124,
+    "form": 1,
+    "name": "Jynx",
+    "slots": {
+     "1": "12",
+     "2": "97",
+     "3": "76"
+    }
+   },
+   "KABUTO:1": {
+    "id": 140,
+    "form": 1,
+    "name": "Kabuto",
+    "slots": {
+     "1": "30",
+     "2": "4",
+     "3": "112"
+    }
+   },
+   "KABUTOPS:1": {
+    "id": 141,
+    "form": 1,
+    "name": "Kabutops",
+    "slots": {
+     "1": "30",
+     "2": "4",
+     "3": "112"
+    }
+   },
+   "KADABRA:1": {
+    "id": 64,
+    "form": 1,
+    "name": "Kadabra",
+    "slots": {
+     "1": "25",
+     "2": "86",
+     "3": "33"
+    }
+   },
+   "KAKUNA:1": {
+    "id": 14,
+    "form": 1,
+    "name": "Kakuna",
+    "slots": {
+     "1": "54",
+     "2": "54",
+     "3": "54"
+    }
+   },
+   "KANGASKHAN:1": {
+    "id": 115,
+    "form": 1,
+    "name": "Kangaskhan",
+    "slots": {
+     "1": "45",
+     "2": "98",
+     "3": "140"
+    }
+   },
+   "KINGDRA:1": {
+    "id": 230,
+    "form": 1,
+    "name": "Kingdra",
+    "slots": {
+     "1": "30",
+     "2": "85",
+     "3": "6"
+    }
+   },
+   "KINGLER:1": {
+    "id": 99,
+    "form": 1,
+    "name": "Kingler",
+    "slots": {
+     "1": "49",
+     "2": "67",
+     "3": "107"
+    }
+   },
+   "KLEAVOR:1": {
+    "id": 284,
+    "form": 1,
+    "name": "Kleavor",
+    "slots": {
+     "1": "61",
+     "2": "107",
+     "3": "156"
+    }
+   },
+   "KOFFING:1": {
+    "id": 109,
+    "form": 1,
+    "name": "Koffing",
+    "slots": {
+     "1": "23",
+     "2": "151",
+     "3": "1"
+    }
+   },
+   "KRABBY:1": {
+    "id": 98,
+    "form": 1,
+    "name": "Krabby",
+    "slots": {
+     "1": "49",
+     "2": "67",
+     "3": "107"
+    }
+   },
+   "LANTURN:1": {
+    "id": 171,
+    "form": 1,
+    "name": "Lanturn",
+    "slots": {
+     "1": "10",
+     "2": "32",
+     "3": "11"
+    }
+   },
+   "LAPRAS:1": {
+    "id": 131,
+    "form": 1,
+    "name": "Lapras",
+    "slots": {
+     "1": "11",
+     "2": "67",
+     "3": "82"
+    }
+   },
+   "LARVITAR:1": {
+    "id": 246,
+    "form": 1,
+    "name": "Larvitar",
+    "slots": {
+     "1": "55",
+     "2": "4",
+     "3": "8"
+    }
+   },
+   "LEAFEON:1": {
+    "id": 273,
+    "form": 1,
+    "name": "Leafeon",
+    "slots": {
+     "1": "89",
+     "2": "27",
+     "3": "31"
+    }
+   },
+   "LEDIAN:1": {
+    "id": 166,
+    "form": 1,
+    "name": "Ledian",
+    "slots": {
+     "1": "61",
+     "2": "45",
+     "3": "78"
+    }
+   },
+   "LEDYBA:1": {
+    "id": 165,
+    "form": 1,
+    "name": "Ledyba",
+    "slots": {
+     "1": "61",
+     "2": "45",
+     "3": "128"
+    }
+   },
+   "LICKILICKY:1": {
+    "id": 266,
+    "form": 1,
+    "name": "Lickilicky",
+    "slots": {
+     "1": "19",
+     "2": "12",
+     "3": "13"
+    }
+   },
+   "LICKITUNG:1": {
+    "id": 108,
+    "form": 1,
+    "name": "Lickitung",
+    "slots": {
+     "1": "19",
+     "2": "12",
+     "3": "13"
+    }
+   },
+   "LUGIA:1": {
+    "id": 249,
+    "form": 1,
+    "name": "Lugia",
+    "slots": {
+     "1": "43",
+     "2": "2",
+     "3": "114"
+    }
+   },
+   "MACHAMP:1": {
+    "id": 68,
+    "form": 1,
+    "name": "Machamp",
+    "slots": {
+     "1": "55",
+     "2": "87",
+     "3": "71"
+    }
+   },
+   "MACHOKE:1": {
+    "id": 67,
+    "form": 1,
+    "name": "Machoke",
+    "slots": {
+     "1": "55",
+     "2": "87",
+     "3": "71"
+    }
+   },
+   "MACHOP:1": {
+    "id": 66,
+    "form": 1,
+    "name": "Machop",
+    "slots": {
+     "1": "55",
+     "2": "87",
+     "3": "71"
+    }
+   },
+   "MAGBY:1": {
+    "id": 240,
+    "form": 1,
+    "name": "Magby",
+    "slots": {
+     "1": "46",
+     "2": "46",
+     "3": "65"
+    }
+   },
+   "MAGCARGO:1": {
+    "id": 219,
+    "form": 1,
+    "name": "Magcargo",
+    "slots": {
+     "1": "37",
+     "2": "46",
+     "3": "112"
+    }
+   },
+   "MAGIKARP:1": {
+    "id": 129,
+    "form": 1,
+    "name": "Magikarp",
+    "slots": {
+     "1": "30",
+     "2": "30",
+     "3": "128"
+    }
+   },
+   "MAGIKARP:2": {
+    "id": 129,
+    "form": 2,
+    "name": "Magikarp",
+    "slots": {
+     "1": "30",
+     "2": "30",
+     "3": "128"
+    }
+   },
+   "MAGIKARP:3": {
+    "id": 129,
+    "form": 3,
+    "name": "Magikarp",
+    "slots": {
+     "1": "30",
+     "2": "30",
+     "3": "128"
+    }
+   },
+   "MAGIKARP:4": {
+    "id": 129,
+    "form": 4,
+    "name": "Magikarp",
+    "slots": {
+     "1": "30",
+     "2": "30",
+     "3": "128"
+    }
+   },
+   "MAGIKARP:5": {
+    "id": 129,
+    "form": 5,
+    "name": "Magikarp",
+    "slots": {
+     "1": "30",
+     "2": "30",
+     "3": "128"
+    }
+   },
+   "MAGIKARP:6": {
+    "id": 129,
+    "form": 6,
+    "name": "Magikarp",
+    "slots": {
+     "1": "30",
+     "2": "30",
+     "3": "128"
+    }
+   },
+   "MAGIKARP:7": {
+    "id": 129,
+    "form": 7,
+    "name": "Magikarp",
+    "slots": {
+     "1": "30",
+     "2": "30",
+     "3": "128"
+    }
+   },
+   "MAGIKARP:8": {
+    "id": 129,
+    "form": 8,
+    "name": "Magikarp",
+    "slots": {
+     "1": "30",
+     "2": "30",
+     "3": "128"
+    }
+   },
+   "MAGIKARP:9": {
+    "id": 129,
+    "form": 9,
+    "name": "Magikarp",
+    "slots": {
+     "1": "30",
+     "2": "30",
+     "3": "128"
+    }
+   },
+   "MAGIKARP:10": {
+    "id": 129,
+    "form": 10,
+    "name": "Magikarp",
+    "slots": {
+     "1": "30",
+     "2": "30",
+     "3": "128"
+    }
+   },
+   "MAGIKARP:11": {
+    "id": 129,
+    "form": 11,
+    "name": "Magikarp",
+    "slots": {
+     "1": "30",
+     "2": "30",
+     "3": "128"
+    }
+   },
+   "MAGIKARP:12": {
+    "id": 129,
+    "form": 12,
+    "name": "Magikarp",
+    "slots": {
+     "1": "30",
+     "2": "30",
+     "3": "128"
+    }
+   },
+   "MAGIKARP:13": {
+    "id": 129,
+    "form": 13,
+    "name": "Magikarp",
+    "slots": {
+     "1": "30",
+     "2": "30",
+     "3": "128"
+    }
+   },
+   "MAGIKARP:14": {
+    "id": 129,
+    "form": 14,
+    "name": "Magikarp",
+    "slots": {
+     "1": "30",
+     "2": "30",
+     "3": "128"
+    }
+   },
+   "MAGIKARP:15": {
+    "id": 129,
+    "form": 15,
+    "name": "Magikarp",
+    "slots": {
+     "1": "30",
+     "2": "30",
+     "3": "128"
+    }
+   },
+   "MAGIKARP:16": {
+    "id": 129,
+    "form": 16,
+    "name": "Magikarp",
+    "slots": {
+     "1": "30",
+     "2": "30",
+     "3": "128"
+    }
+   },
+   "MAGIKARP:17": {
+    "id": 129,
+    "form": 17,
+    "name": "Magikarp",
+    "slots": {
+     "1": "30",
+     "2": "30",
+     "3": "128"
+    }
+   },
+   "MAGIKARP:18": {
+    "id": 129,
+    "form": 18,
+    "name": "Magikarp",
+    "slots": {
+     "1": "30",
+     "2": "30",
+     "3": "128"
+    }
+   },
+   "MAGIKARP:19": {
+    "id": 129,
+    "form": 19,
+    "name": "Magikarp",
+    "slots": {
+     "1": "30",
+     "2": "30",
+     "3": "128"
+    }
+   },
+   "MAGIKARP:20": {
+    "id": 129,
+    "form": 20,
+    "name": "Magikarp",
+    "slots": {
+     "1": "30",
+     "2": "30",
+     "3": "128"
+    }
+   },
+   "MAGMAR:1": {
+    "id": 126,
+    "form": 1,
+    "name": "Magmar",
+    "slots": {
+     "1": "46",
+     "2": "46",
+     "3": "65"
+    }
+   },
+   "MAGMORTAR:1": {
+    "id": 270,
+    "form": 1,
+    "name": "Magmortar",
+    "slots": {
+     "1": "46",
+     "2": "46",
+     "3": "65"
+    }
+   },
+   "MAGNEMITE:1": {
+    "id": 81,
+    "form": 1,
+    "name": "Magnemite",
+    "slots": {
+     "1": "39",
+     "2": "23",
+     "3": "123"
+    }
+   },
+   "MAGNETON:1": {
+    "id": 82,
+    "form": 1,
+    "name": "Magneton",
+    "slots": {
+     "1": "39",
+     "2": "23",
+     "3": "123"
+    }
+   },
+   "MAGNEZONE:1": {
+    "id": 265,
+    "form": 1,
+    "name": "Magnezone",
+    "slots": {
+     "1": "39",
+     "2": "23",
+     "3": "123"
+    }
+   },
+   "MAMOSWINE:1": {
+    "id": 276,
+    "form": 1,
+    "name": "Mamoswine",
+    "slots": {
+     "1": "12",
+     "2": "72",
+     "3": "44"
+    }
+   },
+   "MANKEY:1": {
+    "id": 56,
+    "form": 1,
+    "name": "Mankey",
+    "slots": {
+     "1": "65",
+     "2": "74",
+     "3": "110"
+    }
+   },
+   "MANTINE:1": {
+    "id": 226,
+    "form": 1,
+    "name": "Mantine",
+    "slots": {
+     "1": "30",
+     "2": "11",
+     "3": "38"
+    }
+   },
+   "MANTYKE:1": {
+    "id": 263,
+    "form": 1,
+    "name": "Mantyke",
+    "slots": {
+     "1": "30",
+     "2": "11",
+     "3": "38"
+    }
+   },
+   "MAREEP:1": {
+    "id": 179,
+    "form": 1,
+    "name": "Mareep",
+    "slots": {
+     "1": "9",
+     "2": "145",
+     "3": "69"
+    }
+   },
+   "MARILL:1": {
+    "id": 183,
+    "form": 1,
+    "name": "Marill",
+    "slots": {
+     "1": "44",
+     "2": "34",
+     "3": "130"
+    }
+   },
+   "MAROWAK:1": {
+    "id": 105,
+    "form": 1,
+    "name": "Marowak",
+    "slots": {
+     "1": "62",
+     "2": "28",
+     "3": "4"
+    }
+   },
+   "MAROWAK:2": {
+    "id": 105,
+    "form": 2,
+    "name": "Marowak",
+    "slots": {
+     "1": "111",
+     "2": "28",
+     "3": "62"
+    }
+   },
+   "MEGANIUM:1": {
+    "id": 154,
+    "form": 1,
+    "name": "Meganium",
+    "slots": {
+     "1": "58",
+     "2": "27",
+     "3": "159"
+    }
+   },
+   "MEOWTH:1": {
+    "id": 52,
+    "form": 1,
+    "name": "Meowth",
+    "slots": {
+     "1": "50",
+     "2": "88",
+     "3": "109"
+    }
+   },
+   "MEOWTH:2": {
+    "id": 52,
+    "form": 2,
+    "name": "Meowth",
+    "slots": {
+     "1": "50",
+     "2": "138",
+     "3": "128"
+    }
+   },
+   "MEOWTH:3": {
+    "id": 52,
+    "form": 3,
+    "name": "Meowth",
+    "slots": {
+     "1": "4",
+     "2": "138",
+     "3": "148"
+    }
+   },
+   "METAPOD:1": {
+    "id": 11,
+    "form": 1,
+    "name": "Metapod",
+    "slots": {
+     "1": "54",
+     "2": "54",
+     "3": "54"
+    }
+   },
+   "MEW:1": {
+    "id": 151,
+    "form": 1,
+    "name": "Mew",
+    "slots": {
+     "1": "25",
+     "2": "25",
+     "3": "86"
+    }
+   },
+   "MEWTWO:1": {
+    "id": 150,
+    "form": 1,
+    "name": "Mewtwo",
+    "slots": {
+     "1": "43",
+     "2": "15",
+     "3": "109"
+    }
+   },
+   "MEWTWO:2": {
+    "id": 150,
+    "form": 2,
+    "name": "Mewtwo",
+    "slots": {
+     "1": "43",
+     "2": "15",
+     "3": "109"
+    }
+   },
+   "MILTANK:1": {
+    "id": 241,
+    "form": 1,
+    "name": "Miltank",
+    "slots": {
+     "1": "44",
+     "2": "98",
+     "3": "130"
+    }
+   },
+   "MIME_JR_:1": {
+    "id": 260,
+    "form": 1,
+    "name": "Mime Jr.",
+    "slots": {
+     "1": "40",
+     "2": "97",
+     "3": "88"
+    }
+   },
+   "MISDREAVUS:1": {
+    "id": 200,
+    "form": 1,
+    "name": "Misdreavus",
+    "slots": {
+     "1": "23",
+     "2": "23",
+     "3": "23"
+    }
+   },
+   "MISMAGIUS:1": {
+    "id": 257,
+    "form": 1,
+    "name": "Mismagius",
+    "slots": {
+     "1": "23",
+     "2": "23",
+     "3": "23"
+    }
+   },
+   "MOLTRES:1": {
+    "id": 146,
+    "form": 1,
+    "name": "Moltres",
+    "slots": {
+     "1": "43",
+     "2": "63",
+     "3": "46"
+    }
+   },
+   "MOLTRES:3": {
+    "id": 146,
+    "form": 3,
+    "name": "Moltres",
+    "slots": {
+     "1": "141",
+     "2": "141",
+     "3": "141"
+    }
+   },
+   "MR__MIME:1": {
+    "id": 122,
+    "form": 1,
+    "name": "Mr.Mime",
+    "slots": {
+     "1": "40",
+     "2": "97",
+     "3": "88"
+    }
+   },
+   "MR__MIME:3": {
+    "id": 122,
+    "form": 3,
+    "name": "Mr.Mime",
+    "slots": {
+     "1": "65",
+     "2": "147",
+     "3": "99"
+    }
+   },
+   "MR__RIME:1": {
+    "id": 282,
+    "form": 1,
+    "name": "Mr.Rime",
+    "slots": {
+     "1": "68",
+     "2": "147",
+     "3": "99"
+    }
+   },
+   "MUK:1": {
+    "id": 89,
+    "form": 1,
+    "name": "Muk",
+    "slots": {
+     "1": "1",
+     "2": "53",
+     "3": "118"
+    }
+   },
+   "MUK:2": {
+    "id": 89,
+    "form": 2,
+    "name": "Muk",
+    "slots": {
+     "1": "118",
+     "2": "73",
+     "3": "144"
+    }
+   },
+   "MUNCHLAX:1": {
+    "id": 262,
+    "form": 1,
+    "name": "Munchlax",
+    "slots": {
+     "1": "50",
+     "2": "44",
+     "3": "73"
+    }
+   },
+   "MURKROW:1": {
+    "id": 198,
+    "form": 1,
+    "name": "Murkrow",
+    "slots": {
+     "1": "15",
+     "2": "91",
+     "3": "131"
+    }
+   },
+   "NATU:1": {
+    "id": 177,
+    "form": 1,
+    "name": "Natu",
+    "slots": {
+     "1": "25",
+     "2": "45",
+     "3": "129"
+    }
+   },
+   "NIDOKING:1": {
+    "id": 34,
+    "form": 1,
+    "name": "Nidoking",
+    "slots": {
+     "1": "35",
+     "2": "70",
+     "3": "107"
+    }
+   },
+   "NIDOQUEEN:1": {
+    "id": 31,
+    "form": 1,
+    "name": "Nidoqueen",
+    "slots": {
+     "1": "35",
+     "2": "70",
+     "3": "107"
+    }
+   },
+   "NIDORAN_F:1": {
+    "id": 29,
+    "form": 1,
+    "name": "Nidoran♀",
+    "slots": {
+     "1": "35",
+     "2": "70",
+     "3": "51"
+    }
+   },
+   "NIDORAN_M:1": {
+    "id": 32,
+    "form": 1,
+    "name": "Nidoran♂",
+    "slots": {
+     "1": "35",
+     "2": "70",
+     "3": "51"
+    }
+   },
+   "NIDORINA:1": {
+    "id": 30,
+    "form": 1,
+    "name": "Nidorina",
+    "slots": {
+     "1": "35",
+     "2": "70",
+     "3": "51"
+    }
+   },
+   "NIDORINO:1": {
+    "id": 33,
+    "form": 1,
+    "name": "Nidorino",
+    "slots": {
+     "1": "35",
+     "2": "70",
+     "3": "51"
+    }
+   },
+   "NINETALES:1": {
+    "id": 38,
+    "form": 1,
+    "name": "Ninetales",
+    "slots": {
+     "1": "17",
+     "2": "94",
+     "3": "63"
+    }
+   },
+   "NINETALES:2": {
+    "id": 38,
+    "form": 2,
+    "name": "Ninetales",
+    "slots": {
+     "1": "72",
+     "2": "72",
+     "3": "101"
+    }
+   },
+   "NOCTOWL:1": {
+    "id": 164,
+    "form": 1,
+    "name": "Noctowl",
+    "slots": {
+     "1": "15",
+     "2": "48",
+     "3": "96"
+    }
+   },
+   "OCTILLERY:1": {
+    "id": 224,
+    "form": 1,
+    "name": "Octillery",
+    "slots": {
+     "1": "20",
+     "2": "85",
+     "3": "116"
+    }
+   },
+   "ODDISH:1": {
+    "id": 43,
+    "form": 1,
+    "name": "Oddish",
+    "slots": {
+     "1": "31",
+     "2": "31",
+     "3": "47"
+    }
+   },
+   "OMANYTE:1": {
+    "id": 138,
+    "form": 1,
+    "name": "Omanyte",
+    "slots": {
+     "1": "30",
+     "2": "67",
+     "3": "112"
+    }
+   },
+   "OMASTAR:1": {
+    "id": 139,
+    "form": 1,
+    "name": "Omastar",
+    "slots": {
+     "1": "30",
+     "2": "67",
+     "3": "112"
+    }
+   },
+   "ONIX:1": {
+    "id": 95,
+    "form": 1,
+    "name": "Onix",
+    "slots": {
+     "1": "62",
+     "2": "5",
+     "3": "112"
+    }
+   },
+   "OVERQWIL:1": {
+    "id": 287,
+    "form": 1,
+    "name": "Overqwil",
+    "slots": {
+     "1": "35",
+     "2": "30",
+     "3": "21"
+    }
+   },
+   "PARAS:1": {
+    "id": 46,
+    "form": 1,
+    "name": "Paras",
+    "slots": {
+     "1": "24",
+     "2": "76",
+     "3": "6"
+    }
+   },
+   "PARASECT:1": {
+    "id": 47,
+    "form": 1,
+    "name": "Parasect",
+    "slots": {
+     "1": "24",
+     "2": "76",
+     "3": "6"
+    }
+   },
+   "PERRSERKER:1": {
+    "id": 279,
+    "form": 1,
+    "name": "Perrserker",
+    "slots": {
+     "1": "4",
+     "2": "138",
+     "3": "148"
+    }
+   },
+   "PERSIAN:1": {
+    "id": 53,
+    "form": 1,
+    "name": "Persian",
+    "slots": {
+     "1": "91",
+     "2": "88",
+     "3": "109"
+    }
+   },
+   "PERSIAN:2": {
+    "id": 53,
+    "form": 2,
+    "name": "Persian",
+    "slots": {
+     "1": "134",
+     "2": "88",
+     "3": "128"
+    }
+   },
+   "PHANPY:1": {
+    "id": 231,
+    "form": 1,
+    "name": "Phanpy",
+    "slots": {
+     "1": "50",
+     "2": "50",
+     "3": "8"
+    }
+   },
+   "PICHU:1": {
+    "id": 172,
+    "form": 1,
+    "name": "Pichu",
+    "slots": {
+     "1": "9",
+     "2": "9",
+     "3": "28"
+    }
+   },
+   "PICHU:2": {
+    "id": 172,
+    "form": 2,
+    "name": "Pichu",
+    "slots": {
+     "1": "9",
+     "2": "9",
+     "3": "28"
+    }
+   },
+   "PIDGEOT:1": {
+    "id": 18,
+    "form": 1,
+    "name": "Pidgeot",
+    "slots": {
+     "1": "48",
+     "2": "68",
+     "3": "87"
+    }
+   },
+   "PIDGEOTTO:1": {
+    "id": 17,
+    "form": 1,
+    "name": "Pidgeotto",
+    "slots": {
+     "1": "48",
+     "2": "68",
+     "3": "120"
+    }
+   },
+   "PIDGEY:1": {
+    "id": 16,
+    "form": 1,
+    "name": "Pidgey",
+    "slots": {
+     "1": "48",
+     "2": "68",
+     "3": "120"
+    }
+   },
+   "PIKACHU:1": {
+    "id": 25,
+    "form": 1,
+    "name": "Pikachu",
+    "slots": {
+     "1": "9",
+     "2": "9",
+     "3": "28"
+    }
+   },
+   "PIKACHU:2": {
+    "id": 25,
+    "form": 2,
+    "name": "Pikachu",
+    "slots": {
+     "1": "9",
+     "2": "9",
+     "3": "28"
+    }
+   },
+   "PIKACHU:3": {
+    "id": 25,
+    "form": 3,
+    "name": "Pikachu",
+    "slots": {
+     "1": "9",
+     "2": "9",
+     "3": "28"
+    }
+   },
+   "PIKACHU:4": {
+    "id": 25,
+    "form": 4,
+    "name": "Pikachu",
+    "slots": {
+     "1": "9",
+     "2": "9",
+     "3": "28"
+    }
+   },
+   "PIKACHU:5": {
+    "id": 25,
+    "form": 5,
+    "name": "Pikachu",
+    "slots": {
+     "1": "9",
+     "2": "9",
+     "3": "28"
+    }
+   },
+   "PIKACHU:6": {
+    "id": 25,
+    "form": 6,
+    "name": "Pikachu",
+    "slots": {
+     "1": "9",
+     "2": "9",
+     "3": "28"
+    }
+   },
+   "PILOSWINE:1": {
+    "id": 221,
+    "form": 1,
+    "name": "Piloswine",
+    "slots": {
+     "1": "12",
+     "2": "72",
+     "3": "44"
+    }
+   },
+   "PINECO:1": {
+    "id": 204,
+    "form": 1,
+    "name": "Pineco",
+    "slots": {
+     "1": "5",
+     "2": "5",
+     "3": "117"
+    }
+   },
+   "PINSIR:1": {
+    "id": 127,
+    "form": 1,
+    "name": "Pinsir",
+    "slots": {
+     "1": "49",
+     "2": "90",
+     "3": "126"
+    }
+   },
+   "POLITOED:1": {
+    "id": 186,
+    "form": 1,
+    "name": "Politoed",
+    "slots": {
+     "1": "11",
+     "2": "6",
+     "3": "2"
+    }
+   },
+   "POLIWAG:1": {
+    "id": 60,
+    "form": 1,
+    "name": "Poliwag",
+    "slots": {
+     "1": "11",
+     "2": "6",
+     "3": "30"
+    }
+   },
+   "POLIWHIRL:1": {
+    "id": 61,
+    "form": 1,
+    "name": "Poliwhirl",
+    "slots": {
+     "1": "11",
+     "2": "6",
+     "3": "30"
+    }
+   },
+   "POLIWRATH:1": {
+    "id": 62,
+    "form": 1,
+    "name": "Poliwrath",
+    "slots": {
+     "1": "11",
+     "2": "6",
+     "3": "30"
+    }
+   },
+   "PONYTA:1": {
+    "id": 77,
+    "form": 1,
+    "name": "Ponyta",
+    "slots": {
+     "1": "47",
+     "2": "17",
+     "3": "46"
+    }
+   },
+   "PONYTA:3": {
+    "id": 77,
+    "form": 3,
+    "name": "Ponyta",
+    "slots": {
+     "1": "47",
+     "2": "152",
+     "3": "93"
+    }
+   },
+   "PORYGON:1": {
+    "id": 137,
+    "form": 1,
+    "name": "Porygon",
+    "slots": {
+     "1": "33",
+     "2": "77",
+     "3": "123"
+    }
+   },
+   "PORYGON2:1": {
+    "id": 233,
+    "form": 1,
+    "name": "Porygon2",
+    "slots": {
+     "1": "33",
+     "2": "77",
+     "3": "123"
+    }
+   },
+   "PORYGON_Z:1": {
+    "id": 277,
+    "form": 1,
+    "name": "Porygon-Z",
+    "slots": {
+     "1": "80",
+     "2": "77",
+     "3": "123"
+    }
+   },
+   "PRIMEAPE:1": {
+    "id": 57,
+    "form": 1,
+    "name": "Primeape",
+    "slots": {
+     "1": "150",
+     "2": "74",
+     "3": "110"
+    }
+   },
+   "PSYDUCK:1": {
+    "id": 54,
+    "form": 1,
+    "name": "Psyduck",
+    "slots": {
+     "1": "6",
+     "2": "13",
+     "3": "30"
+    }
+   },
+   "PUPITAR:1": {
+    "id": 247,
+    "form": 1,
+    "name": "Pupitar",
+    "slots": {
+     "1": "54",
+     "2": "54",
+     "3": "4"
+    }
+   },
+   "QUAGSIRE:1": {
+    "id": 195,
+    "form": 1,
+    "name": "Quagsire",
+    "slots": {
+     "1": "6",
+     "2": "11",
+     "3": "95"
+    }
+   },
+   "QUILAVA:1": {
+    "id": 156,
+    "form": 1,
+    "name": "Quilava",
+    "slots": {
+     "1": "59",
+     "2": "46",
+     "3": "17"
+    }
+   },
+   "QWILFISH:1": {
+    "id": 211,
+    "form": 1,
+    "name": "Qwilfish",
+    "slots": {
+     "1": "35",
+     "2": "30",
+     "3": "21"
+    }
+   },
+   "QWILFISH:4": {
+    "id": 211,
+    "form": 4,
+    "name": "Qwilfish",
+    "slots": {
+     "1": "35",
+     "2": "30",
+     "3": "21"
+    }
+   },
+   "RAICHU:1": {
+    "id": 26,
+    "form": 1,
+    "name": "Raichu",
+    "slots": {
+     "1": "9",
+     "2": "28",
+     "3": "87"
+    }
+   },
+   "RAICHU:2": {
+    "id": 26,
+    "form": 2,
+    "name": "Raichu",
+    "slots": {
+     "1": "9",
+     "2": "9",
+     "3": "69"
+    }
+   },
+   "RAIKOU:1": {
+    "id": 243,
+    "form": 1,
+    "name": "Raikou",
+    "slots": {
+     "1": "43",
+     "2": "36",
+     "3": "10"
+    }
+   },
+   "RAPIDASH:1": {
+    "id": 78,
+    "form": 1,
+    "name": "Rapidash",
+    "slots": {
+     "1": "47",
+     "2": "17",
+     "3": "46"
+    }
+   },
+   "RAPIDASH:3": {
+    "id": 78,
+    "form": 3,
+    "name": "Rapidash",
+    "slots": {
+     "1": "47",
+     "2": "152",
+     "3": "93"
+    }
+   },
+   "RATICATE:1": {
+    "id": 20,
+    "form": 1,
+    "name": "Raticate",
+    "slots": {
+     "1": "47",
+     "2": "55",
+     "3": "51"
+    }
+   },
+   "RATICATE:2": {
+    "id": 20,
+    "form": 2,
+    "name": "Raticate",
+    "slots": {
+     "1": "73",
+     "2": "51",
+     "3": "44"
+    }
+   },
+   "RATTATA:1": {
+    "id": 19,
+    "form": 1,
+    "name": "Rattata",
+    "slots": {
+     "1": "47",
+     "2": "55",
+     "3": "51"
+    }
+   },
+   "RATTATA:2": {
+    "id": 19,
+    "form": 2,
+    "name": "Rattata",
+    "slots": {
+     "1": "73",
+     "2": "51",
+     "3": "44"
+    }
+   },
+   "REMORAID:1": {
+    "id": 223,
+    "form": 1,
+    "name": "Remoraid",
+    "slots": {
+     "1": "51",
+     "2": "85",
+     "3": "116"
+    }
+   },
+   "RHYDON:1": {
+    "id": 112,
+    "form": 1,
+    "name": "Rhydon",
+    "slots": {
+     "1": "62",
+     "2": "100",
+     "3": "104"
+    }
+   },
+   "RHYHORN:1": {
+    "id": 111,
+    "form": 1,
+    "name": "Rhyhorn",
+    "slots": {
+     "1": "62",
+     "2": "100",
+     "3": "104"
+    }
+   },
+   "RHYPERIOR:1": {
+    "id": 267,
+    "form": 1,
+    "name": "Rhyperior",
+    "slots": {
+     "1": "28",
+     "2": "100",
+     "3": "104"
+    }
+   },
+   "SANDSHREW:1": {
+    "id": 27,
+    "form": 1,
+    "name": "Sandshrew",
+    "slots": {
+     "1": "8",
+     "2": "156",
+     "3": "121"
+    }
+   },
+   "SANDSHREW:2": {
+    "id": 27,
+    "form": 2,
+    "name": "Sandshrew",
+    "slots": {
+     "1": "72",
+     "2": "156",
+     "3": "142"
+    }
+   },
+   "SANDSLASH:1": {
+    "id": 28,
+    "form": 1,
+    "name": "Sandslash",
+    "slots": {
+     "1": "8",
+     "2": "156",
+     "3": "121"
+    }
+   },
+   "SANDSLASH:2": {
+    "id": 28,
+    "form": 2,
+    "name": "Sandslash",
+    "slots": {
+     "1": "72",
+     "2": "133",
+     "3": "142"
+    }
+   },
+   "SCIZOR:1": {
+    "id": 212,
+    "form": 1,
+    "name": "Scizor",
+    "slots": {
+     "1": "61",
+     "2": "88",
+     "3": "113"
+    }
+   },
+   "SCYTHER:1": {
+    "id": 123,
+    "form": 1,
+    "name": "Scyther",
+    "slots": {
+     "1": "61",
+     "2": "88",
+     "3": "71"
+    }
+   },
+   "SEADRA:1": {
+    "id": 117,
+    "form": 1,
+    "name": "Seadra",
+    "slots": {
+     "1": "35",
+     "2": "85",
+     "3": "6"
+    }
+   },
+   "SEAKING:1": {
+    "id": 119,
+    "form": 1,
+    "name": "Seaking",
+    "slots": {
+     "1": "30",
+     "2": "38",
+     "3": "28"
+    }
+   },
+   "SEEL:1": {
+    "id": 86,
+    "form": 1,
+    "name": "Seel",
+    "slots": {
+     "1": "44",
+     "2": "82",
+     "3": "99"
+    }
+   },
+   "SENTRET:1": {
+    "id": 161,
+    "form": 1,
+    "name": "Sentret",
+    "slots": {
+     "1": "47",
+     "2": "48",
+     "3": "103"
+    }
+   },
+   "SHELLDER:1": {
+    "id": 90,
+    "form": 1,
+    "name": "Shellder",
+    "slots": {
+     "1": "67",
+     "2": "81",
+     "3": "117"
+    }
+   },
+   "SHUCKLE:1": {
+    "id": 213,
+    "form": 1,
+    "name": "Shuckle",
+    "slots": {
+     "1": "100",
+     "2": "73",
+     "3": "108"
+    }
+   },
+   "SIRFETCH_D:1": {
+    "id": 281,
+    "form": 1,
+    "name": "Sirfetch'd",
+    "slots": {
+     "1": "71",
+     "2": "71",
+     "3": "98"
+    }
+   },
+   "SKARMORY:1": {
+    "id": 227,
+    "form": 1,
+    "name": "Skarmory",
+    "slots": {
+     "1": "48",
+     "2": "5",
+     "3": "112"
+    }
+   },
+   "SKIPLOOM:1": {
+    "id": 188,
+    "form": 1,
+    "name": "Skiploom",
+    "slots": {
+     "1": "31",
+     "2": "154",
+     "3": "125"
+    }
+   },
+   "SLOWBRO:1": {
+    "id": 80,
+    "form": 1,
+    "name": "Slowbro",
+    "slots": {
+     "1": "12",
+     "2": "19",
+     "3": "119"
+    }
+   },
+   "SLOWBRO:3": {
+    "id": 80,
+    "form": 3,
+    "name": "Slowbro",
+    "slots": {
+     "1": "153",
+     "2": "19",
+     "3": "119"
+    }
+   },
+   "SLOWKING:1": {
+    "id": 199,
+    "form": 1,
+    "name": "Slowking",
+    "slots": {
+     "1": "12",
+     "2": "19",
+     "3": "119"
+    }
+   },
+   "SLOWKING:3": {
+    "id": 199,
+    "form": 3,
+    "name": "Slowking",
+    "slots": {
+     "1": "73",
+     "2": "19",
+     "3": "119"
+    }
+   },
+   "SLOWPOKE:1": {
+    "id": 79,
+    "form": 1,
+    "name": "Slowpoke",
+    "slots": {
+     "1": "12",
+     "2": "19",
+     "3": "119"
+    }
+   },
+   "SLOWPOKE:3": {
+    "id": 79,
+    "form": 3,
+    "name": "Slowpoke",
+    "slots": {
+     "1": "73",
+     "2": "19",
+     "3": "119"
+    }
+   },
+   "SLUGMA:1": {
+    "id": 218,
+    "form": 1,
+    "name": "Slugma",
+    "slots": {
+     "1": "37",
+     "2": "46",
+     "3": "112"
+    }
+   },
+   "SMEARGLE:1": {
+    "id": 235,
+    "form": 1,
+    "name": "Smeargle",
+    "slots": {
+     "1": "19",
+     "2": "88",
+     "3": "116"
+    }
+   },
+   "SMOOCHUM:1": {
+    "id": 238,
+    "form": 1,
+    "name": "Smoochum",
+    "slots": {
+     "1": "12",
+     "2": "97",
+     "3": "82"
+    }
+   },
+   "SNEASEL:1": {
+    "id": 215,
+    "form": 1,
+    "name": "Sneasel",
+    "slots": {
+     "1": "36",
+     "2": "48",
+     "3": "106"
+    }
+   },
+   "SNEASEL:4": {
+    "id": 215,
+    "form": 4,
+    "name": "Sneasel",
+    "slots": {
+     "1": "36",
+     "2": "48",
+     "3": "106"
+    }
+   },
+   "SNEASLER:1": {
+    "id": 286,
+    "form": 1,
+    "name": "Sneasler",
+    "slots": {
+     "1": "88",
+     "2": "75",
+     "3": "118"
+    }
+   },
+   "SNORLAX:1": {
+    "id": 143,
+    "form": 1,
+    "name": "Snorlax",
+    "slots": {
+     "1": "16",
+     "2": "44",
+     "3": "73"
+    }
+   },
+   "SNUBBULL:1": {
+    "id": 209,
+    "form": 1,
+    "name": "Snubbull",
+    "slots": {
+     "1": "21",
+     "2": "47",
+     "3": "128"
+    }
+   },
+   "SPEAROW:1": {
+    "id": 21,
+    "form": 1,
+    "name": "Spearow",
+    "slots": {
+     "1": "48",
+     "2": "48",
+     "3": "85"
+    }
+   },
+   "SPINARAK:1": {
+    "id": 167,
+    "form": 1,
+    "name": "Spinarak",
+    "slots": {
+     "1": "61",
+     "2": "15",
+     "3": "85"
+    }
+   },
+   "SQUIRTLE:1": {
+    "id": 7,
+    "form": 1,
+    "name": "Squirtle",
+    "slots": {
+     "1": "60",
+     "2": "41",
+     "3": "67"
+    }
+   },
+   "STANTLER:1": {
+    "id": 234,
+    "form": 1,
+    "name": "Stantler",
+    "slots": {
+     "1": "21",
+     "2": "103",
+     "3": "130"
+    }
+   },
+   "STARMIE:1": {
+    "id": 121,
+    "form": 1,
+    "name": "Starmie",
+    "slots": {
+     "1": "32",
+     "2": "27",
+     "3": "123"
+    }
+   },
+   "STARYU:1": {
+    "id": 120,
+    "form": 1,
+    "name": "Staryu",
+    "slots": {
+     "1": "32",
+     "2": "27",
+     "3": "123"
+    }
+   },
+   "STEELIX:1": {
+    "id": 208,
+    "form": 1,
+    "name": "Steelix",
+    "slots": {
+     "1": "107",
+     "2": "5",
+     "3": "132"
+    }
+   },
+   "SUDOWOODO:1": {
+    "id": 185,
+    "form": 1,
+    "name": "Sudowoodo",
+    "slots": {
+     "1": "5",
+     "2": "62",
+     "3": "128"
+    }
+   },
+   "SUICUNE:1": {
+    "id": 245,
+    "form": 1,
+    "name": "Suicune",
+    "slots": {
+     "1": "43",
+     "2": "36",
+     "3": "11"
+    }
+   },
+   "SUNFLORA:1": {
+    "id": 192,
+    "form": 1,
+    "name": "Sunflora",
+    "slots": {
+     "1": "31",
+     "2": "83",
+     "3": "45"
+    }
+   },
+   "SUNKERN:1": {
+    "id": 191,
+    "form": 1,
+    "name": "Sunkern",
+    "slots": {
+     "1": "31",
+     "2": "83",
+     "3": "45"
+    }
+   },
+   "SWINUB:1": {
+    "id": 220,
+    "form": 1,
+    "name": "Swinub",
+    "slots": {
+     "1": "12",
+     "2": "72",
+     "3": "44"
+    }
+   },
+   "SYLVEON:1": {
+    "id": 278,
+    "form": 1,
+    "name": "Sylveon",
+    "slots": {
+     "1": "52",
+     "2": "29",
+     "3": "139"
+    }
+   },
+   "TANGELA:1": {
+    "id": 114,
+    "form": 1,
+    "name": "Tangela",
+    "slots": {
+     "1": "31",
+     "2": "89",
+     "3": "119"
+    }
+   },
+   "TANGROWTH:1": {
+    "id": 268,
+    "form": 1,
+    "name": "Tangrowth",
+    "slots": {
+     "1": "31",
+     "2": "89",
+     "3": "119"
+    }
+   },
+   "TAUROS:1": {
+    "id": 128,
+    "form": 1,
+    "name": "Tauros",
+    "slots": {
+     "1": "21",
+     "2": "74",
+     "3": "107"
+    }
+   },
+   "TAUROS:2": {
+    "id": 128,
+    "form": 2,
+    "name": "Tauros",
+    "slots": {
+     "1": "21",
+     "2": "74",
+     "3": "155"
+    }
+   },
+   "TAUROS:3": {
+    "id": 128,
+    "form": 3,
+    "name": "Tauros",
+    "slots": {
+     "1": "21",
+     "2": "74",
+     "3": "155"
+    }
+   },
+   "TAUROS:5": {
+    "id": 128,
+    "form": 5,
+    "name": "Tauros",
+    "slots": {
+     "1": "21",
+     "2": "74",
+     "3": "155"
+    }
+   },
+   "TEDDIURSA:1": {
+    "id": 216,
+    "form": 1,
+    "name": "Teddiursa",
+    "slots": {
+     "1": "50",
+     "2": "84",
+     "3": "102"
+    }
+   },
+   "TENTACOOL:1": {
+    "id": 72,
+    "form": 1,
+    "name": "Tentacool",
+    "slots": {
+     "1": "26",
+     "2": "57",
+     "3": "41"
+    }
+   },
+   "TENTACRUEL:1": {
+    "id": 73,
+    "form": 1,
+    "name": "Tentacruel",
+    "slots": {
+     "1": "26",
+     "2": "57",
+     "3": "41"
+    }
+   },
+   "TOGEKISS:1": {
+    "id": 271,
+    "form": 1,
+    "name": "Togekiss",
+    "slots": {
+     "1": "51",
+     "2": "29",
+     "3": "91"
+    }
+   },
+   "TOGEPI:1": {
+    "id": 175,
+    "form": 1,
+    "name": "Togepi",
+    "slots": {
+     "1": "51",
+     "2": "29",
+     "3": "91"
+    }
+   },
+   "TOGETIC:1": {
+    "id": 176,
+    "form": 1,
+    "name": "Togetic",
+    "slots": {
+     "1": "51",
+     "2": "29",
+     "3": "91"
+    }
+   },
+   "TOTODILE:1": {
+    "id": 158,
+    "form": 1,
+    "name": "Totodile",
+    "slots": {
+     "1": "60",
+     "2": "55",
+     "3": "107"
+    }
+   },
+   "TYPHLOSION:1": {
+    "id": 157,
+    "form": 1,
+    "name": "Typhlosion",
+    "slots": {
+     "1": "59",
+     "2": "46",
+     "3": "17"
+    }
+   },
+   "TYPHLOSION:4": {
+    "id": 157,
+    "form": 4,
+    "name": "Typhlosion",
+    "slots": {
+     "1": "59",
+     "2": "46",
+     "3": "103"
+    }
+   },
+   "TYRANITAR:1": {
+    "id": 248,
+    "form": 1,
+    "name": "Tyranitar",
+    "slots": {
+     "1": "42",
+     "2": "4",
+     "3": "109"
+    }
+   },
+   "TYROGUE:1": {
+    "id": 236,
+    "form": 1,
+    "name": "Tyrogue",
+    "slots": {
+     "1": "55",
+     "2": "71",
+     "3": "65"
+    }
+   },
+   "UMBREON:1": {
+    "id": 197,
+    "form": 1,
+    "name": "Umbreon",
+    "slots": {
+     "1": "25",
+     "2": "86",
+     "3": "36"
+    }
+   },
+   "UNOWN:1": {
+    "id": 201,
+    "form": 1,
+    "name": "Unown",
+    "slots": {
+     "1": "23",
+     "2": "23",
+     "3": "23"
+    }
+   },
+   "UNOWN:2": {
+    "id": 201,
+    "form": 2,
+    "name": "Unown",
+    "slots": {
+     "1": "23",
+     "2": "23",
+     "3": "23"
+    }
+   },
+   "UNOWN:3": {
+    "id": 201,
+    "form": 3,
+    "name": "Unown",
+    "slots": {
+     "1": "23",
+     "2": "23",
+     "3": "23"
+    }
+   },
+   "UNOWN:4": {
+    "id": 201,
+    "form": 4,
+    "name": "Unown",
+    "slots": {
+     "1": "23",
+     "2": "23",
+     "3": "23"
+    }
+   },
+   "UNOWN:5": {
+    "id": 201,
+    "form": 5,
+    "name": "Unown",
+    "slots": {
+     "1": "23",
+     "2": "23",
+     "3": "23"
+    }
+   },
+   "UNOWN:6": {
+    "id": 201,
+    "form": 6,
+    "name": "Unown",
+    "slots": {
+     "1": "23",
+     "2": "23",
+     "3": "23"
+    }
+   },
+   "UNOWN:7": {
+    "id": 201,
+    "form": 7,
+    "name": "Unown",
+    "slots": {
+     "1": "23",
+     "2": "23",
+     "3": "23"
+    }
+   },
+   "UNOWN:8": {
+    "id": 201,
+    "form": 8,
+    "name": "Unown",
+    "slots": {
+     "1": "23",
+     "2": "23",
+     "3": "23"
+    }
+   },
+   "UNOWN:9": {
+    "id": 201,
+    "form": 9,
+    "name": "Unown",
+    "slots": {
+     "1": "23",
+     "2": "23",
+     "3": "23"
+    }
+   },
+   "UNOWN:10": {
+    "id": 201,
+    "form": 10,
+    "name": "Unown",
+    "slots": {
+     "1": "23",
+     "2": "23",
+     "3": "23"
+    }
+   },
+   "UNOWN:11": {
+    "id": 201,
+    "form": 11,
+    "name": "Unown",
+    "slots": {
+     "1": "23",
+     "2": "23",
+     "3": "23"
+    }
+   },
+   "UNOWN:12": {
+    "id": 201,
+    "form": 12,
+    "name": "Unown",
+    "slots": {
+     "1": "23",
+     "2": "23",
+     "3": "23"
+    }
+   },
+   "UNOWN:13": {
+    "id": 201,
+    "form": 13,
+    "name": "Unown",
+    "slots": {
+     "1": "23",
+     "2": "23",
+     "3": "23"
+    }
+   },
+   "UNOWN:14": {
+    "id": 201,
+    "form": 14,
+    "name": "Unown",
+    "slots": {
+     "1": "23",
+     "2": "23",
+     "3": "23"
+    }
+   },
+   "UNOWN:15": {
+    "id": 201,
+    "form": 15,
+    "name": "Unown",
+    "slots": {
+     "1": "23",
+     "2": "23",
+     "3": "23"
+    }
+   },
+   "UNOWN:16": {
+    "id": 201,
+    "form": 16,
+    "name": "Unown",
+    "slots": {
+     "1": "23",
+     "2": "23",
+     "3": "23"
+    }
+   },
+   "UNOWN:17": {
+    "id": 201,
+    "form": 17,
+    "name": "Unown",
+    "slots": {
+     "1": "23",
+     "2": "23",
+     "3": "23"
+    }
+   },
+   "UNOWN:18": {
+    "id": 201,
+    "form": 18,
+    "name": "Unown",
+    "slots": {
+     "1": "23",
+     "2": "23",
+     "3": "23"
+    }
+   },
+   "UNOWN:19": {
+    "id": 201,
+    "form": 19,
+    "name": "Unown",
+    "slots": {
+     "1": "23",
+     "2": "23",
+     "3": "23"
+    }
+   },
+   "UNOWN:20": {
+    "id": 201,
+    "form": 20,
+    "name": "Unown",
+    "slots": {
+     "1": "23",
+     "2": "23",
+     "3": "23"
+    }
+   },
+   "UNOWN:21": {
+    "id": 201,
+    "form": 21,
+    "name": "Unown",
+    "slots": {
+     "1": "23",
+     "2": "23",
+     "3": "23"
+    }
+   },
+   "UNOWN:22": {
+    "id": 201,
+    "form": 22,
+    "name": "Unown",
+    "slots": {
+     "1": "23",
+     "2": "23",
+     "3": "23"
+    }
+   },
+   "UNOWN:23": {
+    "id": 201,
+    "form": 23,
+    "name": "Unown",
+    "slots": {
+     "1": "23",
+     "2": "23",
+     "3": "23"
+    }
+   },
+   "UNOWN:24": {
+    "id": 201,
+    "form": 24,
+    "name": "Unown",
+    "slots": {
+     "1": "23",
+     "2": "23",
+     "3": "23"
+    }
+   },
+   "UNOWN:25": {
+    "id": 201,
+    "form": 25,
+    "name": "Unown",
+    "slots": {
+     "1": "23",
+     "2": "23",
+     "3": "23"
+    }
+   },
+   "UNOWN:26": {
+    "id": 201,
+    "form": 26,
+    "name": "Unown",
+    "slots": {
+     "1": "23",
+     "2": "23",
+     "3": "23"
+    }
+   },
+   "UNOWN:27": {
+    "id": 201,
+    "form": 27,
+    "name": "Unown",
+    "slots": {
+     "1": "23",
+     "2": "23",
+     "3": "23"
+    }
+   },
+   "UNOWN:28": {
+    "id": 201,
+    "form": 28,
+    "name": "Unown",
+    "slots": {
+     "1": "23",
+     "2": "23",
+     "3": "23"
+    }
+   },
+   "URSALUNA:1": {
+    "id": 285,
+    "form": 1,
+    "name": "Ursaluna",
+    "slots": {
+     "1": "55",
+     "2": "135",
+     "3": "109"
+    }
+   },
+   "URSALUNA:2": {
+    "id": 285,
+    "form": 2,
+    "name": "Ursaluna",
+    "slots": {
+     "1": "158",
+     "2": "158",
+     "3": "158"
+    }
+   },
+   "URSARING:1": {
+    "id": 217,
+    "form": 1,
+    "name": "Ursaring",
+    "slots": {
+     "1": "55",
+     "2": "84",
+     "3": "109"
+    }
+   },
+   "VAPOREON:1": {
+    "id": 134,
+    "form": 1,
+    "name": "Vaporeon",
+    "slots": {
+     "1": "11",
+     "2": "2",
+     "3": "82"
+    }
+   },
+   "VENOMOTH:1": {
+    "id": 49,
+    "form": 1,
+    "name": "Venomoth",
+    "slots": {
+     "1": "18",
+     "2": "96",
+     "3": "122"
+    }
+   },
+   "VENONAT:1": {
+    "id": 48,
+    "form": 1,
+    "name": "Venonat",
+    "slots": {
+     "1": "14",
+     "2": "96",
+     "3": "47"
+    }
+   },
+   "VENUSAUR:1": {
+    "id": 3,
+    "form": 1,
+    "name": "Venusaur",
+    "slots": {
+     "1": "58",
+     "2": "31",
+     "3": "44"
+    }
+   },
+   "VICTREEBEL:1": {
+    "id": 71,
+    "form": 1,
+    "name": "Victreebel",
+    "slots": {
+     "1": "31",
+     "2": "31",
+     "3": "73"
+    }
+   },
+   "VILEPLUME:1": {
+    "id": 45,
+    "form": 1,
+    "name": "Vileplume",
+    "slots": {
+     "1": "31",
+     "2": "31",
+     "3": "24"
+    }
+   },
+   "VOLTORB:1": {
+    "id": 100,
+    "form": 1,
+    "name": "Voltorb",
+    "slots": {
+     "1": "40",
+     "2": "9",
+     "3": "92"
+    }
+   },
+   "VOLTORB:4": {
+    "id": 100,
+    "form": 4,
+    "name": "Voltorb",
+    "slots": {
+     "1": "40",
+     "2": "9",
+     "3": "92"
+    }
+   },
+   "VULPIX:1": {
+    "id": 37,
+    "form": 1,
+    "name": "Vulpix",
+    "slots": {
+     "1": "17",
+     "2": "94",
+     "3": "63"
+    }
+   },
+   "VULPIX:2": {
+    "id": 37,
+    "form": 2,
+    "name": "Vulpix",
+    "slots": {
+     "1": "72",
+     "2": "72",
+     "3": "101"
+    }
+   },
+   "WARTORTLE:1": {
+    "id": 8,
+    "form": 1,
+    "name": "Wartortle",
+    "slots": {
+     "1": "60",
+     "2": "41",
+     "3": "67"
+    }
+   },
+   "WEAVILE:1": {
+    "id": 264,
+    "form": 1,
+    "name": "Weavile",
+    "slots": {
+     "1": "43",
+     "2": "88",
+     "3": "106"
+    }
+   },
+   "WEEDLE:1": {
+    "id": 13,
+    "form": 1,
+    "name": "Weedle",
+    "slots": {
+     "1": "18",
+     "2": "18",
+     "3": "47"
+    }
+   },
+   "WEEPINBELL:1": {
+    "id": 70,
+    "form": 1,
+    "name": "Weepinbell",
+    "slots": {
+     "1": "31",
+     "2": "31",
+     "3": "73"
+    }
+   },
+   "WEEZING:1": {
+    "id": 110,
+    "form": 1,
+    "name": "Weezing",
+    "slots": {
+     "1": "23",
+     "2": "151",
+     "3": "1"
+    }
+   },
+   "WEEZING:3": {
+    "id": 110,
+    "form": 3,
+    "name": "Weezing",
+    "slots": {
+     "1": "23",
+     "2": "151",
+     "3": "66"
+    }
+   },
+   "WIGGLYTUFF:1": {
+    "id": 40,
+    "form": 1,
+    "name": "Wigglytuff",
+    "slots": {
+     "1": "52",
+     "2": "136",
+     "3": "40"
+    }
+   },
+   "WOBBUFFET:1": {
+    "id": 202,
+    "form": 1,
+    "name": "Wobbuffet",
+    "slots": {
+     "1": "22",
+     "2": "22",
+     "3": "22"
+    }
+   },
+   "WOOPER:1": {
+    "id": 194,
+    "form": 1,
+    "name": "Wooper",
+    "slots": {
+     "1": "6",
+     "2": "11",
+     "3": "95"
+    }
+   },
+   "WOOPER:5": {
+    "id": 194,
+    "form": 5,
+    "name": "Wooper",
+    "slots": {
+     "1": "35",
+     "2": "11",
+     "3": "95"
+    }
+   },
+   "WYNAUT:1": {
+    "id": 253,
+    "form": 1,
+    "name": "Wynaut",
+    "slots": {
+     "1": "22",
+     "2": "22",
+     "3": "22"
+    }
+   },
+   "WYRDEER:1": {
+    "id": 283,
+    "form": 1,
+    "name": "Wyrdeer",
+    "slots": {
+     "1": "21",
+     "2": "103",
+     "3": "130"
+    }
+   },
+   "XATU:1": {
+    "id": 178,
+    "form": 1,
+    "name": "Xatu",
+    "slots": {
+     "1": "25",
+     "2": "45",
+     "3": "129"
+    }
+   },
+   "YANMA:1": {
+    "id": 193,
+    "form": 1,
+    "name": "Yanma",
+    "slots": {
+     "1": "3",
+     "2": "14",
+     "3": "103"
+    }
+   },
+   "YANMEGA:1": {
+    "id": 272,
+    "form": 1,
+    "name": "Yanmega",
+    "slots": {
+     "1": "3",
+     "2": "96",
+     "3": "23"
+    }
+   },
+   "ZAPDOS:1": {
+    "id": 145,
+    "form": 1,
+    "name": "Zapdos",
+    "slots": {
+     "1": "43",
+     "2": "2",
+     "3": "9"
+    }
+   },
+   "ZAPDOS:3": {
+    "id": 145,
+    "form": 3,
+    "name": "Zapdos",
+    "slots": {
+     "1": "110",
+     "2": "110",
+     "3": "110"
+    }
+   },
+   "ZUBAT:1": {
+    "id": 41,
+    "form": 1,
+    "name": "Zubat",
+    "slots": {
+     "1": "36",
+     "2": "93",
+     "3": "125"
+    }
+   }
+  }
+ },
+ "translations": {}
+}

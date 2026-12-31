@@ -138,7 +138,7 @@ for prefix in PREFIXES.values():
         assert 'class="transfer-card-page' in tr_html, (tr_page, 'expected distinct transfer card page')
         assert '<div class="transfer-cards">' not in tr_html, (tr_page, 'should not render all-transfers index')
 
-for removed in ('pc', 'pcbox', 'pkpc', 'pk2-party-v1'):
+for removed in ('pc', 'pcbox', 'pk2-party-v1'):
     assert not (SITE / 'formats' / removed).exists(), removed
 
 for prefix in PREFIXES.values():

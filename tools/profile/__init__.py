@@ -136,6 +136,8 @@ def check_romhack_targets(profile, profiles):
         and profiles[target].get('kind') == 'official'
         and profiles[target].get('format') in OFFICIAL_FORMATS
     ]
+    if not profile['translations'] and profile['format'] == 'pkpc':
+        return
     if not official_targets:
         raise ValueError(
             f'{profile["profile_id"]}: romhack profile must map to at least one official .pkx profile'

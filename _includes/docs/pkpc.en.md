@@ -1,0 +1,2 @@
+
+The 94-byte PKPC v2 capture contains a 20-byte header, one 48-byte party member, 11 bytes each for OT and nickname, and a four-byte CRC. The game separately packs a 49-byte newbox record for SRAM, combining PP Ups and embedding a checksum in the names. Party status and live battle stats are absent from that stored record. [EncodeTempMon](https://github.com/Rangi42/polishedcrystal/blob/v3.3.0/engine/pc/bills_pc.asm#L756-L887)

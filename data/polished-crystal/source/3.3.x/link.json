@@ -1,0 +1,12 @@
+{
+  "release": "3.3.0",
+  "revision": "d5c619df5facf0b6d8ea0ce1480cc5601b00a00d",
+  "format": "pkpc",
+  "link_version": 5,
+  "minimum_link_version": 5,
+  "save_version": 11,
+  "variants": {
+    "regular": {"game_id": 2, "profile": "polished-crystal-3.3.x"},
+    "faithful": {"game_id": 1, "profile": "polished-crystal-3.3.x-faithful"}
+  }
+}

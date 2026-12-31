@@ -82,6 +82,18 @@ def synthetic_pk3_pair():
 
 
 class Profiles(unittest.TestCase):
+    def test_pc33(self):
+        spec = read(Path('data/polished-crystal/source/3.3.x/link.json'))
+        self.assertEqual((spec['link_version'], spec['minimum_link_version']), (5, 5))
+        self.assertEqual(read(Path('registry/formats/pkpc.json'))['stored'], 94)
+        self.assertEqual(read(Path('registry/formats/newbox.json'))['stored'], 49)
+        for variant in spec['variants'].values():
+            dex = profile(variant['profile'])
+            self.assertEqual(dex['format'], spec['format'])
+            self.assertEqual(dex['provenance'], spec['revision'])
+            self.assertEqual(dex['catalogs']['species_forms']['CYNDAQUIL:1']['id'], 155)
+            self.assertFalse(dex['translations'])
+
     def test_published(self):
         self.assertTrue({'pk1-rb', 'pk2-crystal', 'pk3-emerald', 'pk4-hgss', 'pk5-b2w2', PC} <= INDEX['profiles'].keys())
         for removed in ('example-leaf', 'example-river'):
@@ -102,8 +114,8 @@ class Profiles(unittest.TestCase):
             doc = read(Path(f'registry/formats/{fmt}.json'))
             self.assertEqual((doc['stored'],doc['party']), sizes)
             self.assertEqual(doc['category'], 'official')
-        self.assertEqual(sorted(INDEX['formats']), sorted((*OFFICIAL_FORMATS, 'newbox', 'pk3e', 'pkjl')))
-        for removed in ('pc', 'pcbox', 'pkpc', 'pk2-party-v1'):
+        self.assertEqual(sorted(INDEX['formats']), sorted((*OFFICIAL_FORMATS, 'newbox', 'pk3e', 'pkjl', 'pkpc')))
+        for removed in ('pc', 'pcbox', 'pk2-party-v1'):
             self.assertNotIn(removed, INDEX['formats'])
             self.assertFalse(Path(f'registry/formats/{removed}.json').exists())
         newbox = read(Path('registry/formats/newbox.json'))

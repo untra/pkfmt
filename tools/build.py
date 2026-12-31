@@ -9,7 +9,7 @@ from tools.romhack.pack import load_pack, _decode
 
 PACKS = Path("data/polished-crystal")
 OUT = Path("downloads")
-VERSION = "0.2.0-preview.1"
+VERSION = "0.2.0-preview.2"
 
 
 def read(path):

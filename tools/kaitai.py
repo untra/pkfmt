@@ -23,6 +23,12 @@ def example(doc):
         data[24], data[32] = 30, 50
         data[49:71] = bytes([0x50]) * 22
         data[71:75] = bytes.fromhex('00 01 01 01')
+    if doc['format_id'] == 'pkpc':
+        data = bytearray(94)
+        data[:16] = bytes.fromhex('504b5043 02 14 5e00 0500 0500 02 00 00 00')
+        data[20], data[40], data[41], data[51] = 155, 32, 1, 5
+        data[68:90] = bytes([0x80, 0x53] + [0]*9)*2
+        data[90:] = zlib.crc32(data[:90]).to_bytes(4, 'little')
     if doc['format_id'] == 'newbox':
         data[0], data[21] = 3, 0xa1
         checksum = 127
