@@ -97,7 +97,8 @@ print(f'{len(pages)*len(PREFIXES)} pages checked')
 index = read('registry/index.json')
 cartridges = yaml.safe_load(Path('_data/cartridges.yml').read_text())
 assert cartridges.keys() == index['formats'].keys()
-artwork = {kind + '.png' for kind in cartridges.values()}
+shells = {'gb': 'gbc', 'gbc': 'gbc', 'gba': 'gba', 'ds': 'nds'}
+artwork = {shells[kind] + '.png' for kind in cartridges.values()}
 for asset in artwork | {'LICENSE', 'cartridge-art.svg'}:
     path = Path('assets/icons/cartridges') / asset
     assert path.read_bytes() == (SITE / path).read_bytes(), path
@@ -117,7 +118,9 @@ for lang, prefix in PREFIXES.items():
         for card in html.split('<div class="cards">')[1:]:
             for link in card.split('</div>', 1)[0].split('<a ')[1:]:
                 fmt = link.split('/formats/')[1].split('/')[0]
-                assert f'class="cartridge cartridge-{cartridges[fmt]}"' in link, (page, fmt)
+                console = cartridges[fmt]
+                assert f'class="cartridge cartridge-{console}"' in link, (page, fmt)
+                assert f'<span>{console.upper()}</span>' in link, (page, fmt)
 for path in [
     *index['formats'].values(),
     *index['format_mappings'].values(),

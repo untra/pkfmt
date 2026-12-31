@@ -312,21 +312,50 @@ h3 {
 }
 
 .cartridge {
+  --shell: var(--gb-green-deep);
+  --art: url("icons/cartridges/gbc.png");
   flex: 0 0 40px;
   height: 40px;
-  background: var(--gb-green-deep);
-  /* Keep the cartridge inside the mask and the artwork's outer frame outside. */
-  mask: var(--art) center / 140% no-repeat;
+  display: grid;
+  place-items: center;
+  position: relative;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--shell);
+    mask: var(--art) center / 140% no-repeat;
+  }
+
+  span {
+    position: relative;
+    margin-top: 4px;
+    text-align: center;
+    width: 20px;
+    background: var(--shell);
+    color: white;
+    font: 900 11px/14px Arial, sans-serif;
+    letter-spacing: -0.5px;
+  }
 }
 
 .card-custom .cartridge {
-  background: var(--gb-amber-deep);
+  --shell: var(--gb-amber-deep);
 }
 
-@each $kind in gbc, gba, nds {
-  .cartridge-#{$kind} {
-    --art: url("icons/cartridges/#{$kind}.png");
-  }
+.cartridge-gbc span {
+  font-size: 9px;
+}
+
+.cartridge-gba {
+  --art: url("icons/cartridges/gba.png");
+  span { font-style: italic; }
+}
+
+.cartridge-ds {
+  --art: url("icons/cartridges/nds.png");
+  span { margin-top: 0; width: 18px; line-height: 16px; }
 }
 
 .outcome-guide {

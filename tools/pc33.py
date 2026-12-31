@@ -194,18 +194,19 @@ def build_all(repo):
 def main(repo, check=False):
     verify_link_spec(repo, REVISIONS[33])
     catalogs, profiles = build_all(repo)
+    creation = json.dumps(catalogs, sort_keys=True, indent=1) + "\n"
     if check:
         for key, profile in profiles.items():
             path = ROOT / 'registry/profiles' / f'{key}.json'
             if json.loads(path.read_text()) != profile:
                 raise SystemExit(f'stale Polished Crystal profile: {key}')
-        if json.loads(DATA.read_text()) != catalogs:
+        if DATA.read_text() != creation:
             raise SystemExit('stale Polished Crystal creation.json')
         print('Polished Crystal 3.3.x profiles and creation catalog verified')
     else:
         for key, profile in profiles.items():
             (ROOT/'registry/profiles'/f'{key}.json').write_text(json.dumps(profile,indent=1,ensure_ascii=False)+'\n')
-        DATA.write_text(json.dumps(catalogs,sort_keys=True,indent=1)+'\n')
+        DATA.write_text(creation)
 
 
 if __name__ == '__main__':
