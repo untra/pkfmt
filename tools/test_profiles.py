@@ -1,5 +1,7 @@
 import copy
+import hashlib
 import unittest
+import zipfile
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from types import SimpleNamespace
@@ -84,15 +86,63 @@ def synthetic_pk3_pair():
 class Profiles(unittest.TestCase):
     def test_pc33(self):
         spec = read(Path('data/polished-crystal/source/3.3.x/link.json'))
-        self.assertEqual((spec['link_version'], spec['minimum_link_version']), (5, 5))
-        self.assertEqual(read(Path('registry/formats/pkpc.json'))['stored'], 94)
-        self.assertEqual(read(Path('registry/formats/newbox.json'))['stored'], 49)
-        for variant in spec['variants'].values():
-            dex = profile(variant['profile'])
+        self.assertEqual((spec['link_version'], spec['minimum_link_version'], spec['save_version']), (5, 5, 11))
+        pkpc = read(Path('registry/formats/pkpc.json'))
+        newbox = read(Path('registry/formats/newbox.json'))
+        self.assertEqual((pkpc['category'], pkpc['stored'], pkpc['party']), ('capture', 94, 94))
+        self.assertNotIn('romhack', pkpc)
+        self.assertEqual(pkpc['extensions'], ['.pkpc'])
+        self.assertNotIn('.pkpc', newbox['extensions'])
+        self.assertEqual(newbox['stored'], 49)
+
+        creation = read(Path('data/polished-crystal/source/3.3.x/creation.json'))
+        db_hashes = set()
+        for variant_name, variant in spec['variants'].items():
+            key = variant['profile']
+            dex = profile(key)
             self.assertEqual(dex['format'], spec['format'])
             self.assertEqual(dex['provenance'], spec['revision'])
             self.assertEqual(dex['catalogs']['species_forms']['CYNDAQUIL:1']['id'], 155)
             self.assertFalse(dex['translations'])
+            db_hashes.add(INDEX['profiles'][key]['database_sha256'])
+            cat = creation[variant_name]
+            self.assertEqual(cat['revision'], spec['revision'])
+            self.assertEqual(len(dex['catalogs']['species_forms']), len(cat['entries']))
+            for kind in ('abilities', 'items', 'moves', 'locations'):
+                self.assertEqual(len(dex['catalogs'][kind]), len(cat[kind]))
+        # Regular and Faithful share the pkpc layout while maintaining distinct dex databases
+        self.assertEqual(len(db_hashes), 2)
+
+    def test_distribution_reproducibility(self):
+        lock = read(Path('downloads/pkfmt.lock.json'))
+        archive_path = Path('downloads/pkfmt.zip')
+        self.assertTrue(archive_path.is_file())
+        self.assertEqual(hashlib.sha256(archive_path.read_bytes()).hexdigest(), lock['sha256'])
+        with TemporaryDirectory() as tmp, zipfile.ZipFile(archive_path) as zf:
+            names = set(zf.namelist())
+            for required in (
+                'registry/index.json',
+                'registry/formats/pkpc.json',
+                'registry/generated/polished-crystal-3.3.x.json',
+                'registry/generated/polished-crystal-3.3.x-faithful.json',
+                'data/polished-crystal/source/3.3.x/creation.json',
+                'data/polished-crystal/source/3.3.x/link.json',
+                'data/polished-crystal/source/3.3.x/forms.json',
+                'data/polished-crystal/source/3.3.x/charset.json',
+                'data/polished-crystal/source/3.3.x/natures.json',
+            ):
+                self.assertIn(required, names)
+            root = Path(tmp)
+            for rel, expected_sha in lock['files'].items():
+                data = zf.read(rel)
+                self.assertEqual(hashlib.sha256(data).hexdigest(), expected_sha, rel)
+                dest = root / rel
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                dest.write_bytes(data)
+            self.assertEqual(
+                read(root / 'data/polished-crystal/source/3.3.x/link.json')['revision'],
+                profile('polished-crystal-3.3.x')['provenance'],
+            )
 
     def test_published(self):
         self.assertTrue({'pk1-rb', 'pk2-crystal', 'pk3-emerald', 'pk4-hgss', 'pk5-b2w2', PC} <= INDEX['profiles'].keys())

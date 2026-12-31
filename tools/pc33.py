@@ -1,4 +1,5 @@
 """Generate regular and Faithful creation catalogs from immutable Polished Crystal git trees."""
+import argparse
 import ast
 import hashlib
 import io
@@ -11,6 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 REVISIONS = {33: 'd5c619df5facf0b6d8ea0ce1480cc5601b00a00d'}
 DATA = ROOT / 'data/polished-crystal/source/3.3.x/creation.json'
+LINK = ROOT / 'data/polished-crystal/source/3.3.x/link.json'
 
 
 def nonfaithful(text, faithful=False):
@@ -157,8 +159,25 @@ def catalog(repo, revision, faithful=False):
 
 
 
-def main(repo):
+def verify_link_spec(repo, revision):
+    archive = subprocess.check_output(
+        ['git', '-C', str(repo), 'archive', revision,
+         'constants/serial_constants.asm', 'constants/misc_constants.asm']
+    )
+    with tarfile.open(fileobj=io.BytesIO(archive)) as tar:
+        files = {m.name: tar.extractfile(m).read().decode('utf-8-sig') for m in tar.getmembers() if m.isfile()}
+    serial = constants(files['constants/serial_constants.asm'])
+    misc = constants(files['constants/misc_constants.asm'])
+    spec = json.loads(LINK.read_text())
+    expected = (revision, serial['LINK_VERSION'], serial['LINK_MIN_TRADE_VERSION'], misc['SAVE_VERSION'])
+    actual = (spec['revision'], spec['link_version'], spec['minimum_link_version'], spec['save_version'])
+    if actual != expected:
+        raise SystemExit(f'stale link.json constants: expected {expected}, got {actual}')
+
+
+def build_all(repo):
     catalogs = {}
+    profiles = {}
     for faithful in (False, True):
         cat = catalog(repo, REVISIONS[33], faithful)
         catalogs['faithful' if faithful else 'regular'] = cat
@@ -167,12 +186,31 @@ def main(repo):
         tables['species_forms'] = {e['key']: dict(id=e['species'], form=e['form'], name=e['name'],
             slots={str(n): str(a) for n,a in enumerate(e['abilities'],1)}) for e in cat['entries']}
         key = 'polished-crystal-3.3.x' + ('-faithful' if faithful else '')
-        profile = dict(schema_version=3, profile_id=key, kind='romhack', romhack='polished-crystal',
-                       format='pkpc', revision=1, provenance=cat['revision'], catalogs=tables, translations={})
-        (ROOT/'registry/profiles'/f'{key}.json').write_text(json.dumps(profile,indent=1,ensure_ascii=False)+'\n')
-    DATA.write_text(json.dumps(catalogs,sort_keys=True,indent=1)+'\n')
+        profiles[key] = dict(schema_version=3, profile_id=key, kind='romhack', romhack='polished-crystal',
+                             format='pkpc', revision=1, provenance=cat['revision'], catalogs=tables, translations={})
+    return catalogs, profiles
+
+
+def main(repo, check=False):
+    verify_link_spec(repo, REVISIONS[33])
+    catalogs, profiles = build_all(repo)
+    if check:
+        for key, profile in profiles.items():
+            path = ROOT / 'registry/profiles' / f'{key}.json'
+            if json.loads(path.read_text()) != profile:
+                raise SystemExit(f'stale Polished Crystal profile: {key}')
+        if json.loads(DATA.read_text()) != catalogs:
+            raise SystemExit('stale Polished Crystal creation.json')
+        print('Polished Crystal 3.3.x profiles and creation catalog verified')
+    else:
+        for key, profile in profiles.items():
+            (ROOT/'registry/profiles'/f'{key}.json').write_text(json.dumps(profile,indent=1,ensure_ascii=False)+'\n')
+        DATA.write_text(json.dumps(catalogs,sort_keys=True,indent=1)+'\n')
 
 
 if __name__ == '__main__':
-    import sys
-    main(sys.argv[1])
+    parser = argparse.ArgumentParser()
+    parser.add_argument('repo', type=Path)
+    parser.add_argument('--check', action='store_true')
+    args = parser.parse_args()
+    main(args.repo, check=args.check)

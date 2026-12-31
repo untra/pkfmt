@@ -54,8 +54,10 @@ footer: コミュニティによる非公式資料
 credits: クレジット
 theme_credit: テーマ：css-pokemon-gameboy
 official_formats: 公式の .pkx 形式
+capture_formats: キャプチャコンテナ形式
 custom_formats: ROM ハック独自の形式
 category_official: 公式
+category_capture: キャプチャ
 category_custom: 独自
 version: バージョン
 romhack: ROM ハック
@@ -213,6 +215,9 @@ formats:
   pk3e:
     title: PK3E · pokeemerald-expansion
     name: pokeemerald-expansion
+  pkpc:
+    title: PKPC · 通信キャプチャ
+    name: PKPC 通信キャプチャ
 category_unofficial: 非公式
 matrix_title: 転送対応マトリクス
 matrix_desc: 行が転送元、列が転送先のフォーマットです。下のメニューからカスタムフォーマットを選ぶと (+1) の行と列が表示されます。各手段をクリックすると詳細ページへ移動します。

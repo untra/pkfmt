@@ -1,6 +1,6 @@
 {% assign format = d.layouts[include.id] %}
 {% assign cartridge = site.data.cartridges[include.id] %}
-<a class="card{% if format.category == 'custom' %} card-custom{% endif %} framed no-hd neutral" href="{{site.baseurl}}/formats/{{include.id}}/">
+<a class="card{% if format.category == 'custom' or format.category == 'capture' %} card-custom{% endif %} framed no-hd neutral" href="{{site.baseurl}}/formats/{{include.id}}/">
   <span class="card-top">
     <span class="card-id">{{include.id}}{% unless include.compact %} · v{{format.format_version}}{% endunless %}</span>
     {% if cartridge %}<span class="cartridge cartridge-{{cartridge}}" aria-hidden="true"></span>{% endif %}

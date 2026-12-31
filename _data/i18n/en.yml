@@ -55,8 +55,10 @@ footer: Independent community reference
 credits: Credits
 theme_credit: 'Theme: css-pokemon-gameboy'
 official_formats: Official .pkx formats
+capture_formats: Capture container formats
 custom_formats: Custom ROM hack formats
 category_official: Official
+category_capture: Capture
 category_custom: Custom
 version: Version
 romhack: ROM hack
@@ -245,6 +247,9 @@ formats:
   pk3e:
     title: PK3E · pokeemerald-expansion
     name: pokeemerald-expansion
+  pkpc:
+    title: PKPC · Link Capture
+    name: PKPC Link Capture
 category_unofficial: Unofficial
 matrix_title: Transfer capability matrix
 matrix_desc: Rows are source formats and columns are target formats. Select an unofficial

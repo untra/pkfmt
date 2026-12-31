@@ -10,11 +10,43 @@
   "format_version": "2",
   "revision": 1,
   "status": "draft",
+  "changelog": [
+    {
+      "version": "2",
+      "summary": "94-byte capture container with 20-byte little-endian header, 48-byte raw Game Boy party_struct, 11-byte OT name, 11-byte nickname, and trailing IEEE CRC-32; decoupled from game-specific dex catalogs."
+    }
+  ],
   "offset_basis": "decoded",
   "byte_order": "little",
   "stored": 94,
   "party": 94,
   "segments": {},
+  "regions": [
+    {
+      "id": "header",
+      "offset": 0,
+      "size": 20,
+      "label": "Capture header"
+    },
+    {
+      "id": "party_data",
+      "offset": 20,
+      "size": 48,
+      "label": "Party member (Game Boy byte order)"
+    },
+    {
+      "id": "names",
+      "offset": 68,
+      "size": 22,
+      "label": "OT name & Nickname"
+    },
+    {
+      "id": "checksum",
+      "offset": 90,
+      "size": 4,
+      "label": "CRC-32 checksum"
+    }
+  ],
   "fields": [
     {
       "id": "magic",
@@ -32,35 +64,35 @@
     },
     {
       "id": "header_size",
-      "label": "Header Size",
+      "label": "Header size",
       "offset": 5,
       "size": 1,
       "type": "uint"
     },
     {
       "id": "record_size",
-      "label": "Record Size",
+      "label": "Record size",
       "offset": 6,
       "size": 2,
       "type": "uint"
     },
     {
       "id": "link_version",
-      "label": "Link Version",
+      "label": "Link version",
       "offset": 8,
       "size": 2,
       "type": "uint"
     },
     {
       "id": "minimum_link_version",
-      "label": "Minimum Link Version",
+      "label": "Minimum link version",
       "offset": 10,
       "size": 2,
       "type": "uint"
     },
     {
       "id": "game_id",
-      "label": "Game Id",
+      "label": "Game ID",
       "offset": 12,
       "size": 1,
       "type": "uint"
@@ -74,7 +106,7 @@
     },
     {
       "id": "export_preference",
-      "label": "Export Preference",
+      "label": "Export preference",
       "offset": 14,
       "size": 1,
       "type": "uint"
@@ -95,14 +127,14 @@
     },
     {
       "id": "party_data",
-      "label": "Party Data",
+      "label": "Party data",
       "offset": 20,
       "size": 48,
       "type": "bytes"
     },
     {
       "id": "ot_name",
-      "label": "Ot Name",
+      "label": "OT name",
       "offset": 68,
       "size": 11,
       "type": "bytes"
@@ -116,7 +148,7 @@
     },
     {
       "id": "crc32",
-      "label": "Crc32",
+      "label": "CRC-32",
       "offset": 90,
       "size": 4,
       "type": "uint"

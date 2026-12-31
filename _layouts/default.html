@@ -7,7 +7,7 @@
 {% assign title = format_copy.title | default: transfer_title | default: copy.title %}
 {% capture body %}
   {% if copy.intro %}{{ copy.intro | replace: '%baseurl%', site.baseurl | markdownify }}{% endif %}
-  {% if page.section == 'developers' or d.custom_formats contains page.format %}
+  {% if page.section == 'developers' or d.custom_formats contains page.format or d.capture_formats contains page.format %}
     {% assign doc_lang = site.default_lang %}
     {% if lang == 'es' %}{% assign doc_lang = lang %}{% endif %}
     {% assign doc = page.format | default: page.section | append: '.' | append: doc_lang | append: '.md' %}
@@ -73,6 +73,12 @@
 <div class="cards">
   {% for id in d.official_formats %}{% include format-card.html id=id %}{% endfor %}
 </div>
+{% if d.capture_formats.size > 0 %}
+<h2 class="section-title custom">{{t.capture_formats}}</h2>
+<div class="cards">
+  {% for id in d.capture_formats %}{% include format-card.html id=id %}{% endfor %}
+</div>
+{% endif %}
 {% if d.custom_formats.size > 0 %}
 <h2 class="section-title custom">{{t.custom_formats}}</h2>
 <div class="cards">
@@ -170,7 +176,7 @@
 {% assign f = d.layouts[page.format] %}
 <section class="meta-box framed no-hd neutral">
   <div class="meta-row">
-    {% if f.category == 'custom' %}<span class="badge badge-custom">{{t.category_custom}}</span><span>{{t.romhack}} <code>{{f.romhack}}</code></span>{% else %}<span class="badge badge-official">{{t.category_official}}</span>{% endif %}
+    {% if f.category == 'custom' %}<span class="badge badge-custom">{{t.category_custom}}</span><span>{{t.romhack}} <code>{{f.romhack}}</code></span>{% elsif f.category == 'capture' %}<span class="badge badge-neutral">{{t.category_capture}}</span>{% else %}<span class="badge badge-official">{{t.category_official}}</span>{% endif %}
     <span class="badge badge-neutral">v{{f.format_version}}</span>
     <span>{{t.stored}} {{f.stored}} B · {{t.party}} {{f.party}} B · {% if d.references[page.format].first.mixed %}{{t.mixed}}{% else %}{{f.byte_order}}{% endif %} · <code>{{f.codec}}</code></span>
   </div>

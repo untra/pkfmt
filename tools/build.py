@@ -147,6 +147,7 @@ def main():
         layouts=all_layouts,
         references=export_layouts(all_layouts),
         official_formats=list(OFFICIAL_FORMATS),
+        capture_formats=[k for k, v in all_layouts.items() if v['category'] == 'capture'],
         custom_formats=[k for k, v in all_layouts.items() if v['category'] == 'custom'],
         format_mappings=format_mappings,
         transfers=transfers,

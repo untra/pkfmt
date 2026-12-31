@@ -327,7 +327,6 @@
     }
   ],
   "extensions": [
-    ".newbox",
-    ".pkpc"
+    ".newbox"
   ]
 }

@@ -147,8 +147,10 @@ for prefix in PREFIXES.values():
     cards = text.split('<div class="cards">', 1)[1].split('</div>', 1)[0]
     for fmt in ('pk1', 'pk2', 'pk3', 'pk4', 'pk5'):
         assert f'/formats/{fmt}/' in cards, (home, fmt)
-    for custom in ('newbox', 'pk3e', 'pkjl'):
-        assert f'/formats/{custom}/' not in cards, (home, f'{custom} should not be in homepage cards')
+    for non_official in ('newbox', 'pk3e', 'pkjl', 'pkpc'):
+        assert f'/formats/{non_official}/' not in cards, (home, f'{non_official} should not be in homepage cards')
+    fmts_page = (SITE / prefix / 'formats/index.html').read_text()
+    assert '/formats/pkpc/' in fmts_page, (prefix, 'pkpc missing from /formats/')
 
 for removed_profile in ('example-leaf', 'example-river'):
     assert removed_profile not in index['profiles'], removed_profile
@@ -174,6 +176,15 @@ for lang, prefix in PREFIXES.items():
             assert escape(fmt_doc['regions'][0]['label'], quote=False) in text, page
         if fmt_doc.get('changelog'):
             assert escape(fmt_doc['changelog'][0]['summary'], quote=False) in text, page
+    pkpc_doc = read('registry/formats/pkpc.json')
+    pkpc_page = SITE / prefix / 'formats/pkpc/index.html'
+    pkpc_html = pkpc_page.read_text()
+    assert escape(translations[lang]['category_capture'], quote=False) in pkpc_html, (pkpc_page, 'missing capture badge')
+    assert escape(pkpc_doc['storage'].get(lang, pkpc_doc['storage'][DEFAULT]), quote=False) in pkpc_html, pkpc_page
+    assert escape(pkpc_doc['fields'][0]['label'], quote=False) in pkpc_html, pkpc_page
+    assert escape(pkpc_doc['regions'][0]['label'], quote=False) in pkpc_html, pkpc_page
+    assert escape(pkpc_doc['changelog'][0]['summary'], quote=False) in pkpc_html, pkpc_page
+    assert '<article lang="' in pkpc_html, (pkpc_page, 'missing pkpc docs article')
     fm_doc = read('registry/format-mappings/newbox--pk4.json')
     newbox_html = (SITE / prefix / 'formats/newbox/index.html').read_text()
     assert escape(fm_doc['fields'][0]['notes'], quote=False) in newbox_html, (lang, 'newbox--pk4 notes')
