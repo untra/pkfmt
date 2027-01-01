@@ -24,6 +24,15 @@ test('nested PK1 structures', () => {
 
 test('every registry variant',()=>{
   const {references} = JSON.parse(readFileSync('_data/generated.json'));
+  const {formats} = JSON.parse(readFileSync('registry/index.json'));
+  assert.ok(Object.keys(formats).length);
+  assert.deepEqual(Object.keys(references).sort(),Object.keys(formats).sort());
+  for (const [id,path] of Object.entries(formats)) {
+    const {sizes} = read('registry/'+path);
+    const variants = references[id].map(view=>[view.variant,view.size]);
+    assert.ok(variants.length,id);
+    assert.deepEqual(variants.sort(),Object.entries(sizes).sort(),id);
+  }
   for (const view of Object.values(references).flat()) {
     const ksyPath = 'registry/'+view.ksy_path;
     const spec = read(ksyPath);
@@ -50,7 +59,7 @@ test('bit order, boundaries and unknown positions',()=>{
   assert.equal(tree.fields[2].offset,16);
   assert.equal(tree.fields[4].offset,null);
   assert.equal(tree.width,null);
-  assert.throws(()=>layout({seq:[{size:-1}]}));
-  assert.throws(()=>layout({seq:[{type:'unknown'}]}));
-  assert.throws(()=>layout({types:{loop:{seq:[{type:'loop'}]}}},'loop'));
+  assert.throws(()=>layout({seq:[{id:'negative',size:-1}]}),{name:'Error',message:'negative'});
+  assert.throws(()=>layout({seq:[{id:'missing',type:'unknown'}]}),{name:'Error',message:'missing'});
+  assert.throws(()=>layout({types:{loop:{seq:[{type:'loop'}]}}},'loop'),{name:'Error',message:'loop'});
 });

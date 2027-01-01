@@ -1,0 +1,118 @@
+$schema: ../../schemas/format-mapping-v2.json
+schema_version: 2
+id: pk2--cse-newbox
+from: pk2
+to: cse-newbox
+from_version: '1'
+to_version: '1'
+revision: 1
+status: draft
+evidence: https://github.com/fellowship-of-the-roms/CrystalShireEngine/blob/5eab7a8029b4cfc36f209be1a4a9c8765ad57d8b/engine/pc/bills_pc.asm
+description:
+  en: Structural and encoding conversion from vanilla Gen 2 Crystal (.pk2 v1) to CrystalShireEngine 51-byte newbox pokedb record (cse-newbox v1).
+fields:
+  - from: species
+    to:
+      - species_low
+      - species_high
+    transform: widen-gen2-species-to-16bit-split
+    mode: catalog
+    catalog: species_forms
+    lossy: false
+    notes: Zero-extend 8-bit Crystal species ID (1–251) into 16-bit cse-core species split across 0x00 (low) and 0x20 (high).
+  - from: held_item
+    to:
+      - item_low
+      - item_high
+    transform: catalog-pk2-item-to-16bit-newbag
+    mode: catalog
+    catalog: items
+    lossy: false
+    notes: Translate vanilla Crystal 8-bit item ID via reverse cse-items lookup into 16-bit pocket-aligned newbag index split across 0x01 (low) and 0x21 (high).
+  - from: moves
+    to:
+      - moves_low
+      - moves_high_and_pp_ups
+    transform: widen-gen2-moves-to-14bit-split
+    mode: catalog
+    catalog: moves
+    lossy: false
+    notes: Zero-extend 8-bit Crystal move IDs (1–251) into 14-bit move indexes across 0x02–0x05 (low) and bits 5–0 of 0x17–0x1A (high).
+  - from:
+      - trainer_id
+      - experience
+    to:
+      - ot_id
+      - exp_and_egg_raw
+    transform: copy-ot-id-and-pack-exp-egg
+    mode: direct
+    lossy: false
+    notes: Copy 16-bit big-endian OT ID and 23-bit big-endian experience; set bit 7 of byte 0x08 (is_egg) if outer .pk2 list species is 0xFD, else 0.
+  - from: stat_experience
+    to: evs
+    transform: convert-5-stat-exp-to-6-evs
+    mode: convert
+    lossy: true
+    notes: Convert 5 Gen 2 16-bit Stat Experience words to 6 modern 1-byte EVs (max 252 each, 510 total cap; splitting Special into SpA/SpD or resetting per policy).
+  - from: dvs
+    to: dvs_raw
+    transform: copy-gen2-dvs
+    mode: direct
+    lossy: false
+    notes: Copy 2-byte Gen 2 DVs directly.
+  - from: packed_pp
+    to: moves_high_and_pp_ups
+    transform: extract-pp-ups-drop-current-pp
+    mode: convert
+    lossy: true
+    notes: Copy bits 7–6 (PP Ups) of each packed_pp byte into bits 7–6 of 0x17–0x1A; drop current PP (restored to max PP on PC withdrawal).
+  - from:
+      - friendship
+      - pokerus
+      - encounter
+      - level
+    to:
+      - friendship
+      - pokerus
+      - caught_time_and_level
+      - caught_gender_and_location
+      - level
+    transform: copy-gen2-metadata
+    mode: direct
+    lossy: false
+    notes: Copy friendship, Pokérus, 2-byte Crystal caught data, and level directly.
+  - from:
+      - nickname
+      - trainer_name
+    to:
+      - nickname
+      - trainer_name
+    transform: encode-7bit-gsc-names-and-msb-checksum
+    mode: convert
+    lossy: true
+    notes: Encode 10-byte nickname and 7-byte OT name into 7-bit modified GSC (0x7F->0x46, 0x50->0x47, 0x00->0x48; implicit terminators) and pack the 16-bit ChecksumBufferMon sum into MSBs of 0x22–0x31 with byte 0x32 MSB set to 0.
+  - from: []
+    to: padding
+    transform: zero-fill-savemon-padding
+    mode: synthesize
+    lossy: false
+    notes: Zero-fill the 4 unused padding bytes at 0x11–0x14.
+  - from:
+      - status
+      - unused
+      - hp
+      - max_hp
+      - attack
+      - defense
+      - speed
+      - sp_attack
+      - sp_defense
+    to: []
+    transform: drop-pk2-party-tail
+    mode: drop
+    lossy: true
+    notes: Drop Gen 2 party status and battle stats; CSE recalculates party stats when withdrawing from Newbox.
+defaults:
+  - field: padding
+    value: [0, 0, 0, 0]
+    notes: Four unused padding bytes preserving party_struct DV offset.

@@ -17,21 +17,38 @@ class OriginalTests(unittest.TestCase):
         self.assertEqual(index['profiles'][PROFILE]['targets'], sorted(self.targets))
         self.assertEqual({k for k in index['format_mappings'] if 'pkjl' in k}, {'pkjl--pk2', 'pkjl--pk4'})
         catalogs = self.src['catalogs']
+        self.assertEqual(len(catalogs[SPECIES]), 429)
         self.assertEqual({r['id'] for r in catalogs[SPECIES].values()}, set(range(1, 403)))
         self.assertEqual(len(catalogs['moves']), 431)
         self.assertEqual(catalogs[SPECIES]['blastoise']['types'], ['WATER', 'STEEL'])
+        expected_counts = {'pk2-crystal': 276, 'pk4-hgss': 363}
+        self.assertEqual(self.src['translations'].keys(), expected_counts.keys())
         for target, route in self.src['translations'].items():
             for kind, rows in catalogs.items():
                 self.assertEqual(route['rules'][kind].keys(), rows.keys())
+            available = {(r['id'], r.get('form', 0)) for r in self.targets[target]['catalogs'][SPECIES].values()
+                         if r.get('available', True)}
+            supported = 0
             for key, row in catalogs[SPECIES].items():
+                ref = row.get('official', {})
+                national = ref.get('national')
+                dv_form = target == 'pk2-crystal' and national == 201
+                expected = (national, 0 if dv_form else ref.get('form')) in available
+                supported += expected
                 outcome = assess(self.src, self.targets[target], {SPECIES: key}, True, checked=True)
+                case = (target, key)
+                self.assertEqual(outcome['refused'], not expected, case)
+                self.assertEqual(outcome['mappings_accepted'], expected, case)
+                self.assertEqual(len(outcome['decisions']), 1, case)
                 decision = outcome['decisions'][0]
-                if outcome['refused']:
+                self.assertEqual(decision['action'], 'map' if expected else 'refuse', case)
+                if not expected:
                     self.assertTrue(decision['reason'])
                 else:
-                    self.assertEqual(decision['destination']['id'], row['official']['national'])
+                    self.assertEqual(decision['destination']['id'], national, case)
                     self.assertEqual(decision.get('preserve_dv_form', decision['destination']['form']),
-                                     row['official']['form'])
+                                     row['official']['form'], case)
+            self.assertEqual(supported, expected_counts[target], target)
 
     def test_equivalents(self):
         crystal, hgss = self.targets.values()
@@ -69,15 +86,17 @@ class OriginalTests(unittest.TestCase):
         self.assertEqual(extract_slot(party, block, 1)[71:], record[71:])
         party[13] = 0xfd
         self.assertEqual(extract_slot(party, block, 1)[0], 0xfd)
-        for invalid in (block[:-1], data + bytes([0])):
-            with self.assertRaises(ValueError):
-                extract_slot(party, invalid, 1)
-        with self.assertRaises(ValueError):
+        with self.assertRaisesRegex(ValueError, 'complete aligned party'):
+            extract_slot(party, block[:-1], 1)
+        with self.assertRaisesRegex(ValueError, 'bad link index checksum'):
+            extract_slot(party, data + bytes([0]), 1)
+        with self.assertRaisesRegex(ValueError, 'invalid party slot'):
             extract_slot(party, block, 2)
 
     def test_polished_no_form_loss(self):
         for version in ('3.1.x', '3.2.x'):
             src = read(Path(f'registry/generated/polished-crystal-{version}.json'))
+            self.assertEqual(set(src['translations']), {'pk3-emerald', 'pk4-hgss', 'pk5-b2w2'})
             for target, route in src['translations'].items():
                 dest = read(Path(f'registry/generated/{target}.json'))
                 blocked = [k for k, r in src['catalogs'][SPECIES].items()

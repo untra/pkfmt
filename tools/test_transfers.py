@@ -23,15 +23,23 @@ from tools.transfers.converter import convert_record, pal_park, poke_transfer, t
 
 # FireRed starter, Method 1 seed 1, SID chosen to retain shiny status.
 STARTER = dict(pid=2887860678, sid=56798, ivs=[14, 23, 20, 23, 29, 7], location=88, level=5, game=4)
+CONTROL_TID = 12345
+ROSTER_IDS = (CONTROL_TID, 12347, 12346, 12349, 12348, 12350)
 
 
-def control():
+def control(tid=CONTROL_TID):
     party = bytearray(44)
     party[:12] = bytes((153, 0, 20, 5, 0, 22, 3, 45, 33, 45, 0, 0))
-    party[12:17] = bytes((0x30, 0x39, 0, 0, 135))
+    party[12:14] = tid.to_bytes(2, 'big')
+    party[14:17] = (135).to_bytes(3, 'big')
     party[27:34] = bytes((0xaa, 0xaa, 35, 40, 0, 0, 5))
     struct.pack_into('>5H', party, 34, 20, 10, 10, 10, 12)
     return bytes((1, 153, 255)) + party + encode_text('RED', 11, 'gen1_en') + encode_text('BULBASAUR', 11, 'gen1_en')
+
+
+def starter_recipe(tid):
+    # Preserve the starter's shiny value when changing trainer IDs.
+    return dict(STARTER, sid=STARTER['sid'] ^ CONTROL_TID ^ tid)
 
 
 class TransferTests(unittest.TestCase):
@@ -39,16 +47,22 @@ class TransferTests(unittest.TestCase):
     def setUpClass(cls):
         cls.parsers = compile_parsers()
 
+    def check_control_chain(self, result, tid=CONTROL_TID):
+        self.assertEqual(list(result['stages']), ['pk1', 'pk2', 'pk3', 'pk4', 'pk5'])
+        self.assertEqual(list(result['steps']), ['pk1--pk2', 'pk2--pk3', 'pk3--pk4', 'pk4--pk5'])
+        for fmt, stage in result['stages'].items():
+            fields = stage['fields']
+            self.assertEqual((fields['TID16'], fields['Species'], fields['Moves']), (tid, 1, [33, 45, 0, 0]), fmt)
+            self.assertTrue(fields['IsShiny'], fmt)
+        self.assertEqual(result['stages']['pk5']['fields']['MetLocation'], 30001)
+
     def test_legal_control(self):
         result = run_chain(control(), STARTER, self.parsers)
         self.assertEqual(result, run_chain(control(), STARTER, self.parsers))
-        for stage in result['stages'].values():
-            self.assertEqual(stage['fields']['Species'], 1)
-            self.assertTrue(stage['fields']['IsShiny'])
+        self.check_control_chain(result)
         self.assertEqual(result['stages']['pk2']['fields']['HeldItem'], 83)
         self.assertEqual(result['stages']['pk3']['fields']['IVs'], STARTER['ivs'])
         self.assertEqual(result['stages']['pk4']['fields']['MetLocation'], 55)
-        self.assertEqual(result['stages']['pk5']['fields']['MetLocation'], 30001)
         self.assertEqual(result['steps']['pk2--pk3']['changes']['EVs'], 'reset')
 
     def test_anonymous_benchmark(self):
@@ -64,8 +78,16 @@ class TransferTests(unittest.TestCase):
                 self.assertEqual(benchmark(Path(tmp), self.parsers), 1)
             self.assertEqual(run.call_count, 6)
             self.assertNotIn('PRIVATE', output.getvalue())
-            self.assertIn('PK2 passed=0 stopped=6', output.getvalue())
-            self.assertIn('PK3 passed=0 stopped=0 unreached=6', output.getvalue())
+            lines = output.getvalue().splitlines()
+            self.assertEqual(lines[:6], [f'[{label}] PK1 PASS -> PK2 STOP ILLEGAL_OUTPUT' for label in 'ABCDEF'])
+            self.assertEqual(lines[6:12], [
+                'PK1 passed=6 stopped=0 unreached=0 retained=6/6 (100.00%)',
+                'PK2 passed=0 stopped=6 unreached=0',
+                'PK3 passed=0 stopped=0 unreached=6',
+                'PK4 passed=0 stopped=0 unreached=6',
+                'PK5 passed=0 stopped=0 unreached=6',
+                'Transfers 0/24, stages 6/30, chains 0/6',
+            ])
 
     def test_automatic_bridge(self):
         result = run_chain(control(), {}, self.parsers)
@@ -73,7 +95,7 @@ class TransferTests(unittest.TestCase):
         self.assertEqual(result['steps']['pk2--pk3']['mechanism'], 'pk2-pk3-bridge')
         self.assertEqual(result['steps']['pk2--pk3']['revision'], 4)
         self.assertEqual(result['steps']['pk2--pk3']['resolution']['method'], 'method_1')
-        self.assertTrue(all(s['fields']['IsShiny'] for s in result['stages'].values()))
+        self.check_control_chain(result)
         second = convert_record(control(), 'pk1', 'pk2', {}).data
         with self.assertRaisesRegex(ValueError, 'Incomplete'):
             convert_record(second, 'pk2', 'pk3', {'pid': 1})
@@ -81,6 +103,7 @@ class TransferTests(unittest.TestCase):
     def test_compatibility_mode(self):
         compat = run_chain(control(), {}, self.parsers, mode='compatibility')
         self.assertEqual(compat, run_chain(control(), {}, self.parsers, mode='compatibility'))
+        self.check_control_chain(compat)
         self.assertEqual(compat['steps']['pk2--pk3']['mechanism'], 'pk2-pk3-bridge')
         self.assertEqual(compat['stages']['pk3']['fields']['HeldItem'], 140)
         self.assertEqual(compat['steps']['pk2--pk3']['resolution']['decisions']['held_item']['action'], 'replace')
@@ -170,8 +193,10 @@ class TransferTests(unittest.TestCase):
 
     def test_corrupt_and_illegal(self):
         raw = control()
-        for broken in (raw[:-1], bytes((2,)) + raw[1:], raw[:1] + bytes((1,)) + raw[2:]):
-            with self.assertRaises(ValueError):
+        with self.assertRaisesRegex(ValueError, 'pk1 invalid size'):
+            inspect_binary('pk1', raw[:-1], self.parsers)
+        for broken in (bytes((2,)) + raw[1:], raw[:1] + bytes((1,)) + raw[2:]):
+            with self.assertRaisesRegex(ValueError, 'Inconsistent one-entry wrapper'):
                 inspect_binary('pk1', broken, self.parsers)
         second = convert_record(raw, 'pk1', 'pk2', {}).data
         third = convert_record(second, 'pk2', 'pk3', STARTER).data
@@ -187,7 +212,7 @@ class TransferTests(unittest.TestCase):
             data[offset] = 15
             with self.assertRaisesRegex(ValueError, 'HM'):
                 writer(data, {})
-        with self.assertRaises(ValueError):
+        with self.assertRaisesRegex(ValueError, 'Cannot represent'):
             text_field('☃', 10, 'gen3_en')
 
     def test_all_storage_orders(self):
@@ -209,7 +234,7 @@ class TransferTests(unittest.TestCase):
                             expected[pos+1] ^= seed >> 24
                     self.assertEqual(encode(bytes(head) + b''.join(blocks)), head + expected)
 
-    def check_save_storage(self, cases):
+    def check_save_storage(self, cases, expected_ids=None):
         saves = load_save_packages(load_format_packages())
         records = [data for data, _ in cases]
         destinations = [('pk1', 'red-blue', 'red'), ('pk2', 'crystal', 'crystal'),
@@ -219,27 +244,41 @@ class TransferTests(unittest.TestCase):
             if index:
                 records = [convert_record(data, destinations[index-1][0], fmt, recipe).data
                            for data, (_, recipe) in zip(records, cases, strict=True)]
-            raw = build_synthetic_save(family, game, records)
-            save = extract_canonical_save(raw, saves[family])
-            base = extract_canonical_save(build_synthetic_save(family, game), saves[family])
-            self.assertEqual(save['trainer'], base['trainer'])
-            if index < 2:
-                actual = save['party']
-                stored = [data[3:-22] for data in records]
-            else:
-                self.assertEqual(save['party'], base['party'])
-                box = save['pc_boxes'][0]['pokemon']
-                self.assertEqual(box[0], base['pc_boxes'][0]['pokemon'][0])
-                actual = box[1:]
-                encode = encrypt_pk3 if index == 2 else encrypt_pk45
-                stored = [encode(data) for data in records]
-            self.assertEqual([m['raw_sha256'] for m in actual],
-                             [hashlib.sha256(data).hexdigest() for data in stored], family)
+            with self.subTest(family=family):
+                raw = build_synthetic_save(family, game, records)
+                save = extract_canonical_save(raw, saves[family])
+                base = extract_canonical_save(build_synthetic_save(family, game), saves[family])
+                self.assertEqual(save['trainer'], base['trainer'])
+                if index < 2:
+                    actual = save['party']
+                    stored = [data[3:-22] for data in records]
+                else:
+                    self.assertEqual(save['party'], base['party'])
+                    box = save['pc_boxes'][0]['pokemon']
+                    self.assertEqual(box[0], base['pc_boxes'][0]['pokemon'][0])
+                    actual = box[1:]
+                    encode = encrypt_pk3 if index == 2 else encrypt_pk45
+                    stored = [encode(data) for data in records]
+                if expected_ids is not None:
+                    start = 0 if index < 2 else 1
+                    species = 153 if fmt == 'pk1' else 1
+                    self.assertEqual([(m['slot'], m['ot_id'], m['species_local'], m['moves']) for m in actual],
+                                     [(slot, tid, species, [33, 45, 0, 0])
+                                      for slot, tid in enumerate(expected_ids, start)], family)
+                self.assertEqual([m['raw_sha256'] for m in actual],
+                                 [hashlib.sha256(data).hexdigest() for data in stored], family)
 
     def test_save_storage(self):
-        self.check_save_storage([(control(), STARTER)] * 6)
-        with self.assertRaises(ValueError):
+        self.assertEqual(len(set(ROSTER_IDS)), 6)
+        self.check_save_storage([(control(tid), starter_recipe(tid)) for tid in ROSTER_IDS], ROSTER_IDS)
+        with self.assertRaisesRegex(ValueError, 'Exceeds party capacity'):
             build_synthetic_save('red-blue', 'red', [control()] * 7)
+
+    def test_synthetic_roster(self):
+        for tid in ROSTER_IDS:
+            with self.subTest(tid=tid):
+                result = run_chain(control(tid), starter_recipe(tid), self.parsers)
+                self.check_control_chain(result, tid)
 
     def test_six_supplied_records(self):
         cases = yaml.safe_load((SUITE / 'cases.yaml').read_text())['cases']

@@ -1,0 +1,848 @@
+$schema: ../../schemas/table-mapping-v1.json
+id: cse-items
+name: CrystalShireEngine 16-bit Item Table (newbag)
+description: 'Maps CrystalShireEngine 16-bit pocket-aligned item indexes to vanilla Gen 2 Crystal item IDs. Pockets are aligned on 0x0100
+  boundaries: items 0x0000..0x009F, key items 0x0100..0x0115, balls 0x0200..0x020B, TMs/HMs 0x0300..0x0338.'
+table: items
+compatible_formats:
+- cse-newbox
+mapping:
+- local: 0
+  official: 0
+  name: None
+- local: 1
+  official: 3
+  name: BRIGHTPOWDER
+- local: 2
+  official: null
+  name: Town Map
+  notes: Unused Gen 1 leftover slot; absent from vanilla Crystal item catalog
+- local: 3
+  official: 8
+  name: MOON STONE
+- local: 4
+  official: 9
+  name: ANTIDOTE
+- local: 5
+  official: 10
+  name: BURN HEAL
+- local: 6
+  official: 11
+  name: ICE HEAL
+- local: 7
+  official: 12
+  name: AWAKENING
+- local: 8
+  official: 13
+  name: PARLYZ HEAL
+- local: 9
+  official: 14
+  name: FULL RESTORE
+- local: 10
+  official: 15
+  name: MAX POTION
+- local: 11
+  official: 16
+  name: HYPER POTION
+- local: 12
+  official: 17
+  name: SUPER POTION
+- local: 13
+  official: 18
+  name: POTION
+- local: 14
+  official: 19
+  name: ESCAPE ROPE
+- local: 15
+  official: 20
+  name: REPEL
+- local: 16
+  official: 21
+  name: MAX ELIXER
+- local: 17
+  official: 22
+  name: FIRE STONE
+- local: 18
+  official: 23
+  name: THUNDERSTONE
+- local: 19
+  official: 24
+  name: WATER STONE
+- local: 20
+  official: null
+  name: ITEM_19
+  notes: Unused Gen 2 placeholder slot
+- local: 21
+  official: 26
+  name: HP UP
+- local: 22
+  official: 27
+  name: PROTEIN
+- local: 23
+  official: 28
+  name: IRON
+- local: 24
+  official: 29
+  name: CARBOS
+- local: 25
+  official: 30
+  name: LUCKY PUNCH
+- local: 26
+  official: 31
+  name: CALCIUM
+- local: 27
+  official: 32
+  name: RARE CANDY
+- local: 28
+  official: 33
+  name: X ACCURACY
+- local: 29
+  official: 34
+  name: LEAF STONE
+- local: 30
+  official: 35
+  name: METAL POWDER
+- local: 31
+  official: 36
+  name: NUGGET
+- local: 32
+  official: 37
+  name: Poké Doll
+- local: 33
+  official: 38
+  name: FULL HEAL
+- local: 34
+  official: 39
+  name: REVIVE
+- local: 35
+  official: 40
+  name: MAX REVIVE
+- local: 36
+  official: 41
+  name: GUARD SPEC.
+- local: 37
+  official: 42
+  name: SUPER REPEL
+- local: 38
+  official: 43
+  name: MAX REPEL
+- local: 39
+  official: 44
+  name: DIRE HIT
+- local: 40
+  official: null
+  name: ITEM_2D
+  notes: Unused Gen 2 placeholder slot
+- local: 41
+  official: 46
+  name: FRESH WATER
+- local: 42
+  official: 47
+  name: SODA POP
+- local: 43
+  official: 48
+  name: LEMONADE
+- local: 44
+  official: 49
+  name: X ATTACK
+- local: 45
+  official: null
+  name: ITEM_32
+  notes: Unused Gen 2 placeholder slot
+- local: 46
+  official: 51
+  name: X DEFEND
+- local: 47
+  official: 52
+  name: X SPEED
+- local: 48
+  official: 53
+  name: X SPECIAL
+- local: 49
+  official: null
+  name: Poké Flute
+  notes: Unused Gen 1 leftover slot; absent from vanilla Crystal item catalog
+- local: 50
+  official: 57
+  name: EXP.SHARE
+- local: 51
+  official: 60
+  name: SILVER LEAF
+- local: 52
+  official: 62
+  name: PP UP
+- local: 53
+  official: 63
+  name: ETHER
+- local: 54
+  official: 64
+  name: MAX ETHER
+- local: 55
+  official: 65
+  name: ELIXER
+- local: 56
+  official: 72
+  name: MOOMOO MILK
+- local: 57
+  official: 73
+  name: QUICK CLAW
+- local: 58
+  official: 74
+  name: PSNCUREBERRY
+- local: 59
+  official: 75
+  name: GOLD LEAF
+- local: 60
+  official: 76
+  name: SOFT SAND
+- local: 61
+  official: 77
+  name: SHARP BEAK
+- local: 62
+  official: 78
+  name: PRZCUREBERRY
+- local: 63
+  official: 79
+  name: BURNT BERRY
+- local: 64
+  official: 80
+  name: ICE BERRY
+- local: 65
+  official: 81
+  name: POISON BARB
+- local: 66
+  official: 82
+  name: KING'S ROCK
+- local: 67
+  official: 83
+  name: BITTER BERRY
+- local: 68
+  official: 84
+  name: MINT BERRY
+- local: 69
+  official: 85
+  name: RED APRICORN
+- local: 70
+  official: 86
+  name: TINYMUSHROOM
+- local: 71
+  official: 87
+  name: BIG MUSHROOM
+- local: 72
+  official: 88
+  name: SILVERPOWDER
+- local: 73
+  official: 89
+  name: BLU APRICORN
+- local: 74
+  official: null
+  name: ITEM_5A
+  notes: Unused Gen 2 placeholder slot
+- local: 75
+  official: 91
+  name: AMULET COIN
+- local: 76
+  official: 92
+  name: YLW APRICORN
+- local: 77
+  official: 93
+  name: GRN APRICORN
+- local: 78
+  official: 94
+  name: CLEANSE TAG
+- local: 79
+  official: 95
+  name: MYSTIC WATER
+- local: 80
+  official: 96
+  name: TWISTEDSPOON
+- local: 81
+  official: 97
+  name: WHT APRICORN
+- local: 82
+  official: 98
+  name: BLACKBELT
+- local: 83
+  official: 99
+  name: BLK APRICORN
+- local: 84
+  official: null
+  name: ITEM_64
+  notes: Unused Gen 2 placeholder slot
+- local: 85
+  official: 101
+  name: PNK APRICORN
+- local: 86
+  official: 102
+  name: BLACKGLASSES
+- local: 87
+  official: 103
+  name: SLOWPOKETAIL
+- local: 88
+  official: 104
+  name: PINK BOW
+- local: 89
+  official: 105
+  name: STICK
+- local: 90
+  official: 106
+  name: SMOKE BALL
+- local: 91
+  official: 107
+  name: NEVERMELTICE
+- local: 92
+  official: 108
+  name: MAGNET
+- local: 93
+  official: 109
+  name: MIRACLEBERRY
+- local: 94
+  official: 110
+  name: PEARL
+- local: 95
+  official: 111
+  name: BIG PEARL
+- local: 96
+  official: 112
+  name: EVERSTONE
+- local: 97
+  official: 113
+  name: SPELL TAG
+- local: 98
+  official: 114
+  name: RAGECANDYBAR
+- local: 99
+  official: 117
+  name: MIRACLE SEED
+- local: 100
+  official: 118
+  name: THICK CLUB
+- local: 101
+  official: 119
+  name: FOCUS BAND
+- local: 102
+  official: null
+  name: ITEM_78
+  notes: Unused Gen 2 placeholder slot
+- local: 103
+  official: 121
+  name: ENERGYPOWDER
+- local: 104
+  official: 122
+  name: ENERGY ROOT
+- local: 105
+  official: 123
+  name: HEAL POWDER
+- local: 106
+  official: 124
+  name: REVIVAL HERB
+- local: 107
+  official: 125
+  name: HARD STONE
+- local: 108
+  official: 126
+  name: LUCKY EGG
+- local: 109
+  official: 131
+  name: STARDUST
+- local: 110
+  official: 132
+  name: STAR PIECE
+- local: 111
+  official: null
+  name: ITEM_87
+  notes: Unused Gen 2 placeholder slot
+- local: 112
+  official: null
+  name: ITEM_88
+  notes: Unused Gen 2 placeholder slot
+- local: 113
+  official: null
+  name: Zinc
+  notes: Added in CSE for Sp. Def EVs; absent from vanilla Crystal
+- local: 114
+  official: 138
+  name: CHARCOAL
+- local: 115
+  official: 139
+  name: BERRY JUICE
+- local: 116
+  official: 140
+  name: SCOPE LENS
+- local: 117
+  official: null
+  name: ITEM_8D
+  notes: Unused Gen 2 placeholder slot
+- local: 118
+  official: null
+  name: ITEM_8E
+  notes: Unused Gen 2 placeholder slot
+- local: 119
+  official: 143
+  name: METAL COAT
+- local: 120
+  official: 144
+  name: DRAGON FANG
+- local: 121
+  official: null
+  name: ITEM_91
+  notes: Unused Gen 2 placeholder slot
+- local: 122
+  official: 146
+  name: LEFTOVERS
+- local: 123
+  official: null
+  name: ITEM_93
+  notes: Unused Gen 2 placeholder slot
+- local: 124
+  official: null
+  name: ITEM_94
+  notes: Unused Gen 2 placeholder slot
+- local: 125
+  official: null
+  name: ITEM_95
+  notes: Unused Gen 2 placeholder slot
+- local: 126
+  official: 150
+  name: MYSTERYBERRY
+- local: 127
+  official: 151
+  name: DRAGON SCALE
+- local: 128
+  official: 152
+  name: BERSERK GENE
+- local: 129
+  official: null
+  name: ITEM_99
+  notes: Unused Gen 2 placeholder slot
+- local: 130
+  official: null
+  name: ITEM_9A
+  notes: Unused Gen 2 placeholder slot
+- local: 131
+  official: null
+  name: ITEM_9B
+  notes: Unused Gen 2 placeholder slot
+- local: 132
+  official: 156
+  name: SACRED ASH
+- local: 133
+  official: 158
+  name: FLOWER MAIL
+- local: 134
+  official: null
+  name: ITEM_A2
+  notes: Unused Gen 2 placeholder slot
+- local: 135
+  official: 163
+  name: LIGHT BALL
+- local: 136
+  official: 167
+  name: NORMAL BOX
+- local: 137
+  official: 168
+  name: GORGEOUS BOX
+- local: 138
+  official: 169
+  name: SUN STONE
+- local: 139
+  official: 170
+  name: POLKADOT BOW
+- local: 140
+  official: null
+  name: ITEM_AB
+  notes: Unused Gen 2 placeholder slot
+- local: 141
+  official: 172
+  name: UP-GRADE
+- local: 142
+  official: 173
+  name: BERRY
+- local: 143
+  official: 174
+  name: GOLD BERRY
+- local: 144
+  official: null
+  name: ITEM_B0
+  notes: Unused Gen 2 placeholder slot
+- local: 145
+  official: null
+  name: ITEM_B3
+  notes: Unused Gen 2 placeholder slot
+- local: 146
+  official: 180
+  name: BRICK PIECE
+- local: 147
+  official: 181
+  name: SURF MAIL
+- local: 148
+  official: 182
+  name: LITEBLUEMAIL
+- local: 149
+  official: 183
+  name: PORTRAITMAIL
+- local: 150
+  official: 184
+  name: LOVELY MAIL
+- local: 151
+  official: 185
+  name: EON MAIL
+- local: 152
+  official: 186
+  name: MORPH MAIL
+- local: 153
+  official: 187
+  name: BLUESKY MAIL
+- local: 154
+  official: 188
+  name: MUSIC MAIL
+- local: 155
+  official: 189
+  name: MIRAGE MAIL
+- local: 156
+  official: null
+  name: ITEM_BE
+  notes: Unused Gen 2 placeholder slot
+- local: 157
+  official: null
+  name: ITEM_DC
+  notes: Unused Gen 2 placeholder slot
+- local: 158
+  official: null
+  name: ITEM_C3
+  notes: Unused Gen 2 placeholder slot
+- local: 159
+  official: null
+  name: ITEM_FA
+  notes: Unused Gen 2 placeholder slot
+- local: 256
+  official: 7
+  name: BICYCLE
+- local: 257
+  official: 54
+  name: COIN CASE
+- local: 258
+  official: 55
+  name: ITEMFINDER
+- local: 259
+  official: 58
+  name: OLD ROD
+- local: 260
+  official: 59
+  name: GOOD ROD
+- local: 261
+  official: 61
+  name: SUPER ROD
+- local: 262
+  official: 66
+  name: RED SCALE
+- local: 263
+  official: 67
+  name: SECRETPOTION
+- local: 264
+  official: 68
+  name: S.S.TICKET
+- local: 265
+  official: 69
+  name: MYSTERY EGG
+- local: 266
+  official: 70
+  name: CLEAR BELL
+- local: 267
+  official: 71
+  name: SILVER WING
+- local: 268
+  official: 115
+  name: GS BALL
+- local: 269
+  official: 116
+  name: BLUE CARD
+- local: 270
+  official: 127
+  name: CARD KEY
+- local: 271
+  official: 128
+  name: MACHINE PART
+- local: 272
+  official: 129
+  name: EGG TICKET
+- local: 273
+  official: 130
+  name: LOST ITEM
+- local: 274
+  official: 133
+  name: BASEMENT KEY
+- local: 275
+  official: 134
+  name: PASS
+- local: 276
+  official: 175
+  name: SQUIRTBOTTLE
+- local: 277
+  official: 178
+  name: RAINBOW WING
+- local: 512
+  official: 1
+  name: MASTER BALL
+- local: 513
+  official: 2
+  name: ULTRA BALL
+- local: 514
+  official: 4
+  name: GREAT BALL
+- local: 515
+  official: 5
+  name: Poké Ball
+- local: 516
+  official: 157
+  name: HEAVY BALL
+- local: 517
+  official: 159
+  name: LEVEL BALL
+- local: 518
+  official: 160
+  name: LURE BALL
+- local: 519
+  official: 161
+  name: FAST BALL
+- local: 520
+  official: 164
+  name: FRIEND BALL
+- local: 521
+  official: 165
+  name: MOON BALL
+- local: 522
+  official: 166
+  name: LOVE BALL
+- local: 523
+  official: 177
+  name: PARK BALL
+- local: 768
+  official: 191
+  name: TM01
+  notes: TM01 (DYNAMICPUNCH)
+- local: 769
+  official: 192
+  name: TM02
+  notes: TM02 (HEADBUTT)
+- local: 770
+  official: 193
+  name: TM03
+  notes: TM03 (CURSE)
+- local: 771
+  official: 194
+  name: TM04
+  notes: TM04 (ROLLOUT)
+- local: 772
+  official: 196
+  name: TM05
+  notes: TM05 (ROAR)
+- local: 773
+  official: 197
+  name: TM06
+  notes: TM06 (TOXIC)
+- local: 774
+  official: 198
+  name: TM07
+  notes: TM07 (ZAP_CANNON)
+- local: 775
+  official: 199
+  name: TM08
+  notes: TM08 (ROCK_SMASH)
+- local: 776
+  official: 200
+  name: TM09
+  notes: TM09 (PSYCH_UP)
+- local: 777
+  official: 201
+  name: TM10
+  notes: TM10 (HIDDEN_POWER)
+- local: 778
+  official: 202
+  name: TM11
+  notes: TM11 (SUNNY_DAY)
+- local: 779
+  official: 203
+  name: TM12
+  notes: TM12 (SWEET_SCENT)
+- local: 780
+  official: 204
+  name: TM13
+  notes: TM13 (SNORE)
+- local: 781
+  official: 205
+  name: TM14
+  notes: TM14 (BLIZZARD)
+- local: 782
+  official: 206
+  name: TM15
+  notes: TM15 (HYPER_BEAM)
+- local: 783
+  official: 207
+  name: TM16
+  notes: TM16 (ICY_WIND)
+- local: 784
+  official: 208
+  name: TM17
+  notes: TM17 (PROTECT)
+- local: 785
+  official: 209
+  name: TM18
+  notes: TM18 (RAIN_DANCE)
+- local: 786
+  official: 210
+  name: TM19
+  notes: TM19 (GIGA_DRAIN)
+- local: 787
+  official: 211
+  name: TM20
+  notes: TM20 (ENDURE)
+- local: 788
+  official: 212
+  name: TM21
+  notes: TM21 (FRUSTRATION)
+- local: 789
+  official: 213
+  name: TM22
+  notes: TM22 (SOLARBEAM)
+- local: 790
+  official: 214
+  name: TM23
+  notes: TM23 (IRON_TAIL)
+- local: 791
+  official: 215
+  name: TM24
+  notes: TM24 (DRAGONBREATH)
+- local: 792
+  official: 216
+  name: TM25
+  notes: TM25 (THUNDER)
+- local: 793
+  official: 217
+  name: TM26
+  notes: TM26 (EARTHQUAKE)
+- local: 794
+  official: 218
+  name: TM27
+  notes: TM27 (RETURN)
+- local: 795
+  official: 219
+  name: TM28
+  notes: TM28 (DIG)
+- local: 796
+  official: 221
+  name: TM29
+  notes: TM29 (PSYCHIC_M)
+- local: 797
+  official: 222
+  name: TM30
+  notes: TM30 (SHADOW_BALL)
+- local: 798
+  official: 223
+  name: TM31
+  notes: TM31 (MUD_SLAP)
+- local: 799
+  official: 224
+  name: TM32
+  notes: TM32 (DOUBLE_TEAM)
+- local: 800
+  official: 225
+  name: TM33
+  notes: TM33 (ICE_PUNCH)
+- local: 801
+  official: 226
+  name: TM34
+  notes: TM34 (SWAGGER)
+- local: 802
+  official: 227
+  name: TM35
+  notes: TM35 (SLEEP_TALK)
+- local: 803
+  official: 228
+  name: TM36
+  notes: TM36 (SLUDGE_BOMB)
+- local: 804
+  official: 229
+  name: TM37
+  notes: TM37 (SANDSTORM)
+- local: 805
+  official: 230
+  name: TM38
+  notes: TM38 (FIRE_BLAST)
+- local: 806
+  official: 231
+  name: TM39
+  notes: TM39 (SWIFT)
+- local: 807
+  official: 232
+  name: TM40
+  notes: TM40 (DEFENSE_CURL)
+- local: 808
+  official: 233
+  name: TM41
+  notes: TM41 (THUNDERPUNCH)
+- local: 809
+  official: 234
+  name: TM42
+  notes: TM42 (DREAM_EATER)
+- local: 810
+  official: 235
+  name: TM43
+  notes: TM43 (DETECT)
+- local: 811
+  official: 236
+  name: TM44
+  notes: TM44 (REST)
+- local: 812
+  official: 237
+  name: TM45
+  notes: TM45 (ATTRACT)
+- local: 813
+  official: 238
+  name: TM46
+  notes: TM46 (THIEF)
+- local: 814
+  official: 239
+  name: TM47
+  notes: TM47 (STEEL_WING)
+- local: 815
+  official: 240
+  name: TM48
+  notes: TM48 (FIRE_PUNCH)
+- local: 816
+  official: 241
+  name: TM49
+  notes: TM49 (FURY_CUTTER)
+- local: 817
+  official: 242
+  name: TM50
+  notes: TM50 (NIGHTMARE)
+- local: 818
+  official: 243
+  name: HM01
+  notes: HM01 (CUT)
+- local: 819
+  official: 244
+  name: HM02
+  notes: HM02 (FLY)
+- local: 820
+  official: 245
+  name: HM03
+  notes: HM03 (SURF)
+- local: 821
+  official: 246
+  name: HM04
+  notes: HM04 (STRENGTH)
+- local: 822
+  official: 247
+  name: HM05
+  notes: HM05 (FLASH)
+- local: 823
+  official: 248
+  name: HM06
+  notes: HM06 (WHIRLPOOL)
+- local: 824
+  official: 249
+  name: HM07
+  notes: HM07 (WATERFALL)
+fallback: error

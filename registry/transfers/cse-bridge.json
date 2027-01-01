@@ -1,0 +1,116 @@
+{
+  "$schema": "../../schemas/transfer-mechanism-v1.json",
+  "schema_version": 1,
+  "mechanism_id": "cse-bridge",
+  "category": "unofficial",
+  "scope": "route-specific",
+  "medium": "software",
+  "license": "MIT",
+  "name": {
+    "en": "CrystalShireEngine & LBC Record Converter"
+  },
+  "short_label": {
+    "en": "CSE / LBC Bridge"
+  },
+  "summary": {
+    "en": "Offline software converter bridging 51-byte CrystalShireEngine (cse-newbox) and Aaron's Low Budget Crystal (lbc) newbox records with Generation 2 (.pk2) and Generation 3 (.pk3)."
+  },
+  "description": [
+    "CrystalShireEngine (CSE) extends Pokémon Crystal with 16-bit species and item indexes, 14-bit move indexes, 6-stat EVs, and a 51-byte Newbox savemon_struct protected by the ChecksumBufferMon MSB-packed 16-bit checksum. Aaron's Low Budget Crystal (LBC, LevelScaling branch) further extends the same 51-byte envelope by packing ability slot, Hidden Power type, shiny flag, stored gender, nature, caught ball, custom color, alpha flags, 8-bit landmarks, and SAVEMON_FORMAT_MASK migration bits (0xC0 in byte 0x20).",
+    "Using the declared format-mapping-v2 specs paired with cse-core / cse-items (for cse-newbox) or lbc-dex / aarons-low-budget-crystal (for lbc), an offline converter unpacks or repacks split multi-byte IDs, translates newbag pocket-aligned item IDs, converts 6-stat EVs (directly preserved across pk3), reconciles Gen 2 DVs and Gen 3 PID/IVs, and recomputes ChecksumBufferMon when writing cse-newbox or lbc."
+  ],
+  "requirements": [
+    "Extracted 51-byte cse-newbox or lbc pokedb record, or decoded .pk2 (32/48/73 B) / .pk3 (80/100 B) record",
+    "Matching dex and item catalog (cse-core + cse-items for cse-newbox; lbc-dex + aarons-low-budget-crystal for lbc)"
+  ],
+  "limitations": [
+    "Unofficial offline conversion; crossing between CSE/LBC and vanilla Gen 2/Gen 3 is lossy for mechanics absent from the target game.",
+    "Stock cse-newbox supports Gen 1–2 species/moves (1–251); LBC expands to 525 species, of which 251 map to vanilla Crystal (.pk2) and 375 map to vanilla Emerald (.pk3), while Gen 4–9, regional, beta, and Mega/boss species refuse.",
+    "LBC replaces Pokérus (0x1C) with MON_FLAGS (is_alpha) and requires SAVEMON_FORMAT_MASK (0xC0) in bits 7–6 of byte 0x20."
+  ],
+  "evidence": "https://github.com/fellowship-of-the-roms/CrystalShireEngine/blob/5eab7a8029b4cfc36f209be1a4a9c8765ad57d8b/engine/pc/bills_pc.asm",
+  "revision": 1,
+  "status": "draft",
+  "routes": [
+    {
+      "source_format": "cse-newbox",
+      "target_format": "cse-newbox",
+      "lossy": false,
+      "format_mapping": null,
+      "note": "Lossless exchange between CrystalShireEngine builds sharing the 51-byte savemon_struct and 16-bit catalogs (upstream core and aaronjeter main)."
+    },
+    {
+      "source_format": "cse-newbox",
+      "target_format": "pk2",
+      "lossy": true,
+      "format_mapping": "cse-newbox--pk2",
+      "note": "Unpacks 16-bit species/items, 14-bit moves, 6-stat EVs (scaled to Stat Exp), and 7-bit checksummed names to vanilla Crystal (.pk2)."
+    },
+    {
+      "source_format": "pk2",
+      "target_format": "cse-newbox",
+      "lossy": true,
+      "format_mapping": "pk2--cse-newbox",
+      "note": "Widens vanilla Crystal (.pk2) into 51-byte cse-newbox with 16-bit newbag item lookup, 6-stat EV conversion, and ChecksumBufferMon."
+    },
+    {
+      "source_format": "cse-newbox",
+      "target_format": "pk3",
+      "lossy": true,
+      "format_mapping": "cse-newbox--pk3",
+      "note": "Converts 51-byte cse-newbox (preserving 6-stat EVs directly) into Gen 3 (.pk3) with synthesized PID/SID and Gen 3 headers."
+    },
+    {
+      "source_format": "pk3",
+      "target_format": "cse-newbox",
+      "lossy": true,
+      "format_mapping": "pk3--cse-newbox",
+      "note": "Converts Gen 1–2 compatible Gen 3 (.pk3) records into 51-byte cse-newbox, preserving 6-stat EVs and collapsing IVs to Gen 2 DVs."
+    },
+    {
+      "source_format": "lbc",
+      "target_format": "lbc",
+      "lossy": false,
+      "format_mapping": null,
+      "note": "Lossless exchange between Aaron's Low Budget Crystal (LevelScaling) builds sharing the 51-byte lbc savemon_struct."
+    },
+    {
+      "source_format": "lbc",
+      "target_format": "pk2",
+      "lossy": true,
+      "format_mapping": "lbc--pk2",
+      "note": "Converts Gen 1–2 compatible 51-byte lbc records to vanilla Crystal (.pk2); drops nature, ability slot, ball, color, and alpha flags."
+    },
+    {
+      "source_format": "pk2",
+      "target_format": "lbc",
+      "lossy": true,
+      "format_mapping": "pk2--lbc",
+      "note": "Converts vanilla Crystal (.pk2) to 51-byte lbc with SAVEMON_FORMAT_MASK (0xC0), DV-derived shiny flag, and ChecksumBufferMon."
+    },
+    {
+      "source_format": "lbc",
+      "target_format": "pk3",
+      "lossy": true,
+      "format_mapping": "lbc--pk3",
+      "note": "Converts Gen 1–3 compatible 51-byte lbc records (375 species) to Gen 3 (.pk3), preserving 6-stat EVs, nature, shiny, gender, ability slot, and ball."
+    },
+    {
+      "source_format": "pk3",
+      "target_format": "lbc",
+      "lossy": true,
+      "format_mapping": "pk3--lbc",
+      "note": "Converts lbc-dex-compatible Gen 3 (.pk3) records to 51-byte lbc, preserving 6-stat EVs, nature, shiny, gender, ability slot, and ball."
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub · CrystalShireEngine (upstream)",
+      "url": "https://github.com/fellowship-of-the-roms/CrystalShireEngine"
+    },
+    {
+      "label": "GitHub · Aaron's Low Budget Crystal (LevelScaling)",
+      "url": "https://github.com/aaronjeter/CrystalShireEngine/tree/LevelScaling"
+    }
+  ]
+}

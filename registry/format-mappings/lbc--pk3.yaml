@@ -1,0 +1,180 @@
+$schema: ../../schemas/format-mapping-v2.json
+schema_version: 2
+id: lbc--pk3
+from: lbc
+to: pk3
+from_version: '1'
+to_version: '1'
+revision: 1
+status: draft
+evidence: https://github.com/aaronjeter/CrystalShireEngine/blob/34171f5456ede474473e7d2e14cb227dec828a5c/constants/pokemon_data_constants.asm
+description:
+  en: Partial structural and encoding conversion from Aaron's Low Budget Crystal 51-byte newbox record (lbc v1) to Generation 3 (.pk3 v1) for Gen 1-3 compatible species.
+fields:
+  - from: species
+    to: growth.species
+    transform: catalog-14bit-lbc-species-to-pk3
+    mode: catalog
+    catalog: species_forms
+    lossy: true
+    notes: Mask SAVEMON_FORMAT_MASK (0xC0) from 0x20 and translate 14-bit species via lbc-dex; Gen 1-3 base species (375 entries) map to Gen 3 internal species IDs, while Gen 4-9, regional, beta, and Mega/boss species refuse.
+  - from: held_item
+    to: growth.held_item
+    transform: catalog-16bit-newbag-item-to-pk3
+    mode: catalog
+    catalog: items
+    lossy: true
+    notes: Translate 16-bit newbag held item to Gen 3 item ID; Gen 2/LBC-only items drop or replace per policy and non-holdable items refuse.
+  - from:
+      - move_1
+      - move_2
+      - move_3
+      - move_4
+    to: attacks.moves
+    transform: catalog-14bit-moves-to-pk3
+    mode: catalog
+    catalog: moves
+    lossy: true
+    notes: Reassemble four 14-bit move IDs and translate Gen 1-3 moves to little-endian Gen 3 move IDs; post-Gen 3 moves drop or refuse.
+  - from: ot_id
+    to: trainer_id
+    transform: endian-swap-u16
+    mode: direct
+    lossy: false
+    notes: Convert 16-bit big-endian OT ID to 16-bit little-endian Trainer ID.
+  - from: experience
+    to: growth.experience
+    transform: widen-u23-be-to-u32-le
+    mode: direct
+    lossy: false
+    notes: Zero-extend 23-bit big-endian experience (excluding is_egg bit 7 of 0x08) to 32-bit little-endian experience.
+  - from: evs
+    to: training.evs
+    transform: copy-6-stat-evs
+    mode: direct
+    lossy: false
+    notes: Copy all six 1-byte EVs directly (identical HP, Atk, Def, Spe, SpA, SpD order and 252/510 caps).
+  - from: dvs_raw
+    to: misc.ivs
+    transform: dv-to-iv-scale
+    mode: convert
+    lossy: true
+    notes: Scale 4-bit Gen 2 DVs (splitting Special and deriving HP DV) to 5-bit Gen 3 IVs.
+  - from:
+      - pp_up_1
+      - pp_up_2
+      - pp_up_3
+      - pp_up_4
+    to:
+      - growth.pp_ups
+      - attacks.pp
+    transform: pack-pp-ups-and-recalculate-pp
+    mode: convert
+    lossy: false
+    notes: Pack four 2-bit PP Ups into growth.pp_ups and initialize attacks.pp to each destination move's max PP.
+  - from: friendship
+    to: growth.friendship
+    transform: copy-byte
+    mode: direct
+    lossy: false
+    notes: Copy friendship byte directly.
+  - from: is_egg
+    to:
+      - flags.egg
+      - misc.ivs.is_egg
+    transform: copy-egg-flag
+    mode: direct
+    lossy: false
+    notes: Copy bit 7 of byte 0x08 into Gen 3 header egg flag and IV-word egg bit.
+  - from:
+      - ability_slot
+      - nature
+      - shiny
+      - gender_set
+      - female
+      - dvs_raw
+      - species
+      - ot_id
+    to:
+      - pid
+      - secret_id
+      - misc.ivs.ability_slot
+    transform: synthesize-pid-sid-preserve-lbc-traits
+    mode: derive
+    lossy: true
+    notes: Synthesize 32-bit PID and 16-bit Secret ID preserving LBC's explicit nature (0x12 bits 7-3), shiny flag (0x11 bit 7), stored/DV gender, Unown letter, and non-hidden ability slot (hidden ability slot 2 collapses or refuses).
+  - from:
+      - caught_level
+      - caught_ot_gender
+      - caught_location
+      - caught_ball
+    to:
+      - misc.met_location
+      - misc.origins
+    transform: map-lbc-encounter-and-ball-to-pk3
+    mode: catalog
+    catalog: balls
+    lossy: true
+    notes: Map caught_level (7-bit), caught_ot_gender (1-bit), caught_ball (1-based ball pocket index -> Gen 3 ball ID; Apricorn balls fallback to Poké Ball), and 8-bit caught_location to Gen 3 origin metadata; synthesize origin game.
+  - from:
+      - nickname
+      - trainer_name
+    to:
+      - nickname
+      - trainer_name
+    transform: decode-7bit-gsc-names-to-pk3
+    mode: convert
+    lossy: true
+    notes: Strip ChecksumBufferMon MSBs, restore 7-bit GSC characters (0xC6/0xC7/0xC8), and transcode to Gen 3 10-byte nickname and 7-byte OT name.
+  - from: level
+    to:
+      - status
+      - level
+      - mail_index
+      - hp
+      - max_hp
+      - attack
+      - defense
+      - speed
+      - sp_attack
+      - sp_defense
+    transform: copy-level-recompute-pk3-party-stats
+    mode: derive
+    lossy: true
+    notes: Recompute Gen 3 party tail for 100-byte party .pk3 or omit for 80-byte stored .pk3.
+  - from: []
+    to:
+      - language
+      - flags.has_species
+      - markings
+      - checksum
+      - reserved
+      - growth.unused
+      - training.contest
+      - misc.pokerus
+      - misc.ribbons
+    transform: synthesize-pk3-headers-and-checksum
+    mode: synthesize
+    lossy: false
+    notes: Initialize Gen 3-only metadata (language, has_species, markings, contest stats, zero Pokérus, ribbons) and compute the 16-bit substructure checksum.
+  - from:
+      - hidden_power_type
+      - favorite
+      - caught_time
+      - mon_color
+      - color_invert
+      - is_alpha
+      - shiny_format_flag
+      - flags_format_flag
+    to: []
+    transform: drop-lbc-only-fields
+    mode: drop
+    lossy: true
+    notes: Drop LBC-only fields (Hidden Power override, favorite follower flag, caught time-of-day, custom color palette/invert, alpha flag, and format migration flags).
+defaults:
+  - field: misc.pokerus
+    value: 0
+    notes: LBC replaces byte 0x1C with MON_FLAGS; Pokérus defaults to 0.
+  - field: checksum
+    transform: synthesize-pk3-headers-and-checksum
+    notes: 16-bit sum of decoded 16-bit words across the 48-byte substructure block.

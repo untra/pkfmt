@@ -1,0 +1,152 @@
+$schema: ../../schemas/format-mapping-v2.json
+schema_version: 2
+id: pk3--cse-newbox
+from: pk3
+to: cse-newbox
+from_version: '1'
+to_version: '1'
+revision: 1
+status: draft
+evidence: https://github.com/fellowship-of-the-roms/CrystalShireEngine/blob/5eab7a8029b4cfc36f209be1a4a9c8765ad57d8b/engine/pc/bills_pc.asm
+description:
+  en: Partial structural and encoding conversion from Generation 3 (.pk3 v1) to CrystalShireEngine 51-byte newbox pokedb record (cse-newbox v1) for Gen 1–2 compatible species and moves.
+fields:
+  - from: growth.species
+    to:
+      - species_low
+      - species_high
+    transform: catalog-pk3-species-to-16bit-cse
+    mode: catalog
+    catalog: species_forms
+    lossy: true
+    notes: Translate Gen 1–2 species (1–251) into 16-bit cse-core species split across 0x00 (low) and 0x20 (high); Gen 3 species (252+) refuse on core/main.
+  - from: growth.held_item
+    to:
+      - item_low
+      - item_high
+    transform: catalog-pk3-item-to-16bit-newbag
+    mode: catalog
+    catalog: items
+    lossy: true
+    notes: Translate Gen 3 held item to 16-bit cse-items newbag index split across 0x01 (low) and 0x21 (high); Gen 3-only items drop or refuse.
+  - from: attacks.moves
+    to:
+      - moves_low
+      - moves_high_and_pp_ups
+    transform: catalog-pk3-moves-to-14bit-cse
+    mode: catalog
+    catalog: moves
+    lossy: true
+    notes: Translate Gen 1–2 move IDs (1–251) into 14-bit move indexes across 0x02–0x05 (low) and bits 5–0 of 0x17–0x1A (high); Gen 3-only moves drop or refuse.
+  - from: trainer_id
+    to: ot_id
+    transform: endian-swap-u16
+    mode: direct
+    lossy: false
+    notes: Convert 16-bit little-endian Trainer ID to 16-bit big-endian OT ID.
+  - from:
+      - growth.experience
+      - flags.egg
+    to: exp_and_egg_raw
+    transform: narrow-u32-le-exp-and-pack-egg-bit
+    mode: convert
+    lossy: false
+    notes: Narrow 32-bit little-endian experience to 23-bit big-endian experience and pack flags.egg into bit 7 of byte 0x08.
+  - from: training.evs
+    to: evs
+    transform: copy-6-stat-evs
+    mode: direct
+    lossy: false
+    notes: Copy all six 1-byte EVs directly (identical HP, Atk, Def, Spe, SpA, SpD order).
+  - from:
+      - misc.ivs
+      - pid
+      - trainer_id
+      - secret_id
+    to: dvs_raw
+    transform: collapse-5bit-ivs-to-gen2-dvs
+    mode: convert
+    lossy: true
+    notes: Collapse 5-bit 6-stat Gen 3 IVs into 4-bit 4-stat Gen 2 DVs (merging SpA/SpD into Special, deriving HP DV from LSBs), optionally constraining DVs to preserve shiny status, gender, or Unown letter.
+  - from: growth.pp_ups
+    to: moves_high_and_pp_ups
+    transform: pack-pp-ups-into-move-high-bytes
+    mode: convert
+    lossy: false
+    notes: Write each move's 2-bit PP Up count into bits 7–6 of 0x17–0x1A (current PP is recalculated on withdrawal).
+  - from:
+      - growth.friendship
+      - misc.pokerus
+    to:
+      - friendship
+      - pokerus
+    transform: copy-bytes
+    mode: direct
+    lossy: false
+    notes: Copy friendship and Pokérus status bytes directly.
+  - from:
+      - misc.met_location
+      - misc.origins
+    to:
+      - caught_time_and_level
+      - caught_gender_and_location
+    transform: map-pk3-origin-to-crystal-caught-data
+    mode: catalog
+    catalog: locations
+    lossy: true
+    notes: Map met level (clamped to 6-bit 0–63), OT gender (bit 7 of 0x1E), and fallback Crystal landmark (0x00/0x7F); Gen 3 Poké Ball and origin game are dropped and caught time defaults to 0.
+  - from: level
+    to: level
+    transform: copy-or-derive-level
+    mode: derive
+    lossy: false
+    notes: Copy party level from 100-byte .pk3 or derive level from growth.experience and species growth rate for 80-byte stored .pk3.
+  - from:
+      - nickname
+      - trainer_name
+    to:
+      - nickname
+      - trainer_name
+    transform: transcode-pk3-names-to-7bit-gsc-and-checksum
+    mode: convert
+    lossy: true
+    notes: Transcode Gen 3 10-byte nickname and 7-byte OT name into 7-bit modified GSC (0xC6/0xC7/0xC8) and pack the 16-bit ChecksumBufferMon sum into MSBs of 0x22–0x31 with byte 0x32 MSB equal to 0.
+  - from: []
+    to: padding
+    transform: zero-fill-savemon-padding
+    mode: synthesize
+    lossy: false
+    notes: Zero-fill the 4 unused padding bytes at 0x11–0x14.
+  - from:
+      - pid
+      - secret_id
+      - language
+      - flags.bad_egg
+      - flags.has_species
+      - flags.box_rs_block
+      - markings
+      - checksum
+      - reserved
+      - growth.unused
+      - attacks.pp
+      - training.contest
+      - misc.ribbons
+      - misc.ivs.ability_slot
+      - status
+      - mail_index
+      - hp
+      - max_hp
+      - attack
+      - defense
+      - speed
+      - sp_attack
+      - sp_defense
+    to: []
+    transform: drop-pk3-only-fields
+    mode: drop
+    lossy: true
+    notes: Drop Gen 3-only metadata (PID/nature, SID, abilities, language, markings, contest stats, ribbons, checksum, party tail) unsupported by cse-newbox.
+defaults:
+  - field: padding
+    value: [0, 0, 0, 0]
+    notes: Four unused padding bytes preserving party_struct DV offset.

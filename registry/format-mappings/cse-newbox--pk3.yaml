@@ -1,0 +1,167 @@
+$schema: ../../schemas/format-mapping-v2.json
+schema_version: 2
+id: cse-newbox--pk3
+from: cse-newbox
+to: pk3
+from_version: '1'
+to_version: '1'
+revision: 1
+status: draft
+evidence: https://github.com/fellowship-of-the-roms/CrystalShireEngine/blob/5eab7a8029b4cfc36f209be1a4a9c8765ad57d8b/engine/pc/bills_pc.asm
+description:
+  en: Structural and encoding conversion from CrystalShireEngine 51-byte newbox pokedb record (cse-newbox v1) to Generation 3 (.pk3 v1).
+fields:
+  - from: species
+    to: growth.species
+    transform: catalog-16bit-species-to-pk3
+    mode: catalog
+    catalog: species_forms
+    lossy: false
+    notes: Reassemble 16-bit cse-core species (1–251) and write little-endian Gen 3 species ID.
+  - from: held_item
+    to: growth.held_item
+    transform: catalog-16bit-newbag-item-to-pk3
+    mode: catalog
+    catalog: items
+    lossy: true
+    notes: Resolve 16-bit newbag item via cse-items and translate to Gen 3 item ID; Gen 2-only items drop or replace per policy and non-holdable items refuse.
+  - from:
+      - move_1
+      - move_2
+      - move_3
+      - move_4
+    to: attacks.moves
+    transform: catalog-14bit-moves-to-pk3
+    mode: catalog
+    catalog: moves
+    lossy: true
+    notes: Reassemble four 14-bit move IDs (1–251) and write little-endian Gen 3 move IDs.
+  - from: ot_id
+    to: trainer_id
+    transform: endian-swap-u16
+    mode: direct
+    lossy: false
+    notes: Convert 16-bit big-endian OT ID to 16-bit little-endian Trainer ID.
+  - from: experience
+    to: growth.experience
+    transform: widen-u23-be-to-u32-le
+    mode: direct
+    lossy: false
+    notes: Zero-extend 23-bit big-endian experience (excluding is_egg bit 7 of 0x08) to 32-bit little-endian experience.
+  - from: evs
+    to: training.evs
+    transform: copy-6-stat-evs
+    mode: direct
+    lossy: false
+    notes: Copy all six 1-byte EVs directly (identical HP, Atk, Def, Spe, SpA, SpD order and 252/510 caps).
+  - from: dvs_raw
+    to: misc.ivs
+    transform: dv-to-iv-scale
+    mode: convert
+    lossy: true
+    notes: Scale 4-bit Gen 2 DVs (splitting Special and deriving HP DV) to 5-bit Gen 3 IVs (2 * DV + 1 or encounter-constrained approximation).
+  - from:
+      - pp_up_1
+      - pp_up_2
+      - pp_up_3
+      - pp_up_4
+    to:
+      - growth.pp_ups
+      - attacks.pp
+    transform: pack-pp-ups-and-recalculate-pp
+    mode: convert
+    lossy: false
+    notes: Pack four 2-bit PP Ups into growth.pp_ups and initialize attacks.pp to each destination move's max PP.
+  - from:
+      - friendship
+      - pokerus
+    to:
+      - growth.friendship
+      - misc.pokerus
+    transform: copy-bytes
+    mode: direct
+    lossy: false
+    notes: Copy friendship and Pokérus status bytes directly (nibble order matches).
+  - from: is_egg
+    to:
+      - flags.egg
+      - misc.ivs.is_egg
+    transform: copy-egg-flag
+    mode: direct
+    lossy: false
+    notes: Copy bit 7 of byte 0x08 into Gen 3 header egg flag and IV-word egg bit.
+  - from:
+      - caught_time_and_level
+      - caught_gender_and_location
+    to:
+      - misc.met_location
+      - misc.origins
+    transform: map-crystal-encounter-to-pk3
+    mode: derive
+    lossy: true
+    notes: Map caught level, OT gender, and Crystal landmark to Gen 3 met metadata; drop Gen 2 time-of-day and synthesize origin game and Poké Ball.
+  - from:
+      - nickname
+      - trainer_name
+    to:
+      - nickname
+      - trainer_name
+    transform: decode-7bit-gsc-names-to-pk3
+    mode: convert
+    lossy: true
+    notes: Strip ChecksumBufferMon MSBs, restore 7-bit GSC characters (0xC6/0xC7/0xC8), and transcode to Gen 3 10-byte nickname and 7-byte OT name.
+  - from:
+      - dvs_raw
+      - species
+      - ot_id
+    to:
+      - pid
+      - secret_id
+    transform: synthesize-pid-sid-preserve-gen2-traits
+    mode: derive
+    lossy: false
+    notes: Synthesize 32-bit PID and 16-bit Secret ID preserving DV-derived gender, shininess, and Unown letter.
+  - from: level
+    to:
+      - status
+      - level
+      - mail_index
+      - hp
+      - max_hp
+      - attack
+      - defense
+      - speed
+      - sp_attack
+      - sp_defense
+    transform: copy-level-recompute-pk3-party-stats
+    mode: derive
+    lossy: true
+    notes: Recompute Gen 3 party tail for 100-byte party .pk3 or omit for 80-byte stored .pk3.
+  - from: []
+    to:
+      - language
+      - flags.has_species
+      - markings
+      - checksum
+      - reserved
+      - growth.unused
+      - training.contest
+      - misc.ribbons
+      - misc.ivs.ability_slot
+    transform: synthesize-pk3-headers-and-checksum
+    mode: synthesize
+    lossy: false
+    notes: Initialize Gen 3-only metadata (language, has_species flag, markings, contest stats, ribbons, ability slot) and compute the 16-bit substructure checksum.
+  - from: padding
+    to: []
+    transform: drop-savemon-padding
+    mode: drop
+    lossy: false
+    notes: Drop the 4 unused padding bytes at 0x11–0x14.
+defaults:
+  - field: misc.ivs.ability_slot
+    transform: derive-ability-slot-from-pid
+    notes: Synthesized from PID & 1; CSE core has no abilities.
+  - field: checksum
+    transform: synthesize-pk3-headers-and-checksum
+    notes: 16-bit sum of decoded 16-bit words across the 48-byte substructure block.
