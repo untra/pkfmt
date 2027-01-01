@@ -65,12 +65,24 @@ def example_bytes(doc, variant, size):
     return bytes(data)
 
 
-def _walk_ksy_type(spec, root_type_name=None):
+def _load_imports(spec, ksy_dir):
+    imported = {}
+    for imp in (spec.get('meta') or {}).get('imports') or []:
+        rel = imp if imp.endswith('.ksy') else imp + '.ksy'
+        imp_path = (ksy_dir / rel).resolve()
+        imp_spec = yaml.safe_load(imp_path.read_text())
+        imp_id = (imp_spec.get('meta') or {}).get('id') or imp_path.stem
+        imported[imp_id] = imp_spec
+    return imported
+
+
+def _walk_ksy_type(spec, root_type_name=None, ksy_dir=None):
     """Walk a KSY spec or named type and return flattened byte-level fields and bitfields."""
     root_types = spec.get('types') or {}
     meta = spec.get('meta') or {}
     default_endian = meta.get('endian', 'le')
     default_bit_endian = meta.get('bit-endian', 'be')
+    imported_specs = _load_imports(spec, ksy_dir) if ksy_dir else {}
 
     target = root_types[root_type_name] if root_type_name else spec
     byte_fields = []
@@ -165,11 +177,24 @@ def _walk_ksy_type(spec, root_type_name=None):
                 cursor += total_bytes * 8
             elif isinstance(raw_type, str):
                 nested_name = raw_type.split('(', 1)[0]
-                nested = lookup(nested_name, local_scopes)
-                if nested is None:
-                    raise ValueError(f'Unknown KSY type {raw_type!r} in {full_id}')
+                nested_scopes = local_scopes
+                nested_endian = endian
+                nested_bit_order = bit_order
+                if '::' in nested_name:
+                    mod_name, type_name = nested_name.split('::', 1)
+                    imp_spec = imported_specs.get(mod_name)
+                    if imp_spec is None or type_name not in (imp_spec.get('types') or {}):
+                        raise ValueError(f'Unknown imported KSY type {raw_type!r} in {full_id}')
+                    nested = imp_spec['types'][type_name]
+                    nested_scopes = [imp_spec.get('types')]
+                    nested_endian = (imp_spec.get('meta') or {}).get('endian', endian)
+                    nested_bit_order = (imp_spec.get('meta') or {}).get('bit-endian', bit_order)
+                else:
+                    nested = lookup(nested_name, local_scopes)
+                    if nested is None:
+                        raise ValueError(f'Unknown KSY type {raw_type!r} in {full_id}')
                 if count == 1:
-                    sub_bits = walk(nested, full_id, start_bit + cursor, local_scopes, endian, bit_order)
+                    sub_bits = walk(nested, full_id, start_bit + cursor, nested_scopes, nested_endian, nested_bit_order)
                     # If the nested type only emitted bitfields (e.g. iv_data, header_flags), add a summary byte field
                     sub_bytes = math.ceil(sub_bits / 8)
                     if not any(f['offset'] >= abs_byte and f['offset'] < abs_byte + sub_bytes for f in byte_fields):
@@ -179,26 +204,31 @@ def _walk_ksy_type(spec, root_type_name=None):
                             size=sub_bytes,
                             display=nested_name,
                             label=doc,
-                            endian=endian,
+                            endian=nested_endian,
                         ))
                     cursor += sub_bytes * 8
                 else:
-                    # Repeated nested struct (e.g. move_pp[4]): measure one, emit aggregate byte field + per-item bits
+                    # Repeated nested struct (e.g. move_pp[4] or 6x party_entry): measure one, emit aggregate byte field
                     start_len_bf = len(byte_fields)
-                    sub_bits = walk(nested, f'{full_id}_0', start_bit + cursor, local_scopes, endian, bit_order)
+                    start_len_bits = len(bit_fields)
+                    sub_bits = walk(nested, f'{full_id}_0', start_bit + cursor, nested_scopes, nested_endian, nested_bit_order)
                     sub_bytes = math.ceil(sub_bits / 8)
                     del byte_fields[start_len_bf:]
-                    for c in range(1, count):
-                        b_before = len(byte_fields)
-                        walk(nested, f'{full_id}_{c}', start_bit + cursor + c * sub_bytes * 8, local_scopes, endian, bit_order)
-                        del byte_fields[b_before:]
+                    if '::' in nested_name:
+                        # For large repeated imported structs (e.g. 6x party_mon), keep hex map clean without repeating 6x bit rows
+                        del bit_fields[start_len_bits:]
+                    else:
+                        for c in range(1, count):
+                            b_before = len(byte_fields)
+                            walk(nested, f'{full_id}_{c}', start_bit + cursor + c * sub_bytes * 8, nested_scopes, nested_endian, nested_bit_order)
+                            del byte_fields[b_before:]
                     byte_fields.append(dict(
                         id=full_id,
                         offset=abs_byte,
                         size=sub_bytes * count,
                         display=f'{nested_name}[{count}]',
                         label=doc,
-                        endian=endian,
+                        endian=nested_endian,
                     ))
                     cursor += sub_bytes * count * 8
 
@@ -242,7 +272,8 @@ def _walk_ksy_type(spec, root_type_name=None):
 
 
 def build_variant_view(doc, variant, size, ksy_rel_path, root_type, spec):
-    fields, bit_fields, inst_segments, parsed_size, default_endian = _walk_ksy_type(spec, root_type)
+    ksy_dir = (FORMATS_ROOT.parent / ksy_rel_path).parent
+    fields, bit_fields, inst_segments, parsed_size, default_endian = _walk_ksy_type(spec, root_type, ksy_dir=ksy_dir)
     if parsed_size != size:
         raise ValueError(f'{doc["id"]}:{variant}: KSY parsed size {parsed_size} != manifest size {size}')
 

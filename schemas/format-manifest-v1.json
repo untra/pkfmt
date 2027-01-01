@@ -33,9 +33,19 @@
     "category": {
       "enum": [
         "official",
+        "trade",
         "capture",
         "custom"
       ]
+    },
+    "encompasses": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_-]*$"
+      }
     },
     "generation": {
       "type": "integer",

@@ -15,10 +15,6 @@ status: draft
 codec: newbox-v1
 evidence: https://github.com/Rangi42/polishedcrystal/blob/master/docs/newbox_format.md
 
-changelog:
-  - version: "1"
-    summary: "Native 49-byte (0x31) big-endian Polished Crystal newbox pokedb record (savemon_struct) with 9-bit species, 5-bit form, packed PP Ups, Hyper Training, and 16-bit MSB-packed name checksum."
-
 sizes:
   record: 49
 

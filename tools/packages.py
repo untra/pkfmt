@@ -88,7 +88,8 @@ def normalize_format_package(doc, pkg_dir, manifest_file, root_dir=ROOT):
         if vref.endswith('.ksy'):
             _ensure_within(pkg_dir, vref, f'{fmt_id}.ksy.variants.{vname}')
     for imp in ksy.get('imports', []):
-        _ensure_within(pkg_dir, imp, f'{fmt_id}.ksy.imports')
+        imp_path = imp if imp.endswith('.ksy') else imp + '.ksy'
+        _ensure_within(pkg_dir.parent, (pkg_dir / imp_path).relative_to(pkg_dir.parent) if (pkg_dir / imp_path).resolve().is_relative_to(pkg_dir.parent.resolve()) else imp_path, f'{fmt_id}.ksy.imports')
     for proc in doc.get('processors', []):
         if 'ref' in proc:
             _ensure_within(pkg_dir, proc['ref'], f'{fmt_id}.processors.{proc["id"]}')
@@ -101,10 +102,10 @@ def normalize_format_package(doc, pkg_dir, manifest_file, root_dir=ROOT):
 
     official = doc['official']
     category = doc.get('category') or ('official' if official else 'custom')
-    if official and category != 'official':
+    if official and category not in ('official', 'trade'):
         raise ValueError(f'{fmt_id}: official=true conflicts with category={category!r}')
-    if not official and category == 'official':
-        raise ValueError(f'{fmt_id}: official=false conflicts with category="official"')
+    if not official and category in ('official', 'trade'):
+        raise ValueError(f'{fmt_id}: official=false conflicts with category={category!r}')
 
     sizes = doc['sizes']
     stored = sizes.get('stored', min(sizes.values()))
@@ -152,9 +153,13 @@ def load_format_packages(root=None):
         norm = normalize_format_package(doc, pkg_dir, manifest_file, root_dir=ROOT)
         loaded[norm['id']] = norm
 
-    official = [k for k, v in loaded.items() if v['official']]
+    official = [k for k, v in loaded.items() if v['official'] and v['category'] == 'official']
     if set(official) != set(OFFICIAL_FORMATS):
         raise ValueError(f'official formats must be {OFFICIAL_FORMATS}, got {tuple(sorted(official))}')
+    for fmt_id, doc in loaded.items():
+        for inner in doc.get('encompasses', []):
+            if inner not in loaded:
+                raise ValueError(f'{fmt_id}: unknown encompassed format {inner!r}')
 
     ordered = {k: loaded[k] for k in OFFICIAL_FORMATS if k in loaded}
     for k in sorted(k for k in loaded if k not in ordered):

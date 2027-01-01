@@ -20,11 +20,15 @@ from tools.packages import (
 class PackageTests(unittest.TestCase):
     def test_load_all_packages(self):
         formats = load_format_packages()
-        self.assertTrue({'pk1', 'pk2', 'pk3', 'pk4', 'pk5', 'newbox', 'pk3e', 'pkjl', 'pkpc'} <= set(formats))
-        for fmt_id in ('pk1', 'pk2', 'pk3', 'pk4', 'pk5'):
+        self.assertTrue({'pk1', 'pk2', 'pk3', 'pk4', 'pk5', 'gbc-trade', 'gba-trade', 'ds-gts', 'newbox', 'pk3e', 'pkjl', 'pkpc'} <= set(formats))
+        for fmt_id in ('pk1', 'pk2', 'pk3', 'pk4', 'pk5', 'gbc-trade', 'gba-trade', 'ds-gts'):
             self.assertTrue(formats[fmt_id]['official'])
+        for fmt_id in ('gbc-trade', 'gba-trade', 'ds-gts'):
+            self.assertEqual(formats[fmt_id]['category'], 'trade')
+            self.assertTrue(formats[fmt_id].get('encompasses'))
         for fmt_id in ('newbox', 'pk3e', 'pkjl', 'pkpc'):
             self.assertFalse(formats[fmt_id]['official'])
+            self.assertNotIn('changelog', formats[fmt_id])
 
         mappings = load_format_mappings(formats)
         self.assertIn('pk2--pk3', mappings)

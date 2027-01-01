@@ -162,7 +162,7 @@ class Profiles(unittest.TestCase):
             self.assertEqual((doc['stored'], doc['party']), sizes)
             self.assertTrue(doc['official'])
             self.assertEqual(doc['category'], 'official')
-        self.assertEqual(sorted(INDEX['formats']), sorted((*OFFICIAL_FORMATS, 'newbox', 'pk3e', 'pkjl', 'pkpc')))
+        self.assertEqual(sorted(INDEX['formats']), sorted((*OFFICIAL_FORMATS, 'gbc-trade', 'gba-trade', 'ds-gts', 'newbox', 'pk3e', 'pkjl', 'pkpc')))
         for removed in ('pc', 'pcbox', 'pk2-party-v1'):
             self.assertNotIn(removed, INDEX['formats'])
         newbox = formats['newbox']

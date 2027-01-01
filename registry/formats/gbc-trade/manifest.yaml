@@ -1,0 +1,75 @@
+$schema: ../../../schemas/format-manifest-v1.json
+schema_version: 1
+id: gbc-trade
+name: GBC Link Cable Trade Specification (Gen 2)
+extensions: [.gbctrade]
+official: true
+category: trade
+generation: 2
+console: gbc
+encompasses: [pk2]
+version: "1"
+revision: 1
+status: draft
+codec: gbc-trade-v1
+evidence: https://github.com/pret/pokecrystal/blob/master/engine/link/link.asm
+
+sizes:
+  party_block: 444
+  single_slot: 70
+
+ksy:
+  main: gbc_trade.ksy
+  imports:
+    - ../pk2/pk2.ksy
+  variants:
+    party_block: gbc_trade_party_block
+    single_slot: gbc_trade_single_slot
+
+layout:
+  encrypted: false
+  shuffled: false
+  byte_order: big
+  offset_basis: decoded
+  notes:
+    en: "Official Game Boy Color (Gen 2) Link Cable trade wire payload (wLinkSendParty). Transfers the entire 6-slot party block (444 bytes) encompassing six 48-byte pk2 party records (each wrapping a 32-byte pk2 box mon) plus trainer header and separated 11-byte OT/nickname tables. Over the serial wire, 0xFD preamble bytes synchronize the block and a trailing patch list restores any 0xFE sentinel bytes."
+    es: "Carga oficial de intercambio por cable Link de Game Boy Color (2.ª gen., wLinkSendParty). Transfiere el bloque completo de 6 espacios de equipo (444 bytes) que engloba seis registros pk2 de 48 bytes más la cabecera del entrenador y las tablas separadas de nombres de 11 bytes."
+
+processors:
+  - id: serial_preamble
+    type: gbc_serial_preamble
+    notes: "Strip leading 0xFD synchronization preamble bytes before the 444-byte party block."
+  - id: patch_list
+    type: gbc_patch_list_unescape
+    range: [0x00, 0x1BC]
+    notes: "Apply trailing Gen 2 serial patch list to restore 0xFE bytes replaced with 0xFF on the wire."
+
+table_references:
+  - field: species_list
+    table: species
+
+validation:
+  - expr: "_io.size == 444 or _io.size == 70"
+    description: "Full GBC Link Cable party trade block is 444 bytes; a single extracted trade slot is 70 bytes."
+
+regions:
+  - id: header
+    offset: 0
+    size: 21
+    label: "Trainer & Party Header"
+  - id: party_mons
+    offset: 21
+    size: 288
+    label: "6 × pk2 Party Records (48 B each)"
+  - id: ot_names
+    offset: 309
+    size: 66
+    label: "6 × OT Names (11 B each)"
+  - id: nicknames
+    offset: 375
+    size: 66
+    label: "6 × Nicknames (11 B each)"
+  - id: padding
+    offset: 441
+    size: 3
+    label: "Trailing Padding"

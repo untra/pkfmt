@@ -56,10 +56,18 @@ footer: Référence communautaire indépendante
 credits: Crédits
 theme_credit: 'Thème : css-pokemon-gameboy'
 official_formats: Formats .pkx officiels
+trade_formats: Spécifications officielles d'échange
 capture_formats: Formats de capture
 custom_formats: Formats propres aux ROM hacks
 category_official: Officiel
+category_trade: Échange
 category_capture: Capture
+encompasses: Englobe
+party_block: Bloc d'équipe
+party_with_mail: Équipe + Lettre
+single_slot: Emplacement unique
+gen4: Gén. 4
+gen5: Gén. 5
 category_custom: Personnalisé
 version: Version
 romhack: ROM hack

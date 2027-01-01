@@ -14,7 +14,7 @@ function multiply(a, b) {
   return a * b;
 }
 
-export function layout(schema, root = '') {
+export function layout(schema, root = '', imports = new Map()) {
   let budget = MAX_FIELDS;
   const stack = new Set();
   function walk(type, name, args, start, scopes, endian, bitOrder) {
@@ -53,13 +53,25 @@ export function layout(schema, root = '') {
         width = Number(bits[1]);
         if (!width || width > 64) throw Error(id);
       } else if (field.type && raw !== 'switch' && !['str','strz'].includes(raw)) {
-        const match = /^(\w+)(?:\((.*)\))?$/.exec(raw);
-        const nested = match && lookup(match[1]);
-        if (!nested) throw Error(id);
-        const values = match[2]?.split(',').map(s => /^\d+$/.test(s.trim()) ?
-          integer(Number(s), params) : integer(s.trim(), params)) || [];
-        child = walk(nested, match[1], values, offset, local, endian, bitOrder);
-        width = child.width;
+        const impMatch = /^(\w+)::(\w+)(?:\((.*)\))?$/.exec(raw);
+        if (impMatch) {
+          const impSchema = imports.get(impMatch[1]);
+          const nested = impSchema?.types?.[impMatch[2]];
+          if (!nested) throw Error(id);
+          const values = impMatch[3]?.split(',').map(s => /^\d+$/.test(s.trim()) ?
+            integer(Number(s), params) : integer(s.trim(), params)) || [];
+          child = walk(nested, impMatch[2], values, offset, [impSchema.types],
+            impSchema.meta?.endian ?? endian, impSchema.meta?.['bit-endian'] ?? bitOrder);
+          width = child.width;
+        } else {
+          const match = /^(\w+)(?:\((.*)\))?$/.exec(raw);
+          const nested = match && lookup(match[1]);
+          if (!nested) throw Error(id);
+          const values = match[2]?.split(',').map(s => /^\d+$/.test(s.trim()) ?
+            integer(Number(s), params) : integer(s.trim(), params)) || [];
+          child = walk(nested, match[1], values, offset, local, endian, bitOrder);
+          width = child.width;
+        }
       }
       if (field.size !== undefined) width = multiply(integer(field.size, params), BYTE);
       else if (Array.isArray(field.contents)) width = field.contents.length * BYTE;

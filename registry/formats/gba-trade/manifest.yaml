@@ -1,0 +1,65 @@
+$schema: ../../../schemas/format-manifest-v1.json
+schema_version: 1
+id: gba-trade
+name: GBA Link Cable Trade Specification (Gen 3)
+extensions: [.gbatrade]
+official: true
+category: trade
+generation: 3
+console: gba
+encompasses: [pk3]
+version: "1"
+revision: 1
+status: draft
+codec: gba-trade-v1
+evidence: https://github.com/pret/pokeemerald/blob/master/src/trade.c
+
+sizes:
+  party_block: 600
+  party_with_mail: 816
+
+ksy:
+  main: gba_trade.ksy
+  imports:
+    - ../pk3/pk3.ksy
+  variants:
+    party_block: gba_trade_party_block
+    party_with_mail: gba_trade_with_mail
+
+layout:
+  encrypted: true
+  shuffled: true
+  byte_order: little
+  offset_basis: decoded
+  notes:
+    en: "Official Game Boy Advance (Gen 3) Link Cable trade wire payload (src/trade.c). Transfers the full 6-slot party (600 bytes = 6 × 100-byte pk3 party structs, sent as three 200-byte SendBlock chunks) optionally accompanied by 6 × 36-byte Mail structs (216 bytes, 816 bytes total). Each 100-byte slot encompasses an 80-byte pk3 box mon whose 48-byte payload is XOR-encrypted and shuffled on the wire."
+    es: "Carga oficial de intercambio por cable Link de Game Boy Advance (3.ª gen., src/trade.c). Transfiere el equipo completo de 6 espacios (600 bytes = 6 registros pk3 de 100 bytes en bloques SendBlock de 200 bytes) más 6 estructuras Mail opcionales de 36 bytes (816 bytes en total)."
+
+processors:
+  - id: reassemble
+    type: gba_sendblock_reassemble
+    notes: "Reassemble three 200-byte SendBlock link transfers into the 600-byte gPlayerParty buffer."
+  - id: decrypt_slots
+    type: gen3_xor_shuffle
+    depends_on: [pid, trainer_id, secret_id]
+    notes: "For each of the 6 pk3 slots, XOR-decrypt and unshuffle the 48-byte substruct payload."
+  - id: checksum_slots
+    type: sum16_mod_65536
+    validate: true
+    notes: "Verify the 16-bit word-sum checksum of each decoded pk3 slot."
+
+table_references: []
+
+validation:
+  - expr: "_io.size == 600 or _io.size == 816"
+    description: "GBA trade party block is 600 bytes (6 × 100 B), or 816 bytes with 6 × 36 B Mail structs."
+
+regions:
+  - id: party_mons
+    offset: 0
+    size: 600
+    label: "6 × pk3 Party Records (100 B each)"
+  - id: mail
+    offset: 600
+    size: 216
+    label: "6 × Mail Structs (36 B each)"

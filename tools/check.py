@@ -159,7 +159,8 @@ for prefix in PREFIXES.values():
     for non_official in ('newbox', 'pk3e', 'pkjl', 'pkpc'):
         assert f'/formats/{non_official}/' not in cards, (home, f'{non_official} should not be in homepage cards')
     fmts_page = (SITE / prefix / 'formats/index.html').read_text()
-    assert '/formats/pkpc/' in fmts_page, (prefix, 'pkpc missing from /formats/')
+    for expected_fmt in ('pkpc', 'gbc-trade', 'gba-trade', 'ds-gts'):
+        assert f'/formats/{expected_fmt}/' in fmts_page, (prefix, f'{expected_fmt} missing from /formats/')
 
 for removed_profile in ('example-leaf', 'example-river'):
     assert removed_profile not in index['profiles'], removed_profile
@@ -182,8 +183,7 @@ for lang, prefix in PREFIXES.items():
         assert escape(storage.get(lang, storage[DEFAULT]), quote=False) in text, page
         if fmt_doc.get('regions'):
             assert escape(fmt_doc['regions'][0]['label'], quote=False) in text, page
-        if fmt_doc.get('changelog'):
-            assert escape(fmt_doc['changelog'][0]['summary'], quote=False) in text, page
+        assert 'class="changelog-box' not in text, (page, 'unofficial format should not have changelog')
     pk3_page = SITE / prefix / 'formats/pk3/index.html'
     pk3_html = pk3_page.read_text()
     assert 'gen3_xor_shuffle' in pk3_html and 'sum16_mod_65536' in pk3_html, (pk3_page, 'missing pk3 processors')
@@ -193,8 +193,11 @@ for lang, prefix in PREFIXES.items():
     assert escape(translations[lang]['category_capture'], quote=False) in pkpc_html, (pkpc_page, 'missing capture badge')
     assert escape(pkpc_doc['storage'].get(lang, pkpc_doc['storage'][DEFAULT]), quote=False) in pkpc_html, pkpc_page
     assert escape(pkpc_doc['regions'][0]['label'], quote=False) in pkpc_html, pkpc_page
-    assert escape(pkpc_doc['changelog'][0]['summary'], quote=False) in pkpc_html, pkpc_page
+    assert 'class="changelog-box' not in pkpc_html, (pkpc_page, 'pkpc should not have changelog')
     assert '<article lang="' in pkpc_html, (pkpc_page, 'missing pkpc docs article')
+    for trade_id in ('gbc-trade', 'gba-trade', 'ds-gts'):
+        tr_fmt_html = (SITE / prefix / 'formats' / trade_id / 'index.html').read_text()
+        assert escape(translations[lang]['category_trade'], quote=False) in tr_fmt_html, (trade_id, 'missing trade badge')
     fm_doc = generated['format_mappings']['newbox--pk4']
     newbox_html = (SITE / prefix / 'formats/newbox/index.html').read_text()
     assert escape(fm_doc['fields'][0]['notes'], quote=False) in newbox_html, (lang, 'newbox--pk4 notes')

@@ -25,8 +25,18 @@ test('nested PK1 structures', () => {
 test('every registry variant',()=>{
   const {references} = JSON.parse(readFileSync('_data/generated.json'));
   for (const view of Object.values(references).flat()) {
-    const spec = read('registry/'+view.ksy_path);
-    const tree = layout(spec, view.root_type || '');
+    const ksyPath = 'registry/'+view.ksy_path;
+    const spec = read(ksyPath);
+    const imports = new Map();
+    if (Array.isArray(spec.meta?.imports)) {
+      const dir = ksyPath.slice(0, ksyPath.lastIndexOf('/') + 1);
+      for (const imp of spec.meta.imports) {
+        const rel = imp.endsWith('.ksy') ? imp : imp + '.ksy';
+        const impSpec = read(dir + rel);
+        imports.set(impSpec.meta.id, impSpec);
+      }
+    }
+    const tree = layout(spec, view.root_type || '', imports);
     assert.equal(tree.width,view.size*8);
   }
 });

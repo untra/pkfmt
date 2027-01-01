@@ -10,10 +10,20 @@ from tools.build import layouts
 from tools.kaitai import OUT, FORMATS_ROOT, example_bytes
 
 COMPILE = """
+const fs = require('fs');
+const path = require('path');
+const yaml = require('js-yaml');
 const compiler = require('kaitai-struct-compiler');
-const input = JSON.parse(require('fs').readFileSync(0, 'utf8'));
-Promise.all(input.map(async spec => {
-  const files = await compiler.compile('python', spec, null, false);
+const input = JSON.parse(fs.readFileSync(0, 'utf8'));
+Promise.all(input.map(async ({file, spec}) => {
+  const dir = path.dirname(file);
+  const importer = {
+    importYaml(name) {
+      const p = path.resolve(dir, name.endsWith('.ksy') ? name : name + '.ksy');
+      return Promise.resolve(yaml.load(fs.readFileSync(p, 'utf8')));
+    }
+  };
+  const files = await compiler.compile('python', spec, importer, false);
   return files[spec.meta.id+'.py'];
 })).then(result => process.stdout.write(JSON.stringify(result)));
 """
@@ -24,8 +34,9 @@ class KaitaiTests(unittest.TestCase):
         all_formats = layouts()
         ksy_files = sorted(FORMATS_ROOT.glob('*/*.ksy'))
         specs = [yaml.safe_load(p.read_text()) for p in ksy_files]
+        payload = [{'file': str(p), 'spec': s} for p, s in zip(ksy_files, specs, strict=True)]
         sources = json.loads(subprocess.check_output(['node', '-e', COMPILE], text=True,
-                                                     input=json.dumps(specs)))
+                                                     input=json.dumps(payload)))
         compiled = {}
         for path, spec, source in zip(ksy_files, specs, sources, strict=True):
             namespace = {}

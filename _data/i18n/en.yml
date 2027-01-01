@@ -55,10 +55,18 @@ footer: Independent community reference
 credits: Credits
 theme_credit: 'Theme: css-pokemon-gameboy'
 official_formats: Official .pkx formats
+trade_formats: Official trade wire specifications
 capture_formats: Capture container formats
 custom_formats: Custom ROM hack formats
 category_official: Official
+category_trade: Trade spec
 category_capture: Capture
+encompasses: Encompasses
+party_block: Party block
+party_with_mail: Party + Mail
+single_slot: Single slot
+gen4: Gen 4
+gen5: Gen 5
 category_custom: Custom
 version: Version
 romhack: ROM hack

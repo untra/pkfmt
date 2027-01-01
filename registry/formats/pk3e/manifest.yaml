@@ -14,10 +14,6 @@ status: draft
 codec: pk3e-v1
 evidence: https://github.com/rh-hideout/pokeemerald-expansion/blob/master/include/pokemon.h
 
-changelog:
-  - version: "1"
-    summary: "Repacked 80-byte BoxPokemon / 100-byte Pokemon layout from rh-hideout/pokeemerald-expansion adding 11-bit species and moves, 10-bit items, 6-bit Poké Balls, 12-character nicknames, Tera Type, Dynamax/Gigantamax, Hyper Training, 2-bit ability slots, hidden nature modifier, compressed status, and HP lost."
-
 sizes:
   stored: 80
   party: 100

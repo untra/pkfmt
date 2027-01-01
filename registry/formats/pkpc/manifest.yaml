@@ -13,10 +13,6 @@ status: draft
 codec: pkpc-v2
 evidence: https://github.com/Rangi42/polishedcrystal/blob/v3.3.0/engine/link/link.asm#L437-L469
 
-changelog:
-  - version: "2"
-    summary: "94-byte capture container with 20-byte little-endian header, 48-byte raw Game Boy party_struct, 11-byte OT name, 11-byte nickname, and trailing IEEE CRC-32; decoupled from game-specific dex catalogs."
-
 sizes:
   record: 94
 

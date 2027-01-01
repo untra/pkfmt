@@ -54,10 +54,18 @@ footer: コミュニティによる非公式資料
 credits: クレジット
 theme_credit: テーマ：css-pokemon-gameboy
 official_formats: 公式の .pkx 形式
+trade_formats: 公式通信交換仕様
 capture_formats: キャプチャコンテナ形式
 custom_formats: ROM ハック独自の形式
 category_official: 公式
+category_trade: 通信交換仕様
 category_capture: キャプチャ
+encompasses: 内包形式
+party_block: 手持ちブロック
+party_with_mail: 手持ち＋メール
+single_slot: 単体スロット
+gen4: 第4世代
+gen5: 第5世代
 category_custom: 独自
 version: バージョン
 romhack: ROM ハック
