@@ -73,6 +73,20 @@ lossy_yes: あり
 lossy_no: なし
 dex_schema: 図鑑スキーマ
 format_label: 形式
+encrypted: 暗号化
+shuffled: シャッフル
+processors: プロセッサ
+details: 詳細
+table_references: テーブル参照
+validation_rules: 検証ルール
+compatible_dexes: 対応図鑑マッピング
+mapping_defaults: デフォルト・生成フィールド
+standalone_dexes: 独立図鑑マッピング
+local_id: ローカルID
+national_id: 全国図鑑
+alt_tables: 代替値テーブル
+compatible_formats: 対応形式
+fallback: フォールバック
 how_title: 移動時のデータ変換の仕組み
 pillar_format_title: 1. バイナリ構造
 pillar_format_desc: バイト位置やビット範囲、独自形式を layout-v2 で検証します。

@@ -1,0 +1,226 @@
+$schema: ../../schemas/format-mapping-v2.json
+schema_version: 2
+id: newbox--pk5
+from: newbox
+to: pk5
+from_version: '1'
+to_version: '1'
+revision: 1
+status: draft
+evidence: https://github.com/Rangi42/polishedcrystal/blob/master/docs/newbox_format.md
+description:
+  en: Structural field and encoding conversion from Polished Crystal 49-byte newbox
+    pokedb record (v1) to Gen 5 .pk5 (Black 2 / White 2 ruleset).
+  es: Conversión estructural de campos y codificación del registro newbox pokedb de
+    49 bytes (v1) de Polished Crystal a .pk5 de 5.ª generación (reglas de Negro 2
+    / Blanco 2).
+fields:
+- from:
+  - species
+  - form
+  to:
+  - species
+  - form
+  transform: unpack-9bit-species-and-form
+  mode: catalog
+  lossy: false
+  notes: Reassemble 9-bit species (byte 0x00 + bit 5 of byte 0x15) and 5-bit form,
+    then write translated species ID and Gen 5 form bits.
+  catalog: species_forms
+- from: held_item
+  to: held_item
+  transform: catalog-item-id
+  mode: catalog
+  lossy: false
+  notes: Translate held item via the romhack items catalog.
+  catalog: items
+- from: moves
+  to: moves
+  transform: catalog-move-ids
+  mode: catalog
+  lossy: false
+  notes: Translate each of the four move slots via the romhack moves catalog.
+  catalog: moves
+- from: ability_slot
+  to:
+  - ability
+  - ability_flags
+  transform: resolve-species-ability-slot-with-hidden
+  mode: catalog
+  lossy: false
+  notes: Resolve source species ability slot into Gen 5 ability byte and hidden-ability
+    flag (byte 66).
+  catalog: abilities
+- from: nature
+  to: nature
+  transform: copy-nature-byte
+  mode: direct
+  lossy: false
+  notes: Write 5-bit nature directly to the dedicated Gen 5 nature byte (offset 65).
+- from: pp_ups
+  to:
+  - pp
+  - pp_ups
+  transform: unpack-pp-ups-derive-max-pp
+  mode: convert
+  lossy: false
+  notes: Unpack 2-bit-per-move PP Ups into 4 PP Up bytes and initialize pk5 current
+    PP to each destination move's max PP.
+- from:
+  - ot_id
+  - shiny
+  - gender
+  to:
+  - pid
+  - trainer_ids
+  - gender
+  transform: deterministic-pid-sid-preserve-traits
+  mode: derive
+  lossy: true
+  notes: Synthesize deterministic SID and PID preserving OT ID, shiny flag, and gender;
+    write gender bits to byte 64.
+- from:
+  - dvs
+  - egg
+  to:
+  - ivs_and_flags
+  - egg
+  transform: dv-times-two-plus-one
+  mode: convert
+  lossy: true
+  notes: Scale 4-bit DVs to 5-bit IVs using (DV * 2 + 1) and map the egg flag to byte
+    59 bit 6.
+- from: experience
+  to: experience
+  transform: copy-uint-endian-swap
+  mode: direct
+  lossy: false
+  notes: Copy 24-bit big-endian experience into 32-bit little-endian experience.
+- from: evs
+  to: evs
+  transform: copy-6-stat-evs
+  mode: direct
+  lossy: false
+  notes: Copy all six 1-byte EVs.
+- from:
+  - friendship
+  - pokerus
+  to:
+  - friendship
+  - pok_rus
+  transform: copy-bytes
+  mode: direct
+  lossy: false
+  notes: Copy friendship and Pokérus status bytes directly.
+- from:
+  - caught_location
+  - caught_ball
+  - caught_level
+  - caught_ot_gender
+  to:
+  - met_location
+  - ball
+  - level_and_ot_gender
+  - origin_game
+  transform: map-location-ball-and-origin
+  mode: catalog
+  lossy: true
+  notes: Translate caught location and ball via catalogs; write met level and OT gender
+    and synthesize B2W2 origin game.
+  catalog: locations
+- from:
+  - trainer_name
+  - nickname
+  to:
+  - trainer_name
+  - nickname
+  transform: decode-7bit-newbox-names-to-pk5
+  mode: convert
+  lossy: true
+  notes: Strip checksum MSBs, restore 7-bit newbox GSC characters, and transcode into
+    Gen 5 UTF-16LE strings.
+- from: level
+  to: party_data
+  transform: recompute-party-stats-or-stored-only
+  mode: derive
+  lossy: true
+  notes: Recompute Gen 5 party stats for 220-byte party pk5 or omit for 136-byte stored
+    pk5.
+- from: []
+  to:
+  - sanity
+  - checksum
+  - markings
+  - language
+  - contest_stats
+  - ribbons
+  - ribbons_60
+  - ribbons_and_padding
+  - egg_date
+  - met_date
+  - egg_location
+  - encounter_details
+  transform: synthesize-pk5-headers-and-checksum
+  mode: synthesize
+  lossy: false
+  notes: Initialize Gen 5 metadata defaults (met date unset) and compute the 16-bit
+    checksum over decoded words 0x08–0x87.
+- from:
+  - caught_time
+  - hyper_training
+  - extra
+  to: []
+  transform: drop-newbox-only-fields
+  mode: drop
+  lossy: true
+  notes: Drop time-of-day, Hyper Training bitmask, and unused extra bytes unsupported
+    by pk5; retain original bytes in a private .pkfmt.json archive for recovery.
+defaults:
+- field: sanity
+  transform: synthesize-pk5-headers-and-checksum
+  notes: Initialize Gen 5 metadata defaults (met date unset) and compute the 16-bit
+    checksum over decoded words 0x08–0x87.
+- field: checksum
+  transform: synthesize-pk5-headers-and-checksum
+  notes: Initialize Gen 5 metadata defaults (met date unset) and compute the 16-bit
+    checksum over decoded words 0x08–0x87.
+- field: markings
+  transform: synthesize-pk5-headers-and-checksum
+  notes: Initialize Gen 5 metadata defaults (met date unset) and compute the 16-bit
+    checksum over decoded words 0x08–0x87.
+- field: language
+  transform: synthesize-pk5-headers-and-checksum
+  notes: Initialize Gen 5 metadata defaults (met date unset) and compute the 16-bit
+    checksum over decoded words 0x08–0x87.
+- field: contest_stats
+  transform: synthesize-pk5-headers-and-checksum
+  notes: Initialize Gen 5 metadata defaults (met date unset) and compute the 16-bit
+    checksum over decoded words 0x08–0x87.
+- field: ribbons
+  transform: synthesize-pk5-headers-and-checksum
+  notes: Initialize Gen 5 metadata defaults (met date unset) and compute the 16-bit
+    checksum over decoded words 0x08–0x87.
+- field: ribbons_60
+  transform: synthesize-pk5-headers-and-checksum
+  notes: Initialize Gen 5 metadata defaults (met date unset) and compute the 16-bit
+    checksum over decoded words 0x08–0x87.
+- field: ribbons_and_padding
+  transform: synthesize-pk5-headers-and-checksum
+  notes: Initialize Gen 5 metadata defaults (met date unset) and compute the 16-bit
+    checksum over decoded words 0x08–0x87.
+- field: egg_date
+  transform: synthesize-pk5-headers-and-checksum
+  notes: Initialize Gen 5 metadata defaults (met date unset) and compute the 16-bit
+    checksum over decoded words 0x08–0x87.
+- field: met_date
+  transform: synthesize-pk5-headers-and-checksum
+  notes: Initialize Gen 5 metadata defaults (met date unset) and compute the 16-bit
+    checksum over decoded words 0x08–0x87.
+- field: egg_location
+  transform: synthesize-pk5-headers-and-checksum
+  notes: Initialize Gen 5 metadata defaults (met date unset) and compute the 16-bit
+    checksum over decoded words 0x08–0x87.
+- field: encounter_details
+  transform: synthesize-pk5-headers-and-checksum
+  notes: Initialize Gen 5 metadata defaults (met date unset) and compute the 16-bit
+    checksum over decoded words 0x08–0x87.

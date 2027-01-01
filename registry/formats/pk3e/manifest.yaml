@@ -1,0 +1,94 @@
+$schema: ../../../schemas/format-manifest-v1.json
+schema_version: 1
+id: pk3e
+name: pokeemerald-expansion
+extensions: [.pk3e, .pk3]
+official: false
+category: custom
+generation: 3
+console: gba
+romhack: pokeemerald-expansion
+version: "1"
+revision: 1
+status: draft
+codec: pk3e-v1
+evidence: https://github.com/rh-hideout/pokeemerald-expansion/blob/master/include/pokemon.h
+
+changelog:
+  - version: "1"
+    summary: "Repacked 80-byte BoxPokemon / 100-byte Pokemon layout from rh-hideout/pokeemerald-expansion adding 11-bit species and moves, 10-bit items, 6-bit Poké Balls, 12-character nicknames, Tera Type, Dynamax/Gigantamax, Hyper Training, 2-bit ability slots, hidden nature modifier, compressed status, and HP lost."
+
+sizes:
+  stored: 80
+  party: 100
+
+ksy:
+  main: pk3e_party.ksy
+  variants:
+    party: pk3e_party.ksy
+    stored: pk3e_stored.ksy
+
+layout:
+  encrypted: true
+  shuffled: true
+  byte_order: little
+  offset_basis: decoded
+  notes:
+    en: "Little endian. Retains vanilla Gen 3 sizes (80-byte BoxPokemon, 100-byte Pokemon), XOR encryption of the 48-byte secure payload with (otId ^ personality), 24-order substruct shuffling by (personality % 24), and 16-bit word-sum checksum (CalculateBoxMonChecksum in src/pokemon.c). Offsets below use the decoded, unshuffled substruct order (Type 0, 1, 2, 3)."
+    es: "Orden little endian. Conserva los tamaños de 3.ª generación (BoxPokemon de 80 bytes, Pokemon de 100 bytes), cifrado XOR del bloque seguro de 48 bytes con (otId ^ personality), permutación de 24 órdenes por (personality % 24) y suma de control de 16 bits (CalculateBoxMonChecksum en src/pokemon.c). Los desplazamientos corresponden al orden decodificado sin permutar (Substruct 0, 1, 2, 3)."
+
+processors:
+  - id: decrypt
+    type: gen3_xor_shuffle
+    depends_on: [personality, ot_id]
+    range: [0x20, 0x50]
+    notes: "XOR 48-byte substruct payload with (ot_id ^ personality) and unshuffle by (personality % 24)."
+  - id: checksum
+    type: sum16_mod_65536
+    range: [0x20, 0x50]
+    field: checksum
+    validate: true
+
+table_references:
+  - field: species
+    table: species
+  - field: held_item
+    table: items
+  - field: move1
+    table: moves
+  - field: met_location
+    table: locations
+  - field: pokeball
+    table: balls
+
+validation:
+  - expr: "_io.size == 80 or _io.size == 100"
+    description: "Record must be 80 bytes (stored) or 100 bytes (party)."
+  - expr: "checksum == computed_checksum"
+    description: "Decoded substruct 16-bit word sum must match header checksum."
+
+regions:
+  - id: header
+    offset: 0
+    size: 32
+    label: Header
+  - id: substruct_0
+    offset: 32
+    size: 12
+    label: "Substruct 0 (Growth)"
+  - id: substruct_1
+    offset: 44
+    size: 12
+    label: "Substruct 1 (Attacks)"
+  - id: substruct_2
+    offset: 56
+    size: 12
+    label: "Substruct 2 (EVs & Contest)"
+  - id: substruct_3
+    offset: 68
+    size: 12
+    label: "Substruct 3 (Misc)"
+  - id: party
+    offset: 80
+    size: 20
+    label: Party extras

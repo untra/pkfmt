@@ -143,6 +143,43 @@ if (byId('profile')) {
   changeProfile();
 }
 
+if (byId('dex-select') && byId('dex-data')) {
+  const dexes = JSON.parse(byId('dex-data').textContent);
+  const sel = byId('dex-select');
+  const q = byId('dex-filter');
+  const meta = byId('dex-meta');
+  const dl = byId('dex-download');
+  const tbody = byId('dex-entries');
+  const params = new URLSearchParams(location.search);
+  if (params.has('dex') && dexes[params.get('dex')]) sel.value = params.get('dex');
+  function renderDex() {
+    const dex = dexes[sel.value];
+    if (!dex) return;
+    const query = q.value.trim().toLowerCase();
+    dl.href = document.body.dataset.root + '/registry/' + dex.path;
+    meta.textContent = `${dex.entry_count} entries · formats: ${dex.compatible_formats.join(', ')} · fallback: ${dex.fallback}`;
+    const frag = document.createDocumentFragment();
+    for (const row of dex.entries) {
+      const extra = row.extra ? JSON.stringify(row.extra) : (row.form != null ? `form ${row.form}` : '—');
+      const cols = [String(row.local), row.national == null ? '—' : String(row.national), row.name || '—', extra];
+      if (query && !cols.join(' ').toLowerCase().includes(query)) continue;
+      const tr = document.createElement('tr');
+      for (const c of cols) tr.insertCell().textContent = c;
+      frag.append(tr);
+    }
+    tbody.replaceChildren(frag);
+  }
+  sel.onchange = () => {
+    const url = new URL(location.href);
+    url.searchParams.set('dex', sel.value);
+    history.replaceState(null, '', url.pathname + url.search + url.hash);
+    syncLanguageLinks();
+    renderDex();
+  };
+  q.oninput = renderDex;
+  renderDex();
+}
+
 const references = [...document.querySelectorAll('.reference')];
 if (references.length) {
   function highlight(view, target) {

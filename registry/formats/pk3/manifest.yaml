@@ -1,0 +1,76 @@
+$schema: ../../../schemas/format-manifest-v1.json
+schema_version: 1
+id: pk3
+name: Generation 3 Pokémon (Ruby / Sapphire / Emerald / FireRed / LeafGreen)
+extensions: [.pk3, .3gpkm, .pkm, .ek3]
+official: true
+category: official
+generation: 3
+console: gba
+version: "1"
+revision: 3
+status: draft
+codec: pk3-v1
+evidence: https://github.com/pret/pokeemerald/blob/master/include/pokemon.h
+
+sizes:
+  stored: 80
+  party: 100
+
+ksy:
+  main: pk3.ksy
+  variants:
+    party: pokemon_party_entry
+    stored: pokemon_box_entry
+
+layout:
+  encrypted: true
+  shuffled: true
+  byte_order: little
+  offset_basis: decoded
+  notes:
+    en: "Little endian. Use the newest complete valid 14-sector save. Party starts at section 1 + 0x238. Concatenate PC sections 5–13 without footers and skip four bytes. PID selects block order. Sum the decoded 16-bit words modulo 65536. Offsets below use the decoded, unshuffled block order."
+    es: "Orden little endian. Usa el guardado válido completo más reciente de 14 sectores. Equipo en sección 1 + 0x238. Une las secciones 5–13 sin los pies y omite cuatro bytes. El PID determina el orden. Suma las palabras de 16 bits descodificadas módulo 65536. Los desplazamientos corresponden a los bloques descodificados en su orden original."
+
+processors:
+  - id: decrypt
+    type: gen3_xor_shuffle
+    depends_on: [pid, trainer_id, secret_id]
+    range: [0x20, 0x50]
+    notes: "XOR the 48-byte data section with (pid ^ ot_id) and unshuffle the four 12-byte substructs by (pid % 24)."
+  - id: checksum
+    type: sum16_mod_65536
+    range: [0x20, 0x50]
+    field: checksum
+    validate: true
+    notes: "Sum the 24 decoded 16-bit little-endian words in bytes 0x20..0x4F modulo 65536."
+
+table_references:
+  - field: growth.species
+    table: species
+  - field: growth.held_item
+    table: items
+  - field: attacks.moves
+    table: moves
+  - field: misc.met_location
+    table: locations
+
+validation:
+  - expr: "_io.size == 80 or _io.size == 100"
+    description: "Record must be 80 bytes (stored) or 100 bytes (party)."
+  - expr: "checksum == computed_checksum"
+    description: "Decoded substruct 16-bit word sum must match header checksum."
+
+regions:
+  - id: header
+    offset: 0
+    size: 32
+    label: Header
+  - id: blocks
+    offset: 32
+    size: 48
+    label: Decoded blocks
+  - id: party
+    offset: 80
+    size: 20
+    label: Party extras

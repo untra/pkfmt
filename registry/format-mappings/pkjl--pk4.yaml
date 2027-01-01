@@ -1,0 +1,242 @@
+$schema: ../../schemas/format-mapping-v2.json
+schema_version: 2
+id: pkjl--pk4
+from: pkjl
+to: pk4
+from_version: '1'
+to_version: '1'
+revision: 1
+status: draft
+evidence: https://github.com/aforward9600/JohtoLegends/blob/2eaecf670af24ccf1deca7f8ecfc39cca86257ec/engine/link/link.asm
+description:
+  en: Original trade slot to PK4 with exact form preservation.
+  es: Intercambio Original a PK4 conservando la forma.
+fields:
+- from:
+  - species
+  - form
+  - list_species
+  - dvs
+  to:
+  - species
+  - form_and_gender
+  transform: exact-form
+  mode: catalog
+  lossy: true
+  notes: Use the link index and preserve form, including DV-derived Unown. Refuse
+    eggs and unsupported forms.
+  catalog: species_forms
+- from: moves
+  to: moves
+  transform: link-moves
+  mode: catalog
+  lossy: true
+  notes: Translate each nonzero link index in order. Refuse missing moves.
+  catalog: moves
+- from: held_item
+  to: held_item
+  transform: item
+  mode: catalog
+  lossy: true
+  notes: Map verified held items only. Zero means empty.
+  catalog: items
+- from:
+  - species_ref
+  - move_refs
+  - reserved
+  - unused
+  to: []
+  transform: sender-local
+  mode: drop
+  lossy: true
+  notes: Discard temporary IDs and padding.
+- from:
+  - packed_pp
+  - moves
+  to:
+  - pp
+  - pp_ups
+  transform: clamp-pp
+  mode: convert
+  lossy: true
+  notes: Keep PP Ups and clamp current PP to destination maximum.
+- from:
+  - friendship
+  - pokerus
+  to:
+  - friendship
+  - pok_rus
+  transform: copy
+  mode: direct
+  lossy: false
+  notes: Copy in order.
+- from:
+  - experience
+  - level
+  to: experience
+  transform: growth
+  mode: convert
+  lossy: true
+  notes: Preserve experience only for compatible growth curves. Otherwise refuse.
+- from:
+  - status
+  - hp
+  - max_hp
+  - stats
+  to: party_data
+  transform: party
+  mode: derive
+  lossy: false
+  notes: Recalculate party stats and clamp HP.
+- from:
+  - trainer_name
+  - nickname
+  to:
+  - trainer_name
+  - nickname
+  transform: names
+  mode: convert
+  lossy: true
+  notes: Transcode names to Gen IV.
+- from:
+  - caught_level
+  - location
+  - time
+  - ot_gender
+  to:
+  - level_and_ot_gender
+  - met_location
+  - met_location_128
+  transform: encounter
+  mode: convert
+  lossy: true
+  notes: Preserve OT gender. Use unknown location when unmapped. Refuse levels exceeding
+    field width.
+- from:
+  - ability_code
+  - species
+  to: ability
+  transform: slot
+  mode: catalog
+  lossy: true
+  notes: Codes 0, 1 and 2+ select slots 1, 2 and 3. Require a compatible HGSS slot.
+  catalog: abilities
+- from: evs
+  to: evs
+  transform: evs
+  mode: direct
+  lossy: false
+  notes: Preserve legal EVs.
+- from:
+  - dvs
+  - shiny
+  - gender
+  - ot_id
+  to:
+  - ivs_and_flags
+  - pid
+  - trainer_ids
+  - form_and_gender
+  transform: dv-iv
+  mode: convert
+  lossy: true
+  notes: Derive HP from DV parity and duplicate Special. IV = 2 × DV + 1. Preserve
+    OT ID and constrain PID and SID to preserve gender, slot and shininess.
+- from: []
+  to:
+  - checksum
+  - sanity
+  - markings
+  - language
+  - contest_stats
+  - ribbons
+  - ribbons_60
+  - shiny_leaf
+  - reserved
+  - egg_location
+  - extra
+  - origin_game
+  - ribbons_and_padding
+  - egg_date
+  - met_date
+  - egg_location_126
+  - ball
+  - encounter_details
+  transform: writer
+  mode: synthesize
+  lossy: true
+  notes: Writer supplies synthetic origin, language and ball, clears unused fields
+    and computes checksum.
+defaults:
+- field: checksum
+  transform: writer
+  notes: Writer supplies synthetic origin, language and ball, clears unused fields
+    and computes checksum.
+- field: sanity
+  transform: writer
+  notes: Writer supplies synthetic origin, language and ball, clears unused fields
+    and computes checksum.
+- field: markings
+  transform: writer
+  notes: Writer supplies synthetic origin, language and ball, clears unused fields
+    and computes checksum.
+- field: language
+  transform: writer
+  notes: Writer supplies synthetic origin, language and ball, clears unused fields
+    and computes checksum.
+- field: contest_stats
+  transform: writer
+  notes: Writer supplies synthetic origin, language and ball, clears unused fields
+    and computes checksum.
+- field: ribbons
+  transform: writer
+  notes: Writer supplies synthetic origin, language and ball, clears unused fields
+    and computes checksum.
+- field: ribbons_60
+  transform: writer
+  notes: Writer supplies synthetic origin, language and ball, clears unused fields
+    and computes checksum.
+- field: shiny_leaf
+  transform: writer
+  notes: Writer supplies synthetic origin, language and ball, clears unused fields
+    and computes checksum.
+- field: reserved
+  transform: writer
+  notes: Writer supplies synthetic origin, language and ball, clears unused fields
+    and computes checksum.
+- field: egg_location
+  transform: writer
+  notes: Writer supplies synthetic origin, language and ball, clears unused fields
+    and computes checksum.
+- field: extra
+  transform: writer
+  notes: Writer supplies synthetic origin, language and ball, clears unused fields
+    and computes checksum.
+- field: origin_game
+  transform: writer
+  notes: Writer supplies synthetic origin, language and ball, clears unused fields
+    and computes checksum.
+- field: ribbons_and_padding
+  transform: writer
+  notes: Writer supplies synthetic origin, language and ball, clears unused fields
+    and computes checksum.
+- field: egg_date
+  transform: writer
+  notes: Writer supplies synthetic origin, language and ball, clears unused fields
+    and computes checksum.
+- field: met_date
+  transform: writer
+  notes: Writer supplies synthetic origin, language and ball, clears unused fields
+    and computes checksum.
+- field: egg_location_126
+  transform: writer
+  notes: Writer supplies synthetic origin, language and ball, clears unused fields
+    and computes checksum.
+- field: ball
+  transform: writer
+  notes: Writer supplies synthetic origin, language and ball, clears unused fields
+    and computes checksum.
+- field: encounter_details
+  transform: writer
+  notes: Writer supplies synthetic origin, language and ball, clears unused fields
+    and computes checksum.

@@ -74,6 +74,20 @@ lossy_yes: 'Yes'
 lossy_no: 'No'
 dex_schema: Dex schema
 format_label: Format
+encrypted: Encrypted
+shuffled: Shuffled
+processors: Processors
+details: Details
+table_references: Table references
+validation_rules: Validation rules
+compatible_dexes: Compatible dex mappings
+mapping_defaults: Defaults & synthesized fields
+standalone_dexes: Standalone dex mappings
+local_id: Local ID
+national_id: National Dex
+alt_tables: Alternate value tables
+compatible_formats: Compatible formats
+fallback: Fallback
 how_title: Schema-driven transformation layers
 pillar_format_title: 1. Binary layouts
 pillar_format_desc: Typed byte offsets, bit-segments, and versioned custom formats

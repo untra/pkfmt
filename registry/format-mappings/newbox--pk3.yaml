@@ -1,0 +1,170 @@
+$schema: ../../schemas/format-mapping-v2.json
+schema_version: 2
+id: newbox--pk3
+from: newbox
+to: pk3
+from_version: '1'
+to_version: '1'
+revision: 1
+status: draft
+evidence: https://github.com/Rangi42/polishedcrystal/blob/master/docs/newbox_format.md
+description:
+  en: Structural field and encoding conversion from Polished Crystal 49-byte newbox
+    pokedb record (v1) to Gen 3 .pk3 (Emerald ruleset).
+  es: Conversión estructural de campos y codificación del registro newbox pokedb de
+    49 bytes (v1) de Polished Crystal a .pk3 de 3.ª generación (reglas de Esmeralda).
+fields:
+- from:
+  - species
+  - form
+  to: species
+  transform: unpack-9bit-species-and-form
+  mode: catalog
+  lossy: false
+  notes: Reassemble 9-bit species (byte 0x00 + bit 5 of byte 0x15) and 5-bit form,
+    then translate via the romhack species_forms catalog.
+  catalog: species_forms
+- from: held_item
+  to: held_item
+  transform: catalog-item-id
+  mode: catalog
+  lossy: false
+  notes: Translate held item via the romhack items catalog; unsupported items drop
+    or refuse per mapping policy.
+  catalog: items
+- from: moves
+  to: moves
+  transform: catalog-move-ids
+  mode: catalog
+  lossy: false
+  notes: Translate each of the four move slots via the romhack moves catalog.
+  catalog: moves
+- from: pp_ups
+  to:
+  - pp_ups
+  - pp
+  transform: copy-pp-ups-derive-max-pp
+  mode: convert
+  lossy: false
+  notes: Copy packed 2-bit-per-move PP Ups directly and initialize pk3 current PP
+    to each destination move's max PP.
+- from:
+  - ot_id
+  - shiny
+  - nature
+  - gender
+  - ability_slot
+  to:
+  - pid
+  - trainer_ids
+  - ivs_and_flags
+  transform: deterministic-pid-sid-preserve-traits
+  mode: derive
+  lossy: true
+  notes: Synthesize a deterministic SID and PID preserving OT ID, shiny flag, nature,
+    gender threshold, and Gen 3 ability bit (hidden abilities require replacement).
+- from:
+  - dvs
+  - egg
+  to: ivs_and_flags
+  transform: dv-times-two-plus-one
+  mode: convert
+  lossy: true
+  notes: Scale 4-bit DVs to 5-bit IVs using (DV * 2 + 1) and pack egg flag into ivs_and_flags.
+- from: experience
+  to: experience
+  transform: copy-uint-endian-swap
+  mode: direct
+  lossy: false
+  notes: Copy 24-bit big-endian experience into 32-bit little-endian experience.
+- from: evs
+  to: evs
+  transform: copy-6-stat-evs
+  mode: direct
+  lossy: false
+  notes: Copy the six modern 1-byte EVs (HP, Atk, Def, Spe, SpA, SpD).
+- from:
+  - friendship
+  - pokerus
+  to:
+  - friendship
+  - pok_rus
+  transform: copy-bytes
+  mode: direct
+  lossy: false
+  notes: Copy friendship and Pokérus status bytes directly.
+- from:
+  - caught_location
+  - caught_ball
+  - caught_level
+  - caught_ot_gender
+  to:
+  - location
+  - origins
+  transform: map-location-ball-and-origin
+  mode: catalog
+  lossy: true
+  notes: Translate caught location and caught ball via catalogs; pack met level, OT
+    gender, and synthesized Emerald origin game into origins.
+  catalog: locations
+- from:
+  - trainer_name
+  - nickname
+  to:
+  - trainer_name
+  - nickname
+  transform: decode-7bit-newbox-names-to-pk3
+  mode: convert
+  lossy: true
+  notes: Strip checksum MSBs, restore 7-bit newbox GSC characters (0xFA/0xFB/0xFC),
+    and transcode to Gen 3 character table (7 OT / 10 nickname).
+- from: level
+  to: party_data
+  transform: recompute-party-stats-or-stored-only
+  mode: derive
+  lossy: true
+  notes: Recompute Gen 3 party stats from species/IVs/EVs/nature when writing 100-byte
+    party pk3, or omit for 80-byte stored pk3.
+- from: []
+  to:
+  - checksum
+  - language_and_flags
+  - markings
+  - contest_stats
+  - ribbons_and_flags
+  transform: synthesize-pk3-headers-and-checksum
+  mode: synthesize
+  lossy: false
+  notes: Initialize Gen 3 language/markings/contest/ribbon metadata and compute the
+    16-bit unshuffled substructure checksum.
+- from:
+  - caught_time
+  - hyper_training
+  - extra
+  to: []
+  transform: drop-newbox-only-fields
+  mode: drop
+  lossy: true
+  notes: Drop time-of-day, Hyper Training bitmask, and unused extra bytes unsupported
+    by pk3; retain original bytes in a private .pkfmt.json archive for recovery.
+defaults:
+- field: checksum
+  transform: synthesize-pk3-headers-and-checksum
+  notes: Initialize Gen 3 language/markings/contest/ribbon metadata and compute the
+    16-bit unshuffled substructure checksum.
+- field: language_and_flags
+  transform: synthesize-pk3-headers-and-checksum
+  notes: Initialize Gen 3 language/markings/contest/ribbon metadata and compute the
+    16-bit unshuffled substructure checksum.
+- field: markings
+  transform: synthesize-pk3-headers-and-checksum
+  notes: Initialize Gen 3 language/markings/contest/ribbon metadata and compute the
+    16-bit unshuffled substructure checksum.
+- field: contest_stats
+  transform: synthesize-pk3-headers-and-checksum
+  notes: Initialize Gen 3 language/markings/contest/ribbon metadata and compute the
+    16-bit unshuffled substructure checksum.
+- field: ribbons_and_flags
+  transform: synthesize-pk3-headers-and-checksum
+  notes: Initialize Gen 3 language/markings/contest/ribbon metadata and compute the
+    16-bit unshuffled substructure checksum.

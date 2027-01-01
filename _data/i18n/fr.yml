@@ -75,6 +75,20 @@ lossy_yes: Oui
 lossy_no: Non
 dex_schema: Schéma du Pokédex
 format_label: Format
+encrypted: Chiffré
+shuffled: Mélangé
+processors: Processeurs
+details: Détails
+table_references: Références de tables
+validation_rules: Règles de validation
+compatible_dexes: Pokédex compatibles
+mapping_defaults: Valeurs par défaut et synthétisées
+standalone_dexes: Mappages Pokédex autonomes
+local_id: ID local
+national_id: Pokédex National
+alt_tables: Tables de valeurs alternatives
+compatible_formats: Formats compatibles
+fallback: Repli
 how_title: Comment les données sont transférées
 pillar_format_title: 1. Structures binaires
 pillar_format_desc: Positions des octets, segments de bits et formats personnalisés

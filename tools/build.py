@@ -4,12 +4,18 @@ import zipfile
 from pathlib import Path
 
 from tools.kaitai import export_layouts
-from tools.profile import OFFICIAL_FORMATS, layout as validate_layout, validate_registry_formats
+from tools.packages import (
+    OFFICIAL_FORMATS,
+    load_dex_mappings,
+    load_format_mappings,
+    load_format_packages,
+    load_table_mappings,
+)
 from tools.romhack.pack import load_pack, _decode
 
 PACKS = Path("data/polished-crystal")
 OUT = Path("downloads")
-VERSION = "0.2.0-preview.2"
+VERSION = "0.2.0"
 
 
 def read(path):
@@ -18,34 +24,33 @@ def read(path):
 
 def write(path, obj):
     path.parent.mkdir(exist_ok=True, parents=True)
-    path.write_text(json.dumps(obj, ensure_ascii=False, sort_keys=True, separators=(',', ':'))+'\n')
+    path.write_text(json.dumps(obj, ensure_ascii=False, sort_keys=True, separators=(',', ':')) + '\n')
 
 
 def layouts():
-    expected_schema = Path('schemas/layout-v2.json').resolve()
-    loaded = {}
-    for path in sorted(Path('registry/formats').glob('*.json')):
-        doc = read(path)
-        schema_ref = doc.get('$schema')
-        if not isinstance(schema_ref, str) or (path.parent / schema_ref).resolve() != expected_schema:
-            raise ValueError(f'{path}: $schema must resolve to schemas/layout-v2.json')
-        validate_layout(doc)
-        loaded[path.stem] = doc
-    validate_registry_formats(loaded)
-    ordered = {k: loaded[k] for k in OFFICIAL_FORMATS}
-    for k in sorted(k for k in loaded if k not in ordered):
-        ordered[k] = loaded[k]
-    return ordered
+    return load_format_packages()
+
+
+def sync_format_pages(all_layouts):
+    """Ensure every format package has a Jekyll page stub so contributor PRs need not touch pages/."""
+    pages_root = Path('pages/formats')
+    for fmt_id in all_layouts:
+        page_path = pages_root / fmt_id / 'index.md'
+        if not page_path.is_file():
+            page_path.parent.mkdir(parents=True, exist_ok=True)
+            page_path.write_text(
+                f"---\npage_id: formats/{fmt_id}\nsection: formats/{fmt_id}\npermalink: /formats/{fmt_id}/\nformat: {fmt_id}\n---\n"
+            )
 
 
 def catalogs(manifest):
-    return {k: read(PACKS/v)['entries'] for k,v in manifest['catalogs'].items()}
+    return {k: read(PACKS / v)['entries'] for k, v in manifest['catalogs'].items()}
 
 
 def direct(route, packs):
     if route['policy'] != 'identical-encoding-and-slot-or-refuse':
         raise ValueError(route)
-    src, dst = [catalogs(packs[route[key]]) for key in ('source','target')]
+    src, dst = [catalogs(packs[route[key]]) for key in ('source', 'target')]
     rows = []
     for kind, entries in src.items():
         for key, entry in entries.items():
@@ -53,7 +58,7 @@ def direct(route, packs):
             if kind == 'species_forms':
                 for slot in entry['ability_slots']:
                     same = other and slot in other['ability_slots']
-                    rows.append(['abilities', key+' / '+slot['ability']+' #'+str(slot['slot']),
+                    rows.append(['abilities', key + ' / ' + slot['ability'] + ' #' + str(slot['slot']),
                                  'map' if same else 'refuse', slot if same else None])
                 entry = dict(entry)
                 del entry['ability_slots']
@@ -68,28 +73,28 @@ def direct(route, packs):
 def retail(descriptor, source):
     rows = []
     for kind, path in descriptor['mappings'].items():
-        for key, rule in read(PACKS/path)['entries'].items():
+        for key, rule in read(PACKS / path)['entries'].items():
             if kind == 'abilities':
                 slots = source['species_forms'][key]['ability_slots']
                 for index, value in rule.items():
-                    name = next(s['ability'] for s in slots if s['slot']==int(index))
-                    rows.append([kind, f'{key} / {name} #{index}', value['action'],value.get('destination')])
+                    name = next(s['ability'] for s in slots if s['slot'] == int(index))
+                    rows.append([kind, f'{key} / {name} #{index}', value['action'], value.get('destination')])
             else:
-                rows.append([kind,key,rule['action'],rule.get('destination')])
+                rows.append([kind, key, rule['action'], rule.get('destination')])
     return rows
 
 
 def bundle(profiles):
-    paths = sorted(p for root in ('schemas','data','registry') for p in Path(root).rglob('*')
+    paths = sorted(p for root in ('schemas', 'data', 'registry') for p in Path(root).rglob('*')
                    if p.is_file() and not p.name.startswith('.')
                    and (p.parent != Path('registry/generated') or p.stem in profiles))
-    archive = OUT/'pkfmt.zip'
-    with zipfile.ZipFile(archive,'w') as z:
+    archive = OUT / 'pkfmt.zip'
+    with zipfile.ZipFile(archive, 'w') as z:
         for path in paths:
-            z.writestr(zipfile.ZipInfo(str(path)),path.read_bytes(),zipfile.ZIP_STORED)
+            z.writestr(zipfile.ZipInfo(str(path)), path.read_bytes(), zipfile.ZIP_STORED)
     digest = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
-    write(OUT/'pkfmt.lock.json',dict(version=VERSION, sha256=digest(archive),
-          files={str(p):digest(p) for p in paths if p.parts[0]=='data' or (p.parts[0]=='schemas' and len(p.parts)>2)}))
+    write(OUT / 'pkfmt.lock.json', dict(version=VERSION, sha256=digest(archive),
+          files={str(p): digest(p) for p in paths if p.parts[0] == 'data' or (p.parts[0] == 'schemas' and len(p.parts) > 2)}))
 
 
 def main():
@@ -104,19 +109,30 @@ def main():
         packs[src] = pack
         routes[src] = {}
         for target, file in pack['outputs'].items():
-            desc = read(PACKS/file)
+            desc = read(PACKS / file)
             dest = desc['vanilla_reference']['catalog_id']
-            name = src+'--'+dest+'.json'
+            name = src + '--' + dest + '.json'
             routes[src][dest] = name
-            write(OUT/name,retail(desc,catalogs(pack)))
+            write(OUT / name, retail(desc, catalogs(pack)))
     route = read(Path('registry/mappings/variants.json'))
-    rows = direct(route,packs)
+    rows = direct(route, packs)
     routes[route['source']][route['target']] = 'variants.json'
-    write(OUT/'variants.json',rows)
+    write(OUT / 'variants.json', rows)
+
     from tools.profile.publish import publish
     from tools.profile import assess
+
     all_layouts = layouts()
-    profiles, format_mappings, transfers = publish(all_layouts, packs, write)
+    sync_format_pages(all_layouts)
+    format_mappings = load_format_mappings(all_layouts)
+    table_mappings = load_table_mappings(all_layouts)
+    dex_mappings = load_dex_mappings(all_layouts, table_mappings)
+    dex_by_format = {}
+    for did, dex in dex_mappings.items():
+        for fmt in dex['compatible_formats']:
+            dex_by_format.setdefault(fmt, []).append(did)
+
+    profiles, transfers = publish(all_layouts, format_mappings, dex_mappings, table_mappings, packs, write)
     transfer_matrix = {}
     universal_transfers = []
     for mid, doc in sorted(transfers.items(), key=lambda kv: (kv[1]['category'] != 'official', kv[0])):
@@ -128,21 +144,21 @@ def main():
     for key, spec in profiles.items():
         if key in routes or not spec['targets']:
             continue
-        src = read(Path('registry')/spec['path'])
+        src = read(Path('registry') / spec['path'])
         routes[key] = {}
         for target in spec['targets']:
-            dst = read(Path('registry')/profiles[target]['path'])
+            dst = read(Path('registry') / profiles[target]['path'])
             rows = []
             for species in src['catalogs']['species_forms']:
-                result = assess(src, dst, {'species_forms':species}, checked=True)
+                result = assess(src, dst, {'species_forms': species}, checked=True)
                 decision = result['decisions'][0]
                 dest = decision['destination']
                 rows.append(['species_forms', species, decision['action'],
                              [dest['name'], dest['id']] if dest else None])
-            filename = key+'--'+target+'.json'
+            filename = key + '--' + target + '.json'
             routes[key][target] = filename
-            write(OUT/filename,rows)
-    write(OUT/'routes.json',routes)
+            write(OUT / filename, rows)
+    write(OUT / 'routes.json', routes)
     write(Path('_data/generated.json'), dict(
         layouts=all_layouts,
         references=export_layouts(all_layouts),
@@ -150,6 +166,9 @@ def main():
         capture_formats=[k for k, v in all_layouts.items() if v['category'] == 'capture'],
         custom_formats=[k for k, v in all_layouts.items() if v['category'] == 'custom'],
         format_mappings=format_mappings,
+        dex_mappings=dex_mappings,
+        dex_by_format=dex_by_format,
+        table_mappings=table_mappings,
         transfers=transfers,
         transfer_matrix=transfer_matrix,
         universal_transfers=universal_transfers,

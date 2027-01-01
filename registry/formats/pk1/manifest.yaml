@@ -1,0 +1,69 @@
+$schema: ../../../schemas/format-manifest-v1.json
+schema_version: 1
+id: pk1
+name: Generation 1 Pokémon (Red / Blue / Yellow)
+extensions: [.pk1, .pkm]
+official: true
+category: official
+generation: 1
+console: gb
+version: "1"
+revision: 3
+status: draft
+codec: pk1-v1
+evidence: https://github.com/pret/pokered/blob/master/macros/ram.asm
+
+sizes:
+  stored: 33
+  party: 44
+  international: 69
+  japanese: 59
+
+ksy:
+  main: pk1.ksy
+  variants:
+    party: pokemon_party_entry
+    stored: pokemon_box_entry
+    international: international_entry
+    japanese: japanese_entry
+
+layout:
+  encrypted: false
+  shuffled: false
+  byte_order: big
+  offset_basis: decoded
+  notes:
+    en: "English SRAM · Party list 0x2F2C, current box 0x30C0. Big endian. Count and species list precede records. OT and nickname arrays follow (11 bytes each). A single-entry .pk1 wraps a party record with count, species, FF and both names."
+    es: "SRAM inglesa · Equipo en 0x2F2C, caja actual en 0x30C0. Orden big endian. La cantidad y la lista de especies preceden a los registros. Al final van los nombres del EO y los motes (11 bytes cada uno). Un .pk1 individual incluye cantidad, especie, FF, registro de equipo y ambos nombres."
+
+processors: []
+
+table_references:
+  - field: species
+    table: species
+  - field: moves
+    table: moves
+
+validation:
+  - expr: "_io.size == 33 or _io.size == 44 or _io.size == 69 or _io.size == 59"
+    description: "Validates stored (33 B), party (44 B), Japanese wrapper (59 B), or international wrapper (69 B) length."
+
+wrappers:
+  international:
+    size: 69
+    party_offset: 3
+    name_length: 11
+  japanese:
+    size: 59
+    party_offset: 3
+    name_length: 6
+
+regions:
+  - id: core
+    offset: 0
+    size: 33
+    label: Core
+  - id: party
+    offset: 33
+    size: 11
+    label: Party extras

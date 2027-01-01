@@ -1,0 +1,27 @@
+$schema: ../../schemas/dex-mapping-v1.json
+id: example-romhack-dex
+name: Example ROM Hack Pokédex
+description: Reference standalone dex mapping showing local-to-national species indices, extra per-species attributes, and fallback policy (based on Gen 3 layout).
+official: false
+compatible_formats: [pk3, pk3e]
+mapping:
+  - local: 1
+    national: 1
+    name: "Bulbasaur"
+  - local: 2
+    national: 4
+    name: "Charmander"
+  - local: 3
+    national: 7
+    name: "Squirtle"
+  - local: 252
+    national: null
+    name: "Placeholder Slot"
+extra:
+  - local: 1
+    types: [Grass, Poison]
+  - local: 2
+    types: [Fire]
+fallback: identity
+tables:
+  moves: example-romhack-moves

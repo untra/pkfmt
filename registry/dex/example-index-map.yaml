@@ -1,0 +1,12 @@
+$schema: ../../schemas/dex-mapping-v1.json
+id: example-index-map
+type: index_map
+name: Example Index Map (Shorthand)
+description: Minimal local-to-national species index map using the compact index_map shorthand.
+official: false
+base_format: pk3
+map:
+  "1": 1
+  "2": 4
+  "3": 7
+fallback: identity

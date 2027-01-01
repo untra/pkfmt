@@ -1,0 +1,18 @@
+$schema: ../../schemas/table-mapping-v1.json
+id: example-romhack-moves
+name: Example ROM Hack Moves Table
+description: Optional alt table mapping custom/remapped move IDs back to official move IDs.
+table: moves
+compatible_formats: [pk3, pk3e]
+mapping:
+  - local: 1
+    official: 1
+    name: "Pound"
+  - local: 355
+    official: 355
+    name: "Roost"
+  - local: 900
+    official: null
+    name: "Custom Hack Move"
+    notes: "Hack-exclusive move with no vanilla equivalent."
+fallback: identity

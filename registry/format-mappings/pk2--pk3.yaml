@@ -1,0 +1,68 @@
+$schema: ../../schemas/format-mapping-v2.json
+schema_version: 2
+id: pk2--pk3
+from: pk2
+to: pk3
+from_version: "1"
+to_version: "1"
+revision: 1
+status: draft
+description:
+  en: "Convert Generation 2 stored/party Pokémon (.pk2) to Generation 3 (.pk3)."
+  es: "Convierte Pokémon de 2.ª generación (.pk2) a 3.ª generación (.pk3)."
+fields:
+  - from: species
+    to: growth.species
+    transform: catalog_species_gen2_to_gen3
+    mode: catalog
+    catalog: species_forms
+    lossy: false
+    notes: "Translate Gen 2 species index (1–251) to Gen 3 internal species ID."
+  - from: moves
+    to: attacks.moves
+    transform: identity
+    mode: catalog
+    catalog: moves
+    lossy: false
+    notes: "Gen 2 move IDs 1–251 match Gen 3 move IDs directly."
+  - from: held_item
+    to: growth.held_item
+    transform: catalog_item_gen2_to_gen3
+    mode: catalog
+    catalog: items
+    lossy: true
+    notes: "Translate Gen 2 held item ID to Gen 3 item ID; Gen 2-only items drop or replace."
+  - from: exp
+    to: growth.experience
+    transform: widen_u24_to_u32
+    mode: direct
+    lossy: false
+    notes: "Zero-extend 24-bit big-endian experience to 32-bit little-endian."
+  - from: friendship
+    to: growth.friendship
+    transform: identity
+    mode: direct
+    lossy: false
+    notes: "Copy 8-bit friendship value."
+  - from: nickname
+    to: nickname
+    transform: gen2_to_gen3_text
+    mode: convert
+    lossy: false
+    notes: "Transcode Gen 2 character set to Gen 3 10-byte nickname."
+  - from: trainer_name
+    to: trainer_name
+    transform: gen2_to_gen3_text
+    mode: convert
+    lossy: true
+    notes: "Transcode Gen 2 OT name to Gen 3 7-byte OT name."
+defaults:
+  - field: pid
+    value: random_or_zero
+    notes: "Gen 2 has no PID; synthesize a PID consistent with gender/shininess."
+  - field: misc.ivs
+    from: ivs
+    transform: dv_to_iv
+    notes: "Scale 4-bit Gen 2 DVs (0–15) to 5-bit Gen 3 IVs (0–31)."
+notes: |
+  Markings, contest stats, ribbons, and Secret ID have no direct Gen 2 equivalent and are defaulted or synthesized.

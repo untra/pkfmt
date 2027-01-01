@@ -33,7 +33,7 @@ jobs:
       - run: bundle exec jekyll build
         env:
           JEKYLL_ENV: production
-      - run: python -m unittest tools.test_profiles && python -m tools.check && node --check assets/site.js
+      - run: python -m unittest tools.test_packages tools.test_profiles && python -m tools.check && node --check assets/site.js
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site

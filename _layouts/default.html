@@ -2,19 +2,20 @@
 {% assign lang = site.active_lang %}{% assign t = site.data.i18n[lang] %}{% assign d = site.data.generated %}
 {% assign copy = t.pages[page.page_id] %}
 {% assign format_copy = t.formats[page.format] %}
+{% assign format_doc = d.layouts[page.format] %}
 {% assign transfer_doc = d.transfers[page.transfer] %}
 {% assign transfer_title = transfer_doc.name[lang] | default: transfer_doc.name[site.default_lang] %}
-{% assign title = format_copy.title | default: transfer_title | default: copy.title %}
+{% assign title = format_copy.title | default: format_doc.name | default: transfer_title | default: copy.title %}
 {% capture body %}
   {% if copy.intro %}{{ copy.intro | replace: '%baseurl%', site.baseurl | markdownify }}{% endif %}
-  {% if page.section == 'developers' or d.custom_formats contains page.format or d.capture_formats contains page.format %}
+  {% if page.section == 'developers' or format_doc.has_docs %}
     {% assign doc_lang = site.default_lang %}
     {% if lang == 'es' %}{% assign doc_lang = lang %}{% endif %}
     {% assign doc = page.format | default: page.section | append: '.' | append: doc_lang | append: '.md' %}
     {% capture article %}{% include docs/{{ doc }} %}{% endcapture %}
     <article lang="{{doc_lang}}">{{ article | markdownify }}</article>
   {% elsif page.format %}
-    <p>{{t.reference}} · {{format_copy.name}}</p>
+    <p>{{t.reference}} · {{format_copy.name | default: format_doc.name | escape}}</p>
   {% endif %}
   {{content}}
 {% endcapture %}
@@ -91,7 +92,7 @@
   <label for="matrix-custom-format">{{t.matrix_custom_label}}
     <select id="matrix-custom-format">
       <option value="">{{t.matrix_custom_none}}</option>
-      {% for id in d.custom_formats %}<option value="{{id}}">{{id}} · {{t.formats[id].name}}</option>{% endfor %}
+      {% for id in d.custom_formats %}<option value="{{id}}">{{id}} · {{t.formats[id].name | default: d.layouts[id].name | escape}}</option>{% endfor %}
     </select>
   </label>
   <div class="matrix-legend">
@@ -150,7 +151,7 @@
   </ul>
   <div class="transfer-routes-compact">
     <strong>{{t.supported_routes}}:</strong>
-    <span class="route-chips">{% for r in tr.routes %}<span class="route-chip"><a href="{{site.baseurl}}/formats/{{r.source_format}}/"><code>{{r.source_format}}</code></a> → <a href="{{site.baseurl}}/formats/{{r.target_format}}/"><code>{{r.target_format}}</code></a>{% if r.format_mapping %} (<a href="{{site.baseurl}}/registry/format-mappings/{{r.format_mapping}}.json"><code>{{r.format_mapping}}</code></a>){% endif %}</span>{% endfor %}</span>
+    <span class="route-chips">{% for r in tr.routes %}<span class="route-chip"><a href="{{site.baseurl}}/formats/{{r.source_format}}/"><code>{{r.source_format}}</code></a> → <a href="{{site.baseurl}}/formats/{{r.target_format}}/"><code>{{r.target_format}}</code></a>{% if r.format_mapping %}{% assign fm_obj = d.format_mappings[r.format_mapping] %} (<a href="{{site.baseurl}}/registry/{{fm_obj.path}}"><code>{{r.format_mapping}}</code></a>){% endif %}</span>{% endfor %}</span>
   </div>
   <div class="meta-links">
     <a href="{{site.baseurl}}/formats/">← {{t.nav.formats}}</a>
@@ -169,24 +170,57 @@
 {% if d.universal_transfers.size > 0 %}
 <h2 class="section-title custom">{{t.universal_transfers}}</h2>
 <p>{{t.universal_transfers_desc}}</p>
-<div class="transfer-cards">{% for mid in d.universal_transfers %}{% assign tr = d.transfers[mid] %}<a class="card card-custom framed no-hd neutral" href="{{site.baseurl}}/transfers/{{mid}}/"><span class="card-top"><span class="card-id">{% include transfer-icon.html icon=tr.icon medium=tr.medium %} {{t.medium_labels[tr.medium]}}</span><span class="card-badges">{% if tr.license %}<span class="badge badge-neutral">{{tr.license | escape}}</span>{% endif %}<span class="card-arrow">↗</span></span></span><strong class="card-title">{% include localized.html text=tr.name %}</strong><span class="card-summary">{% include localized.html text=tr.summary %}</span></a>{% endfor %}</div>
+<div class="transfer-cards">{% for mid in d.universal_transfers %}{% assign tr = d.transfers[mid] %}<a class="card card-custom framed no-hd neutral" href="{{site.baseurl}}/transfers/{{mid}}/"><span class="card-top"><span class="card-id">{% include transfer-icon.html icon=tr.icon medium=tr.medium %} {{tr.short_label[lang] | default: tr.short_label[site.default_lang] | escape}}</span><span class="card-badges">{% if tr.license %}<span class="badge badge-neutral">{{tr.license | escape}}</span>{% endif %}<span class="card-arrow">↗</span></span></span><strong class="card-title">{% include localized.html text=tr.name %}</strong><span class="card-summary">{% include localized.html text=tr.summary %}</span></a>{% endfor %}</div>
 {% endif %}
 {% elsif page.format %}
 {{body}}
 {% assign f = d.layouts[page.format] %}
 <section class="meta-box framed no-hd neutral">
   <div class="meta-row">
-    {% if f.category == 'custom' %}<span class="badge badge-custom">{{t.category_custom}}</span><span>{{t.romhack}} <code>{{f.romhack}}</code></span>{% elsif f.category == 'capture' %}<span class="badge badge-neutral">{{t.category_capture}}</span>{% else %}<span class="badge badge-official">{{t.category_official}}</span>{% endif %}
+    {% if f.category == 'custom' %}<span class="badge badge-custom">{{t.category_custom}}</span>{% if f.romhack %}<span>{{t.romhack}} <code>{{f.romhack}}</code></span>{% endif %}{% elsif f.category == 'capture' %}<span class="badge badge-neutral">{{t.category_capture}}</span>{% else %}<span class="badge badge-official">{{t.category_official}}</span>{% endif %}
     <span class="badge badge-neutral">v{{f.format_version}}</span>
-    <span>{{t.stored}} {{f.stored}} B · {{t.party}} {{f.party}} B · {% if d.references[page.format].first.mixed %}{{t.mixed}}{% else %}{{f.byte_order}}{% endif %} · <code>{{f.codec}}</code></span>
+    {% if f.generation %}<span class="badge badge-neutral">Gen {{f.generation}}</span>{% endif %}
+    {% if f.layout.encrypted %}<span class="badge badge-neutral">{{t.encrypted}}</span>{% endif %}
+    {% if f.layout.shuffled %}<span class="badge badge-neutral">{{t.shuffled}}</span>{% endif %}
+    <span>{{t.stored}} {{f.stored}} B · {{t.party}} {{f.party}} B · {% if d.references[page.format].first.mixed %}{{t.mixed}}{% else %}{{f.byte_order}}{% endif %}{% if f.codec %} · <code>{{f.codec}}</code>{% endif %}</span>
   </div>
   {% if f.extensions %}<p>{{t.extensions}}: {% for ext in f.extensions %}<code>{{ext}}</code> {% endfor %}</p>{% endif %}
   {% if f.romhack_versions %}<p>{{t.releases}}: {% for rel in f.romhack_versions %}<code>{{rel}}</code> {% endfor %}</p>{% endif %}
   {% for w in f.wrappers %}<p>{{w[0]}} · {{w[1].size}} B</p>{% endfor %}
-  <p>{% include localized.html text=f.storage %}</p>
-  <div class="meta-links"><a href="{{format_copy.reference_url | default: f.evidence | escape}}">{{t.source}} ↗</a><a href="{{site.baseurl}}/registry/formats/{{page.format}}.json">JSON</a><a href="{{site.baseurl}}/schemas/layout-v2.json">{{t.schema_link}}</a><span>{{t[f.status]}}</span></div>
+  {% if f.storage.en != '' %}<p>{% include localized.html text=f.storage %}</p>{% endif %}
+  <div class="meta-links">{% if format_copy.reference_url or f.evidence %}<a href="{{format_copy.reference_url | default: f.evidence | escape}}">{{t.source}} ↗</a>{% endif %}<a href="{{site.baseurl}}/registry/{{f.manifest_path}}">manifest.yaml</a><a href="{{site.baseurl}}/registry/{{f.ksy_path}}">{{f.ksy.main}}</a><a href="{{site.baseurl}}/schemas/format-manifest-v1.json">{{t.schema_link}}</a><span>{{t[f.status]}}</span></div>
 </section>
+{% if f.processors.size > 0 or f.table_references.size > 0 or f.validation.size > 0 %}
+<section class="meta-box framed no-hd neutral">
+  {% if f.processors.size > 0 %}
+  <h2>{{t.processors}}</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>ID</th><th>{{t.datatype}}</th><th>{{t.details}}</th></tr></thead>
+    <tbody>{% for proc in f.processors %}<tr>
+      <td><code>{{proc.id}}</code></td>
+      <td><code>{{proc.type}}</code></td>
+      <td>{% if proc.depends_on %}depends_on: <code>{{proc.depends_on | join: ", "}}</code> · {% endif %}{% if proc.range %}range: <code>{{proc.range | jsonify}}</code> · {% endif %}{% if proc.field %}field: <code>{{proc.field}}</code> · {% endif %}{% if proc.validate %}validate: <code>true</code>{% endif %}{% if proc.notes %}<br><span class="note-prose">{{proc.notes | escape}}</span>{% endif %}</td>
+    </tr>{% endfor %}</tbody>
+  </table></div>
+  {% endif %}
+  {% if f.table_references.size > 0 %}
+  <h3>{{t.table_references}}</h3>
+  <p>{% for ref in f.table_references %}<code>{{ref.field}}</code> → <code>{{ref.table}}</code>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>
+  {% endif %}
+  {% if f.validation.size > 0 %}
+  <h3>{{t.validation_rules}}</h3>
+  <ul>{% for rule in f.validation %}<li><code>{{rule.expr | escape}}</code>{% if rule.description %} — {{rule.description | escape}}{% endif %}</li>{% endfor %}</ul>
+  {% endif %}
+</section>
+{% endif %}
 {% include reference.html %}
+{% assign compat_dexes = d.dex_by_format[page.format] %}
+{% if compat_dexes.size > 0 %}
+<section class="meta-box framed no-hd neutral">
+  <h2>{{t.compatible_dexes}}</h2>
+  <ul class="buttons compact">{% for did in compat_dexes %}{% assign dex = d.dex_mappings[did] %}<li><a class="button" href="{{site.baseurl}}/databases/?dex={{did}}">{{dex.name | escape}} (<code>{{did}}</code>)</a></li>{% endfor %}</ul>
+</section>
+{% endif %}
 {% if f.changelog %}
 <section class="changelog-box framed no-hd neutral">
   <h2>{{t.changelog}}</h2>
@@ -197,10 +231,14 @@
 {% if has_fm %}
 <h2 class="section-title">{{t.format_mappings}}</h2>
 {% for pair in d.format_mappings %}{% assign m = pair[1] %}{% if m.source_format == page.format or m.target_format == page.format %}
-<h3><a href="{{site.baseurl}}/formats/{{m.source_format}}/">{{m.source_format}}</a> → <a href="{{site.baseurl}}/formats/{{m.target_format}}/">{{m.target_format}}</a> · <a href="{{site.baseurl}}/registry/format-mappings/{{pair[0]}}.json">JSON</a></h3>
+<h3><a href="{{site.baseurl}}/formats/{{m.source_format}}/">{{m.source_format}}</a> → <a href="{{site.baseurl}}/formats/{{m.target_format}}/">{{m.target_format}}</a> · <a href="{{site.baseurl}}/registry/{{m.path}}">YAML</a></h3>
 <p>{% include localized.html text=m.summary %}</p>
 <div class="table-wrap"><table><thead><tr><th>{{t.source_fields}}</th><th>{{t.target_fields}}</th><th>{{t.mode}}</th><th>{{t.rule}}</th><th>{{t.lossy}}</th></tr></thead>
-<tbody>{% for row in m.fields %}<tr><td><code>{{row.source | join: ", "}}</code></td><td><code>{{row.target | join: ", "}}</code></td><td>{{row.mode}}{% if row.catalog %} (<code>{{row.catalog}}</code>){% endif %}</td><td><code>{{row.rule}}</code><br><span class="note-prose"{% if lang != site.default_lang %} lang="{{site.default_lang}}"{% endif %}>{{ row.notes | escape }}</span></td><td class="{% if row.lossy %}lossy-yes{% else %}lossy-no{% endif %}">{% if row.lossy %}{{t.lossy_yes}}{% else %}{{t.lossy_no}}{% endif %}</td></tr>{% endfor %}</tbody></table></div>
+<tbody>{% for row in m.fields %}<tr><td><code>{{row.source | join: ", "}}</code></td><td><code>{{row.target | join: ", "}}</code></td><td>{{row.mode}}{% if row.catalog %} (<code>{{row.catalog}}</code>){% endif %}</td><td><code>{{row.rule}}</code>{% if row.notes != '' %}<br><span class="note-prose"{% if lang != site.default_lang %} lang="{{site.default_lang}}"{% endif %}>{{ row.notes | escape }}</span>{% endif %}</td><td class="{% if row.lossy %}lossy-yes{% else %}lossy-no{% endif %}">{% if row.lossy %}{{t.lossy_yes}}{% else %}{{t.lossy_no}}{% endif %}</td></tr>{% endfor %}</tbody></table></div>
+{% if m.defaults.size > 0 %}
+<p><strong>{{t.mapping_defaults}}:</strong> {% for def in m.defaults %}<code>{{def.field}}</code>{% if def.value %} = <code>{{def.value}}</code>{% elsif def.transform %} ← <code>{{def.transform}}</code>{% endif %}{% unless forloop.last %} · {% endunless %}{% endfor %}</p>
+{% endif %}
+{% if m.notes %}<p class="note-prose">{{m.notes | escape}}</p>{% endif %}
 {% endif %}{% endfor %}
 {% endif %}
 {% elsif page.section == 'compare' %}
@@ -228,6 +266,27 @@
 </div>
 <div class="toolbar-meta"><span role="status" id="status" data-error="{{t.error}}"></span><a class="button" id="download">JSON</a></div>
 <div class="table-wrap"><table><thead><tr><th>ID</th><th>{{t.field}}</th><th>{{t.identity}}</th></tr></thead><tbody id="entries"></tbody></table></div>
+{% if d.dex_mappings.size > 0 %}
+<h2 class="section-title" id="standalone-dex">{{t.standalone_dexes}}</h2>
+<div class="filters framed no-hd neutral">
+  <label>{{t.dex_schema}}<select id="dex-select">{% for pair in d.dex_mappings %}<option value="{{pair[0]}}">{{pair[1].name | escape}} ({{pair[0]}})</option>{% endfor %}</select></label>
+  <label>{{t.search}}<input id="dex-filter" type="search"></label>
+</div>
+<div class="toolbar-meta"><span id="dex-meta"></span><a class="button" id="dex-download">YAML</a></div>
+<div class="table-wrap"><table><thead><tr><th>{{t.local_id}}</th><th>{{t.national_id}}</th><th>{{t.field}}</th><th>{{t.details}}</th></tr></thead><tbody id="dex-entries"></tbody></table></div>
+<script type="application/json" id="dex-data">{{d.dex_mappings | jsonify}}</script>
+{% endif %}
+{% if d.table_mappings.size > 0 %}
+<h2 class="section-title" id="alt-tables">{{t.alt_tables}}</h2>
+<div class="table-wrap"><table><thead><tr><th>ID</th><th>{{t.field}}</th><th>{{t.compatible_formats}}</th><th>{{t.fallback}}</th><th>YAML</th></tr></thead>
+<tbody>{% for pair in d.table_mappings %}{% assign tbl = pair[1] %}<tr>
+  <td><code>{{tbl.id}}</code></td>
+  <td>{{tbl.name | escape}} (<code>{{tbl.table}}</code>)</td>
+  <td>{% for fmt in tbl.compatible_formats %}<a href="{{site.baseurl}}/formats/{{fmt}}/"><code>{{fmt}}</code></a> {% endfor %}</td>
+  <td><code>{{tbl.fallback}}</code></td>
+  <td><a href="{{site.baseurl}}/registry/{{tbl.path}}">YAML</a></td>
+</tr>{% endfor %}</tbody></table></div>
+{% endif %}
 {% elsif page.section == 'romhacks' %}
 {{body}}
 <div class="hack-grid">{% for pair in d.routes %}{% assign name = pair[0] %}{% assign prof = d.profiles[name] %}<article class="hack-card framed no-hd neutral"><h2>{{name}}</h2><p class="hack-meta">{{t.format_label}}: <a href="{{site.baseurl}}/formats/{{prof.format}}/"><code>{{prof.format}}</code></a> · <a href="{{site.baseurl}}/databases/">{{t.dex_schema}}</a></p><ul class="buttons">{% for target in pair[1] %}<li><a class="button" href="{{site.baseurl}}/compare/?from={{name}}&to={{target[0]}}">→ {% include profile.html id=target.first %}</a></li>{% endfor %}</ul></article>{% endfor %}</div>
@@ -244,9 +303,11 @@
   <ul class="buttons compact">
     <li><a class="button" href="{{site.baseurl}}/downloads/pkfmt.zip">pkfmt.zip</a></li>
     <li><a class="button" href="{{site.baseurl}}/registry/index.json">registry/index.json</a></li>
-    <li><a class="button" href="{{site.baseurl}}/schemas/layout-v2.json">schemas/layout-v2.json</a></li>
+    <li><a class="button" href="{{site.baseurl}}/schemas/format-manifest-v1.json">schemas/format-manifest-v1.json</a></li>
+    <li><a class="button" href="{{site.baseurl}}/schemas/format-mapping-v2.json">schemas/format-mapping-v2.json</a></li>
+    <li><a class="button" href="{{site.baseurl}}/schemas/dex-mapping-v1.json">schemas/dex-mapping-v1.json</a></li>
+    <li><a class="button" href="{{site.baseurl}}/schemas/table-mapping-v1.json">schemas/table-mapping-v1.json</a></li>
     <li><a class="button" href="{{site.baseurl}}/schemas/profile-v3.json">schemas/profile-v3.json</a></li>
-    <li><a class="button" href="{{site.baseurl}}/schemas/format-mapping-v1.json">schemas/format-mapping-v1.json</a></li>
     <li><a class="button" href="{{site.baseurl}}/schemas/transfer-mechanism-v1.json">schemas/transfer-mechanism-v1.json</a></li>
     <li><a class="button" href="{{site.baseurl}}/schemas/archive.json">schemas/archive.json</a></li>
     <li><a class="button" href="{{site.baseurl}}/downloads/pkfmt.lock.json">pkfmt.lock.json (SHA-256)</a></li>

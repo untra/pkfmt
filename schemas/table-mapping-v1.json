@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "pkfmt Table Mapping v1",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "minLength": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9._-]*$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "table": {
+      "enum": [
+        "moves",
+        "abilities",
+        "items",
+        "locations",
+        "balls"
+      ]
+    },
+    "compatible_formats": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_-]*$"
+      }
+    },
+    "mapping": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "local": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "official": {
+            "type": [
+              "integer",
+              "string",
+              "null"
+            ]
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "notes": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "local",
+          "official"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "map": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[0-9]+$"
+      },
+      "additionalProperties": {
+        "type": [
+          "integer",
+          "string",
+          "null"
+        ]
+      }
+    },
+    "fallback": {
+      "enum": [
+        "identity",
+        "error",
+        "zero"
+      ]
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "table",
+    "compatible_formats"
+  ],
+  "anyOf": [
+    {
+      "required": [
+        "mapping"
+      ]
+    },
+    {
+      "required": [
+        "map"
+      ]
+    }
+  ],
+  "additionalProperties": false
+}
