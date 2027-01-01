@@ -9,8 +9,18 @@ from urllib.request import build_opener, HTTPRedirectHandler
 from urllib.parse import urlsplit
 
 from jsonschema import validate, ValidationError
+from tools.packages import load_format_mappings, load_format_packages
 from tools.profile import ROOT, read, digest, resolve, assess, check_route, check_romhack_targets
+from tools.profile.publish import load_transfer_mechanisms
 from tools.romhack.pack import _decode
+from tools.saves import (
+    compare_saves,
+    detect_save_family,
+    extract_canonical_save,
+    load_save_packages,
+    preview_transfer,
+    validate_save,
+)
 
 LIMIT = 8 * 1024 * 1024
 
@@ -49,7 +59,83 @@ def recover(archive, current):
     return raw
 
 
+def _resolve_save_family(raw, saves, family_id, region):
+    if family_id:
+        if family_id not in saves:
+            raise ValueError(f'unknown save family: {family_id!r}')
+        return saves[family_id]
+    candidates = detect_save_family(raw, saves, region=region)
+    if not candidates:
+        raise ValueError(f'no save family matches raw size {len(raw)} bytes for region {region!r}')
+    return saves[candidates[0]['family_id']]
+
+
+def run_save(args):
+    formats = load_format_packages()
+    saves = load_save_packages(formats)
+    region = getattr(args, 'region', 'en')
+
+    if args.save_command == 'compare':
+        raw_a = args.sav_a.read_bytes()
+        raw_b = args.sav_b.read_bytes()
+        fam_a = _resolve_save_family(raw_a, saves, args.family_a, region)
+        fam_b = _resolve_save_family(raw_b, saves, args.family_b, region)
+        canon_a = extract_canonical_save(raw_a, fam_a, region=region)
+        canon_b = extract_canonical_save(raw_b, fam_b, region=region)
+        return compare_saves(canon_a, canon_b)
+
+    raw = args.sav.read_bytes()
+    if args.save_command == 'verify':
+        target_fam = None
+        for doc in saves.values():
+            if any(g['id'] == args.game and g['region'] == region for g in doc['games']):
+                target_fam = doc
+                break
+        if target_fam is None:
+            raise ValueError(f'unknown game {args.game!r} for region {region!r}')
+        val = validate_save(raw, target_fam, region=region)
+        out = dict(game=args.game, family_id=target_fam['id'], validation=val)
+        if val['valid']:
+            out['canonical'] = extract_canonical_save(raw, target_fam, region=region, game_id=args.game)
+        return out
+
+    fam = _resolve_save_family(raw, saves, args.family, region)
+    if args.save_command == 'validate':
+        return validate_save(raw, fam, region=region)
+    if args.save_command == 'extract':
+        return extract_canonical_save(raw, fam, region=region)
+    if args.save_command == 'inspect':
+        val = validate_save(raw, fam, region=region)
+        layout = fam['layouts'][region]
+        result = dict(
+            family_id=fam['id'],
+            name=fam['name'],
+            pokemon_format=fam['pokemon_format'],
+            generation=fam['generation'],
+            region=region,
+            size=layout['size'],
+            storage_medium=fam['storage_medium'],
+            games=[g['id'] for g in fam['games'] if g['region'] == region],
+            validation=val,
+            memory_map=layout['memory_map'],
+        )
+        if val['valid']:
+            canon = extract_canonical_save(raw, fam, region=region)
+            result['trainer'] = canon['trainer']
+            result['party_count'] = len(canon['party'])
+            result['pc_pokemon_count'] = sum(len(b['pokemon']) for b in canon['pc_boxes'])
+        return result
+    if args.save_command == 'preview':
+        canon = extract_canonical_save(raw, fam, region=region)
+        format_mappings = load_format_mappings(formats)
+        transfers = load_transfer_mechanisms(formats, format_mappings)
+        return preview_transfer(canon, args.to, saves, formats, format_mappings, transfers)
+    raise ValueError(f'unknown save subcommand: {args.save_command!r}')
+
+
 def run(args):
+    if args.command == 'save':
+        return run_save(args)
     if args.command == 'recover':
         raw = recover(read(Path(args.profile)), args.current.read_bytes())
         with args.out.open('xb') as dest:
@@ -118,10 +204,34 @@ def main():
         if name == 'archive':
             parser.add_argument('--original',type=Path,required=True)
             parser.add_argument('--writer',required=True)
+
+    save_parser = commands.add_parser('save')
+    save_cmds = save_parser.add_subparsers(dest='save_command', required=True)
+    for sname in ('inspect', 'validate', 'extract', 'preview', 'verify'):
+        sp = save_cmds.add_parser(sname)
+        sp.add_argument('sav', type=Path)
+        sp.add_argument('--region', default='en')
+        if sname == 'verify':
+            sp.add_argument('--game', required=True)
+        else:
+            sp.add_argument('--family', default=None)
+        if sname == 'preview':
+            sp.add_argument('--to', required=True)
+    cmp_p = save_cmds.add_parser('compare')
+    cmp_p.add_argument('sav_a', type=Path)
+    cmp_p.add_argument('sav_b', type=Path)
+    cmp_p.add_argument('--family-a', default=None)
+    cmp_p.add_argument('--family-b', default=None)
+    cmp_p.add_argument('--region', default='en')
+
     try:
         result = run(cli.parse_args())
         if result:
             print(json.dumps(result, indent=2))
+            if 'valid' in result:
+                return int(not result['valid'])
+            if 'validation' in result and isinstance(result['validation'], dict):
+                return int(not result['validation'].get('valid', True))
             return int(not result.get('mappings_accepted', True))
     except (ValueError, KeyError, TypeError, OSError, ValidationError) as exc:
         print(json.dumps(dict(error=str(exc))),file=sys.stderr)

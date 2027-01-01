@@ -105,7 +105,9 @@ def load_transfer_mechanisms(layouts, format_mappings):
     return transfers
 
 
-def publish(layouts, format_mappings, dex_mappings, table_mappings, packs, write):
+def publish(layouts, format_mappings, dex_mappings, table_mappings, packs, write, saves=None, save_views=None):
+    saves = saves or {}
+    save_views = save_views or {}
     transfers = load_transfer_mechanisms(layouts, format_mappings)
     profiles = {}
 
@@ -145,9 +147,50 @@ def publish(layouts, format_mappings, dex_mappings, table_mappings, packs, write
         if 'romhack' in profile:
             entry['romhack'] = profile['romhack']
         index[key] = entry
+
+    saves_index = {}
+    saves_gen_dir = Path('registry/generated/saves')
+    saves_gen_dir.mkdir(exist_ok=True, parents=True)
+    for fam_id, sdoc in saves.items():
+        bundle_doc = dict(
+            schema_version=1,
+            id=fam_id,
+            name=sdoc['name'],
+            official=sdoc['official'],
+            pokemon_format=sdoc['pokemon_format'],
+            generation=sdoc['generation'],
+            console=sdoc['console'],
+            storage_medium=sdoc['storage_medium'],
+            extensions=sdoc['extensions'],
+            version=sdoc['version'],
+            revision=sdoc['revision'],
+            status=sdoc['status'],
+            evidence=sdoc.get('evidence'),
+            games=sdoc['games'],
+            default_region=sdoc['default_region'],
+            regions_available=sdoc['regions_available'],
+            layouts=sdoc['layouts'],
+            ksy_views=save_views.get(fam_id, {}),
+        )
+        gen_path = saves_gen_dir / f'{fam_id}.json'
+        write(gen_path, bundle_doc)
+        saves_index[fam_id] = dict(
+            manifest=sdoc['manifest_path'],
+            ksy=sdoc['ksy_path'],
+            generated=f'generated/saves/{fam_id}.json',
+            sha256=digest(bundle_doc),
+            official=sdoc['official'],
+            pokemon_format=sdoc['pokemon_format'],
+            generation=sdoc['generation'],
+            size=sdoc['size'],
+            regions=sdoc['regions_available'],
+            games=[g['id'] for g in sdoc['games']],
+        )
+
     write(Path('registry/index.json'), dict(
         profiles=index,
         formats={k: v['manifest_path'] for k, v in layouts.items()},
+        saves=saves_index,
         format_mappings={k: v['path'] for k, v in format_mappings.items()},
         dex={k: v['path'] for k, v in dex_mappings.items()},
         tables={k: v['path'] for k, v in table_mappings.items()},

@@ -35,6 +35,7 @@ party: Équipe
 identity: Identité
 nav:
   formats: Formats
+  saves: Sauvegardes
   transfers: Transferts
   databases: Bases de données
   compare: Comparer
@@ -241,6 +242,22 @@ pages:
     intro: Liaisons matérielles officielles et passerelles communautaires non officielles
       permettant de déplacer des enregistrements Pokémon entre formats binaires. Chaque
       page est générée depuis une définition JSON validée dans `registry/transfers/`.
+  saves:
+    title: Formats de sauvegarde
+    intro: Cartes mémoire physiques complètes, spécifications Kaitai Struct `.ksy`,
+      règles de validation exécutables et extraction canonique en lecture seule pour
+      les 20 jeux anglais des générations I à V (fichiers `.sav` bruts uniquement).
+official_saves: Familles officielles de sauvegardes (Gén. I–V)
+custom_saves: Formats de sauvegarde personnalisés
+save_games: Jeux couverts et vérification individuelle
+save_game: Jeu
+save_region: Région
+save_regions: Régions
+save_verification: Vérification
+save_memory_map: Carte mémoire physique
+save_validation_note: Les règles s’exécutent indépendamment via `python -m tools.pkfmt save validate <fichier.sav>`. Fichiers `.sav` bruts uniquement ; pas d’instantanés d’émulateur.
+save_structures: Structures et champs de bits documentés
+save_doc_only_note: Les badges et drapeaux d’histoire sont documentés en lecture seule et ne sont pas convertis entre générations.
 formats:
   pk1:
     title: PK1 · Rouge / Bleu / Jaune

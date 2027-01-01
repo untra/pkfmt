@@ -34,6 +34,7 @@ party: Party
 identity: Identity
 nav:
   formats: Formats
+  saves: Saves
   transfers: Transfers
   databases: Databases
   compare: Compare
@@ -244,6 +245,22 @@ pages:
     intro: Official hardware links and unofficial community bridges that move Pokémon
       records within or across binary formats. Each entry is generated from a schema-validated
       JSON definition under `registry/transfers/`.
+  saves:
+    title: Save formats
+    intro: Complete physical save memory maps, Kaitai Struct `.ksy` specifications,
+      executable validation rules, and read-only canonical extractors for all 20 English-language
+      Pokémon games across Generations I–V (raw cartridge and battery-backed `.sav` files only).
+official_saves: Official Gen I–V save families
+custom_saves: Custom save formats
+save_games: Covered games & individual verification
+save_game: Game
+save_region: Region
+save_regions: Regions
+save_verification: Verification
+save_memory_map: Physical save memory map
+save_validation_note: Rules execute independently via `python -m tools.pkfmt save validate <file.sav>`. Raw `.sav` files only; emulator savestates are rejected.
+save_structures: Documented structures & bitfields
+save_doc_only_note: Badge and story progression flags are documented read-only and are not converted across generations.
 formats:
   pk1:
     title: PK1 · Red / Blue / Yellow

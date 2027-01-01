@@ -1,0 +1,198 @@
+$schema: ../../../schemas/save-manifest-v1.json
+schema_version: 1
+id: heartgold-soulsilver
+name: Generation 4 Save (HeartGold / SoulSilver)
+official: true
+pokemon_format: pk4
+generation: 4
+console: ds
+storage_medium: flash_512k
+extensions: [.sav]
+version: "1"
+revision: 1
+status: draft
+evidence: https://github.com/kwsch/PKHeX/blob/master/PKHeX.Core/Saves/SAV4HGSS.cs
+
+games:
+  - id: heartgold
+    name: Pokémon HeartGold (English)
+    region: en
+    status: verified
+    version_markers:
+      game_family: heartgold-soulsilver
+      general_size: 0xF628
+      storage_offset: 0x0F700
+      footer_magic: 0x20060623
+    evidence: https://github.com/kwsch/PKHeX/blob/master/PKHeX.Core/Saves/SAV4HGSS.cs
+    verified_by: synthetic-regression-v1
+  - id: soulsilver
+    name: Pokémon SoulSilver (English)
+    region: en
+    status: verified
+    version_markers:
+      game_family: heartgold-soulsilver
+      general_size: 0xF628
+      storage_offset: 0x0F700
+      footer_magic: 0x20060623
+    evidence: https://github.com/kwsch/PKHeX/blob/master/PKHeX.Core/Saves/SAV4HGSS.cs
+    verified_by: synthetic-regression-v1
+
+layouts:
+  en:
+    size: 524288
+    byte_order: little
+    ksy:
+      main: sav_gen4_hgss.ksy
+      imports:
+        - ../../formats/pk4/pk4.ksy
+    slot_selection:
+      mode: dual_general_storage
+      slots:
+        - id: slot1
+          label: Primary Half (0x00000)
+          general_offset: 0x00000
+          general_size: 0xF628
+          storage_offset: 0x0F700
+          storage_size: 0x12310
+          footer_size: 16
+          magic: 0x20060623
+        - id: slot2
+          label: Secondary Half (0x40000)
+          general_offset: 0x40000
+          general_size: 0xF628
+          storage_offset: 0x4F700
+          storage_size: 0x12310
+          footer_size: 16
+          magic: 0x20060623
+    memory_map:
+      - id: slot1_general
+        offset: 0x00000
+        size: 0x0F628
+        kind: main
+        checksum_id: general_crc
+        label: Slot 1 General Block (Trainer, Party, 16 Badges, Pokédex)
+      - id: slot1_gap
+        offset: 0x0F628
+        size: 0x000D8
+        kind: padding
+        label: Slot 1 Inter-Block Alignment Gap
+      - id: slot1_storage
+        offset: 0x0F700
+        size: 0x12310
+        kind: pc_boxes
+        checksum_id: storage_crc
+        label: Slot 1 PC Storage Block (18 × 0x1000 Box Pages)
+      - id: slot1_extra
+        offset: 0x21A10
+        size: 0x1E5F0
+        kind: extra
+        label: Slot 1 Extra Blocks (Hall of Fame, Pokéwalker, Unused)
+      - id: slot2_general
+        offset: 0x40000
+        size: 0x0F628
+        kind: backup
+        checksum_id: general_crc
+        label: Slot 2 General Block (Mirror)
+      - id: slot2_gap
+        offset: 0x4F628
+        size: 0x000D8
+        kind: padding
+        label: Slot 2 Inter-Block Alignment Gap
+      - id: slot2_storage
+        offset: 0x4F700
+        size: 0x12310
+        kind: backup
+        checksum_id: storage_crc
+        label: Slot 2 PC Storage Block (Mirror)
+      - id: slot2_extra
+        offset: 0x61A10
+        size: 0x1E5F0
+        kind: extra
+        label: Slot 2 Extra Blocks & Unused
+    checksums:
+      - id: general_crc
+        algorithm: crc16_ccitt
+        notes: "CRC-16-CCITT over General block payload (0xF618 bytes) stored at footer +0x0E."
+      - id: storage_crc
+        algorithm: crc16_ccitt
+        notes: "CRC-16-CCITT over Storage block payload (0x12300 bytes) stored at footer +0x0E."
+    validation:
+      - id: file_size
+        kind: file_size
+        severity: error
+        description: "Raw Nintendo DS 512 KiB Flash dump must be exactly 524,288 bytes."
+        params:
+          expected: 524288
+      - id: active_slot_integrity
+        kind: slot_integrity
+        severity: error
+        description: "At least one HGSS General + Storage block pair must pass 16-byte footer size, magic (0x20060623), and CRC-16-CCITT checks."
+        params:
+          mode: dual_general_storage
+      - id: party_count_range
+        kind: range
+        severity: error
+        description: "Active party count at General + 0x0094 must be between 0 and 6."
+        params:
+          block: general
+          offset: 0x0094
+          width: 4
+          endian: little
+          min: 0
+          max: 6
+    canonical:
+      charset: gen4_en
+      trainer:
+        name_offset: 0x0064
+        name_length: 16
+        tid_offset: 0x0074
+        sid_offset: 0x0076
+        tid_endian: little
+        money_offset: 0x0078
+        money_format: u32le
+        gender_offset: 0x007C
+        play_time_offset: 0x0086
+        play_time_format: gen4
+        pokedex_owned_offset: 0x12BC
+        pokedex_seen_offset: 0x12FC
+        pokedex_bytes: 64
+      badges:
+        offset: 0x007E
+        extra_offset: 0x008E
+        names:
+          - zephyr
+          - hive
+          - plain
+          - fog
+          - storm
+          - mineral
+          - glacier
+          - rising
+          - boulder
+          - cascade
+          - thunder
+          - rainbow
+          - soul
+          - marsh
+          - volcano
+          - earth
+      story_flags:
+        - id: language_code
+          label: "Trainer language code (General + 0x007D)"
+          offset: 0x007D
+          width: 1
+      party:
+        count_offset: 0x0094
+        records_offset: 0x0098
+        format: gen4_party
+        max_slots: 6
+        entry_size: 236
+      pc_boxes:
+        format: gen4_storage
+        boxes_offset: 0x0000
+        box_stride: 4096
+        box_count: 18
+        slots_per_box: 30
+        entry_size: 136
+    notes:
+      en: "English Pokémon HeartGold and SoulSilver share a 512 KiB Flash layout with 16-byte block footers, 0x1000-byte PC box page stride at +0x0F700, 16 Johto/Kanto badges, and Pokéwalker extra blocks."

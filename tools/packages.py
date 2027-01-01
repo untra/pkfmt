@@ -99,6 +99,9 @@ def normalize_format_package(doc, pkg_dir, manifest_file, root_dir=ROOT):
     elif isinstance(sample, dict):
         for vname, sref in sample.items():
             _ensure_within(pkg_dir, sref, f'{fmt_id}.sample.{vname}')
+    save_ksy = doc.get('save_ksy')
+    if save_ksy:
+        _ensure_within(pkg_dir, save_ksy, f'{fmt_id}.save_ksy')
 
     official = doc['official']
     category = doc.get('category') or ('official' if official else 'custom')
@@ -134,6 +137,7 @@ def normalize_format_package(doc, pkg_dir, manifest_file, root_dir=ROOT):
         revision=doc.get('revision', 1),
         manifest_path=f'formats/{fmt_id}/{manifest_file.name}',
         ksy_path=f'formats/{fmt_id}/{ksy["main"]}',
+        save_ksy_path=f'formats/{fmt_id}/{save_ksy}' if save_ksy else None,
         has_docs=has_docs,
     )
     return out

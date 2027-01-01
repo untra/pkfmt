@@ -3,7 +3,7 @@ import json
 import zipfile
 from pathlib import Path
 
-from tools.kaitai import export_layouts
+from tools.kaitai import export_layouts, export_save_views
 from tools.packages import (
     OFFICIAL_FORMATS,
     load_dex_mappings,
@@ -12,6 +12,7 @@ from tools.packages import (
     load_table_mappings,
 )
 from tools.romhack.pack import load_pack, _decode
+from tools.saves import OFFICIAL_SAVE_FAMILIES, load_save_packages
 
 PACKS = Path("data/polished-crystal")
 OUT = Path("downloads")
@@ -40,6 +41,18 @@ def sync_format_pages(all_layouts):
             page_path.parent.mkdir(parents=True, exist_ok=True)
             page_path.write_text(
                 f"---\npage_id: formats/{fmt_id}\nsection: formats/{fmt_id}\npermalink: /formats/{fmt_id}/\nformat: {fmt_id}\n---\n"
+            )
+
+
+def sync_save_pages(all_saves):
+    """Ensure every save family package has a Jekyll page stub."""
+    pages_root = Path('pages/saves')
+    for fam_id in all_saves:
+        page_path = pages_root / fam_id / 'index.md'
+        if not page_path.is_file():
+            page_path.parent.mkdir(parents=True, exist_ok=True)
+            page_path.write_text(
+                f"---\npage_id: saves/{fam_id}\nsection: saves/{fam_id}\npermalink: /saves/{fam_id}/\nsave: {fam_id}\n---\n"
             )
 
 
@@ -124,6 +137,9 @@ def main():
 
     all_layouts = layouts()
     sync_format_pages(all_layouts)
+    all_saves = load_save_packages(all_layouts)
+    sync_save_pages(all_saves)
+    save_views = export_save_views(all_saves)
     format_mappings = load_format_mappings(all_layouts)
     table_mappings = load_table_mappings(all_layouts)
     dex_mappings = load_dex_mappings(all_layouts, table_mappings)
@@ -132,7 +148,10 @@ def main():
         for fmt in dex['compatible_formats']:
             dex_by_format.setdefault(fmt, []).append(did)
 
-    profiles, transfers = publish(all_layouts, format_mappings, dex_mappings, table_mappings, packs, write)
+    profiles, transfers = publish(
+        all_layouts, format_mappings, dex_mappings, table_mappings, packs, write,
+        saves=all_saves, save_views=save_views,
+    )
     transfer_matrix = {}
     universal_transfers = []
     for mid, doc in sorted(transfers.items(), key=lambda kv: (kv[1]['category'] != 'official', kv[0])):
@@ -162,6 +181,10 @@ def main():
     write(Path('_data/generated.json'), dict(
         layouts=all_layouts,
         references=export_layouts(all_layouts),
+        saves=all_saves,
+        save_references=save_views,
+        official_saves=list(OFFICIAL_SAVE_FAMILIES),
+        custom_saves=[k for k, v in all_saves.items() if not v['official']],
         official_formats=list(OFFICIAL_FORMATS),
         trade_formats=[k for k, v in all_layouts.items() if v['category'] == 'trade'],
         capture_formats=[k for k, v in all_layouts.items() if v['category'] == 'capture'],

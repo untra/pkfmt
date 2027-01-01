@@ -71,6 +71,8 @@ for lang, prefix in PREFIXES.items():
         if 'format' in meta:
             fmt_id = meta['format']
             expected_title = t['formats'].get(fmt_id, {}).get('title') or generated['layouts'][fmt_id]['name']
+        elif 'save' in meta:
+            expected_title = generated['saves'][meta['save']]['name']
         elif 'transfer' in meta:
             tr_name = read(f'registry/transfers/{meta["transfer"]}.json')['name']
             expected_title = tr_name.get(lang, tr_name[DEFAULT])
@@ -127,6 +129,9 @@ for lang, prefix in PREFIXES.items():
                     assert f'<span>{console.upper()}</span>' in link, (page, fmt)
 for path in [
     *index['formats'].values(),
+    *(row['manifest'] for row in index['saves'].values()),
+    *(row['ksy'] for row in index['saves'].values()),
+    *(row['generated'] for row in index['saves'].values()),
     *index['format_mappings'].values(),
     *index['dex'].values(),
     *index['tables'].values(),

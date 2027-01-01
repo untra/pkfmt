@@ -3,9 +3,10 @@
 {% assign copy = t.pages[page.page_id] %}
 {% assign format_copy = t.formats[page.format] %}
 {% assign format_doc = d.layouts[page.format] %}
+{% assign save_doc = d.saves[page.save] %}
 {% assign transfer_doc = d.transfers[page.transfer] %}
 {% assign transfer_title = transfer_doc.name[lang] | default: transfer_doc.name[site.default_lang] %}
-{% assign title = format_copy.title | default: format_doc.name | default: transfer_title | default: copy.title %}
+{% assign title = format_copy.title | default: format_doc.name | default: save_doc.name | default: transfer_title | default: copy.title %}
 {% capture body %}
   {% if copy.intro %}{{ copy.intro | replace: '%baseurl%', site.baseurl | markdownify }}{% endif %}
   {% if page.section == 'developers' or format_doc.has_docs %}
@@ -248,6 +249,32 @@
 {% if m.notes %}<p class="note-prose">{{m.notes | escape}}</p>{% endif %}
 {% endif %}{% endfor %}
 {% endif %}
+{% elsif page.section == 'saves' %}
+{{body}}
+<h2 class="section-title">{{t.official_saves}}</h2>
+<div class="cards">
+  {% for sid in d.official_saves %}{% assign sv = d.saves[sid] %}
+  <a class="card framed no-hd neutral" href="{{site.baseurl}}/saves/{{sid}}/">
+    <span class="card-top"><span class="card-id">{{sid}}</span><span class="card-badges"><span class="badge badge-official">Gen {{sv.generation}}</span><span class="badge badge-neutral">{{sv.pokemon_format}}</span><span class="card-arrow">↗</span></span></span>
+    <strong class="card-title">{{sv.name | escape}}</strong>
+    <span class="card-summary">{{sv.size}} B · {{sv.storage_medium}} · {% for g in sv.games %}{{g.name | remove: 'Pokémon ' | remove: ' (English)'}}{% unless forloop.last %}, {% endunless %}{% endfor %}</span>
+  </a>
+  {% endfor %}
+</div>
+{% if d.custom_saves.size > 0 %}
+<h2 class="section-title custom">{{t.custom_saves}}</h2>
+<div class="cards">
+  {% for sid in d.custom_saves %}{% assign sv = d.saves[sid] %}
+  <a class="card card-custom framed no-hd neutral" href="{{site.baseurl}}/saves/{{sid}}/">
+    <span class="card-top"><span class="card-id">{{sid}}</span><span class="card-badges"><span class="badge badge-custom">{{t.category_custom}}</span><span class="card-arrow">↗</span></span></span>
+    <strong class="card-title">{{sv.name | escape}}</strong>
+    <span class="card-summary">{{sv.size}} B · {{sv.pokemon_format}}</span>
+  </a>
+  {% endfor %}
+</div>
+{% endif %}
+{% elsif page.save %}
+{% include save-reference.html %}
 {% elsif page.section == 'compare' %}
 {{body}}
 <details class="outcome-guide">
@@ -311,6 +338,8 @@
     <li><a class="button" href="{{site.baseurl}}/downloads/pkfmt.zip">pkfmt.zip</a></li>
     <li><a class="button" href="{{site.baseurl}}/registry/index.json">registry/index.json</a></li>
     <li><a class="button" href="{{site.baseurl}}/schemas/format-manifest-v1.json">schemas/format-manifest-v1.json</a></li>
+    <li><a class="button" href="{{site.baseurl}}/schemas/save-manifest-v1.json">schemas/save-manifest-v1.json</a></li>
+    <li><a class="button" href="{{site.baseurl}}/schemas/canonical-save-v1.json">schemas/canonical-save-v1.json</a></li>
     <li><a class="button" href="{{site.baseurl}}/schemas/format-mapping-v2.json">schemas/format-mapping-v2.json</a></li>
     <li><a class="button" href="{{site.baseurl}}/schemas/dex-mapping-v1.json">schemas/dex-mapping-v1.json</a></li>
     <li><a class="button" href="{{site.baseurl}}/schemas/table-mapping-v1.json">schemas/table-mapping-v1.json</a></li>

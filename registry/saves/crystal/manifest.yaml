@@ -1,0 +1,273 @@
+$schema: ../../../schemas/save-manifest-v1.json
+schema_version: 1
+id: crystal
+name: Generation 2 Save (Crystal)
+official: true
+pokemon_format: pk2
+generation: 2
+console: gbc
+storage_medium: sram_32k
+extensions: [.sav]
+version: "1"
+revision: 1
+status: draft
+evidence: https://github.com/pret/pokecrystal/blob/master/ram/sram.asm
+
+games:
+  - id: crystal
+    name: Pokémon Crystal (English)
+    region: en
+    status: verified
+    version_markers:
+      game_family: crystal
+      checksum_1_offset: 0x2D0D
+      player_gender_offset: 0x3E3D
+    evidence: https://github.com/pret/pokecrystal/blob/master/ram/sram.asm
+    verified_by: synthetic-regression-v1
+
+layouts:
+  en:
+    size: 32768
+    byte_order: big
+    ksy:
+      main: sav_gen2_crystal.ksy
+      imports:
+        - ../../formats/pk2/pk2.ksy
+    slot_selection:
+      mode: dual_backup
+      slots:
+        - id: primary
+          label: Bank 1 Primary Save
+          offset: 0x2009
+          size: 0x0B7A
+          checksum_id: primary_checksum
+        - id: backup
+          label: Bank 0 Backup Save
+          offset: 0x1209
+          size: 0x0B7A
+          checksum_id: backup_checksum
+    memory_map:
+      - id: bank0_scratch_hof
+        offset: 0x0000
+        size: 0x1209
+        kind: hall_of_fame
+        bank: 0
+        label: Bank 0 Scratch, Mystery Gift & Hall of Fame
+      - id: bank0_backup_save
+        offset: 0x1209
+        size: 0x0B7A
+        kind: backup
+        bank: 0
+        checksum_id: backup_checksum
+        label: Backup Save Data (Mirror of 0x2009–0x2B82)
+      - id: bank0_backup_gap
+        offset: 0x1D83
+        size: 0x018A
+        kind: backup
+        bank: 0
+        label: Backup Extended State
+      - id: bank0_backup_checksum
+        offset: 0x1F0D
+        size: 0x0002
+        kind: checksum
+        bank: 0
+        checksum_id: backup_checksum
+        label: Backup 16-bit Additive Checksum
+      - id: bank0_unused
+        offset: 0x1F0F
+        size: 0x00F1
+        kind: padding
+        bank: 0
+        label: Bank 0 Unused
+      - id: bank1_options_header
+        offset: 0x2000
+        size: 0x0009
+        kind: main
+        bank: 1
+        label: Options & Save Header
+      - id: bank1_primary_save
+        offset: 0x2009
+        size: 0x0B7A
+        kind: main
+        bank: 1
+        checksum_id: primary_checksum
+        label: Primary Save Data (Trainer, Badges, Party, Pokédex)
+      - id: bank1_extended
+        offset: 0x2B83
+        size: 0x018A
+        kind: main
+        bank: 1
+        label: Crystal Extended State
+      - id: bank1_primary_checksum
+        offset: 0x2D0D
+        size: 0x0002
+        kind: checksum
+        bank: 1
+        checksum_id: primary_checksum
+        label: Primary 16-bit Additive Checksum
+      - id: bank1_box_mobile_gender
+        offset: 0x2D0F
+        size: 0x112F
+        kind: extra
+        bank: 1
+        label: Current Box Mirror, Battle Tower, Mobile & Player Gender
+      - id: bank1_unused
+        offset: 0x3E3E
+        size: 0x01C2
+        kind: padding
+        bank: 1
+        label: Bank 1 Unused
+      - id: bank2_boxes
+        offset: 0x4000
+        size: 0x1E30
+        kind: pc_boxes
+        bank: 2
+        label: PC Boxes 1–7
+      - id: bank2_unused
+        offset: 0x5E30
+        size: 0x01D0
+        kind: padding
+        bank: 2
+        label: Bank 2 Unused
+      - id: bank3_boxes
+        offset: 0x6000
+        size: 0x1E30
+        kind: pc_boxes
+        bank: 3
+        label: PC Boxes 8–14
+      - id: bank3_unused
+        offset: 0x7E30
+        size: 0x01D0
+        kind: padding
+        bank: 3
+        label: Bank 3 Unused
+    checksums:
+      - id: primary_checksum
+        algorithm: gen2_16bit_sum
+        range: [0x2009, 0x2B83]
+        target_offset: 0x2D0D
+        endian: little
+        width_bytes: 2
+        notes: "16-bit little-endian sum of bytes 0x2009..0x2B82."
+      - id: backup_checksum
+        algorithm: gen2_16bit_sum
+        range: [0x1209, 0x1D83]
+        target_offset: 0x1F0D
+        endian: little
+        width_bytes: 2
+        notes: "16-bit little-endian sum of backup save bytes 0x1209..0x1D82."
+    validation:
+      - id: file_size
+        kind: file_size
+        severity: error
+        description: "Raw cartridge SRAM dump must be exactly 32,768 bytes (32 KiB)."
+        params:
+          expected: 32768
+      - id: primary_checksum
+        kind: checksum
+        severity: error
+        description: "Primary 16-bit additive checksum at 0x2D0D must match bytes 0x2009..0x2B82."
+        params:
+          checksum_id: primary_checksum
+      - id: backup_checksum
+        kind: checksum
+        severity: warning
+        description: "Backup 16-bit additive checksum at 0x1F0D should match backup save bytes 0x1209..0x1D82."
+        params:
+          checksum_id: backup_checksum
+      - id: party_count_range
+        kind: range
+        severity: error
+        description: "Active party count at 0x2865 must be between 0 and 6."
+        params:
+          offset: 0x2865
+          width: 1
+          min: 0
+          max: 6
+      - id: party_terminator
+        kind: terminator
+        severity: error
+        description: "Party species list must be terminated by 0xFF at index party_count."
+        params:
+          count_offset: 0x2865
+          list_offset: 0x2866
+          max_entries: 6
+          value: 0xFF
+      - id: current_box_range
+        kind: range
+        severity: error
+        description: "Active PC box index at 0x2701 must be 0..13."
+        params:
+          offset: 0x2701
+          width: 1
+          min: 0
+          max: 13
+      - id: player_gender_range
+        kind: range
+        severity: error
+        description: "Crystal player gender byte at 0x3E3D must be 0 (Male) or 1 (Female)."
+        params:
+          offset: 0x3E3D
+          width: 1
+          min: 0
+          max: 1
+    canonical:
+      charset: gen2_en
+      trainer:
+        name_offset: 0x200B
+        name_length: 11
+        tid_offset: 0x2009
+        tid_endian: big
+        gender_offset: 0x3E3D
+        money_offset: 0x23DC
+        money_format: u24be
+        play_time_offset: 0x2054
+        play_time_format: gen2
+        pokedex_owned_offset: 0x2A27
+        pokedex_seen_offset: 0x2A47
+        pokedex_bytes: 32
+      badges:
+        offset: 0x23E5
+        names:
+          - zephyr
+          - hive
+          - plain
+          - fog
+          - storm
+          - mineral
+          - glacier
+          - rising
+          - boulder
+          - cascade
+          - thunder
+          - rainbow
+          - soul
+          - marsh
+          - volcano
+          - earth
+      story_flags:
+        - id: player_gender
+          label: "Player gender (0x3E3D: 0=Male, 1=Female)"
+          offset: 0x3E3D
+          width: 1
+        - id: current_box_num
+          label: "Active PC box index (0x2701)"
+          offset: 0x2701
+          width: 1
+      party:
+        offset: 0x2865
+        format: gen2_list
+        max_slots: 6
+        entry_size: 48
+        name_length: 11
+      pc_boxes:
+        format: gen2_banks
+        bank2_offset: 0x4000
+        bank3_offset: 0x6000
+        boxes_per_bank: 7
+        box_size: 1104
+        max_per_box: 20
+        entry_size: 32
+        name_length: 11
+    notes:
+      en: "English Pokémon Crystal uses a 32 KiB 4-bank SRAM layout with shifted primary (0x2009..0x2B82, checksum 0x2D0D) and backup (0x1209..0x1D82, checksum 0x1F0D) blocks, plus Crystal-specific player gender (0x3E3D) and Battle Tower/Mobile areas."

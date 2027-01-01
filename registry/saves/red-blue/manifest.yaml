@@ -1,0 +1,252 @@
+$schema: ../../../schemas/save-manifest-v1.json
+schema_version: 1
+id: red-blue
+name: Generation 1 Save (Red / Blue)
+official: true
+pokemon_format: pk1
+generation: 1
+console: gb
+storage_medium: sram_32k
+extensions: [.sav]
+version: "1"
+revision: 1
+status: draft
+evidence: https://github.com/pret/pokered/blob/master/ram/sram.asm
+
+games:
+  - id: red
+    name: Pokémon Red (English)
+    region: en
+    status: verified
+    version_markers:
+      game_family: red-blue
+      cartridge_sram_bytes: 32768
+    evidence: https://github.com/pret/pokered/blob/master/ram/sram.asm
+    verified_by: synthetic-regression-v1
+  - id: blue
+    name: Pokémon Blue (English)
+    region: en
+    status: verified
+    version_markers:
+      game_family: red-blue
+      cartridge_sram_bytes: 32768
+    evidence: https://github.com/pret/pokered/blob/master/ram/sram.asm
+    verified_by: synthetic-regression-v1
+
+layouts:
+  en:
+    size: 32768
+    byte_order: big
+    ksy:
+      main: sav_gen1_rb.ksy
+      imports:
+        - ../../formats/pk1/pk1.ksy
+    slot_selection:
+      mode: single
+      slots:
+        - id: main
+          label: Bank 1 Main Save
+          offset: 0x2598
+          size: 0x0F8B
+    memory_map:
+      - id: bank0_scratch
+        offset: 0x0000
+        size: 0x0598
+        kind: scratch
+        bank: 0
+        label: Bank 0 Sprite Scratch
+      - id: bank0_hof
+        offset: 0x0598
+        size: 0x12C0
+        kind: hall_of_fame
+        bank: 0
+        label: Hall of Fame (50 teams)
+      - id: bank0_unused
+        offset: 0x1858
+        size: 0x07A8
+        kind: padding
+        bank: 0
+        label: Bank 0 Unused
+      - id: bank1_pre_save
+        offset: 0x2000
+        size: 0x0598
+        kind: padding
+        bank: 1
+        label: Bank 1 Pre-Save Padding
+      - id: bank1_main_save
+        offset: 0x2598
+        size: 0x0F8B
+        kind: main
+        bank: 1
+        checksum_id: main_checksum
+        label: Main Save Data (Trainer, Flags, Party, Current Box)
+      - id: bank1_checksum
+        offset: 0x3523
+        size: 0x0001
+        kind: checksum
+        bank: 1
+        checksum_id: main_checksum
+        label: Main Save Checksum
+      - id: bank1_unused
+        offset: 0x3524
+        size: 0x0ADC
+        kind: padding
+        bank: 1
+        label: Bank 1 Unused
+      - id: bank2_boxes
+        offset: 0x4000
+        size: 0x1A4C
+        kind: pc_boxes
+        bank: 2
+        checksum_id: bank2_checksum
+        label: PC Boxes 1–6
+      - id: bank2_checksums
+        offset: 0x5A4C
+        size: 0x0007
+        kind: checksum
+        bank: 2
+        checksum_id: bank2_checksum
+        label: Bank 2 & Per-Box Checksums
+      - id: bank2_unused
+        offset: 0x5A53
+        size: 0x05AD
+        kind: padding
+        bank: 2
+        label: Bank 2 Unused
+      - id: bank3_boxes
+        offset: 0x6000
+        size: 0x1A4C
+        kind: pc_boxes
+        bank: 3
+        checksum_id: bank3_checksum
+        label: PC Boxes 7–12
+      - id: bank3_checksums
+        offset: 0x7A4C
+        size: 0x0007
+        kind: checksum
+        bank: 3
+        checksum_id: bank3_checksum
+        label: Bank 3 & Per-Box Checksums
+      - id: bank3_unused
+        offset: 0x7A53
+        size: 0x05AD
+        kind: padding
+        bank: 3
+        label: Bank 3 Unused
+    checksums:
+      - id: main_checksum
+        algorithm: gen1_8bit_complement
+        range: [0x2598, 0x3523]
+        target_offset: 0x3523
+        width_bytes: 1
+        notes: "Bitwise NOT of 8-bit byte sum over 0x2598..0x3522."
+      - id: bank2_checksum
+        algorithm: gen1_8bit_complement
+        range: [0x4000, 0x5A4C]
+        target_offset: 0x5A4C
+        width_bytes: 1
+        notes: "Whole-bank complement checksum for PC Boxes 1–6."
+      - id: bank3_checksum
+        algorithm: gen1_8bit_complement
+        range: [0x6000, 0x7A4C]
+        target_offset: 0x7A4C
+        width_bytes: 1
+        notes: "Whole-bank complement checksum for PC Boxes 7–12."
+    validation:
+      - id: file_size
+        kind: file_size
+        severity: error
+        description: "Raw cartridge SRAM dump must be exactly 32,768 bytes (32 KiB)."
+        params:
+          expected: 32768
+      - id: main_checksum
+        kind: checksum
+        severity: error
+        description: "Bank 1 main save 8-bit complement checksum at 0x3523 must match bytes 0x2598..0x3522."
+        params:
+          checksum_id: main_checksum
+      - id: bank2_checksum
+        kind: checksum
+        severity: warning
+        description: "Bank 2 PC box bank checksum at 0x5A4C should match boxes 1–6 (valid after boxes are initialized)."
+        params:
+          checksum_id: bank2_checksum
+      - id: bank3_checksum
+        kind: checksum
+        severity: warning
+        description: "Bank 3 PC box bank checksum at 0x7A4C should match boxes 7–12 (valid after boxes are initialized)."
+        params:
+          checksum_id: bank3_checksum
+      - id: party_count_range
+        kind: range
+        severity: error
+        description: "Active party count at 0x2F2C must be between 0 and 6."
+        params:
+          offset: 0x2F2C
+          width: 1
+          min: 0
+          max: 6
+      - id: party_terminator
+        kind: terminator
+        severity: error
+        description: "Party species list must be terminated by 0xFF at index party_count."
+        params:
+          count_offset: 0x2F2C
+          list_offset: 0x2F2D
+          max_entries: 6
+          value: 0xFF
+      - id: current_box_index_range
+        kind: range
+        severity: error
+        description: "Active PC box index (low 7 bits of 0x284C) must be 0..11."
+        params:
+          offset: 0x284C
+          width: 1
+          mask: 0x7F
+          min: 0
+          max: 11
+    canonical:
+      charset: gen1_en
+      trainer:
+        name_offset: 0x2598
+        name_length: 11
+        tid_offset: 0x2605
+        tid_endian: big
+        money_offset: 0x25F3
+        money_format: bcd3
+        play_time_offset: 0x2CCD
+        play_time_format: gen1
+        pokedex_owned_offset: 0x25A3
+        pokedex_seen_offset: 0x25B6
+        pokedex_bytes: 19
+      badges:
+        offset: 0x2602
+        names: [boulder, cascade, thunder, rainbow, soul, marsh, volcano, earth]
+      story_flags:
+        - id: current_box_changed
+          label: "PC box changed flag (0x284C bit 7)"
+          offset: 0x284C
+          mask: 0x80
+        - id: casino_coins
+          label: "Game Corner coins (0x2850, BCD)"
+          offset: 0x2850
+          width: 2
+      party:
+        offset: 0x2F2C
+        format: gen1_list
+        max_slots: 6
+        entry_size: 44
+        name_length: 11
+      pc_boxes:
+        format: gen1_banks
+        current_box_offset: 0x30C0
+        current_box_index_offset: 0x284C
+        bank2_offset: 0x4000
+        bank3_offset: 0x6000
+        boxes_per_bank: 6
+        box_size: 1122
+        max_per_box: 20
+        entry_size: 33
+        name_length: 11
+    notes:
+      en: "English Pokémon Red and Blue share an identical 32 KiB SRAM layout across 4 banks. Bank 1 holds the main save block (checksummed at 0x3523); Banks 2 and 3 store 12 PC boxes of 20 Pokémon each."

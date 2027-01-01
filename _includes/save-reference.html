@@ -1,0 +1,91 @@
+{% assign s = d.saves[page.save] %}
+{% assign region = s.default_region %}
+{% assign layout = s.layouts[region] %}
+{% assign view = d.save_references[page.save][region] %}
+{% assign ksy_path = '/registry/' | append: view.ksy_path %}
+{% assign gen_json = '/registry/generated/saves/' | append: s.id | append: '.json' %}
+<section class="meta-box framed no-hd neutral">
+  <div class="meta-row">
+    {% if s.official %}<span class="badge badge-official">{{t.category_official}}</span>{% else %}<span class="badge badge-custom">{{t.category_custom}}</span>{% endif %}
+    <span class="badge badge-neutral">Gen {{s.generation}} · {{s.console | upcase}}</span>
+    <span class="badge badge-neutral">{{s.storage_medium}} · {{view.size}} B</span>
+    <span class="badge badge-neutral">{{t.format_label}}: <a href="{{site.baseurl}}/formats/{{s.pokemon_format}}/"><code>{{s.pokemon_format}}</code></a></span>
+    <span class="badge badge-neutral">{{t.save_regions}}: <code>{{s.regions_available | join: ', '}}</code></span>
+  </div>
+  <p>{% include localized.html text=layout.notes %}</p>
+  <ul class="buttons compact">
+    <li><a class="button" download href="{{site.baseurl}}{{ksy_path}}">Kaitai .ksy</a></li>
+    <li><a class="button" href="{{site.baseurl}}/registry/{{s.manifest_path}}">manifest.yaml</a></li>
+    <li><a class="button" href="{{site.baseurl}}{{gen_json}}">JSON spec</a></li>
+    {% if s.evidence %}<li><a class="button" href="{{s.evidence}}">{{t.source}} ↗</a></li>{% endif %}
+  </ul>
+</section>
+
+<h2 class="section-title">{{t.save_games}}</h2>
+<div class="table-wrap"><table>
+  <thead><tr><th>ID</th><th>{{t.save_game}}</th><th>{{t.save_region}}</th><th>Status</th><th>{{t.save_verification}}</th></tr></thead>
+  <tbody>{% for g in s.games %}<tr>
+    <td><code>{{g.id}}</code></td>
+    <td>{{g.name | escape}}</td>
+    <td><code>{{g.region}}</code></td>
+    <td><span class="badge badge-neutral">{{t[g.status] | default: g.status}}</span></td>
+    <td><code>{{g.verified_by | default: 'pending'}}</code></td>
+  </tr>{% endfor %}</tbody>
+</table></div>
+
+<h2 class="section-title">{{t.save_memory_map}}</h2>
+<div class="region-bar">
+  {% for r in view.memory_map %}<a style="flex-grow:{{r.size}}" href="#region-{{r.id}}" title="{{r.hex_offset}}–{{r.hex_end}} · {{r.label | escape}}">{{r.label | escape}} <small>{{r.size}} B</small></a>{% endfor %}
+</div>
+<div class="table-wrap"><table>
+  <thead><tr><th>Offset</th><th>End</th><th>{{t.bytes}}</th><th>Kind</th><th>{{t.field}}</th></tr></thead>
+  <tbody>{% for r in view.memory_map %}<tr id="region-{{r.id}}">
+    <td><code>{{r.hex_offset}}</code></td>
+    <td><code>{{r.hex_end}}</code></td>
+    <td>{{r.size}}</td>
+    <td><code>{{r.kind}}</code>{% if r.bank != nil %} (Bank {{r.bank}}){% endif %}{% if r.sector_count %} ({{r.sector_count}} sectors){% endif %}</td>
+    <td><strong>{{r.label | escape}}</strong>{% if r.checksum_id %} · <code>{{r.checksum_id}}</code>{% endif %}</td>
+  </tr>{% endfor %}</tbody>
+</table></div>
+
+<h2 class="section-title">{{t.ksy.title}}</h2>
+{% include ksy-diagram.html src=ksy_path root_type=view.root_type %}
+
+<h2 class="section-title">{{t.validation_rules}}</h2>
+<p class="note-prose">{{t.save_validation_note}}</p>
+<div class="table-wrap"><table>
+  <thead><tr><th>ID</th><th>Kind</th><th>Severity</th><th>{{t.details}}</th></tr></thead>
+  <tbody>{% for rule in view.validation %}<tr>
+    <td><code>{{rule.id}}</code></td>
+    <td><code>{{rule.kind}}</code></td>
+    <td><code>{{rule.severity}}</code></td>
+    <td>{{rule.description | escape}}</td>
+  </tr>{% endfor %}</tbody>
+</table></div>
+
+<h2 class="section-title">{{t.save_structures}}</h2>
+<p class="note-prose">{{t.save_doc_only_note}}</p>
+{% for sec in view.types %}
+<details class="framed no-hd neutral" id="type-{{sec.html_id}}">
+  <summary><strong>{{sec.name}}</strong> · {{sec.size}} B ({{sec.fields.size}} fields{% if sec.bits.size > 0 %}, {{sec.bits.size}} bits{% endif %})</summary>
+  {% if sec.doc != '' %}<p class="note-prose">{{sec.doc | escape}}</p>{% endif %}
+  {% if sec.bits.size > 0 %}
+  <h4>{{t.bits}}</h4>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Bit</th><th>Width</th><th>Order</th><th>{{t.field}}</th></tr></thead>
+    <tbody>{% for b in sec.bits %}<tr>
+      <td>{{b.bit_offset}}</td><td>{{b.width}}</td><td><code>{{b.order}}</code></td>
+      <td><code>{{b.id}}</code><br>{{b.label | escape}}</td>
+    </tr>{% endfor %}</tbody>
+  </table></div>
+  {% endif %}
+  <div class="table-wrap"><table>
+    <thead><tr><th>HEX</th><th>DEC</th><th>{{t.bytes}}</th><th>{{t.datatype}}</th><th>{{t.field}}</th></tr></thead>
+    <tbody>{% for field in sec.fields %}<tr>
+      <td><code>{{field.hex}}</code></td><td>{{field.offset}}</td><td>{{field.size}}</td>
+      <td><code>{{field.display}}</code></td>
+      <td><code>{{field.id}}</code><br>{{field.label | escape}}</td>
+    </tr>{% endfor %}</tbody>
+  </table></div>
+</details>
+{% endfor %}

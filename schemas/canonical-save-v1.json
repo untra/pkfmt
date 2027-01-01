@@ -1,0 +1,344 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "pkfmt Canonical Save Extraction v1",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "family_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "game_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "region": {
+      "type": "string",
+      "minLength": 1
+    },
+    "generation": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9
+    },
+    "pokemon_format": {
+      "type": "string",
+      "minLength": 1
+    },
+    "active_slot": {
+      "type": "string",
+      "minLength": 1
+    },
+    "file_size": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "file_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "validation_summary": {
+      "type": "object",
+      "properties": {
+        "valid": {
+          "type": "boolean"
+        },
+        "errors": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "warnings": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "valid",
+        "errors",
+        "warnings"
+      ],
+      "additionalProperties": false
+    },
+    "trainer": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "trainer_id": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "secret_id": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "gender": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "money": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "play_time": {
+          "type": "object",
+          "properties": {
+            "hours": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "minutes": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "seconds": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "frames": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "hours",
+            "minutes",
+            "seconds"
+          ],
+          "additionalProperties": false
+        },
+        "badges": {
+          "type": "object",
+          "properties": {
+            "convertible": {
+              "const": false
+            },
+            "count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "flags": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "boolean"
+              }
+            }
+          },
+          "required": [
+            "convertible",
+            "count",
+            "flags"
+          ],
+          "additionalProperties": false
+        },
+        "pokedex": {
+          "type": "object",
+          "properties": {
+            "seen": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "owned": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "seen",
+            "owned"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "name",
+        "trainer_id",
+        "money",
+        "play_time",
+        "badges",
+        "pokedex"
+      ],
+      "additionalProperties": false
+    },
+    "story_progression": {
+      "type": "object",
+      "properties": {
+        "convertible": {
+          "const": false
+        },
+        "note": {
+          "type": "string"
+        },
+        "flags": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "label": {
+                "type": "string"
+              },
+              "value": {}
+            },
+            "required": [
+              "id",
+              "label",
+              "value"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "convertible",
+        "note",
+        "flags"
+      ],
+      "additionalProperties": false
+    },
+    "party": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/canonical_pokemon"
+      }
+    },
+    "pc_boxes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "box_index": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "name": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "pokemon": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/canonical_pokemon"
+            }
+          }
+        },
+        "required": [
+          "box_index",
+          "pokemon"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "family_id",
+    "region",
+    "generation",
+    "pokemon_format",
+    "active_slot",
+    "file_size",
+    "file_sha256",
+    "validation_summary",
+    "trainer",
+    "story_progression",
+    "party",
+    "pc_boxes"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "canonical_pokemon": {
+      "type": "object",
+      "properties": {
+        "slot": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "species_local": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "nickname": {
+          "type": "string"
+        },
+        "ot_name": {
+          "type": "string"
+        },
+        "ot_id": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "level": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "exp": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "held_item": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "moves": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "ivs": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "is_egg": {
+          "type": "boolean"
+        },
+        "raw_size": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "raw_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "slot",
+        "species_local",
+        "nickname",
+        "ot_name",
+        "ot_id",
+        "exp",
+        "moves",
+        "ivs",
+        "is_egg",
+        "raw_size",
+        "raw_sha256"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

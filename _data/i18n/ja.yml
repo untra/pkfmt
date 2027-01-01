@@ -33,6 +33,7 @@ party: 手持ち
 identity: 共通識別子
 nav:
   formats: 形式
+  saves: セーブデータ
   transfers: 転送手段
   databases: データベース
   compare: 比較
@@ -212,6 +213,20 @@ pages:
     title: 転送手段
     intro: バイナリフォーマット間でポケモンデータを移動するための公式ハードウェア通信および非公式コミュニティツールの一覧です。各ページは `registry/transfers/`
       のスキーマ検証済み JSON から生成されます。
+  saves:
+    title: セーブデータ形式
+    intro: 第1～5世代の英語版全20作品を対象とした物理メモリマップ、Kaitai Struct `.ksy` 仕様、独立実行可能な検証ルール、読み取り専用の正規フィールド抽出仕様（生のカートリッジ `.sav` のみ対応）。
+official_saves: 公式第1～5世代セーブファミリー
+custom_saves: カスタムセーブ形式
+save_games: 対象ゲームと個別検証
+save_game: ゲーム
+save_region: 地域
+save_regions: 地域
+save_verification: 検証
+save_memory_map: 物理セーブメモリマップ
+save_validation_note: 各ルールは `python -m tools.pkfmt save validate <file.sav>` で独立実行できます。生の `.sav` のみ対応（ステートセーブは非対応）。
+save_structures: 構造体とビットフィールド仕様
+save_doc_only_note: バッジやストーリー進行フラグは参照ドキュメント専用であり、世代間変換は行いません。
 formats:
   pk1:
     title: PK1 · 赤 / 青 / ピカチュウ

@@ -383,6 +383,10 @@
           }
         }
       ]
+    },
+    "save_ksy": {
+      "type": "string",
+      "pattern": "^[^/\\\\]+\\.ksy$"
     }
   },
   "required": [

@@ -1,0 +1,181 @@
+$schema: ../../../schemas/save-manifest-v1.json
+schema_version: 1
+id: black-white
+name: Generation 5 Save (Black / White)
+official: true
+pokemon_format: pk5
+generation: 5
+console: ds
+storage_medium: flash_512k
+extensions: [.sav]
+version: "1"
+revision: 1
+status: draft
+evidence: https://github.com/kwsch/PKHeX/blob/master/PKHeX.Core/Saves/SAV5BW.cs
+
+games:
+  - id: black
+    name: Pokémon Black (English)
+    region: en
+    status: verified
+    version_markers:
+      game_family: black-white
+      game_version_byte: 21
+      checksum_table_offset: 0x23F00
+    evidence: https://github.com/kwsch/PKHeX/blob/master/PKHeX.Core/Saves/SAV5BW.cs
+    verified_by: synthetic-regression-v1
+  - id: white
+    name: Pokémon White (English)
+    region: en
+    status: verified
+    version_markers:
+      game_family: black-white
+      game_version_byte: 20
+      checksum_table_offset: 0x23F00
+    evidence: https://github.com/kwsch/PKHeX/blob/master/PKHeX.Core/Saves/SAV5BW.cs
+    verified_by: synthetic-regression-v1
+
+layouts:
+  en:
+    size: 524288
+    byte_order: little
+    ksy:
+      main: sav_gen5_bw.ksy
+      imports:
+        - ../../formats/pk5/pk5.ksy
+    slot_selection:
+      mode: dual_block_table
+      slots:
+        - id: main
+          label: Main Save Slot (0x00000)
+          offset: 0x00000
+          size: 0x24000
+          checksum_table_offset: 0x23F00
+          checksum_table_length: 0x008C
+          master_crc_offset: 0x23F9A
+          checked_blocks:
+            - { id: party, offset: 0x18E00, length: 0x0534, crc_offset: 0x19336 }
+            - { id: trainer, offset: 0x19400, length: 0x00B8, crc_offset: 0x194BA }
+            - { id: money_badges, offset: 0x21100, length: 0x00EA, crc_offset: 0x211EC }
+        - id: backup
+          label: Backup Save Slot (0x24000)
+          offset: 0x24000
+          size: 0x24000
+          checksum_table_offset: 0x47F00
+          checksum_table_length: 0x008C
+          master_crc_offset: 0x47F9A
+          checked_blocks:
+            - { id: party, offset: 0x3CE00, length: 0x0534, crc_offset: 0x3D336 }
+            - { id: trainer, offset: 0x3D400, length: 0x00B8, crc_offset: 0x3D4BA }
+            - { id: money_badges, offset: 0x45100, length: 0x00EA, crc_offset: 0x451EC }
+    memory_map:
+      - id: main_box_layout
+        offset: 0x00000
+        size: 0x00400
+        kind: main
+        label: Main Slot PC Box Layout & Names
+      - id: main_pc_boxes
+        offset: 0x00400
+        size: 0x18000
+        kind: pc_boxes
+        checksum_id: block_crcs
+        label: Main Slot PC Boxes 1–24 (24 × 4 KiB)
+      - id: main_bag_party_trainer
+        offset: 0x18400
+        size: 0x01100
+        kind: main
+        checksum_id: block_crcs
+        label: Main Slot Bag, Active Party & Trainer Info
+      - id: main_world_badges_dex
+        offset: 0x19500
+        size: 0x0AA00
+        kind: main
+        checksum_id: block_crcs
+        label: Main Slot World Flags, Badges, Pokédex & Sub-Blocks
+      - id: main_checksum_table
+        offset: 0x23F00
+        size: 0x00100
+        kind: checksum
+        checksum_id: master_crc
+        label: Main Slot Master Checksum Table
+      - id: backup_slot
+        offset: 0x24000
+        size: 0x24000
+        kind: backup
+        checksum_id: master_crc
+        label: Backup Save Slot (Mirror of 0x00000–0x23FFF)
+      - id: extra_blocks
+        offset: 0x48000
+        size: 0x38000
+        kind: extra
+        label: Extra Blocks (C-Gear, Battle Videos, Musical, Hall of Fame, Unused)
+    checksums:
+      - id: block_crcs
+        algorithm: crc16_ccitt
+        notes: "Per-block CRC-16-CCITT stored at each block footer."
+      - id: master_crc
+        algorithm: crc16_ccitt
+        notes: "CRC-16-CCITT over the 0x8C-byte checksum table at +0x23F00 stored at +0x23F9A."
+    validation:
+      - id: file_size
+        kind: file_size
+        severity: error
+        description: "Raw Nintendo DS 512 KiB Flash dump must be exactly 524,288 bytes."
+        params:
+          expected: 524288
+      - id: active_slot_integrity
+        kind: slot_integrity
+        severity: error
+        description: "At least one Black/White save slot must pass master checksum table and core block CRC-16-CCITT validation."
+        params:
+          mode: dual_block_table
+      - id: party_count_range
+        kind: range
+        severity: error
+        description: "Active party count at Slot + 0x18E04 must be between 0 and 6."
+        params:
+          slot_relative: true
+          offset: 0x18E04
+          width: 4
+          endian: little
+          min: 0
+          max: 6
+    canonical:
+      charset: gen5_utf16
+      trainer:
+        name_offset: 0x19404
+        name_length: 16
+        tid_offset: 0x19414
+        sid_offset: 0x19416
+        tid_endian: little
+        gender_offset: 0x19421
+        play_time_offset: 0x19424
+        play_time_format: gen5
+        money_offset: 0x21100
+        money_format: u32le
+        pokedex_owned_offset: 0x21608
+        pokedex_seen_offset: 0x2165C
+        pokedex_bytes: 84
+      badges:
+        offset: 0x21104
+        names: [trio, basic, insect, bolt, quake, jet, freeze, legend]
+      story_flags:
+        - id: game_version
+          label: "Game version byte (Slot + 0x1941F: 20=White, 21=Black)"
+          offset: 0x1941F
+          width: 1
+      party:
+        count_offset: 0x18E04
+        records_offset: 0x18E08
+        format: gen5_party
+        max_slots: 6
+        entry_size: 220
+      pc_boxes:
+        format: gen5_storage
+        boxes_offset: 0x00400
+        box_stride: 4096
+        box_count: 24
+        slots_per_box: 30
+        entry_size: 136
+    notes:
+      en: "English Pokémon Black and White share a 512 KiB Flash layout with mirrored 0x24000-byte Main/Backup slots, 24 PC boxes, per-block CRC-16-CCITT footers, and a Master Checksum Table at +0x23F00."

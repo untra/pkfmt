@@ -94,7 +94,8 @@ def _walk_ksy_type(spec, root_type_name=None, ksy_dir=None):
                 return scope[name]
         return None
 
-    def walk(tdef, prefix, start_bit, scopes, endian, bit_order):
+    def walk(tdef, prefix, start_bit, scopes, endian, bit_order, param_env=None):
+        param_env = param_env or {}
         endian = (tdef.get('meta') or {}).get('endian', endian)
         bit_order = (tdef.get('meta') or {}).get('bit-endian', bit_order)
         local_scopes = [tdef.get('types'), *scopes]
@@ -104,8 +105,12 @@ def _walk_ksy_type(spec, root_type_name=None, ksy_dir=None):
             fid = item.get('id') or f'field_{idx}'
             full_id = f'{prefix}.{fid}' if prefix else fid
             raw_type = item.get('type')
-            count = item.get('repeat-expr', 1) if item.get('repeat') == 'expr' else 1
-            if not isinstance(count, int):
+            raw_count = item.get('repeat-expr', 1) if item.get('repeat') == 'expr' else 1
+            if isinstance(raw_count, str) and raw_count in param_env:
+                count = param_env[raw_count]
+            elif isinstance(raw_count, int):
+                count = raw_count
+            else:
                 count = 1
             doc = item.get('doc', '') or fid.replace('_', ' ').title()
 
@@ -162,8 +167,9 @@ def _walk_ksy_type(spec, root_type_name=None, ksy_dir=None):
                     endian=eff_endian or endian,
                 ))
                 cursor += total_bytes * 8
-            elif 'size' in item and isinstance(item['size'], int):
-                total_bytes = item['size'] * count
+            elif 'size' in item and (isinstance(item['size'], int) or (isinstance(item['size'], str) and item['size'] in param_env)):
+                item_size = param_env[item['size']] if isinstance(item['size'], str) else item['size']
+                total_bytes = item_size * count
                 if total_bytes > 0:
                     disp = 'bytes' + (f'[{count}]' if count > 1 else '')
                     byte_fields.append(dict(
@@ -176,7 +182,15 @@ def _walk_ksy_type(spec, root_type_name=None, ksy_dir=None):
                     ))
                 cursor += total_bytes * 8
             elif isinstance(raw_type, str):
-                nested_name = raw_type.split('(', 1)[0]
+                call_args = []
+                if '(' in raw_type and raw_type.endswith(')'):
+                    nested_name, arg_str = raw_type.split('(', 1)
+                    for part in arg_str[:-1].split(','):
+                        part = part.strip()
+                        if part:
+                            call_args.append(int(part, 0) if part.isdigit() or part.startswith('0x') else param_env.get(part, part))
+                else:
+                    nested_name = raw_type
                 nested_scopes = local_scopes
                 nested_endian = endian
                 nested_bit_order = bit_order
@@ -193,8 +207,12 @@ def _walk_ksy_type(spec, root_type_name=None, ksy_dir=None):
                     nested = lookup(nested_name, local_scopes)
                     if nested is None:
                         raise ValueError(f'Unknown KSY type {raw_type!r} in {full_id}')
+                nested_params = {}
+                for pdef, aval in zip(nested.get('params') or [], call_args):
+                    if isinstance(aval, int):
+                        nested_params[pdef['id']] = aval
                 if count == 1:
-                    sub_bits = walk(nested, full_id, start_bit + cursor, nested_scopes, nested_endian, nested_bit_order)
+                    sub_bits = walk(nested, full_id, start_bit + cursor, nested_scopes, nested_endian, nested_bit_order, nested_params)
                     # If the nested type only emitted bitfields (e.g. iv_data, header_flags), add a summary byte field
                     sub_bytes = math.ceil(sub_bits / 8)
                     if not any(f['offset'] >= abs_byte and f['offset'] < abs_byte + sub_bytes for f in byte_fields):
@@ -211,7 +229,7 @@ def _walk_ksy_type(spec, root_type_name=None, ksy_dir=None):
                     # Repeated nested struct (e.g. move_pp[4] or 6x party_entry): measure one, emit aggregate byte field
                     start_len_bf = len(byte_fields)
                     start_len_bits = len(bit_fields)
-                    sub_bits = walk(nested, f'{full_id}_0', start_bit + cursor, nested_scopes, nested_endian, nested_bit_order)
+                    sub_bits = walk(nested, f'{full_id}_0', start_bit + cursor, nested_scopes, nested_endian, nested_bit_order, nested_params)
                     sub_bytes = math.ceil(sub_bits / 8)
                     del byte_fields[start_len_bf:]
                     if '::' in nested_name:
@@ -220,7 +238,7 @@ def _walk_ksy_type(spec, root_type_name=None, ksy_dir=None):
                     else:
                         for c in range(1, count):
                             b_before = len(byte_fields)
-                            walk(nested, f'{full_id}_{c}', start_bit + cursor + c * sub_bytes * 8, nested_scopes, nested_endian, nested_bit_order)
+                            walk(nested, f'{full_id}_{c}', start_bit + cursor + c * sub_bytes * 8, nested_scopes, nested_endian, nested_bit_order, nested_params)
                             del byte_fields[b_before:]
                     byte_fields.append(dict(
                         id=full_id,
@@ -462,4 +480,104 @@ def export_layouts(formats):
             path.unlink()
         elif path.suffix == '.bin' and path.name not in generated_bins:
             path.unlink()
+    return views
+
+
+SAVES_ROOT = Path('registry/saves')
+
+
+def _extract_save_type_docs(spec, ksy_dir):
+    """Extract per-type field and bitfield documentation from a save .ksy without hex grids."""
+    meta = spec.get('meta') or {}
+    default_endian = meta.get('endian', 'le')
+    default_bit_endian = meta.get('bit-endian', 'be')
+    sections = []
+
+    def describe_type(type_name, tdef):
+        fields, bit_fields, _inst, parsed_size, _end = _walk_ksy_type(
+            dict(meta=meta, types=spec.get('types') or {}, seq=tdef.get('seq') or []),
+            root_type_name=None,
+            ksy_dir=ksy_dir,
+        )
+        rows = [
+            dict(
+                id=f['id'],
+                html_id=f['html_id'],
+                offset=f['offset'],
+                size=f['size'],
+                display=f['display'],
+                label=f['label'],
+                hex=f'0x{f["offset"]:04X}',
+            )
+            for f in fields
+        ]
+        bits = [
+            dict(
+                id=b['id'],
+                html_id=b['html_id'],
+                bit_offset=b['bit_offset'],
+                width=b['width'],
+                order=b['order'],
+                label=b['label'],
+            )
+            for b in bit_fields
+        ]
+        return dict(
+            name=type_name,
+            html_id=re.sub(r'[^a-zA-Z0-9_-]', '-', type_name),
+            doc=(tdef.get('doc') or '').strip(),
+            size=parsed_size,
+            fields=rows,
+            bits=bits,
+            endian=(tdef.get('meta') or {}).get('endian', default_endian),
+            bit_endian=(tdef.get('meta') or {}).get('bit-endian', default_bit_endian),
+        )
+
+    for type_name, tdef in (spec.get('types') or {}).items():
+        if not isinstance(tdef, dict) or not tdef.get('seq'):
+            continue
+        # Only inspect top-level non-huge containers or bit/struct types cleanly
+        sections.append(describe_type(type_name, tdef))
+    return sections
+
+
+def export_save_views(saves):
+    """Build structured memory-map and KSY field/bit documentation views for all save families."""
+    views = {}
+    for fam_id, doc in saves.items():
+        pkg_dir = SAVES_ROOT / fam_id
+        region_views = {}
+        for region, layout in doc['layouts'].items():
+            ksy_file = pkg_dir / layout['ksy']['main']
+            spec = yaml.safe_load(ksy_file.read_text())
+            root_fields, _root_bits, _inst, parsed_size, _end = _walk_ksy_type(
+                spec, layout['ksy'].get('root_type'), ksy_dir=pkg_dir
+            )
+            if parsed_size != layout['size']:
+                raise ValueError(
+                    f'{fam_id}[{region}]: KSY parsed size {parsed_size} != manifest size {layout["size"]}'
+                )
+            type_docs = _extract_save_type_docs(spec, pkg_dir)
+            mem_map = [
+                dict(
+                    r,
+                    hex_offset=f'0x{r["offset"]:05X}',
+                    hex_end=f'0x{r["offset"] + r["size"] - 1:05X}',
+                    pct=round((r['size'] / layout['size']) * 100, 2),
+                )
+                for r in layout['memory_map']
+            ]
+            region_views[region] = dict(
+                region=region,
+                size=layout['size'],
+                byte_order=layout['byte_order'],
+                ksy_path=layout['ksy_path'],
+                root_type=layout['ksy'].get('root_type') or '',
+                memory_map=mem_map,
+                checksums=layout.get('checksums', []),
+                validation=layout['validation'],
+                types=type_docs,
+                root_field_count=len(root_fields),
+            )
+        views[fam_id] = region_views
     return views

@@ -55,7 +55,7 @@ class KaitaiTests(unittest.TestCase):
                     rel = f'formats/{fmt_id}/{ksy_cfg["main"]}'
                 parser = compiled[rel]
                 data = example_bytes(doc, variant, size)
-                bin_path = OUT / f'{fmt_id}_{variant}.bin'
+                bin_path = OUT / f'{fmt_id.replace("-", "_")}_{variant}.bin'
                 with self.subTest(format=fmt_id, variant=variant):
                     self.assertEqual(data, bin_path.read_bytes())
                     obj = parser.from_bytes(data)
