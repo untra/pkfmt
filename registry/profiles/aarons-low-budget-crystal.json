@@ -7812,6 +7812,2114 @@
           }
         }
       }
+    },
+    "pk4-hgss": {
+      "target_sha256": "30522e90ca9103e1e29aa28904d3d8eeefa2b9db8ed30813e27d26670e5195f4",
+      "identity": false,
+      "rules": {
+        "species_forms": {
+          "bulbasaur": {
+            "action": "map",
+            "key": "1:0"
+          },
+          "ivysaur": {
+            "action": "map",
+            "key": "2:0"
+          },
+          "venusaur": {
+            "action": "map",
+            "key": "3:0"
+          },
+          "charmander": {
+            "action": "map",
+            "key": "4:0"
+          },
+          "charmeleon": {
+            "action": "map",
+            "key": "5:0"
+          },
+          "charizard": {
+            "action": "map",
+            "key": "6:0"
+          },
+          "squirtle": {
+            "action": "map",
+            "key": "7:0"
+          },
+          "wartortle": {
+            "action": "map",
+            "key": "8:0"
+          },
+          "blastoise": {
+            "action": "map",
+            "key": "9:0"
+          },
+          "caterpie": {
+            "action": "map",
+            "key": "10:0"
+          },
+          "metapod": {
+            "action": "map",
+            "key": "11:0"
+          },
+          "butterfree": {
+            "action": "map",
+            "key": "12:0"
+          },
+          "weedle": {
+            "action": "map",
+            "key": "13:0"
+          },
+          "kakuna": {
+            "action": "map",
+            "key": "14:0"
+          },
+          "beedrill": {
+            "action": "map",
+            "key": "15:0"
+          },
+          "pidgey": {
+            "action": "map",
+            "key": "16:0"
+          },
+          "pidgeotto": {
+            "action": "map",
+            "key": "17:0"
+          },
+          "pidgeot": {
+            "action": "map",
+            "key": "18:0"
+          },
+          "rattata": {
+            "action": "map",
+            "key": "19:0"
+          },
+          "raticate": {
+            "action": "map",
+            "key": "20:0"
+          },
+          "spearow": {
+            "action": "map",
+            "key": "21:0"
+          },
+          "fearow": {
+            "action": "map",
+            "key": "22:0"
+          },
+          "ekans": {
+            "action": "map",
+            "key": "23:0"
+          },
+          "arbok": {
+            "action": "map",
+            "key": "24:0"
+          },
+          "pikachu": {
+            "action": "map",
+            "key": "25:0"
+          },
+          "raichu": {
+            "action": "map",
+            "key": "26:0"
+          },
+          "sandshrew": {
+            "action": "map",
+            "key": "27:0"
+          },
+          "sandslash": {
+            "action": "map",
+            "key": "28:0"
+          },
+          "nidoran-f": {
+            "action": "map",
+            "key": "29:0"
+          },
+          "nidorina": {
+            "action": "map",
+            "key": "30:0"
+          },
+          "nidoqueen": {
+            "action": "map",
+            "key": "31:0"
+          },
+          "nidoran-m": {
+            "action": "map",
+            "key": "32:0"
+          },
+          "nidorino": {
+            "action": "map",
+            "key": "33:0"
+          },
+          "nidoking": {
+            "action": "map",
+            "key": "34:0"
+          },
+          "clefairy": {
+            "action": "map",
+            "key": "35:0"
+          },
+          "clefable": {
+            "action": "map",
+            "key": "36:0"
+          },
+          "vulpix": {
+            "action": "map",
+            "key": "37:0"
+          },
+          "ninetales": {
+            "action": "map",
+            "key": "38:0"
+          },
+          "jigglypuff": {
+            "action": "map",
+            "key": "39:0"
+          },
+          "wigglytuff": {
+            "action": "map",
+            "key": "40:0"
+          },
+          "zubat": {
+            "action": "map",
+            "key": "41:0"
+          },
+          "golbat": {
+            "action": "map",
+            "key": "42:0"
+          },
+          "oddish": {
+            "action": "map",
+            "key": "43:0"
+          },
+          "gloom": {
+            "action": "map",
+            "key": "44:0"
+          },
+          "vileplume": {
+            "action": "map",
+            "key": "45:0"
+          },
+          "paras": {
+            "action": "map",
+            "key": "46:0"
+          },
+          "parasect": {
+            "action": "map",
+            "key": "47:0"
+          },
+          "venonat": {
+            "action": "map",
+            "key": "48:0"
+          },
+          "venomoth": {
+            "action": "map",
+            "key": "49:0"
+          },
+          "diglett": {
+            "action": "map",
+            "key": "50:0"
+          },
+          "dugtrio": {
+            "action": "map",
+            "key": "51:0"
+          },
+          "meowth": {
+            "action": "map",
+            "key": "52:0"
+          },
+          "persian": {
+            "action": "map",
+            "key": "53:0"
+          },
+          "psyduck": {
+            "action": "map",
+            "key": "54:0"
+          },
+          "golduck": {
+            "action": "map",
+            "key": "55:0"
+          },
+          "mankey": {
+            "action": "map",
+            "key": "56:0"
+          },
+          "primeape": {
+            "action": "map",
+            "key": "57:0"
+          },
+          "growlithe": {
+            "action": "map",
+            "key": "58:0"
+          },
+          "arcanine": {
+            "action": "map",
+            "key": "59:0"
+          },
+          "poliwag": {
+            "action": "map",
+            "key": "60:0"
+          },
+          "poliwhirl": {
+            "action": "map",
+            "key": "61:0"
+          },
+          "poliwrath": {
+            "action": "map",
+            "key": "62:0"
+          },
+          "abra": {
+            "action": "map",
+            "key": "63:0"
+          },
+          "kadabra": {
+            "action": "map",
+            "key": "64:0"
+          },
+          "alakazam": {
+            "action": "map",
+            "key": "65:0"
+          },
+          "machop": {
+            "action": "map",
+            "key": "66:0"
+          },
+          "machoke": {
+            "action": "map",
+            "key": "67:0"
+          },
+          "machamp": {
+            "action": "map",
+            "key": "68:0"
+          },
+          "bellsprout": {
+            "action": "map",
+            "key": "69:0"
+          },
+          "weepinbell": {
+            "action": "map",
+            "key": "70:0"
+          },
+          "victreebel": {
+            "action": "map",
+            "key": "71:0"
+          },
+          "tentacool": {
+            "action": "map",
+            "key": "72:0"
+          },
+          "tentacruel": {
+            "action": "map",
+            "key": "73:0"
+          },
+          "geodude": {
+            "action": "map",
+            "key": "74:0"
+          },
+          "graveler": {
+            "action": "map",
+            "key": "75:0"
+          },
+          "golem": {
+            "action": "map",
+            "key": "76:0"
+          },
+          "ponyta": {
+            "action": "map",
+            "key": "77:0"
+          },
+          "rapidash": {
+            "action": "map",
+            "key": "78:0"
+          },
+          "slowpoke": {
+            "action": "map",
+            "key": "79:0"
+          },
+          "slowbro": {
+            "action": "map",
+            "key": "80:0"
+          },
+          "magnemite": {
+            "action": "map",
+            "key": "81:0"
+          },
+          "magneton": {
+            "action": "map",
+            "key": "82:0"
+          },
+          "farfetch-d": {
+            "action": "map",
+            "key": "83:0"
+          },
+          "doduo": {
+            "action": "map",
+            "key": "84:0"
+          },
+          "dodrio": {
+            "action": "map",
+            "key": "85:0"
+          },
+          "seel": {
+            "action": "map",
+            "key": "86:0"
+          },
+          "dewgong": {
+            "action": "map",
+            "key": "87:0"
+          },
+          "grimer": {
+            "action": "map",
+            "key": "88:0"
+          },
+          "muk": {
+            "action": "map",
+            "key": "89:0"
+          },
+          "shellder": {
+            "action": "map",
+            "key": "90:0"
+          },
+          "cloyster": {
+            "action": "map",
+            "key": "91:0"
+          },
+          "gastly": {
+            "action": "map",
+            "key": "92:0"
+          },
+          "haunter": {
+            "action": "map",
+            "key": "93:0"
+          },
+          "gengar": {
+            "action": "map",
+            "key": "94:0"
+          },
+          "onix": {
+            "action": "map",
+            "key": "95:0"
+          },
+          "drowzee": {
+            "action": "map",
+            "key": "96:0"
+          },
+          "hypno": {
+            "action": "map",
+            "key": "97:0"
+          },
+          "krabby": {
+            "action": "map",
+            "key": "98:0"
+          },
+          "kingler": {
+            "action": "map",
+            "key": "99:0"
+          },
+          "voltorb": {
+            "action": "map",
+            "key": "100:0"
+          },
+          "electrode": {
+            "action": "map",
+            "key": "101:0"
+          },
+          "exeggcute": {
+            "action": "map",
+            "key": "102:0"
+          },
+          "exeggutor": {
+            "action": "map",
+            "key": "103:0"
+          },
+          "cubone": {
+            "action": "map",
+            "key": "104:0"
+          },
+          "marowak": {
+            "action": "map",
+            "key": "105:0"
+          },
+          "hitmonlee": {
+            "action": "map",
+            "key": "106:0"
+          },
+          "hitmonchan": {
+            "action": "map",
+            "key": "107:0"
+          },
+          "lickitung": {
+            "action": "map",
+            "key": "108:0"
+          },
+          "koffing": {
+            "action": "map",
+            "key": "109:0"
+          },
+          "weezing": {
+            "action": "map",
+            "key": "110:0"
+          },
+          "rhyhorn": {
+            "action": "map",
+            "key": "111:0"
+          },
+          "rhydon": {
+            "action": "map",
+            "key": "112:0"
+          },
+          "chansey": {
+            "action": "map",
+            "key": "113:0"
+          },
+          "tangela": {
+            "action": "map",
+            "key": "114:0"
+          },
+          "kangaskhan": {
+            "action": "map",
+            "key": "115:0"
+          },
+          "horsea": {
+            "action": "map",
+            "key": "116:0"
+          },
+          "seadra": {
+            "action": "map",
+            "key": "117:0"
+          },
+          "goldeen": {
+            "action": "map",
+            "key": "118:0"
+          },
+          "seaking": {
+            "action": "map",
+            "key": "119:0"
+          },
+          "staryu": {
+            "action": "map",
+            "key": "120:0"
+          },
+          "starmie": {
+            "action": "map",
+            "key": "121:0"
+          },
+          "mr-mime": {
+            "action": "map",
+            "key": "122:0"
+          },
+          "scyther": {
+            "action": "map",
+            "key": "123:0"
+          },
+          "jynx": {
+            "action": "map",
+            "key": "124:0"
+          },
+          "electabuzz": {
+            "action": "map",
+            "key": "125:0"
+          },
+          "magmar": {
+            "action": "map",
+            "key": "126:0"
+          },
+          "pinsir": {
+            "action": "map",
+            "key": "127:0"
+          },
+          "tauros": {
+            "action": "map",
+            "key": "128:0"
+          },
+          "magikarp": {
+            "action": "map",
+            "key": "129:0"
+          },
+          "gyarados": {
+            "action": "map",
+            "key": "130:0"
+          },
+          "lapras": {
+            "action": "map",
+            "key": "131:0"
+          },
+          "ditto": {
+            "action": "map",
+            "key": "132:0"
+          },
+          "eevee": {
+            "action": "map",
+            "key": "133:0"
+          },
+          "vaporeon": {
+            "action": "map",
+            "key": "134:0"
+          },
+          "jolteon": {
+            "action": "map",
+            "key": "135:0"
+          },
+          "flareon": {
+            "action": "map",
+            "key": "136:0"
+          },
+          "porygon": {
+            "action": "map",
+            "key": "137:0"
+          },
+          "omanyte": {
+            "action": "map",
+            "key": "138:0"
+          },
+          "omastar": {
+            "action": "map",
+            "key": "139:0"
+          },
+          "kabuto": {
+            "action": "map",
+            "key": "140:0"
+          },
+          "kabutops": {
+            "action": "map",
+            "key": "141:0"
+          },
+          "aerodactyl": {
+            "action": "map",
+            "key": "142:0"
+          },
+          "snorlax": {
+            "action": "map",
+            "key": "143:0"
+          },
+          "articuno": {
+            "action": "map",
+            "key": "144:0"
+          },
+          "zapdos": {
+            "action": "map",
+            "key": "145:0"
+          },
+          "moltres": {
+            "action": "map",
+            "key": "146:0"
+          },
+          "dratini": {
+            "action": "map",
+            "key": "147:0"
+          },
+          "dragonair": {
+            "action": "map",
+            "key": "148:0"
+          },
+          "dragonite": {
+            "action": "map",
+            "key": "149:0"
+          },
+          "mewtwo": {
+            "action": "map",
+            "key": "150:0"
+          },
+          "mew": {
+            "action": "map",
+            "key": "151:0"
+          },
+          "chikorita": {
+            "action": "map",
+            "key": "152:0"
+          },
+          "bayleef": {
+            "action": "map",
+            "key": "153:0"
+          },
+          "meganium": {
+            "action": "map",
+            "key": "154:0"
+          },
+          "cyndaquil": {
+            "action": "map",
+            "key": "155:0"
+          },
+          "quilava": {
+            "action": "map",
+            "key": "156:0"
+          },
+          "typhlosion": {
+            "action": "map",
+            "key": "157:0"
+          },
+          "totodile": {
+            "action": "map",
+            "key": "158:0"
+          },
+          "croconaw": {
+            "action": "map",
+            "key": "159:0"
+          },
+          "feraligatr": {
+            "action": "map",
+            "key": "160:0"
+          },
+          "sentret": {
+            "action": "map",
+            "key": "161:0"
+          },
+          "furret": {
+            "action": "map",
+            "key": "162:0"
+          },
+          "hoothoot": {
+            "action": "map",
+            "key": "163:0"
+          },
+          "noctowl": {
+            "action": "map",
+            "key": "164:0"
+          },
+          "ledyba": {
+            "action": "map",
+            "key": "165:0"
+          },
+          "ledian": {
+            "action": "map",
+            "key": "166:0"
+          },
+          "spinarak": {
+            "action": "map",
+            "key": "167:0"
+          },
+          "ariados": {
+            "action": "map",
+            "key": "168:0"
+          },
+          "crobat": {
+            "action": "map",
+            "key": "169:0"
+          },
+          "chinchou": {
+            "action": "map",
+            "key": "170:0"
+          },
+          "lanturn": {
+            "action": "map",
+            "key": "171:0"
+          },
+          "pichu": {
+            "action": "map",
+            "key": "172:0"
+          },
+          "cleffa": {
+            "action": "map",
+            "key": "173:0"
+          },
+          "igglybuff": {
+            "action": "map",
+            "key": "174:0"
+          },
+          "togepi": {
+            "action": "map",
+            "key": "175:0"
+          },
+          "togetic": {
+            "action": "map",
+            "key": "176:0"
+          },
+          "natu": {
+            "action": "map",
+            "key": "177:0"
+          },
+          "xatu": {
+            "action": "map",
+            "key": "178:0"
+          },
+          "mareep": {
+            "action": "map",
+            "key": "179:0"
+          },
+          "flaaffy": {
+            "action": "map",
+            "key": "180:0"
+          },
+          "ampharos": {
+            "action": "map",
+            "key": "181:0"
+          },
+          "bellossom": {
+            "action": "map",
+            "key": "182:0"
+          },
+          "marill": {
+            "action": "map",
+            "key": "183:0"
+          },
+          "azumarill": {
+            "action": "map",
+            "key": "184:0"
+          },
+          "sudowoodo": {
+            "action": "map",
+            "key": "185:0"
+          },
+          "politoed": {
+            "action": "map",
+            "key": "186:0"
+          },
+          "hoppip": {
+            "action": "map",
+            "key": "187:0"
+          },
+          "skiploom": {
+            "action": "map",
+            "key": "188:0"
+          },
+          "jumpluff": {
+            "action": "map",
+            "key": "189:0"
+          },
+          "aipom": {
+            "action": "map",
+            "key": "190:0"
+          },
+          "sunkern": {
+            "action": "map",
+            "key": "191:0"
+          },
+          "sunflora": {
+            "action": "map",
+            "key": "192:0"
+          },
+          "yanma": {
+            "action": "map",
+            "key": "193:0"
+          },
+          "wooper": {
+            "action": "map",
+            "key": "194:0"
+          },
+          "quagsire": {
+            "action": "map",
+            "key": "195:0"
+          },
+          "espeon": {
+            "action": "map",
+            "key": "196:0"
+          },
+          "umbreon": {
+            "action": "map",
+            "key": "197:0"
+          },
+          "murkrow": {
+            "action": "map",
+            "key": "198:0"
+          },
+          "slowking": {
+            "action": "map",
+            "key": "199:0"
+          },
+          "misdreavus": {
+            "action": "map",
+            "key": "200:0"
+          },
+          "unown": {
+            "action": "map",
+            "key": "201:0"
+          },
+          "wobbuffet": {
+            "action": "map",
+            "key": "202:0"
+          },
+          "girafarig": {
+            "action": "map",
+            "key": "203:0"
+          },
+          "pineco": {
+            "action": "map",
+            "key": "204:0"
+          },
+          "forretress": {
+            "action": "map",
+            "key": "205:0"
+          },
+          "dunsparce": {
+            "action": "map",
+            "key": "206:0"
+          },
+          "gligar": {
+            "action": "map",
+            "key": "207:0"
+          },
+          "steelix": {
+            "action": "map",
+            "key": "208:0"
+          },
+          "snubbull": {
+            "action": "map",
+            "key": "209:0"
+          },
+          "granbull": {
+            "action": "map",
+            "key": "210:0"
+          },
+          "qwilfish": {
+            "action": "map",
+            "key": "211:0"
+          },
+          "scizor": {
+            "action": "map",
+            "key": "212:0"
+          },
+          "shuckle": {
+            "action": "map",
+            "key": "213:0"
+          },
+          "heracross": {
+            "action": "map",
+            "key": "214:0"
+          },
+          "sneasel": {
+            "action": "map",
+            "key": "215:0"
+          },
+          "teddiursa": {
+            "action": "map",
+            "key": "216:0"
+          },
+          "ursaring": {
+            "action": "map",
+            "key": "217:0"
+          },
+          "slugma": {
+            "action": "map",
+            "key": "218:0"
+          },
+          "magcargo": {
+            "action": "map",
+            "key": "219:0"
+          },
+          "swinub": {
+            "action": "map",
+            "key": "220:0"
+          },
+          "piloswine": {
+            "action": "map",
+            "key": "221:0"
+          },
+          "corsola": {
+            "action": "map",
+            "key": "222:0"
+          },
+          "remoraid": {
+            "action": "map",
+            "key": "223:0"
+          },
+          "octillery": {
+            "action": "map",
+            "key": "224:0"
+          },
+          "delibird": {
+            "action": "map",
+            "key": "225:0"
+          },
+          "mantine": {
+            "action": "map",
+            "key": "226:0"
+          },
+          "skarmory": {
+            "action": "map",
+            "key": "227:0"
+          },
+          "houndour": {
+            "action": "map",
+            "key": "228:0"
+          },
+          "houndoom": {
+            "action": "map",
+            "key": "229:0"
+          },
+          "kingdra": {
+            "action": "map",
+            "key": "230:0"
+          },
+          "phanpy": {
+            "action": "map",
+            "key": "231:0"
+          },
+          "donphan": {
+            "action": "map",
+            "key": "232:0"
+          },
+          "porygon2": {
+            "action": "map",
+            "key": "233:0"
+          },
+          "stantler": {
+            "action": "map",
+            "key": "234:0"
+          },
+          "smeargle": {
+            "action": "map",
+            "key": "235:0"
+          },
+          "tyrogue": {
+            "action": "map",
+            "key": "236:0"
+          },
+          "hitmontop": {
+            "action": "map",
+            "key": "237:0"
+          },
+          "smoochum": {
+            "action": "map",
+            "key": "238:0"
+          },
+          "elekid": {
+            "action": "map",
+            "key": "239:0"
+          },
+          "magby": {
+            "action": "map",
+            "key": "240:0"
+          },
+          "miltank": {
+            "action": "map",
+            "key": "241:0"
+          },
+          "blissey": {
+            "action": "map",
+            "key": "242:0"
+          },
+          "raikou": {
+            "action": "map",
+            "key": "243:0"
+          },
+          "entei": {
+            "action": "map",
+            "key": "244:0"
+          },
+          "suicune": {
+            "action": "map",
+            "key": "245:0"
+          },
+          "larvitar": {
+            "action": "map",
+            "key": "246:0"
+          },
+          "pupitar": {
+            "action": "map",
+            "key": "247:0"
+          },
+          "tyranitar": {
+            "action": "map",
+            "key": "248:0"
+          },
+          "lugia": {
+            "action": "map",
+            "key": "249:0"
+          },
+          "ho-oh": {
+            "action": "map",
+            "key": "250:0"
+          },
+          "celebi": {
+            "action": "map",
+            "key": "251:0"
+          },
+          "munchlax": {
+            "action": "map",
+            "key": "446:0"
+          },
+          "treecko": {
+            "action": "map",
+            "key": "252:0"
+          },
+          "grovyle": {
+            "action": "map",
+            "key": "253:0"
+          },
+          "sceptile": {
+            "action": "map",
+            "key": "254:0"
+          },
+          "torchic": {
+            "action": "map",
+            "key": "255:0"
+          },
+          "combusken": {
+            "action": "map",
+            "key": "256:0"
+          },
+          "blaziken": {
+            "action": "map",
+            "key": "257:0"
+          },
+          "mudkip": {
+            "action": "map",
+            "key": "258:0"
+          },
+          "marshtomp": {
+            "action": "map",
+            "key": "259:0"
+          },
+          "swampert": {
+            "action": "map",
+            "key": "260:0"
+          },
+          "poochyena": {
+            "action": "map",
+            "key": "261:0"
+          },
+          "mightyena": {
+            "action": "map",
+            "key": "262:0"
+          },
+          "zigzagoon": {
+            "action": "map",
+            "key": "263:0"
+          },
+          "linoone": {
+            "action": "map",
+            "key": "264:0"
+          },
+          "wurmple": {
+            "action": "map",
+            "key": "265:0"
+          },
+          "silcoon": {
+            "action": "map",
+            "key": "266:0"
+          },
+          "beautifly": {
+            "action": "map",
+            "key": "267:0"
+          },
+          "cascoon": {
+            "action": "map",
+            "key": "268:0"
+          },
+          "dustox": {
+            "action": "map",
+            "key": "269:0"
+          },
+          "lotad": {
+            "action": "map",
+            "key": "270:0"
+          },
+          "lombre": {
+            "action": "map",
+            "key": "271:0"
+          },
+          "ludicolo": {
+            "action": "map",
+            "key": "272:0"
+          },
+          "seedot": {
+            "action": "map",
+            "key": "273:0"
+          },
+          "nuzleaf": {
+            "action": "map",
+            "key": "274:0"
+          },
+          "shiftry": {
+            "action": "map",
+            "key": "275:0"
+          },
+          "taillow": {
+            "action": "map",
+            "key": "276:0"
+          },
+          "swellow": {
+            "action": "map",
+            "key": "277:0"
+          },
+          "wingull": {
+            "action": "map",
+            "key": "278:0"
+          },
+          "pelipper": {
+            "action": "map",
+            "key": "279:0"
+          },
+          "ralts": {
+            "action": "map",
+            "key": "280:0"
+          },
+          "kirlia": {
+            "action": "map",
+            "key": "281:0"
+          },
+          "gardevoir": {
+            "action": "map",
+            "key": "282:0"
+          },
+          "surskit": {
+            "action": "map",
+            "key": "283:0"
+          },
+          "masquerain": {
+            "action": "map",
+            "key": "284:0"
+          },
+          "shroomish": {
+            "action": "map",
+            "key": "285:0"
+          },
+          "breloom": {
+            "action": "map",
+            "key": "286:0"
+          },
+          "rowlet": {
+            "action": "refuse",
+            "reason": "Post-Gen 4 species absent from HeartGold/SoulSilver"
+          },
+          "dartrix": {
+            "action": "refuse",
+            "reason": "Post-Gen 4 species absent from HeartGold/SoulSilver"
+          },
+          "decidueye": {
+            "action": "refuse",
+            "reason": "Post-Gen 4 species absent from HeartGold/SoulSilver"
+          },
+          "litten": {
+            "action": "refuse",
+            "reason": "Post-Gen 4 species absent from HeartGold/SoulSilver"
+          },
+          "torracat": {
+            "action": "refuse",
+            "reason": "Post-Gen 4 species absent from HeartGold/SoulSilver"
+          },
+          "incineroar": {
+            "action": "refuse",
+            "reason": "Post-Gen 4 species absent from HeartGold/SoulSilver"
+          },
+          "popplio": {
+            "action": "refuse",
+            "reason": "Post-Gen 4 species absent from HeartGold/SoulSilver"
+          },
+          "brionne": {
+            "action": "refuse",
+            "reason": "Post-Gen 4 species absent from HeartGold/SoulSilver"
+          },
+          "primarina": {
+            "action": "refuse",
+            "reason": "Post-Gen 4 species absent from HeartGold/SoulSilver"
+          },
+          "makuhita": {
+            "action": "map",
+            "key": "296:0"
+          },
+          "hariyama": {
+            "action": "map",
+            "key": "297:0"
+          },
+          "azurill": {
+            "action": "map",
+            "key": "298:0"
+          },
+          "nosepass": {
+            "action": "map",
+            "key": "299:0"
+          },
+          "skitty": {
+            "action": "map",
+            "key": "300:0"
+          },
+          "delcatty": {
+            "action": "map",
+            "key": "301:0"
+          },
+          "sableye": {
+            "action": "map",
+            "key": "302:0"
+          },
+          "mawile": {
+            "action": "map",
+            "key": "303:0"
+          },
+          "aron": {
+            "action": "map",
+            "key": "304:0"
+          },
+          "lairon": {
+            "action": "map",
+            "key": "305:0"
+          },
+          "aggron": {
+            "action": "map",
+            "key": "306:0"
+          },
+          "meditite": {
+            "action": "map",
+            "key": "307:0"
+          },
+          "medicham": {
+            "action": "map",
+            "key": "308:0"
+          },
+          "electrike": {
+            "action": "map",
+            "key": "309:0"
+          },
+          "manectric": {
+            "action": "map",
+            "key": "310:0"
+          },
+          "plusle": {
+            "action": "map",
+            "key": "311:0"
+          },
+          "minun": {
+            "action": "map",
+            "key": "312:0"
+          },
+          "volbeat": {
+            "action": "map",
+            "key": "313:0"
+          },
+          "illumise": {
+            "action": "map",
+            "key": "314:0"
+          },
+          "roselia": {
+            "action": "map",
+            "key": "315:0"
+          },
+          "gulpin": {
+            "action": "map",
+            "key": "316:0"
+          },
+          "swalot": {
+            "action": "map",
+            "key": "317:0"
+          },
+          "carvanha": {
+            "action": "map",
+            "key": "318:0"
+          },
+          "sharpedo": {
+            "action": "map",
+            "key": "319:0"
+          },
+          "wailmer": {
+            "action": "map",
+            "key": "320:0"
+          },
+          "wailord": {
+            "action": "map",
+            "key": "321:0"
+          },
+          "numel": {
+            "action": "map",
+            "key": "322:0"
+          },
+          "camerupt": {
+            "action": "map",
+            "key": "323:0"
+          },
+          "torkoal": {
+            "action": "map",
+            "key": "324:0"
+          },
+          "spoink": {
+            "action": "map",
+            "key": "325:0"
+          },
+          "grumpig": {
+            "action": "map",
+            "key": "326:0"
+          },
+          "spinda": {
+            "action": "map",
+            "key": "327:0"
+          },
+          "trapinch": {
+            "action": "map",
+            "key": "328:0"
+          },
+          "vibrava": {
+            "action": "map",
+            "key": "329:0"
+          },
+          "flygon": {
+            "action": "map",
+            "key": "330:0"
+          },
+          "cacnea": {
+            "action": "map",
+            "key": "331:0"
+          },
+          "cacturne": {
+            "action": "map",
+            "key": "332:0"
+          },
+          "swablu": {
+            "action": "map",
+            "key": "333:0"
+          },
+          "altaria": {
+            "action": "map",
+            "key": "334:0"
+          },
+          "zangoose": {
+            "action": "map",
+            "key": "335:0"
+          },
+          "seviper": {
+            "action": "map",
+            "key": "336:0"
+          },
+          "lunatone": {
+            "action": "map",
+            "key": "337:0"
+          },
+          "solrock": {
+            "action": "map",
+            "key": "338:0"
+          },
+          "barboach": {
+            "action": "map",
+            "key": "339:0"
+          },
+          "whiscash": {
+            "action": "map",
+            "key": "340:0"
+          },
+          "corphish": {
+            "action": "map",
+            "key": "341:0"
+          },
+          "crawdaunt": {
+            "action": "map",
+            "key": "342:0"
+          },
+          "baltoy": {
+            "action": "map",
+            "key": "343:0"
+          },
+          "claydol": {
+            "action": "map",
+            "key": "344:0"
+          },
+          "lileep": {
+            "action": "map",
+            "key": "345:0"
+          },
+          "cradily": {
+            "action": "map",
+            "key": "346:0"
+          },
+          "anorith": {
+            "action": "map",
+            "key": "347:0"
+          },
+          "armaldo": {
+            "action": "map",
+            "key": "348:0"
+          },
+          "feebas": {
+            "action": "map",
+            "key": "349:0"
+          },
+          "milotic": {
+            "action": "map",
+            "key": "350:0"
+          },
+          "kecleon": {
+            "action": "map",
+            "key": "352:0"
+          },
+          "shuppet": {
+            "action": "map",
+            "key": "353:0"
+          },
+          "banette": {
+            "action": "map",
+            "key": "354:0"
+          },
+          "duskull": {
+            "action": "map",
+            "key": "355:0"
+          },
+          "dusclops": {
+            "action": "map",
+            "key": "356:0"
+          },
+          "tropius": {
+            "action": "map",
+            "key": "357:0"
+          },
+          "chimecho": {
+            "action": "map",
+            "key": "358:0"
+          },
+          "absol": {
+            "action": "map",
+            "key": "359:0"
+          },
+          "wynaut": {
+            "action": "map",
+            "key": "360:0"
+          },
+          "snorunt": {
+            "action": "map",
+            "key": "361:0"
+          },
+          "glalie": {
+            "action": "map",
+            "key": "362:0"
+          },
+          "spheal": {
+            "action": "map",
+            "key": "363:0"
+          },
+          "sealeo": {
+            "action": "map",
+            "key": "364:0"
+          },
+          "walrein": {
+            "action": "map",
+            "key": "365:0"
+          },
+          "clamperl": {
+            "action": "map",
+            "key": "366:0"
+          },
+          "huntail": {
+            "action": "map",
+            "key": "367:0"
+          },
+          "gorebyss": {
+            "action": "map",
+            "key": "368:0"
+          },
+          "relicanth": {
+            "action": "map",
+            "key": "369:0"
+          },
+          "luvdisc": {
+            "action": "map",
+            "key": "370:0"
+          },
+          "bagon": {
+            "action": "map",
+            "key": "371:0"
+          },
+          "shelgon": {
+            "action": "map",
+            "key": "372:0"
+          },
+          "salamence": {
+            "action": "map",
+            "key": "373:0"
+          },
+          "beldum": {
+            "action": "map",
+            "key": "374:0"
+          },
+          "metang": {
+            "action": "map",
+            "key": "375:0"
+          },
+          "metagross": {
+            "action": "map",
+            "key": "376:0"
+          },
+          "regirock": {
+            "action": "map",
+            "key": "377:0"
+          },
+          "regice": {
+            "action": "map",
+            "key": "378:0"
+          },
+          "registeel": {
+            "action": "map",
+            "key": "379:0"
+          },
+          "latias": {
+            "action": "map",
+            "key": "380:0"
+          },
+          "latios": {
+            "action": "map",
+            "key": "381:0"
+          },
+          "kyogre": {
+            "action": "map",
+            "key": "382:0"
+          },
+          "groudon": {
+            "action": "map",
+            "key": "383:0"
+          },
+          "rayquaza": {
+            "action": "map",
+            "key": "384:0"
+          },
+          "jirachi": {
+            "action": "map",
+            "key": "385:0"
+          },
+          "togekiss": {
+            "action": "map",
+            "key": "468:0"
+          },
+          "mamoswine": {
+            "action": "map",
+            "key": "473:0"
+          },
+          "sylveon": {
+            "action": "refuse",
+            "reason": "Post-Gen 4 species absent from HeartGold/SoulSilver"
+          },
+          "leafeon": {
+            "action": "map",
+            "key": "470:0"
+          },
+          "glaceon": {
+            "action": "map",
+            "key": "471:0"
+          },
+          "gliscor": {
+            "action": "map",
+            "key": "472:0"
+          },
+          "gallade": {
+            "action": "map",
+            "key": "475:0"
+          },
+          "froslass": {
+            "action": "map",
+            "key": "478:0"
+          },
+          "honchkrow": {
+            "action": "map",
+            "key": "430:0"
+          },
+          "weavile": {
+            "action": "map",
+            "key": "461:0"
+          },
+          "magnezone": {
+            "action": "map",
+            "key": "462:0"
+          },
+          "tangrowth": {
+            "action": "map",
+            "key": "465:0"
+          },
+          "electivire": {
+            "action": "map",
+            "key": "466:0"
+          },
+          "magmortar": {
+            "action": "map",
+            "key": "467:0"
+          },
+          "wyrdeer": {
+            "action": "refuse",
+            "reason": "Post-Gen 4 species absent from HeartGold/SoulSilver"
+          },
+          "porygonz": {
+            "action": "map",
+            "key": "474:0"
+          },
+          "annihilape": {
+            "action": "refuse",
+            "reason": "Post-Gen 4 species absent from HeartGold/SoulSilver"
+          },
+          "kleavor": {
+            "action": "refuse",
+            "reason": "Post-Gen 4 species absent from HeartGold/SoulSilver"
+          },
+          "roserade": {
+            "action": "map",
+            "key": "407:0"
+          },
+          "ambipom": {
+            "action": "map",
+            "key": "424:0"
+          },
+          "mismagius": {
+            "action": "map",
+            "key": "429:0"
+          },
+          "lickilicky": {
+            "action": "map",
+            "key": "463:0"
+          },
+          "rhyperior": {
+            "action": "map",
+            "key": "464:0"
+          },
+          "yanmega": {
+            "action": "map",
+            "key": "469:0"
+          },
+          "probopass": {
+            "action": "map",
+            "key": "476:0"
+          },
+          "dusknoir": {
+            "action": "map",
+            "key": "477:0"
+          },
+          "mr-rime": {
+            "action": "refuse",
+            "reason": "Post-Gen 4 species absent from HeartGold/SoulSilver"
+          },
+          "ursaluna": {
+            "action": "refuse",
+            "reason": "Post-Gen 4 species absent from HeartGold/SoulSilver"
+          },
+          "farigiraf": {
+            "action": "refuse",
+            "reason": "Post-Gen 4 species absent from HeartGold/SoulSilver"
+          },
+          "sirfetch-d": {
+            "action": "refuse",
+            "reason": "Post-Gen 4 species absent from HeartGold/SoulSilver"
+          },
+          "araichu": {
+            "action": "refuse",
+            "reason": "Regional form absent from HeartGold/SoulSilver"
+          },
+          "amarowak": {
+            "action": "refuse",
+            "reason": "Regional form absent from HeartGold/SoulSilver"
+          },
+          "agrimer": {
+            "action": "refuse",
+            "reason": "Regional form absent from HeartGold/SoulSilver"
+          },
+          "amuk": {
+            "action": "refuse",
+            "reason": "Regional form absent from HeartGold/SoulSilver"
+          },
+          "asandshrew": {
+            "action": "refuse",
+            "reason": "Regional form absent from HeartGold/SoulSilver"
+          },
+          "asandslash": {
+            "action": "refuse",
+            "reason": "Regional form absent from HeartGold/SoulSilver"
+          },
+          "avulpix": {
+            "action": "refuse",
+            "reason": "Regional form absent from HeartGold/SoulSilver"
+          },
+          "aninetales": {
+            "action": "refuse",
+            "reason": "Regional form absent from HeartGold/SoulSilver"
+          },
+          "ageodude": {
+            "action": "refuse",
+            "reason": "Regional form absent from HeartGold/SoulSilver"
+          },
+          "agraveler": {
+            "action": "refuse",
+            "reason": "Regional form absent from HeartGold/SoulSilver"
+          },
+          "agolem": {
+            "action": "refuse",
+            "reason": "Regional form absent from HeartGold/SoulSilver"
+          },
+          "hvoltorb": {
+            "action": "refuse",
+            "reason": "Regional form absent from HeartGold/SoulSilver"
+          },
+          "helectrode": {
+            "action": "refuse",
+            "reason": "Regional form absent from HeartGold/SoulSilver"
+          },
+          "hgrowlithe": {
+            "action": "refuse",
+            "reason": "Regional form absent from HeartGold/SoulSilver"
+          },
+          "harcanine": {
+            "action": "refuse",
+            "reason": "Regional form absent from HeartGold/SoulSilver"
+          },
+          "gponyta": {
+            "action": "refuse",
+            "reason": "Regional form absent from HeartGold/SoulSilver"
+          },
+          "grapidash": {
+            "action": "refuse",
+            "reason": "Regional form absent from HeartGold/SoulSilver"
+          },
+          "adiglett": {
+            "action": "refuse",
+            "reason": "Regional form absent from HeartGold/SoulSilver"
+          },
+          "adugtrio": {
+            "action": "refuse",
+            "reason": "Regional form absent from HeartGold/SoulSilver"
+          },
+          "gweezing": {
+            "action": "refuse",
+            "reason": "Regional form absent from HeartGold/SoulSilver"
+          },
+          "ironbundle": {
+            "action": "refuse",
+            "reason": "Post-Gen 4 species absent from HeartGold/SoulSilver"
+          },
+          "voltorb2": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "electrode2": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "exeggcute2": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "exeggutor2": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "furret2": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "noctowl2": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "octillery2": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "yanma2": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "scyther2": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "scizor2": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "tentacool2": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "tentacruel2": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "ponyta2": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "rapidash2": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "vulpix2": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "ninetales2": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "abra2": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "kadabra2": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "alakazam2": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "skarmory2": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "totodile2": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "croconaw2": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "feraligatr2": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "cyndaquil2": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "quilava2": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "typhlosion2": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "hanamole": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "honobea": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "borubea": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "dynabea": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "kurusu": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "akua": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "akueria": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "haneei": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "chikorita2": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "kotora": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "raitora": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "ashibomb": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "sunbou": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "ikari": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "froslassx": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "gorochu": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "bayleef2": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "meganium2": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "dragonitex": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "dragonitey": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "venusaurx": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "charizardx": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "charizardy": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "blastoisex": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "beedrillx": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "alakazamx": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "slowbrox": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "gengarx": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "pinsirx": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "gyaradosx": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "aerodactylx": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "ampharosx": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "steelixx": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "scizorx": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "heracrossx": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "houndoomx": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "tyranitarx": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "aggronx": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "cameruptx": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "altariax": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "absolx": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "glaliex": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "salamencex": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "metagrossx": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "kinglerx": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "tropiusx": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "swalotx": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "flygonx": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "chimechox": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "victreebelx": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "unownx": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "butterfreex": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "ledianx": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "magcargox": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "sceptilex": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "blazikenx": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "swampertx": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "gardevoirx": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "pidgeotx": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "mercury": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "venus": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "mars": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          },
+          "jupiter": {
+            "action": "refuse",
+            "reason": "Custom, beta, or Mega/boss species absent from HeartGold/SoulSilver"
+          }
+        }
+      }
     }
   }
 }

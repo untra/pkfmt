@@ -1,0 +1,190 @@
+$schema: ../../schemas/format-mapping-v2.json
+schema_version: 2
+id: lbc--pk4
+from: lbc
+to: pk4
+from_version: '1'
+to_version: '1'
+revision: 1
+status: draft
+evidence: https://github.com/aaronjeter/CrystalShireEngine/blob/34171f5456ede474473e7d2e14cb227dec828a5c/constants/pokemon_data_constants.asm
+description:
+  en: Partial structural and encoding export from Aaron's Low Budget Crystal 51-byte newbox record (lbc v1) to Generation 4 (.pk4 v1, HeartGold / SoulSilver ruleset) preserving 6-stat EVs, natures, abilities, decoupled shiny/gender, 7-bit met levels, and HGSS Apricorn Balls.
+fields:
+  - from: species
+    to: growth.species
+    transform: catalog-14bit-lbc-species-to-pk4
+    mode: catalog
+    catalog: species_forms
+    lossy: true
+    notes: Mask SAVEMON_FORMAT_MASK (0xC0) from 0x20 and translate 14-bit species via lbc-dex; Gen 1-4 base species (398 entries, including 23 Gen 4 evolutions) map to Gen 4 species IDs, while Gen 5-9, regional, beta, and Mega/boss species refuse.
+  - from: held_item
+    to: growth.held_item
+    transform: catalog-16bit-newbag-item-to-pk4
+    mode: catalog
+    catalog: items
+    lossy: true
+    notes: Translate 16-bit newbag held item to Gen 4 item ID; LBC-only items drop or replace per policy and non-holdable items refuse.
+  - from:
+      - move_1
+      - move_2
+      - move_3
+      - move_4
+    to: attacks.moves
+    transform: catalog-14bit-moves-to-pk4
+    mode: catalog
+    catalog: moves
+    lossy: true
+    notes: Reassemble four 14-bit move IDs and translate Gen 1-4 moves to little-endian Gen 4 move IDs; post-Gen 4 moves drop or refuse.
+  - from: ot_id
+    to: growth.trainer_id
+    transform: endian-swap-u16
+    mode: direct
+    lossy: false
+    notes: Convert 16-bit big-endian OT ID to 16-bit little-endian Trainer ID.
+  - from: experience
+    to: growth.experience
+    transform: widen-u23-be-to-u32-le
+    mode: direct
+    lossy: false
+    notes: Zero-extend 23-bit big-endian experience (excluding is_egg bit 7 of 0x08) to 32-bit little-endian experience.
+  - from: evs
+    to: growth.evs
+    transform: copy-6-stat-evs
+    mode: direct
+    lossy: false
+    notes: Copy all six 1-byte EVs directly (identical HP, Atk, Def, Spe, SpA, SpD order and 252/510 caps).
+  - from: dvs_raw
+    to: attacks.ivs
+    transform: dv-to-iv-scale
+    mode: convert
+    lossy: true
+    notes: Scale 4-bit Gen 2 DVs (splitting Special and deriving HP DV) to 5-bit Gen 4 IVs (2 * DV + 1).
+  - from:
+      - pp_up_1
+      - pp_up_2
+      - pp_up_3
+      - pp_up_4
+    to:
+      - attacks.pp_ups
+      - attacks.pp
+    transform: unpack-pp-ups-and-derive-max-pp
+    mode: convert
+    lossy: false
+    notes: Unpack four 2-bit PP Ups into attacks.pp_ups (4 bytes) and initialize attacks.pp to each destination move's max PP.
+  - from: friendship
+    to: growth.friendship
+    transform: copy-byte
+    mode: direct
+    lossy: false
+    notes: Copy friendship byte directly.
+  - from: is_egg
+    to: attacks.ivs.is_egg
+    transform: copy-egg-flag
+    mode: direct
+    lossy: false
+    notes: Copy bit 7 of byte 0x08 into Gen 4 IV-word egg bit.
+  - from:
+      - ability_slot
+      - nature
+      - shiny
+      - gender_set
+      - female
+      - dvs_raw
+      - species
+      - ot_id
+    to:
+      - pid
+      - growth.secret_id
+      - growth.ability
+      - attacks.traits
+    transform: synthesize-pid-sid-ability-preserve-lbc-traits
+    mode: derive
+    lossy: true
+    notes: Synthesize 32-bit PID and 16-bit Secret ID preserving LBC's explicit nature (0x12 bits 7-3 -> pid % 25), shiny flag (0x11 bit 7), stored/DV gender (attacks.traits.gender), Unown form, and species ability (hidden ability slot 2 collapses or refuses in Gen 4).
+  - from:
+      - caught_ball
+      - caught_level
+      - caught_ot_gender
+      - caught_location
+    to:
+      - trainer.ball
+      - trainer.hgss_ball
+      - trainer.encounter
+      - trainer.met_location
+      - attacks.met_location_extended
+      - identity.origin_game
+    transform: map-lbc-encounter-and-hgss-ball-to-pk4
+    mode: catalog
+    catalog: balls
+    lossy: true
+    notes: Map caught_ball (1-based ball pocket index) to trainer.ball and trainer.hgss_ball (preserving HGSS Apricorn Balls natively while keeping DP-compatible trainer.ball), copy 7-bit caught_level and caught_ot_gender directly into trainer.encounter, map 8-bit caught_location to HGSS met_location, and synthesize HGSS origin game.
+  - from:
+      - nickname
+      - trainer_name
+    to:
+      - identity.nickname
+      - trainer.trainer_name
+    transform: decode-7bit-gsc-names-to-pk4
+    mode: convert
+    lossy: true
+    notes: Strip ChecksumBufferMon MSBs, restore 7-bit GSC characters (0xC6/0xC7/0xC8), and transcode to Gen 4 16-bit character encoding.
+  - from: level
+    to:
+      - status
+      - level
+      - capsule_index
+      - hp
+      - max_hp
+      - attack
+      - defense
+      - speed
+      - sp_attack
+      - sp_defense
+    transform: copy-level-recompute-pk4-party-stats
+    mode: derive
+    lossy: true
+    notes: Recompute Gen 4 party tail for 236-byte party .pk4 or omit for 136-byte stored .pk4.
+  - from: []
+    to:
+      - sanity
+      - checksum
+      - growth.markings
+      - growth.language
+      - growth.contest
+      - growth.ribbons
+      - attacks.legacy_ribbons
+      - attacks.shiny_leaf
+      - attacks.egg_location_extended
+      - identity.ribbons
+      - trainer.egg_date
+      - trainer.met_date
+      - trainer.egg_location
+      - trainer.pokerus
+      - trainer.ground_tile
+      - trainer.walking_mood
+    transform: synthesize-pk4-headers-zero-pokerus-and-checksum
+    mode: synthesize
+    lossy: false
+    notes: Initialize Gen 4 metadata defaults, zero trainer.pokerus (LBC replaces byte 0x1C with MON_FLAGS), and compute the 16-bit checksum over decoded words 0x08-0x87.
+  - from:
+      - hidden_power_type
+      - favorite
+      - caught_time
+      - mon_color
+      - color_invert
+      - is_alpha
+      - shiny_format_flag
+      - flags_format_flag
+    to: []
+    transform: drop-lbc-only-fields
+    mode: drop
+    lossy: true
+    notes: Drop LBC-only fields (Hidden Power override, favorite follower flag, caught time-of-day, custom color palette/invert, alpha flag, and SAVEMON_FORMAT_MASK migration flags).
+defaults:
+  - field: trainer.pokerus
+    value: 0
+    notes: LBC replaces byte 0x1C with MON_FLAGS (is_alpha); Pokérus defaults to 0.
+  - field: checksum
+    transform: synthesize-pk4-headers-zero-pokerus-and-checksum
+    notes: 16-bit sum of decoded 16-bit words across bytes 0x08-0x87.

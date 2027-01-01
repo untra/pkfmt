@@ -33,7 +33,7 @@ class PackageTests(unittest.TestCase):
         mappings = load_format_mappings(formats)
         self.assertIn('pk2--pk3', mappings)
         self.assertIn('pk3e--pk3', mappings)
-        for mid in ('cse-newbox--pk2', 'pk2--cse-newbox', 'cse-newbox--pk3', 'pk3--cse-newbox', 'lbc--pk2', 'pk2--lbc', 'lbc--pk3', 'pk3--lbc'):
+        for mid in ('cse-newbox--pk2', 'pk2--cse-newbox', 'cse-newbox--pk3', 'pk3--cse-newbox', 'cse-newbox--pk4', 'lbc--pk2', 'pk2--lbc', 'lbc--pk3', 'pk3--lbc', 'lbc--pk4'):
             self.assertIn(mid, mappings)
         pk23 = mappings['pk2--pk3']
         self.assertEqual(pk23['revision'], 4)
