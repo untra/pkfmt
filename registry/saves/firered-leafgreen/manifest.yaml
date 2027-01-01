@@ -138,6 +138,7 @@ layouts:
         pokedex_seen_offset: 0x005C
         pokedex_bytes: 52
         money_section_id: 1
+        coins_offset: 0x294
         money_offset: 0x0290
         money_format: u32le_xor_key
         security_key_offset: 0x0F20

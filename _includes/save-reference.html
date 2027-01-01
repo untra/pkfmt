@@ -90,6 +90,10 @@
 </details>
 {% endfor %}
 {% include save-links.html %}
+<p>{{t.pages.save-fields.title}} · {{layout.bindings.size}} / {{d.save_fields.size}} · {{t.validation_rules}} · {{layout.validation.size}}</p>
+{% for pair in d.save_mappings %}{% if pair[1].source == s.id or pair[1].target == s.id %}
+<a class="button" href="{{site.baseurl}}/save-mappings/{{pair[0]}}/">{{pair[1].source}} → {{pair[1].target}}</a>
+{% endif %}{% endfor %}
 <ul class="buttons compact">
 {% for binding in layout.bindings %}{% assign field_doc = d.save_fields[binding[0]] %}
 <li><a class="button" href="{{site.baseurl}}/save-fields/{{field_doc.slug}}/">{{binding[0] | escape}}</a></li>

@@ -76,6 +76,9 @@ def normalize_save_package(doc, pkg_dir, manifest_file, formats, root_dir=ROOT):
         if gid in game_ids:
             raise ValueError(f'{fam_id}: duplicate game id {gid!r}')
         game_ids.add(gid)
+        if game['status'] in ('reference_verified', 'save_verified'):
+            if not game.get('verified_by') or game.get('verified_revision') != doc.get('revision', 1):
+                raise ValueError(f'{gid}: missing or stale verification evidence')
         if game['region'] not in doc['layouts']:
             raise ValueError(f'{fam_id}: game {gid!r} references missing layout region {game["region"]!r}')
 
@@ -93,6 +96,10 @@ def normalize_save_package(doc, pkg_dir, manifest_file, formats, root_dir=ROOT):
                 raise ValueError(f'{fam_id}[{region}]: missing imported KSY {imp!r}')
         _validate_memory_map(fam_id, region, layout)
 
+        for name in ('checksums', 'validation'):
+            ids = [entry['id'] for entry in layout.get(name, [])]
+            if len(set(ids)) != len(ids):
+                raise ValueError(f'{fam_id}: duplicate {name} id')
         checksum_ids = {c['id'] for c in layout.get('checksums', [])}
         for rule in layout['validation']:
             if rule['kind'] == 'checksum':

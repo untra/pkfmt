@@ -7,3 +7,7 @@ Pin the preview by SHA-256. Extract the ZIP offline. Resolve each manifest relat
 3. **Format mappings (`registry/format-mappings/<id>.yaml`).** When crossing binary formats, add a separate [format-mapping-v2]({{ site.baseurl }}/schemas/format-mapping-v2.json) spec (such as [`newbox--pk4`]({{ site.baseurl }}/registry/format-mappings/newbox--pk4.yaml) or [`pk2--pk3`]({{ site.baseurl }}/registry/format-mappings/pk2--pk3.yaml)) declaring field transforms, `defaults`, and `notes`.
 
 Run `python -m tools.build` and `python -m tools.pkfmt assess polished-crystal-3.2.x pk5-b2w2 fixtures/bonsly.json`. Contributors do not need to edit `_data/i18n/`, `_data/cartridges.yml`, or `pages/`—the build auto-generates format pages and falls back to manifest metadata.
+
+## Raw game saves
+
+Browse [save fields]({{ site.baseurl }}/save-fields/) and [directed mappings]({{ site.baseurl }}/save-mappings/). Resolve the `save_fields` and `save_mappings` collections in the offline registry index. Verify each generated file's SHA-256 before using it. Bindings identify the logical structure, field encoding and region. A field may be documented without being transferable. Use the [custom wallet example]({{ site.baseurl }}/examples/custom-save/manifest.yaml) for partial layouts.

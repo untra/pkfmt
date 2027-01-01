@@ -1,11 +1,15 @@
 player.money:
   ref: trainer.money_offset
+  ksy_path: sram_bank1_main.money.bytes
 player.trainer_id:
   ref: trainer.tid_offset
+  ksy_path: sram_bank1_main.player_id
 player.name:
   ref: trainer.name_offset
+  ksy_path: sram_bank1_main.player_name.raw
 player.play_time:
   ref: trainer.play_time_offset
+  ksy_path: sram_bank1_main.play_time
 progress.badges:
   ref: badges
 pokedex.seen:
@@ -16,3 +20,11 @@ party.pokemon:
   ref: party
 storage.pokemon:
   ref: pc_boxes
+player.coins:
+  ksy_path: sram_bank1_main.casino_coins
+  offset: 0x2850
+  codec: bcd2
+inventory.items:
+  ksy_path: sram_bank1_main.bag_items
+  offset: 0x25c9
+  codec: item_list20

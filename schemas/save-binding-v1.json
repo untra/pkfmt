@@ -19,13 +19,18 @@
           "u16be",
           "u24be",
           "u32le",
-          "bit"
+          "bit",
+          "bcd2",
+          "item_list20"
         ]
       },
       "bit": {
         "type": "integer",
         "minimum": 0,
         "maximum": 7
+      },
+      "ksy_path": {
+        "type": "string"
       }
     },
     "required": [],

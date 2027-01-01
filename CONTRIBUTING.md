@@ -19,3 +19,11 @@ Localization follows three levels:
 3. **Technical specifications** — Use canonical plain English strings for implementation-level fields: KSY `doc` strings, `processors[].notes`, `validation[].description`, `fields[].notes`, and `routes[].note`.
 
 Run the production build and `python -m tools.check` to verify key parity, links and language metadata. Run `node tools/diagram/browser.mjs` with Chrome installed to test language switching and diagrams.
+
+## Save registry
+
+Use the [synthetic package](examples/custom-save/) to try a partial layout. Keep offsets relative to the declared logical block. For official scalar bindings, reference the canonical manifest property and its Kaitai type and member in the family's fields.yaml. The build checks member position and width. Add field definitions under registry/save-fields and directed route manifests with individual transformation documents under registry/save-mappings. Do not infer a reverse edge or transform progression. Run the build and `python3 -m unittest tools.test_save_fields tools.test_saves`.
+
+Record verification per title, region and specification revision. Use draft for authored specs, compiled after parsing, synthetic for locally generated tests, reference_verified after comparison with an independent source, and save_verified after checking independent cartridge-compatible saves. Cite the evidence in verified_by. Recheck affected titles after changes. Keep private saves and expected personal data out of Git.
+
+For local checks use `python3 -m tools.pkfmt save verify red.sav --game red --expect /private/path/red.json`. Supply independently recorded JSON containing `game`, `region`, the family's integer `revision`, the raw file's `sha256`, and a nonempty `fields` object keyed by canonical IDs. For example, a money expectation can be written as `{"player.money":123456}` inside `fields`. The command reports mismatch keys and does not change registry status. Reviewed evidence requires `verified_revision` matching the current family revision.

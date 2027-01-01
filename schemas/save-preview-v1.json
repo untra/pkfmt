@@ -22,19 +22,49 @@
       "const": false
     },
     "save_route": {
-      "type": "array"
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
     },
     "save_fields": {
-      "type": "array"
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "route",
+          "field",
+          "source"
+        ]
+      }
     },
     "losses": {
-      "type": "array"
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "route",
+          "field",
+          "source"
+        ]
+      }
     },
     "unmapped_fields": {
-      "type": "array"
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "route",
+          "field",
+          "source"
+        ]
+      }
     },
     "documentation_only": {
-      "type": "array"
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
     },
     "pokemon_preview": {
       "type": "object"

@@ -542,6 +542,7 @@ def _extract_save_type_docs(spec, ksy_dir):
 
 
 def export_save_views(saves):
+    from tools.saves.fields import check_paths
     """Build structured memory-map and KSY field/bit documentation views for all save families."""
     views = {}
     for fam_id, doc in saves.items():
@@ -558,6 +559,7 @@ def export_save_views(saves):
                     f'{fam_id}[{region}]: KSY parsed size {parsed_size} != manifest size {layout["size"]}'
                 )
             type_docs = _extract_save_type_docs(spec, pkg_dir)
+            check_paths(layout, type_docs)
             mem_map = [
                 dict(
                     r,

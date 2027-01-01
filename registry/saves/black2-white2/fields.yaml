@@ -1,15 +1,21 @@
 player.money:
   ref: trainer.money_offset
+  ksy_path: b2w2_save_slot.money_badges_block.money
 player.trainer_id:
   ref: trainer.tid_offset
+  ksy_path: b2w2_save_slot.trainer_block.trainer_id
 player.secret_id:
   ref: trainer.sid_offset
+  ksy_path: b2w2_save_slot.trainer_block.secret_id
 player.name:
   ref: trainer.name_offset
+  ksy_path: b2w2_save_slot.trainer_block.player_name
 player.gender:
   ref: trainer.gender_offset
+  ksy_path: b2w2_save_slot.trainer_block.player_gender
 player.play_time:
   ref: trainer.play_time_offset
+  ksy_path: b2w2_save_slot.trainer_block.play_time
 progress.badges:
   ref: badges
 pokedex.seen:

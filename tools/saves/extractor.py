@@ -17,9 +17,11 @@ def _popcount(data: bytes) -> int:
     return sum(b.bit_count() for b in data)
 
 
-def _decode_bcd3(data: bytes) -> int:
+def decode_bcd(data: bytes) -> int:
     val = 0
     for b in data:
+        if b >> 4 > 9 or b & 15 > 9:
+            raise ValueError('Invalid packed BCD')
         val = val * 100 + ((b >> 4) * 10) + (b & 0x0F)
     return val
 
@@ -87,6 +89,8 @@ def _extract_pk3_mon(raw_entry: bytes, slot: int, is_party: bool) -> dict | None
     if not any(raw_entry[:8]):
         return None
     dec = decrypt_pk3(raw_entry)
+    if sum(struct.unpack_from('<24H', dec, 0x20)) & 0xffff != struct.unpack_from('<H', dec, 0x1c)[0]:
+        raise ValueError(f'invalid PK3 checksum at slot {slot}')
     species, held_item, exp = struct.unpack_from('<HHI', dec, 0x20)
     if species == 0:
         return None
@@ -124,6 +128,8 @@ def _extract_pk45_mon(raw_entry: bytes, slot: int, is_party: bool, charset: str)
     if not any(raw_entry[:8]):
         return None
     dec = decrypt_pk45(raw_entry)
+    if sum(struct.unpack_from('<64H', dec, 8)) & 0xffff != struct.unpack_from('<H', dec, 6)[0]:
+        raise ValueError(f'invalid DS record checksum at slot {slot}')
     species, held_item, ot_id, _sid, exp = struct.unpack_from('<HHHHI', dec, 0x08)
     if species == 0:
         return None
@@ -210,6 +216,7 @@ def extract_canonical_save(
     region: str | None = None,
     game_id: str | None = None,
     allow_invalid: bool = False,
+    include_bits: bool = False,
 ) -> dict:
     """Extract read-only canonical save data validated against schemas/canonical-save-v1.json."""
     region = region or family_doc['default_region']
@@ -271,7 +278,7 @@ def extract_canonical_save(
     mfmt = tr['money_format']
     moff = money_base + tr['money_offset']
     if mfmt == 'bcd3':
-        money = _decode_bcd3(raw[moff:moff + 3])
+        money = decode_bcd(raw[moff:moff + 3])
     elif mfmt == 'u24be':
         money = int.from_bytes(raw[moff:moff + 3], 'big')
     elif mfmt == 'u32le':
@@ -454,4 +461,12 @@ def extract_canonical_save(
         pc_boxes=pc_boxes,
     )
     validate(result, load_schema('canonical-save-v1.json'))
+    if include_bits:
+        if 'coins_offset' in tr:
+            coins = struct.unpack_from('<H', raw, money_base + tr['coins_offset'])[0]
+            result['trainer']['coins'] = coins ^ (key & 0xffff) if mfmt == 'u32le_xor_key' else coins
+        result['_bitsets'] = {}
+        for key in ('owned', 'seen'):
+            start = tr_base + tr[f'pokedex_{key}_offset']
+            result['_bitsets'][key] = raw[start:start + dex_len].hex()
     return result

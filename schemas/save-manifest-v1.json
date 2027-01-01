@@ -129,6 +129,10 @@
           "verified_by": {
             "type": "string",
             "minLength": 1
+          },
+          "verified_revision": {
+            "type": "integer",
+            "minimum": 1
           }
         },
         "required": [

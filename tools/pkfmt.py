@@ -75,6 +75,14 @@ def run_save(args):
         raw_b = args.sav_b.read_bytes()
         fam_a = _resolve_save_family(raw_a, saves, args.family_a, region)
         fam_b = _resolve_save_family(raw_b, saves, args.family_b, region)
+        if any('canonical' not in fam['layouts'][region] for fam in (fam_a, fam_b)):
+            fields, _ = catalog(saves)
+            exports = [export_fields(data, extract_canonical_save(data, doc, region=region, include_bits=True),
+                                     doc['layouts'][region], fields)['fields']
+                       for data, doc in ((raw_a, fam_a), (raw_b, fam_b))]
+            return dict(identical=raw_a == raw_b, differences={
+                k: [e[k].get('value') for e in exports] for k in fields
+                if exports[0][k].get('value') != exports[1][k].get('value')})
         canon_a = extract_canonical_save(raw_a, fam_a, region=region)
         canon_b = extract_canonical_save(raw_b, fam_b, region=region)
         return compare_saves(canon_a, canon_b)
@@ -90,8 +98,23 @@ def run_save(args):
             raise ValueError(f'unknown game {args.game!r} for region {region!r}')
         val = validate_save(raw, target_fam, region=region)
         out = dict(game=args.game, family_id=target_fam['id'], validation=val)
-        if val['valid']:
-            out['canonical'] = extract_canonical_save(raw, target_fam, region=region, game_id=args.game)
+        if val['valid'] and ('canonical' in target_fam['layouts'][region] or target_fam['layouts'][region]['bindings']):
+            layout = target_fam['layouts'][region]
+            canon = extract_canonical_save(raw, target_fam, region=region, game_id=args.game, include_bits=bool(args.expect))
+            if args.expect:
+                expected = read(args.expect)
+                export = export_fields(raw, canon, layout, catalog(saves)[0])
+                identity = dict(game=args.game, region=region, revision=target_fam['revision'], sha256=sha(raw))
+                if any(expected.get(k) != v for k, v in identity.items()) or not expected.get('fields'):
+                    raise ValueError('Expected game, region, revision, save digest and nonempty field expectations')
+                mismatches = [key for key, value in expected['fields'].items()
+                              if not export['fields'].get(key, {}).get('available')
+                              or export['fields'][key]['value'] != value]
+                out.update(valid=not mismatches, mismatches=mismatches, revision=target_fam['revision'])
+            else:
+                out['canonical'] = canon if 'canonical' in layout else export_fields(raw, canon, layout, catalog(saves)[0])
+        elif args.expect and val['valid']:
+            raise ValueError('No field bindings for verification')
         return out
 
     fam = _resolve_save_family(raw, saves, args.family, region)
@@ -99,7 +122,7 @@ def run_save(args):
         return validate_save(raw, fam, region=region, only=args.only, rule_id=args.rule)
     layout = fam['layouts'][region]
     if args.save_command == 'extract':
-        canon = extract_canonical_save(raw, fam, region=region, allow_invalid=args.allow_invalid)
+        canon = extract_canonical_save(raw, fam, region=region, allow_invalid=args.allow_invalid, include_bits=args.v2)
         if args.v2 or 'canonical' not in layout:
             return export_fields(raw, canon, layout, catalog(saves)[0])
         return canon
@@ -128,7 +151,7 @@ def run_save(args):
         validation = validate_save(raw, fam, region)
         if not validation['valid'] and (not layout.get('canonical') or fam['generation'] > 2 or len(raw) != layout['size']):
             return dict(eligible=False, binary_write=False, validation=validation, blocked_reason='invalid save')
-        canon = extract_canonical_save(raw, fam, region=region, allow_invalid=True)
+        canon = extract_canonical_save(raw, fam, region=region, allow_invalid=True, include_bits=True)
         format_mappings = load_format_mappings(formats)
         transfers = load_transfer_mechanisms(formats, format_mappings)
         records = preview_transfer(canon, args.to, saves, formats, format_mappings, transfers) if 'party' in canon else {}
@@ -223,6 +246,7 @@ def main():
         sp.add_argument('--region', default='en')
         if sname == 'verify':
             sp.add_argument('--game', required=True)
+            sp.add_argument('--expect', type=Path)
         else:
             sp.add_argument('--family', default=None)
         if sname == 'preview':

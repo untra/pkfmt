@@ -14,17 +14,63 @@
     },
     "file_sha256": {
       "type": "string",
-      "minLength": 1
+      "pattern": "^[a-f0-9]{64}$"
     },
     "active_slot": {
       "type": "string",
       "minLength": 1
     },
     "validation_summary": {
-      "type": "object"
+      "type": "object",
+      "required": [
+        "valid",
+        "errors",
+        "warnings"
+      ],
+      "properties": {
+        "valid": {
+          "type": "boolean"
+        },
+        "errors": {
+          "type": "integer"
+        },
+        "warnings": {
+          "type": "integer"
+        }
+      }
     },
     "fields": {
-      "type": "object"
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "available"
+        ],
+        "properties": {
+          "available": {
+            "type": "boolean"
+          },
+          "binding": {
+            "type": "object"
+          },
+          "reason": {
+            "type": "string"
+          }
+        },
+        "if": {
+          "properties": {
+            "available": {
+              "const": true
+            }
+          }
+        },
+        "then": {
+          "required": [
+            "value",
+            "binding"
+          ]
+        }
+      }
     }
   },
   "required": [

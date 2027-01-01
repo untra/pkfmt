@@ -5,7 +5,7 @@
     <p><code>{{field.type}} · {{field.policy}}</code> · <a href="{{site.baseurl}}/registry/save-fields/{{field.slug}}.yaml">YAML</a> · <a href="{{site.baseurl}}/registry/generated/save-fields/{{field.slug}}.json">JSON</a></p>
     <div class="table-wrap"><table><thead><tr><th>{{t.save_game}}</th><th>{{t.save_encoding}}</th><th>Offset</th><th>{{t.bytes}}</th></tr></thead><tbody>
     {% for entry in field.bindings %}{% assign b = entry[1] %}
-    <tr><td><a href="{{site.baseurl}}/saves/{{b.family}}/">{{entry[0]}}</a></td><td>{{b.codec}}</td><td>{% if b.section_id %}§{{b.section_id}} + {% endif %}{{b.offset | default: '—'}}</td><td>{{b.width | default: '—'}}</td></tr>
+    <tr><td><a href="{{site.baseurl}}/saves/{{b.family}}/{% if b.anchor %}#type-{{b.anchor}}{% endif %}">{{entry[0]}}</a></td><td>{{b.codec}} <small>{{b.ksy_path}}</small></td><td>{% if b.section_id %}§{{b.section_id}} + {% endif %}{{b.offset | default: '—'}}</td><td>{{b.width | default: '—'}}</td></tr>
     {% endfor %}</tbody></table></div>
     {% for pair in d.save_mappings %}{% if pair[1].rules[page.catalog_id] %}<a class="button" href="{{site.baseurl}}/save-mappings/{{pair[0]}}/">{{pair[0]}}</a>{% endif %}{% endfor %}
   {% else %}
@@ -17,14 +17,14 @@
     </tbody></table></div>
     <script type="module">
     const selects = document.querySelectorAll('[data-save-side]');
-    const fields = {{d.save_fields | jsonify}};
-    const routes = {{d.save_mappings | jsonify}};
+    const fields = {{d.save_fields | jsonify | replace: "<", "\u003c"}};
+    const routes = {{d.save_mappings | jsonify | replace: "<", "\u003c"}};
     const regions = new Map();
     {% for pair in d.saves %}regions.set('{{pair[0]}}','{{pair[1].default_region}}');{% endfor %}
     function refresh() {
       const ids = Array.from(selects, select => select.value);
       const route = routes[ids.join('--')];
-      document.querySelector('#save-route').textContent = route?.id ?? {{t.no_save_mapping | jsonify}};
+      document.querySelector('#save-route').textContent = route?.id ?? {{t.no_save_mapping | jsonify | replace: "<", "\u003c"}};
       document.querySelector('#from-save').textContent = ids[0];
       document.querySelector('#to-save').textContent = ids[1];
       for (const row of document.querySelectorAll('[data-save-key]')) {
