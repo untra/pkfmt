@@ -40,11 +40,17 @@ layouts:
           label: Bank 1 Primary Save
           offset: 0x2009
           size: 0x0B7A
+          logical_base: 0x2009
+          segments:
+            - [0x2009, 0x2B83]
           checksum_id: primary_checksum
         - id: backup
           label: Bank 0 Backup Save
           offset: 0x1209
           size: 0x0B7A
+          logical_base: 0x2009
+          segments:
+            - [0x1209, 0x1D83]
           checksum_id: backup_checksum
     memory_map:
       - id: bank0_scratch_hof
@@ -163,10 +169,16 @@ layouts:
         description: "Raw cartridge SRAM dump must be exactly 32,768 bytes (32 KiB)."
         params:
           expected: 32768
+      - id: active_slot_integrity
+        kind: slot_integrity
+        severity: error
+        description: "At least one of the primary (0x2D0D) or backup (0x1F0D) 16-bit additive checksums must be valid."
+        params:
+          mode: dual_backup
       - id: primary_checksum
         kind: checksum
-        severity: error
-        description: "Primary 16-bit additive checksum at 0x2D0D must match bytes 0x2009..0x2B82."
+        severity: warning
+        description: "Primary 16-bit additive checksum at 0x2D0D should match bytes 0x2009..0x2B82 (falls back to backup if invalid)."
         params:
           checksum_id: primary_checksum
       - id: backup_checksum

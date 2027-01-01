@@ -32,14 +32,23 @@ seq:
 
 types:
   sram_bank0:
-    doc: "8 KiB SRAM Bank 0."
+    doc: "8 KiB SRAM Bank 0 containing scratch, Hall of Fame, and Bank 0 backup save segments."
     seq:
       - id: scratch_and_hof
-        size: 0x15C7
-        doc: "Scratch buffers, Mystery Gift, and Hall of Fame (0x0000–0x15C6)."
-      - id: backup_save_part
-        size: 0x0A39
-        doc: "Backup save data segment (0x15C7–0x1FFF)."
+        size: 0x0C6B
+        doc: "Scratch buffers, Mystery Gift, and Hall of Fame (0x0000–0x0C6A)."
+      - id: backup_seg3
+        size: 0x047D
+        doc: "Backup save segment 3 mirroring primary 0x23D9–0x2855 (0x0C6B–0x10E7)."
+      - id: backup_seg5
+        size: 0x04DF
+        doc: "Backup save segment 5 mirroring primary 0x288A–0x2D68 (0x10E8–0x15C6)."
+      - id: backup_seg1
+        size: 0x0226
+        doc: "Backup save segment 1 mirroring primary 0x2009–0x222E (0x15C7–0x17EC)."
+      - id: unused
+        size: 0x0813
+        doc: "Unused trailing space in Bank 0 (0x17ED–0x1FFF)."
 
   gen2_options:
     doc: "Packed Gen 2 options byte at 0x2000."
@@ -261,9 +270,15 @@ types:
       - id: checksum_1
         type: u2le
         doc: "16-bit little-endian additive checksum of bytes 0x2009–0x2D68 at 0x2D69."
-      - id: current_box_and_backup_tail
-        size: 0x1295
-        doc: "Active box mirror, link data, and backup save segment (0x2D6B–0x3FFF)."
+      - id: current_box_and_pre_backup
+        size: 0x102B
+        doc: "Current PC box mirror and link data (0x2D6B–0x3D95)."
+      - id: backup_seg2
+        size: 0x01AA
+        doc: "Backup save segment 2 mirroring primary 0x222F–0x23D8 (0x3D96–0x3F3F)."
+      - id: bank1_unused
+        size: 0x00C0
+        doc: "Unused trailing space in Bank 1 (0x3F40–0x3FFF)."
 
   sram_box_bank_gs:
     doc: "8 KiB SRAM Bank 2 holding PC Boxes 1–7."
@@ -278,19 +293,22 @@ types:
         doc: "Unused trailing space in Bank 2 (0x5E30–0x5FFF)."
 
   sram_bank3_gs:
-    doc: "8 KiB SRAM Bank 3 holding PC Boxes 8–14 and the Gold/Silver backup checksum."
+    doc: "8 KiB SRAM Bank 3 holding PC Boxes 8–14, backup segment 4, and the Gold/Silver backup checksum."
     seq:
       - id: boxes
         type: gen2_box_data
         repeat: expr
         repeat-expr: 7
         doc: "Seven 1,104-byte PC box blocks (0x6000–0x7E2F)."
-      - id: pre_checksum_pad
-        size: 0x003D
-        doc: "Padding before backup checksum (0x7E30–0x7E6C)."
+      - id: pre_backup_pad
+        size: 0x0009
+        doc: "Padding before Bank 3 backup segment (0x7E30–0x7E38)."
+      - id: backup_seg4
+        size: 0x0034
+        doc: "Backup save segment 4 mirroring primary 0x2856–0x2889 (0x7E39–0x7E6C)."
       - id: checksum_2
         type: u2le
-        doc: "16-bit little-endian backup save checksum at 0x7E6D."
+        doc: "16-bit little-endian backup save checksum over the 5 backup segments at 0x7E6D."
       - id: unused
         size: 0x0191
         doc: "Unused trailing space in Bank 3 (0x7E6F–0x7FFF)."

@@ -14,6 +14,7 @@ import yaml
 from tools.packages import load_format_mappings, load_format_packages, normalize_format_package
 from tools.profile.publish import load_transfer_mechanisms
 from tools.saves import (
+    AmbiguousSaveFamilyError,
     OFFICIAL_ENGLISH_GAMES,
     OFFICIAL_SAVE_FAMILIES,
     compare_saves,
@@ -22,6 +23,7 @@ from tools.saves import (
     load_save_packages,
     normalize_save_package,
     preview_transfer,
+    resolve_save_family,
     validate_save,
 )
 from tools.saves.checksums import (
@@ -194,7 +196,22 @@ def build_synthetic_save(family_id: str, game_id: str) -> bytes:
         else:
             chk1 = gen2_checksum(buf, 0x2009, 0x2D69)
             struct.pack_into('<H', buf, 0x2D69, chk1)
-            struct.pack_into('<H', buf, 0x7E6D, chk1)
+            # Mirror primary 0x2009..0x2D68 across Gold/Silver's 5 discontiguous backup segments
+            primary = bytes(buf[0x2009:0x2D69])
+            gs_segments = (
+                (0x15C7, 0x17ED),
+                (0x3D96, 0x3F40),
+                (0x0C6B, 0x10E8),
+                (0x7E39, 0x7E6D),
+                (0x10E8, 0x15C7),
+            )
+            cursor = 0
+            for start, end in gs_segments:
+                seg_len = end - start
+                buf[start:end] = primary[cursor:cursor + seg_len]
+                cursor += seg_len
+            chk2 = sum(b for s, e in gs_segments for b in buf[s:e]) & 0xFFFF
+            struct.pack_into('<H', buf, 0x7E6D, chk2)
         return bytes(buf)
 
     if family_id in ('ruby-sapphire', 'emerald', 'firered-leafgreen'):
@@ -409,8 +426,10 @@ class SaveRegistryTests(unittest.TestCase):
                         corrupted[0x3523] ^= 0xFF
                     elif fam_id == 'gold-silver':
                         corrupted[0x2D69] ^= 0xFF
+                        corrupted[0x7E6D] ^= 0xFF
                     elif fam_id == 'crystal':
                         corrupted[0x2D0D] ^= 0xFF
+                        corrupted[0x1F0D] ^= 0xFF
                     elif fam_id in ('ruby-sapphire', 'emerald', 'firered-leafgreen'):
                         corrupted[0x00FF6] ^= 0xFF
                         corrupted[0x0EFF6] ^= 0xFF
@@ -544,6 +563,92 @@ class SaveRegistryTests(unittest.TestCase):
                 out = subprocess.check_output(cmd, text=True)
                 data = json.loads(out)
                 self.assertIsInstance(data, dict)
+
+    def test_p0_ambiguous_save_identification(self):
+        for fam_id, game_id in (('red-blue', 'red'), ('yellow', 'yellow')):
+            raw = build_synthetic_save(fam_id, game_id)
+            with self.assertRaises(AmbiguousSaveFamilyError) as ctx:
+                resolve_save_family(raw, self.saves, family_id=None, region='en')
+            cand_ids = {c['family_id'] for c in ctx.exception.candidates}
+            self.assertEqual(cand_ids, {'red-blue', 'yellow'})
+            for cand in ctx.exception.candidates:
+                self.assertTrue(cand['evidence'])
+
+            # Explicit family resolves cleanly
+            resolved = resolve_save_family(raw, self.saves, family_id=fam_id, region='en')
+            self.assertEqual(resolved['id'], fam_id)
+
+        # CLI refuses ambiguous Yellow save without --family and returns candidate evidence on stderr
+        with TemporaryDirectory() as tmp:
+            yel_path = Path(tmp) / 'yellow.sav'
+            yel_path.write_bytes(build_synthetic_save('yellow', 'yellow'))
+            proc = subprocess.run(
+                [sys.executable, '-m', 'tools.pkfmt', 'save', 'inspect', str(yel_path)],
+                capture_output=True,
+                text=True,
+            )
+            self.assertEqual(proc.returncode, 2)
+            err = json.loads(proc.stderr)
+            self.assertEqual({c['family_id'] for c in err['candidates']}, {'red-blue', 'yellow'})
+
+    def test_p0_backup_selection_controls_extraction_crystal_and_gs(self):
+        # 1. Crystal: corrupt primary money to 0 while keeping valid backup intact
+        c_raw = bytearray(build_synthetic_save('crystal', 'crystal'))
+        c_raw[0x23DC:0x23DF] = bytes(3)
+        c_val = validate_save(bytes(c_raw), self.saves['crystal'])
+        self.assertTrue(c_val['valid'])
+        self.assertEqual(c_val['active_slot'], 'backup')
+        self.assertGreater(c_val['warnings'], 0)
+        c_canon = extract_canonical_save(bytes(c_raw), self.saves['crystal'])
+        self.assertEqual(c_canon['active_slot'], 'backup')
+        self.assertEqual(c_canon['trainer']['money'], 98765)
+        self.assertEqual(len(c_canon['party']), 1)
+
+        # 2. Gold/Silver: corrupt primary money to 0 while keeping 5-segment split backup intact
+        gs_raw = bytearray(build_synthetic_save('gold-silver', 'gold'))
+        gs_raw[0x23DB:0x23DE] = bytes(3)
+        gs_val = validate_save(bytes(gs_raw), self.saves['gold-silver'])
+        self.assertTrue(gs_val['valid'])
+        self.assertEqual(gs_val['active_slot'], 'backup')
+        self.assertGreater(gs_val['warnings'], 0)
+        gs_canon = extract_canonical_save(bytes(gs_raw), self.saves['gold-silver'])
+        self.assertEqual(gs_canon['active_slot'], 'backup')
+        self.assertEqual(gs_canon['trainer']['money'], 98765)
+        self.assertEqual(len(gs_canon['party']), 1)
+
+    def test_p0_invalid_save_blocks_transfer_preview(self):
+        rb_bad = bytearray(build_synthetic_save('red-blue', 'red'))
+        rb_bad[0x3523] ^= 0xFF  # Corrupt main checksum
+
+        # Default extraction refuses invalid save
+        with self.assertRaises(ValueError):
+            extract_canonical_save(bytes(rb_bad), self.saves['red-blue'])
+
+        # Forensic extraction succeeds with valid=False, but transfer preview blocks all Pokémon
+        canon = extract_canonical_save(bytes(rb_bad), self.saves['red-blue'], allow_invalid=True)
+        self.assertFalse(canon['validation_summary']['valid'])
+        prev = preview_transfer(canon, 'gold-silver', self.saves, self.formats, self.format_mappings, self.transfers)
+        self.assertFalse(prev['eligible'])
+        self.assertIsNotNone(prev['blocked_reason'])
+        self.assertEqual(prev['summary']['total_pokemon'], 2)
+        self.assertEqual(prev['summary']['transferable'], 0)
+        self.assertEqual(prev['summary']['blocked'], 2)
+
+        # CLI save preview returns non-zero exit code and eligible=False
+        with TemporaryDirectory() as tmp:
+            bad_path = Path(tmp) / 'red_bad.sav'
+            bad_path.write_bytes(bytes(rb_bad))
+            proc = subprocess.run(
+                [sys.executable, '-m', 'tools.pkfmt', 'save', 'preview', str(bad_path),
+                 '--family', 'red-blue', '--to', 'gold-silver'],
+                capture_output=True,
+                text=True,
+            )
+            self.assertEqual(proc.returncode, 1)
+            out = json.loads(proc.stdout)
+            self.assertFalse(out['eligible'])
+            self.assertEqual(out['summary']['transferable'], 0)
+            self.assertEqual(out['summary']['blocked'], 2)
 
 
 if __name__ == '__main__':

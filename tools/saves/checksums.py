@@ -56,6 +56,14 @@ def compute_checksum(algorithm: str, data: bytes, start: int, end: int) -> int:
     raise ValueError(f'unsupported checksum algorithm: {algorithm!r}')
 
 
+def compute_checksum_ranges(algorithm: str, data: bytes, ranges: list[list[int]]) -> int:
+    """Compute a checksum across one or more [start, end) byte ranges."""
+    if len(ranges) == 1:
+        return compute_checksum(algorithm, data, ranges[0][0], ranges[0][1])
+    joined = b''.join(data[s:e] for s, e in ranges)
+    return compute_checksum(algorithm, joined, 0, len(joined))
+
+
 def _lcrng_next(seed: int) -> int:
     return (0x41C64E6D * seed + 0x6073) & 0xFFFFFFFF
 

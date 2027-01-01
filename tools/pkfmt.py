@@ -14,11 +14,12 @@ from tools.profile import ROOT, read, digest, resolve, assess, check_route, chec
 from tools.profile.publish import load_transfer_mechanisms
 from tools.romhack.pack import _decode
 from tools.saves import (
+    AmbiguousSaveFamilyError,
     compare_saves,
-    detect_save_family,
     extract_canonical_save,
     load_save_packages,
     preview_transfer,
+    resolve_save_family,
     validate_save,
 )
 
@@ -60,14 +61,7 @@ def recover(archive, current):
 
 
 def _resolve_save_family(raw, saves, family_id, region):
-    if family_id:
-        if family_id not in saves:
-            raise ValueError(f'unknown save family: {family_id!r}')
-        return saves[family_id]
-    candidates = detect_save_family(raw, saves, region=region)
-    if not candidates:
-        raise ValueError(f'no save family matches raw size {len(raw)} bytes for region {region!r}')
-    return saves[candidates[0]['family_id']]
+    return resolve_save_family(raw, saves, family_id=family_id, region=region)
 
 
 def run_save(args):
@@ -103,7 +97,7 @@ def run_save(args):
     if args.save_command == 'validate':
         return validate_save(raw, fam, region=region)
     if args.save_command == 'extract':
-        return extract_canonical_save(raw, fam, region=region)
+        return extract_canonical_save(raw, fam, region=region, allow_invalid=getattr(args, 'allow_invalid', False))
     if args.save_command == 'inspect':
         val = validate_save(raw, fam, region=region)
         layout = fam['layouts'][region]
@@ -126,7 +120,7 @@ def run_save(args):
             result['pc_pokemon_count'] = sum(len(b['pokemon']) for b in canon['pc_boxes'])
         return result
     if args.save_command == 'preview':
-        canon = extract_canonical_save(raw, fam, region=region)
+        canon = extract_canonical_save(raw, fam, region=region, allow_invalid=True)
         format_mappings = load_format_mappings(formats)
         transfers = load_transfer_mechanisms(formats, format_mappings)
         return preview_transfer(canon, args.to, saves, formats, format_mappings, transfers)
@@ -217,6 +211,8 @@ def main():
             sp.add_argument('--family', default=None)
         if sname == 'preview':
             sp.add_argument('--to', required=True)
+        if sname == 'extract':
+            sp.add_argument('--allow-invalid', action='store_true')
     cmp_p = save_cmds.add_parser('compare')
     cmp_p.add_argument('sav_a', type=Path)
     cmp_p.add_argument('sav_b', type=Path)
@@ -228,11 +224,16 @@ def main():
         result = run(cli.parse_args())
         if result:
             print(json.dumps(result, indent=2))
+            if 'eligible' in result:
+                return int(not result['eligible'])
             if 'valid' in result:
                 return int(not result['valid'])
             if 'validation' in result and isinstance(result['validation'], dict):
                 return int(not result['validation'].get('valid', True))
             return int(not result.get('mappings_accepted', True))
+    except AmbiguousSaveFamilyError as exc:
+        print(json.dumps(dict(error=str(exc), candidates=exc.candidates), indent=2), file=sys.stderr)
+        return 2
     except (ValueError, KeyError, TypeError, OSError, ValidationError) as exc:
         print(json.dumps(dict(error=str(exc))),file=sys.stderr)
         return 2

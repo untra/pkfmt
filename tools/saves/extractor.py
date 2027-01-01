@@ -6,7 +6,7 @@ from jsonschema import validate
 
 from tools.packages import load_schema
 from tools.saves.checksums import decode_text, decrypt_pk3, decrypt_pk45
-from tools.saves.validator import select_active_slot, validate_save
+from tools.saves.validator import build_logical_save, select_active_slot, validate_save
 
 
 def _sha256(data: bytes) -> str:
@@ -209,14 +209,28 @@ def extract_canonical_save(
     family_doc: dict,
     region: str | None = None,
     game_id: str | None = None,
+    allow_invalid: bool = False,
 ) -> dict:
     """Extract read-only canonical save data validated against schemas/canonical-save-v1.json."""
     region = region or family_doc['default_region']
     layout = family_doc['layouts'][region]
+    if len(raw) != layout['size']:
+        raise ValueError(
+            f'{family_doc["id"]}: expected raw save size {layout["size"]} bytes, got {len(raw)} bytes'
+        )
     val_report = validate_save(raw, family_doc, region=region)
     active_slot = select_active_slot(raw, layout)
-    if not active_slot['valid']:
+    if not allow_invalid and not val_report['valid']:
+        raise ValueError(
+            f'{family_doc["id"]}: save failed validation ({val_report["errors"]} error(s)); '
+            'pass allow_invalid=True for forensic inspection'
+        )
+    if not active_slot['valid'] and not allow_invalid:
         raise ValueError(f'{family_doc["id"]}: cannot extract canonical fields without a valid active save slot')
+
+    logical_raw = build_logical_save(raw, layout, active_slot)
+    physical_sha256 = _sha256(raw)
+    raw = logical_raw
 
     mode = layout['slot_selection']['mode']
     canon = layout['canonical']
@@ -410,7 +424,7 @@ def extract_canonical_save(
         pokemon_format=family_doc['pokemon_format'],
         active_slot=active_slot['id'],
         file_size=len(raw),
-        file_sha256=_sha256(raw),
+        file_sha256=physical_sha256,
         validation_summary=dict(
             valid=val_report['valid'],
             errors=val_report['errors'],

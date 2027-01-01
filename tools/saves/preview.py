@@ -119,31 +119,43 @@ def preview_transfer(
         for mon in box['pokemon']
     ]
 
+    val_summary = canonical_save.get('validation_summary') or {}
+    source_valid = bool(val_summary.get('valid', False))
+    blocked_reason = (
+        None if source_valid else
+        f'Source save failed validation ({val_summary.get("errors", 1)} error(s)); '
+        'transfer preview blocked until save integrity is valid.'
+    )
+
     pokemon_previews = []
     for location, mon in all_mons:
         warnings = []
+        if not source_valid:
+            warnings.append(blocked_reason)
         if mon['is_egg'] and src_fmt != dst_fmt:
             warnings.append('Eggs cannot be transferred across generations via official mechanisms.')
         if mon.get('held_item') and src_gen == 4 and (dst_gen or 0) >= 5:
             warnings.append('Held item is stripped during Gen 4 -> Gen 5 Poké Transfer.')
-        if mon['species_local'] and src_gen == 1 and dst_gen == 1 and canonical_save['family_id'] != dst_family:
-            pass
+        transferable = source_valid and not (mon['is_egg'] and src_fmt != dst_fmt)
         pokemon_previews.append(dict(
             location=location,
             slot=mon['slot'],
             species_local=mon['species_local'],
             nickname=mon['nickname'],
             level=mon['level'],
-            transferable=not (mon['is_egg'] and src_fmt != dst_fmt),
+            transferable=transferable,
             warnings=warnings,
         ))
 
     return dict(
+        eligible=source_valid,
+        blocked_reason=blocked_reason,
         source=dict(
             family_id=canonical_save['family_id'],
             pokemon_format=src_fmt,
             generation=src_gen,
             trainer_name=canonical_save['trainer']['name'],
+            validation_summary=val_summary,
         ),
         target=dict(
             family_id=dst_family,

@@ -48,6 +48,7 @@ layouts:
           label: Bank 1 Main Save
           offset: 0x2598
           size: 0x0F8B
+          checksum_id: main_checksum
     memory_map:
       - id: bank0_scratch
         offset: 0x0000
