@@ -1,0 +1,40 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 2
+    },
+    "family_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "region": {
+      "type": "string",
+      "minLength": 1
+    },
+    "file_sha256": {
+      "type": "string",
+      "minLength": 1
+    },
+    "active_slot": {
+      "type": "string",
+      "minLength": 1
+    },
+    "validation_summary": {
+      "type": "object"
+    },
+    "fields": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "schema_version",
+    "family_id",
+    "region",
+    "file_sha256",
+    "active_slot",
+    "validation_summary",
+    "fields"
+  ],
+  "additionalProperties": false
+}

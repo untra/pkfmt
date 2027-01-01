@@ -17,7 +17,7 @@ games:
   - id: heartgold
     name: Pokémon HeartGold (English)
     region: en
-    status: verified
+    status: synthetic
     version_markers:
       game_family: heartgold-soulsilver
       general_size: 0xF628
@@ -28,7 +28,7 @@ games:
   - id: soulsilver
     name: Pokémon SoulSilver (English)
     region: en
-    status: verified
+    status: synthetic
     version_markers:
       game_family: heartgold-soulsilver
       general_size: 0xF628
@@ -140,6 +140,7 @@ layouts:
           endian: little
           min: 0
           max: 6
+    fields: fields.yaml
     canonical:
       charset: gen4_en
       trainer:

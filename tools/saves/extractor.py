@@ -233,6 +233,11 @@ def extract_canonical_save(
     raw = logical_raw
 
     mode = layout['slot_selection']['mode']
+    if 'canonical' not in layout:
+        if not layout['bindings']:
+            raise ValueError('This package supports structural validation only')
+        return dict(family_id=family_doc['id'], region=region, file_sha256=physical_sha256,
+                    active_slot=active_slot['id'], validation_summary=val_report)
     canon = layout['canonical']
     charset = canon['charset']
     tr = canon['trainer']

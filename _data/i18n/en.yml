@@ -131,6 +131,10 @@ artifacts: Registry artifacts
 bytes: Bytes
 reference: Reference ruleset
 pages:
+  save-fields:
+    title: Save fields
+  save-mappings:
+    title: Save mappings
   compare:
     outcomes_title: Reading a transfer
     outcomes: >-
@@ -317,3 +321,8 @@ universal_transfers: All-generation save managers & vaults (unofficial)
 universal_transfers_desc: Open-source tools capable of moving Pokémon across most
   or all generations offline (always back up saves before use).
 extensions: File extensions
+
+save_encoding: Representation
+save_compare: Compare
+no_save_mapping: No declared mapping
+synthetic: Synthetic tests

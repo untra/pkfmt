@@ -1,0 +1,48 @@
+{% include save-links.html %}
+{% if page.section == 'save-fields' %}
+  {% if page.catalog_id %}
+    {% assign field = d.save_fields[page.catalog_id] %}
+    <p><code>{{field.type}} · {{field.policy}}</code> · <a href="{{site.baseurl}}/registry/save-fields/{{field.slug}}.yaml">YAML</a> · <a href="{{site.baseurl}}/registry/generated/save-fields/{{field.slug}}.json">JSON</a></p>
+    <div class="table-wrap"><table><thead><tr><th>{{t.save_game}}</th><th>{{t.save_encoding}}</th><th>Offset</th><th>{{t.bytes}}</th></tr></thead><tbody>
+    {% for entry in field.bindings %}{% assign b = entry[1] %}
+    <tr><td><a href="{{site.baseurl}}/saves/{{b.family}}/">{{entry[0]}}</a></td><td>{{b.codec}}</td><td>{% if b.section_id %}§{{b.section_id}} + {% endif %}{{b.offset | default: '—'}}</td><td>{{b.width | default: '—'}}</td></tr>
+    {% endfor %}</tbody></table></div>
+    {% for pair in d.save_mappings %}{% if pair[1].rules[page.catalog_id] %}<a class="button" href="{{site.baseurl}}/save-mappings/{{pair[0]}}/">{{pair[0]}}</a>{% endif %}{% endfor %}
+  {% else %}
+    <h2>{{t.save_compare}}</h2>
+    {% for side in (1..2) %}<select data-save-side aria-label="{{t.save_game}} {{side}}">{% for pair in d.saves %}<option value="{{pair[0]}}">{{pair[0]}}</option>{% endfor %}</select>{% endfor %}
+    <p id="save-route"></p>
+    <div class="table-wrap"><table><thead><tr><th>{{t.field}}</th><th id="from-save"></th><th id="to-save"></th><th>{{t.rule}}</th></tr></thead><tbody>
+    {% for pair in d.save_fields %}<tr data-save-key="{{pair[0]}}"><td><a href="{{site.baseurl}}/save-fields/{{pair[1].slug}}/">{{pair[0]}}</a></td><td></td><td></td><td>{{pair[1].policy}}</td></tr>{% endfor %}
+    </tbody></table></div>
+    <script type="module">
+    const selects = document.querySelectorAll('[data-save-side]');
+    const fields = {{d.save_fields | jsonify}};
+    const routes = {{d.save_mappings | jsonify}};
+    const regions = new Map();
+    {% for pair in d.saves %}regions.set('{{pair[0]}}','{{pair[1].default_region}}');{% endfor %}
+    function refresh() {
+      const ids = Array.from(selects, select => select.value);
+      const route = routes[ids.join('--')];
+      document.querySelector('#save-route').textContent = route?.id ?? {{t.no_save_mapping | jsonify}};
+      document.querySelector('#from-save').textContent = ids[0];
+      document.querySelector('#to-save').textContent = ids[1];
+      for (const row of document.querySelectorAll('[data-save-key]')) {
+        const key = row.dataset.saveKey;
+        ids.forEach((id,i) => row.cells[i+1].textContent = fields[key].bindings[id+'/'+regions.get(id)]?.codec ?? '—');
+        row.cells[3].textContent = route?.rules[key]?.transform ?? (fields[key].policy === 'explicit' ? '—' : fields[key].policy);
+      }
+    }
+    selects[0].value = 'red-blue';
+    selects[1].value = 'gold-silver';
+    selects.forEach(select => select.addEventListener('change', refresh));
+    refresh();
+    </script>
+  {% endif %}
+{% elsif page.catalog_id %}
+  {% assign route_doc = d.save_mappings[page.catalog_id] %}
+  <p><a href="{{site.baseurl}}/registry/save-mappings/{{page.catalog_id}}/manifest.yaml">YAML</a> · <a href="{{site.baseurl}}/registry/generated/save-mappings/{{page.catalog_id}}.json">JSON</a></p>
+  <ul>{% for rule in route_doc.rules %}<li><a href="{{site.baseurl}}/save-fields/{{d.save_fields[rule[0]].slug}}/">{{rule[0]}}</a> · {{rule[1].transform}}</li>{% endfor %}</ul>
+{% else %}
+  <ul>{% for pair in d.save_mappings %}<li><a href="{{site.baseurl}}/save-mappings/{{pair[0]}}/">{{pair[1].source}} → {{pair[1].target}}</a></li>{% endfor %}</ul>
+{% endif %}

@@ -116,8 +116,32 @@ def _make_pk45_encrypted(species, item, level, pid, tid, sid, exp, moves, nick, 
     return encrypt_pk45(bytes(dec))
 
 
-def build_synthetic_save(family_id: str, game_id: str) -> bytes:
+def _fill_party(buf, start, records, size):
+    slots = 6
+    width = 11
+    buf[start:start+8] = bytes([len(records), *(r[1] for r in records), *([255] * (7-len(records)))])
+    body = start + 8
+    names = body + slots * size
+    for index, raw in enumerate(records):
+        if len(raw) != 3 + size + 2*width:
+            raise ValueError("Expected an international single record")
+        offset = body + size * index
+        buf[offset:offset+size] = raw[3:3+size]
+        ot = names + index*width
+        nick = ot + slots*width
+        buf[ot:ot+width] = raw[-2*width:-width]
+        buf[nick:nick+width] = raw[-width:]
+
+
+def build_synthetic_save(family_id: str, game_id: str, records=()) -> bytes:
     """Build a valid, authentic-checksum raw .sav fixture for any of the 20 English games."""
+    if len(records) > 6:
+        raise ValueError("Exceeds party capacity")
+    if records and family_id not in ('red-blue', 'crystal'):
+        size, encode = (80, encrypt_pk3) if family_id == 'emerald' else (136, encrypt_pk45)
+        if family_id not in ('emerald', 'heartgold-soulsilver', 'black2-white2') or any(len(r) != size for r in records):
+            raise ValueError("Wrong synthetic transfer destination or record size")
+        boxed = b''.join(encode(r) for r in records)
     trainer_name = game_id[:7].upper()
 
     if family_id in ('red-blue', 'yellow'):
@@ -141,6 +165,8 @@ def build_synthetic_save(family_id: str, game_id: str) -> bytes:
         buf[p_off:p_off + 44] = _make_pk1_entry(0x54, 25, 12345, 15625, [84, 98, 86, 0], True)
         buf[p_off + 6 * 44:p_off + 6 * 44 + 11] = encode_text(trainer_name, 11, 'gen1_en')
         buf[p_off + 6 * 44 + 66:p_off + 6 * 44 + 77] = encode_text('PIKA', 11, 'gen1_en')
+        if records:
+            _fill_party(buf, 0x2F2C, records, 44)
         # Current box (Box 1): 1 Pokémon (Bulbasaur = 0x99)
         buf[0x30C0] = 1
         buf[0x30C1] = 0x99
@@ -175,6 +201,8 @@ def build_synthetic_save(family_id: str, game_id: str) -> bytes:
         buf[e_off:e_off + 48] = _make_pk2_entry(155, 173, 18, 23456, 5400, [33, 43, 52, 98], True)
         buf[e_off + 6 * 48:e_off + 6 * 48 + 11] = encode_text(trainer_name, 11, 'gen2_en')
         buf[e_off + 6 * 48 + 66:e_off + 6 * 48 + 77] = encode_text('CYNDA', 11, 'gen2_en')
+        if records:
+            _fill_party(buf, p_off, records, 48)
         dex_own = 0x2A27 if is_c else 0x2A4C
         dex_seen = 0x2A47 if is_c else 0x2A6C
         buf[dex_own] = 0x0F
@@ -254,6 +282,8 @@ def build_synthetic_save(family_id: str, game_id: str) -> bytes:
                     # PC box 1 slot 0 starts at byte 4 of PC buffer
                     box_mon = _make_pk3_encrypted(255, 0, 10, 0x87654321, 34567, 54321, 1000, [10, 45, 52, 0], 'TORCHIC', trainer_name, False)
                     buf[off + 4:off + 84] = box_mon
+                    if records:
+                        buf[off + 84:off + 84 + len(boxed)] = boxed
                 chk = gen3_sector_checksum(buf, off, sec_lengths[sec_id])
                 struct.pack_into('<HHII', buf, off + 0x0FF4, sec_id, chk, 0x08012025, save_idx)
         return bytes(buf)
@@ -286,6 +316,8 @@ def build_synthetic_save(family_id: str, game_id: str) -> bytes:
             st = half_base + s_off
             bmon = _make_pk45_encrypted(387, 0, 15, 0x55443322, 45678, 11111, 3375, [33, 110, 75, 0], 'TURTWIG', trainer_name, 'gen4_en', 236, False)
             buf[st + b_off:st + b_off + 136] = bmon
+            if records:
+                buf[st + b_off + 136:st + b_off + 136 + len(boxed)] = boxed
             # Footers
             for blk_id, boff, bsz in ((0, g, g_size), (1, st, s_size)):
                 plen = bsz - f_size
@@ -333,7 +365,16 @@ def build_synthetic_save(family_id: str, game_id: str) -> bytes:
             b0 = base + 0x00400
             bmon = _make_pk45_encrypted(498, 0, 12, 0x66554433, 56789, 22222, 1728, [33, 39, 52, 0], 'TEPIG', trainer_name, 'gen5_utf16', 220, False)
             buf[b0:b0 + 136] = bmon
+            if records:
+                buf[b0 + 136:b0 + 136 + len(boxed)] = boxed
             struct.pack_into('<H', buf, b0 + 0xFF2, crc16_ccitt(buf, b0, b0 + 0xFF0))
+            manifest = yaml.safe_load((SAVES_ROOT / family_id / 'manifest.yaml').read_text())
+            slot = manifest['layouts']['en']['slot_selection']['slots'][base // slot_sz]
+            for block in slot['checked_blocks']:
+                start = block['offset']
+                crc = crc16_ccitt(buf, start, start + block['length'])
+                for key in ('crc_offset', 'mirror_offset'):
+                    struct.pack_into('<H', buf, block[key], crc)
             # Master checksum table
             struct.pack_into('<H', buf, base + mcrc_off, crc16_ccitt(buf, base + tbl_off, base + tbl_off + tbl_len))
         return bytes(buf)

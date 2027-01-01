@@ -1,0 +1,31 @@
+$schema: ../../schemas/format-mapping-v2.json
+schema_version: 2
+id: pk4--pk5
+from: pk4
+to: pk5
+from_version: '1'
+to_version: '1'
+revision: 1
+status: draft
+description: poke-transfer conversion from pk4 to pk5.
+fields:
+- from: pid
+  to: pid
+  transform: identity
+  lossy: false
+- from: growth.held_item
+  to: growth.held_item
+  transform: drop_item
+  lossy: true
+- from: trainer.met_location
+  to: trainer.met_location
+  transform: transfer_location
+  lossy: true
+- from: identity.nickname
+  to: identity.nickname
+  transform: gen4_to_gen5_text
+  lossy: false
+- from: pid
+  to: attacks.nature
+  transform: derive_nature
+  lossy: false

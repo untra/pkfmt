@@ -1,0 +1,5 @@
+schema_version: 1
+id: pokedex.seen
+type: bitset
+policy: documentation_only
+path: trainer.pokedex.seen

@@ -1,0 +1,5 @@
+schema_version: 1
+id: player.money
+type: integer
+policy: explicit
+path: trainer.money

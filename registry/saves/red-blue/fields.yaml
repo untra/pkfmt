@@ -1,0 +1,18 @@
+player.money:
+  ref: trainer.money_offset
+player.trainer_id:
+  ref: trainer.tid_offset
+player.name:
+  ref: trainer.name_offset
+player.play_time:
+  ref: trainer.play_time_offset
+progress.badges:
+  ref: badges
+pokedex.seen:
+  ref: trainer.pokedex_seen_offset
+pokedex.owned:
+  ref: trainer.pokedex_owned_offset
+party.pokemon:
+  ref: party
+storage.pokemon:
+  ref: pc_boxes

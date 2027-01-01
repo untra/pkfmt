@@ -132,6 +132,10 @@ artifacts: Archivos del registro
 bytes: Bytes
 reference: Juego de referencia
 pages:
+  save-fields:
+    title: Campos de guardado
+  save-mappings:
+    title: Conversiones de guardado
   compare:
     outcomes_title: Cómo leer una transferencia
     outcomes: >-
@@ -321,3 +325,8 @@ universal_transfers: Gestores y bóvedas multigeneración (no oficiales)
 universal_transfers_desc: Herramientas de código abierto capaces de mover Pokémon
   entre casi todas las generaciones sin conexión (haz siempre copia de seguridad).
 extensions: Extensiones de archivo
+
+save_encoding: Representación
+save_compare: Comparar
+no_save_mapping: Sin conversión declarada
+synthetic: Pruebas sintéticas

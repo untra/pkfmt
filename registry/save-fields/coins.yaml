@@ -1,0 +1,5 @@
+schema_version: 1
+id: player.coins
+type: integer
+policy: explicit
+path: trainer.coins

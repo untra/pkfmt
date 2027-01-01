@@ -13,6 +13,7 @@ from tools.packages import load_format_mappings, load_format_packages
 from tools.profile import ROOT, read, digest, resolve, assess, check_route, check_romhack_targets
 from tools.profile.publish import load_transfer_mechanisms
 from tools.romhack.pack import _decode
+from tools.saves.fields import catalog, export_fields, preview_fields, validator
 from tools.saves import (
     AmbiguousSaveFamilyError,
     compare_saves,
@@ -95,9 +96,13 @@ def run_save(args):
 
     fam = _resolve_save_family(raw, saves, args.family, region)
     if args.save_command == 'validate':
-        return validate_save(raw, fam, region=region)
+        return validate_save(raw, fam, region=region, only=args.only, rule_id=args.rule)
+    layout = fam['layouts'][region]
     if args.save_command == 'extract':
-        return extract_canonical_save(raw, fam, region=region, allow_invalid=getattr(args, 'allow_invalid', False))
+        canon = extract_canonical_save(raw, fam, region=region, allow_invalid=args.allow_invalid)
+        if args.v2 or 'canonical' not in layout:
+            return export_fields(raw, canon, layout, catalog(saves)[0])
+        return canon
     if args.save_command == 'inspect':
         val = validate_save(raw, fam, region=region)
         layout = fam['layouts'][region]
@@ -113,17 +118,28 @@ def run_save(args):
             validation=val,
             memory_map=layout['memory_map'],
         )
-        if val['valid']:
+        if val['valid'] and 'canonical' in layout:
             canon = extract_canonical_save(raw, fam, region=region)
             result['trainer'] = canon['trainer']
             result['party_count'] = len(canon['party'])
             result['pc_pokemon_count'] = sum(len(b['pokemon']) for b in canon['pc_boxes'])
         return result
     if args.save_command == 'preview':
+        validation = validate_save(raw, fam, region)
+        if not validation['valid'] and (not layout.get('canonical') or fam['generation'] > 2 or len(raw) != layout['size']):
+            return dict(eligible=False, binary_write=False, validation=validation, blocked_reason='invalid save')
         canon = extract_canonical_save(raw, fam, region=region, allow_invalid=True)
         format_mappings = load_format_mappings(formats)
         transfers = load_transfer_mechanisms(formats, format_mappings)
-        return preview_transfer(canon, args.to, saves, formats, format_mappings, transfers)
+        records = preview_transfer(canon, args.to, saves, formats, format_mappings, transfers) if 'party' in canon else {}
+        if args.to in formats and not args.via and records:
+            return records
+        fields, mappings = catalog(saves)
+        export = export_fields(raw, canon, layout, fields)
+        report = preview_fields(export, [*args.via, args.to], saves, fields, mappings)
+        report['pokemon_preview'] = records
+        validator('save-preview-v1').validate(report)
+        return {**records, **report}
     raise ValueError(f'unknown save subcommand: {args.save_command!r}')
 
 
@@ -211,7 +227,13 @@ def main():
             sp.add_argument('--family', default=None)
         if sname == 'preview':
             sp.add_argument('--to', required=True)
+            sp.add_argument('--via', action='append', default=[])
+        if sname == 'validate':
+            group = sp.add_mutually_exclusive_group()
+            group.add_argument('--only')
+            group.add_argument('--rule')
         if sname == 'extract':
+            sp.add_argument('--v2', action='store_true')
             sp.add_argument('--allow-invalid', action='store_true')
     cmp_p = save_cmds.add_parser('compare')
     cmp_p.add_argument('sav_a', type=Path)

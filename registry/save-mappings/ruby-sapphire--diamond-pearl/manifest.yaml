@@ -1,0 +1,11 @@
+schema_version: 1
+revision: 1
+source: ruby-sapphire
+target: diamond-pearl
+fields:
+- money.yaml
+- trainer_id.yaml
+- secret_id.yaml
+- gender.yaml
+- name.yaml
+- play_time.yaml

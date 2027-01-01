@@ -100,6 +100,7 @@ def _check_gen4_slot(raw: bytes, slot_cfg: dict) -> dict:
 
     return dict(
         id=slot_cfg['id'],
+        blocks=results,
         valid=all(b['valid'] for b in results.values()),
         save_index=save_count,
         general_offset=slot_cfg['general_offset'],
@@ -122,6 +123,8 @@ def _check_gen5_slot(raw: bytes, slot_cfg: dict) -> dict:
         boff, blen, coff = blk['offset'], blk['length'], blk['crc_offset']
         stored = struct.unpack_from('<H', raw, coff)[0]
         calc = crc16_ccitt(raw, boff, boff + blen)
+        if 'mirror_offset' in blk and _read_int(raw, blk['mirror_offset'], 2) != calc:
+            reasons.append(f'block {blk["id"]}: checksum mirror mismatch')
         if stored != calc:
             reasons.append(f'block {blk["id"]}: CRC 0x{stored:04X} != 0x{calc:04X}')
 
@@ -131,6 +134,15 @@ def _check_gen5_slot(raw: bytes, slot_cfg: dict) -> dict:
         offset=slot_cfg['offset'],
         reasons=reasons,
     )
+
+
+def _newest(candidates, counter):
+    best = candidates[0]
+    for candidate in candidates[1:]:
+        delta = (counter(candidate) - counter(best)) % (1 << 32)
+        if 0 < delta < (1 << 31):
+            best = candidate
+    return best
 
 
 def select_active_slot(raw: bytes, layout: dict) -> dict:
@@ -188,17 +200,23 @@ def select_active_slot(raw: bytes, layout: dict) -> dict:
         candidates = [_check_gen3_slot(raw, s) for s in sel['slots']]
         valid_slots = [c for c in candidates if c['valid']]
         if valid_slots:
-            best = max(valid_slots, key=lambda c: c['save_index'])
+            best = _newest(valid_slots, lambda c: c['save_index'])
             return dict(best, mode=mode)
         return dict(id=candidates[0]['id'], valid=False, mode=mode, sections=candidates[0]['sections'],
                     reasons=[r for c in candidates for r in c['reasons']])
 
     if mode == 'dual_general_storage':
         candidates = [_check_gen4_slot(raw, s) for s in sel['slots']]
-        valid_slots = [c for c in candidates if c['valid']]
-        if valid_slots:
-            best = max(valid_slots, key=lambda c: c['save_index'])
-            return dict(best, mode=mode)
+        selected = {}
+        for name in ('general', 'storage'):
+            available = [c for c in candidates if c['blocks'][name]['valid']]
+            if available:
+                selected[name] = _newest(available, lambda c: c['blocks'][name]['save_count'])
+        if len(selected) == 2:
+            general, storage = selected['general'], selected['storage']
+            return dict(general, valid=True, mode=mode, reasons=[], storage_offset=storage['storage_offset'],
+                        blocks={name: c['blocks'][name] for name, c in selected.items()},
+                        storage_id=storage['id'])
         return dict(id=candidates[0]['id'], valid=False, mode=mode,
                     general_offset=candidates[0]['general_offset'],
                     storage_offset=candidates[0]['storage_offset'],
@@ -254,7 +272,11 @@ def build_logical_save(raw: bytes, layout: dict, active_slot: dict) -> bytes:
     return bytes(buf)
 
 
-def validate_save(raw: bytes, family_doc: dict, region: str | None = None) -> dict:
+RULE_GROUPS = {'file_size': 'structure', 'signature': 'structure', 'checksum': 'integrity',
+               'slot_integrity': 'integrity', 'range': 'fields', 'terminator': 'records'}
+
+
+def validate_save(raw: bytes, family_doc: dict, region: str | None = None, *, only=None, rule_id=None) -> dict:
     """Execute every validation rule declared in the save manifest independently."""
     region = region or family_doc['default_region']
     layout = family_doc['layouts'][region]
@@ -267,6 +289,9 @@ def validate_save(raw: bytes, family_doc: dict, region: str | None = None) -> di
     for rule in layout['validation']:
         rid = rule['id']
         kind = rule['kind']
+        group = RULE_GROUPS[kind]
+        if (only and group != only) or (rule_id and rule_id != rid):
+            continue
         sev = rule['severity']
         params = rule['params']
         passed = False
@@ -344,17 +369,21 @@ def validate_save(raw: bytes, family_doc: dict, region: str | None = None) -> di
         results.append(dict(
             id=rid,
             kind=kind,
-            severity=sev,
+            severity=sev, group=group,
+            status='skipped' if not size_ok and kind != 'file_size' else (
+                'pass' if passed else 'warning' if sev == 'warning' else 'fail'),
             passed=passed,
             expected=expected,
             actual=actual,
             message=message,
         ))
 
+    if not results:
+        raise ValueError('No matching validation rules')
     errors = sum(1 for r in results if not r['passed'] and r['severity'] == 'error')
     warnings = sum(1 for r in results if not r['passed'] and r['severity'] == 'warning')
     return dict(
-        valid=(errors == 0),
+        valid=(errors == 0 and size_ok), partial=bool(only or rule_id),
         family_id=family_doc['id'],
         region=region,
         active_slot=active_slot['id'],

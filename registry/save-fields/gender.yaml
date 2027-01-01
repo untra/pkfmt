@@ -1,0 +1,5 @@
+schema_version: 1
+id: player.gender
+type: enum
+policy: explicit
+path: trainer.gender

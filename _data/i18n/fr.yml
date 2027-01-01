@@ -132,6 +132,10 @@ artifacts: Fichiers du registre
 bytes: Octets
 reference: Jeu de référence
 pages:
+  save-fields:
+    title: Champs de sauvegarde
+  save-mappings:
+    title: Conversions de sauvegarde
   home:
     title: Gardez les Pokémon que vous avez attrapés.
     intro: '[Comparez les transferts](compare/) pour savoir ce qui change, ce qui
@@ -314,3 +318,8 @@ universal_transfers: Gestionnaires de sauvegardes multigénérations (non offici
 universal_transfers_desc: Outils open source permettant de déplacer des Pokémon entre
   la plupart ou toutes les générations hors ligne (sauvegardez toujours vos fichiers).
 extensions: Extensions de fichier
+
+save_encoding: Représentation
+save_compare: Comparer
+no_save_mapping: Aucune conversion déclarée
+synthetic: Tests synthétiques

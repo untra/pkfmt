@@ -17,7 +17,7 @@ games:
   - id: emerald
     name: Pokémon Emerald (English)
     region: en
-    status: verified
+    status: synthetic
     version_markers:
       game_family: emerald
       sector_signature: 0x08012025
@@ -111,6 +111,7 @@ layouts:
           endian: little
           min: 0
           max: 6
+    fields: fields.yaml
     canonical:
       charset: gen3_en
       trainer:

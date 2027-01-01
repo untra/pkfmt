@@ -6,7 +6,7 @@
 {% assign save_doc = d.saves[page.save] %}
 {% assign transfer_doc = d.transfers[page.transfer] %}
 {% assign transfer_title = transfer_doc.name[lang] | default: transfer_doc.name[site.default_lang] %}
-{% assign title = format_copy.title | default: format_doc.name | default: save_doc.name | default: transfer_title | default: copy.title %}
+{% assign title = page.catalog_id | default: format_copy.title | default: format_doc.name | default: save_doc.name | default: transfer_title | default: copy.title %}
 {% capture body %}
   {% if copy.intro %}{{ copy.intro | replace: '%baseurl%', site.baseurl | markdownify }}{% endif %}
   {% if page.section == 'developers' or format_doc.has_docs %}
@@ -221,6 +221,14 @@
   {% endif %}
 </section>
 {% endif %}
+{% if f.save_ksy_path %}
+<a href="{{site.baseurl}}/registry/{{f.save_ksy_path}}">Save .ksy</a>
+{% assign save_src = '/registry/' | append: f.save_ksy_path %}
+{% include ksy-diagram.html src=save_src %}
+{% endif %}
+{% for pair in d.saves %}{% if pair[1].pokemon_format == page.format %}
+<a class="button" href="{{site.baseurl}}/saves/{{pair[0]}}/">{{pair[1].name | escape}}</a>
+{% endif %}{% endfor %}
 {% include reference.html %}
 {% assign compat_dexes = d.dex_by_format[page.format] %}
 {% if compat_dexes.size > 0 %}
@@ -249,7 +257,10 @@
 {% if m.notes %}<p class="note-prose">{{m.notes | escape}}</p>{% endif %}
 {% endif %}{% endfor %}
 {% endif %}
+{% elsif page.section == 'save-fields' or page.section == 'save-mappings' %}
+{% include save-catalog.html %}
 {% elsif page.section == 'saves' %}
+{% include save-links.html %}
 {{body}}
 <h2 class="section-title">{{t.official_saves}}</h2>
 <div class="cards">

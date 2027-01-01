@@ -1,0 +1,27 @@
+{
+  "type": "object",
+  "properties": {
+    "field": {
+      "type": "string",
+      "minLength": 1
+    },
+    "transform": {
+      "enum": [
+        "identity",
+        "preserve_numeric_value",
+        "transcode_text",
+        "convert_duration",
+        "map_enum",
+        "unsupported"
+      ]
+    },
+    "values": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "field",
+    "transform"
+  ],
+  "additionalProperties": false
+}

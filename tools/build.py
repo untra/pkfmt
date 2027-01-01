@@ -1,6 +1,7 @@
 import hashlib
 import json
 import zipfile
+from tools.saves.fields import catalog
 from pathlib import Path
 
 from tools.kaitai import export_layouts, export_save_views
@@ -97,6 +98,25 @@ def retail(descriptor, source):
     return rows
 
 
+def publish_catalog(fields, mappings):
+    index = read(Path('registry/index.json'))
+    for kind, docs in [('save-fields', fields), ('save-mappings', mappings)]:
+        entries = {}
+        for key, doc in docs.items():
+            slug = doc.get('slug', key)
+            generated = Path('registry/generated') / kind / (slug + '.json')
+            generated.parent.mkdir(exist_ok=True)
+            write(generated, doc)
+            suffix = slug + '.yaml' if kind == 'save-fields' else slug + '/manifest.yaml'
+            entries[key] = dict(path=kind + '/' + suffix, generated=str(generated.relative_to('registry')),
+                                sha256=hashlib.sha256(generated.read_bytes()).hexdigest())
+            page = Path('pages') / kind / slug / 'index.md'
+            page.parent.mkdir(parents=True, exist_ok=True)
+            page.write_text(f'---\nsection: {kind}\npermalink: /{kind}/{slug}/\ncatalog_id: {key}\n---\n')
+        index[kind.replace('-', '_')] = entries
+    write(Path('registry/index.json'), index)
+
+
 def bundle(profiles):
     paths = sorted(p for root in ('schemas', 'data', 'registry') for p in Path(root).rglob('*')
                    if p.is_file() and not p.name.startswith('.')
@@ -107,7 +127,7 @@ def bundle(profiles):
             z.writestr(zipfile.ZipInfo(str(path)), path.read_bytes(), zipfile.ZIP_STORED)
     digest = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
     write(OUT / 'pkfmt.lock.json', dict(version=VERSION, sha256=digest(archive),
-          files={str(p): digest(p) for p in paths if p.parts[0] == 'data' or (p.parts[0] == 'schemas' and len(p.parts) > 2)}))
+          files={str(p): digest(p) for p in paths}))
 
 
 def main():
@@ -152,6 +172,8 @@ def main():
         all_layouts, format_mappings, dex_mappings, table_mappings, packs, write,
         saves=all_saves, save_views=save_views,
     )
+    fields, mappings = catalog(all_saves)
+    publish_catalog(fields, mappings)
     transfer_matrix = {}
     universal_transfers = []
     for mid, doc in sorted(transfers.items(), key=lambda kv: (kv[1]['category'] != 'official', kv[0])):
@@ -179,6 +201,7 @@ def main():
             write(OUT / filename, rows)
     write(OUT / 'routes.json', routes)
     write(Path('_data/generated.json'), dict(
+        save_fields=fields, save_mappings=mappings,
         layouts=all_layouts,
         references=export_layouts(all_layouts),
         saves=all_saves,

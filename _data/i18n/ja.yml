@@ -127,6 +127,10 @@ artifacts: レジストリのファイル
 bytes: バイト数
 reference: 基準となるゲーム
 pages:
+  save-fields:
+    title: セーブ項目
+  save-mappings:
+    title: セーブ変換
   home:
     title: 捕まえたポケモンを、これからも。
     intro: '[移動結果を比較](compare/)して、何が変わるか、何が失われるか、移動できない場合があるかを確認しましょう。移動前に[元のデータを保存](developers/#preservation)してください。
@@ -280,3 +284,8 @@ medium_labels:
 universal_transfers: 全世代対応セーブ管理・保管ツール（非公式）
 universal_transfers_desc: ほぼすべての世代間でオフライン転送を行えるオープンソースツール（使用前に必ずセーブデータをバックアップしてください）。
 extensions: ファイル拡張子
+
+save_encoding: 表現
+save_compare: 比較
+no_save_mapping: 変換未定義
+synthetic: 合成データ検証

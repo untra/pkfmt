@@ -17,7 +17,7 @@ games:
   - id: diamond
     name: Pokémon Diamond (English)
     region: en
-    status: verified
+    status: synthetic
     version_markers:
       game_family: diamond-pearl
       general_size: 0xC100
@@ -28,7 +28,7 @@ games:
   - id: pearl
     name: Pokémon Pearl (English)
     region: en
-    status: verified
+    status: synthetic
     version_markers:
       game_family: diamond-pearl
       general_size: 0xC100
@@ -130,6 +130,7 @@ layouts:
           endian: little
           min: 0
           max: 6
+    fields: fields.yaml
     canonical:
       charset: gen4_en
       trainer:

@@ -17,7 +17,7 @@ games:
   - id: gold
     name: Pokémon Gold (English)
     region: en
-    status: verified
+    status: synthetic
     version_markers:
       game_family: gold-silver
       checksum_1_offset: 0x2D69
@@ -26,7 +26,7 @@ games:
   - id: silver
     name: Pokémon Silver (English)
     region: en
-    status: verified
+    status: synthetic
     version_markers:
       game_family: gold-silver
       checksum_1_offset: 0x2D69
@@ -239,6 +239,7 @@ layouts:
           width: 1
           min: 0
           max: 13
+    fields: fields.yaml
     canonical:
       charset: gen2_en
       trainer:

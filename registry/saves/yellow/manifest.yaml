@@ -17,7 +17,7 @@ games:
   - id: yellow
     name: Pokémon Yellow (English)
     region: en
-    status: verified
+    status: synthetic
     version_markers:
       game_family: yellow
       pikachu_friendship_offset: 0x271C
@@ -195,6 +195,7 @@ layouts:
           mask: 0x7F
           min: 0
           max: 11
+    fields: fields.yaml
     canonical:
       charset: gen1_en
       trainer:

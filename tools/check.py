@@ -68,7 +68,9 @@ for lang, prefix in PREFIXES.items():
         text = page.read_text()
         expected = {code: BASE + folder + path for code, folder in PREFIXES.items()}
         assert f'<html lang="{lang}">' in text and '%baseurl%' not in text, page
-        if 'format' in meta:
+        if 'catalog_id' in meta:
+            expected_title = meta['catalog_id']
+        elif 'format' in meta:
             fmt_id = meta['format']
             expected_title = t['formats'].get(fmt_id, {}).get('title') or generated['layouts'][fmt_id]['name']
         elif 'save' in meta:

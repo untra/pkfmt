@@ -17,7 +17,7 @@ games:
   - id: black2
     name: Pokémon Black 2 (English)
     region: en
-    status: verified
+    status: synthetic
     version_markers:
       game_family: black2-white2
       game_version_byte: 23
@@ -27,7 +27,7 @@ games:
   - id: white2
     name: Pokémon White 2 (English)
     region: en
-    status: verified
+    status: synthetic
     version_markers:
       game_family: black2-white2
       game_version_byte: 22
@@ -54,9 +54,79 @@ layouts:
           checksum_table_length: 0x0094
           master_crc_offset: 0x25FA2
           checked_blocks:
-            - { id: party, offset: 0x18E00, length: 0x0534, crc_offset: 0x19336 }
-            - { id: trainer, offset: 0x19400, length: 0x00B8, crc_offset: 0x194BA }
-            - { id: money_badges, offset: 0x21100, length: 0x00EA, crc_offset: 0x211EC }
+            - { id: block_0, offset: 0x00000, length: 0x03e0, crc_offset: 0x003e2, mirror_offset: 0x25f00 }
+            - { id: block_1, offset: 0x00400, length: 0x0ff0, crc_offset: 0x013f2, mirror_offset: 0x25f02 }
+            - { id: block_2, offset: 0x01400, length: 0x0ff0, crc_offset: 0x023f2, mirror_offset: 0x25f04 }
+            - { id: block_3, offset: 0x02400, length: 0x0ff0, crc_offset: 0x033f2, mirror_offset: 0x25f06 }
+            - { id: block_4, offset: 0x03400, length: 0x0ff0, crc_offset: 0x043f2, mirror_offset: 0x25f08 }
+            - { id: block_5, offset: 0x04400, length: 0x0ff0, crc_offset: 0x053f2, mirror_offset: 0x25f0a }
+            - { id: block_6, offset: 0x05400, length: 0x0ff0, crc_offset: 0x063f2, mirror_offset: 0x25f0c }
+            - { id: block_7, offset: 0x06400, length: 0x0ff0, crc_offset: 0x073f2, mirror_offset: 0x25f0e }
+            - { id: block_8, offset: 0x07400, length: 0x0ff0, crc_offset: 0x083f2, mirror_offset: 0x25f10 }
+            - { id: block_9, offset: 0x08400, length: 0x0ff0, crc_offset: 0x093f2, mirror_offset: 0x25f12 }
+            - { id: block_10, offset: 0x09400, length: 0x0ff0, crc_offset: 0x0a3f2, mirror_offset: 0x25f14 }
+            - { id: block_11, offset: 0x0a400, length: 0x0ff0, crc_offset: 0x0b3f2, mirror_offset: 0x25f16 }
+            - { id: block_12, offset: 0x0b400, length: 0x0ff0, crc_offset: 0x0c3f2, mirror_offset: 0x25f18 }
+            - { id: block_13, offset: 0x0c400, length: 0x0ff0, crc_offset: 0x0d3f2, mirror_offset: 0x25f1a }
+            - { id: block_14, offset: 0x0d400, length: 0x0ff0, crc_offset: 0x0e3f2, mirror_offset: 0x25f1c }
+            - { id: block_15, offset: 0x0e400, length: 0x0ff0, crc_offset: 0x0f3f2, mirror_offset: 0x25f1e }
+            - { id: block_16, offset: 0x0f400, length: 0x0ff0, crc_offset: 0x103f2, mirror_offset: 0x25f20 }
+            - { id: block_17, offset: 0x10400, length: 0x0ff0, crc_offset: 0x113f2, mirror_offset: 0x25f22 }
+            - { id: block_18, offset: 0x11400, length: 0x0ff0, crc_offset: 0x123f2, mirror_offset: 0x25f24 }
+            - { id: block_19, offset: 0x12400, length: 0x0ff0, crc_offset: 0x133f2, mirror_offset: 0x25f26 }
+            - { id: block_20, offset: 0x13400, length: 0x0ff0, crc_offset: 0x143f2, mirror_offset: 0x25f28 }
+            - { id: block_21, offset: 0x14400, length: 0x0ff0, crc_offset: 0x153f2, mirror_offset: 0x25f2a }
+            - { id: block_22, offset: 0x15400, length: 0x0ff0, crc_offset: 0x163f2, mirror_offset: 0x25f2c }
+            - { id: block_23, offset: 0x16400, length: 0x0ff0, crc_offset: 0x173f2, mirror_offset: 0x25f2e }
+            - { id: block_24, offset: 0x17400, length: 0x0ff0, crc_offset: 0x183f2, mirror_offset: 0x25f30 }
+            - { id: block_25, offset: 0x18400, length: 0x09ec, crc_offset: 0x18dee, mirror_offset: 0x25f32 }
+            - { id: block_26, offset: 0x18e00, length: 0x0534, crc_offset: 0x19336, mirror_offset: 0x25f34 }
+            - { id: block_27, offset: 0x19400, length: 0x00b0, crc_offset: 0x194b2, mirror_offset: 0x25f36 }
+            - { id: block_28, offset: 0x19500, length: 0x00a8, crc_offset: 0x195aa, mirror_offset: 0x25f38 }
+            - { id: block_29, offset: 0x19600, length: 0x1338, crc_offset: 0x1a93a, mirror_offset: 0x25f3a }
+            - { id: block_30, offset: 0x1aa00, length: 0x07c4, crc_offset: 0x1b1c6, mirror_offset: 0x25f3c }
+            - { id: block_31, offset: 0x1b200, length: 0x0d54, crc_offset: 0x1bf56, mirror_offset: 0x25f3e }
+            - { id: block_32, offset: 0x1c000, length: 0x0094, crc_offset: 0x1c096, mirror_offset: 0x25f40 }
+            - { id: block_33, offset: 0x1c100, length: 0x0658, crc_offset: 0x1c75a, mirror_offset: 0x25f42 }
+            - { id: block_34, offset: 0x1c800, length: 0x0a94, crc_offset: 0x1d296, mirror_offset: 0x25f44 }
+            - { id: block_35, offset: 0x1d300, length: 0x01ac, crc_offset: 0x1d4ae, mirror_offset: 0x25f46 }
+            - { id: block_36, offset: 0x1d500, length: 0x03ec, crc_offset: 0x1d8ee, mirror_offset: 0x25f48 }
+            - { id: block_37, offset: 0x1d900, length: 0x005c, crc_offset: 0x1d95e, mirror_offset: 0x25f4a }
+            - { id: block_38, offset: 0x1da00, length: 0x01e0, crc_offset: 0x1dbe2, mirror_offset: 0x25f4c }
+            - { id: block_39, offset: 0x1dc00, length: 0x00a8, crc_offset: 0x1dcaa, mirror_offset: 0x25f4e }
+            - { id: block_40, offset: 0x1dd00, length: 0x0460, crc_offset: 0x1e162, mirror_offset: 0x25f50 }
+            - { id: block_41, offset: 0x1e200, length: 0x1400, crc_offset: 0x1f602, mirror_offset: 0x25f52 }
+            - { id: block_42, offset: 0x1f700, length: 0x02a4, crc_offset: 0x1f9a6, mirror_offset: 0x25f54 }
+            - { id: block_43, offset: 0x1fa00, length: 0x00e0, crc_offset: 0x1fae2, mirror_offset: 0x25f56 }
+            - { id: block_44, offset: 0x1fb00, length: 0x034c, crc_offset: 0x1fe4e, mirror_offset: 0x25f58 }
+            - { id: block_45, offset: 0x1ff00, length: 0x04e0, crc_offset: 0x203e2, mirror_offset: 0x25f5a }
+            - { id: block_46, offset: 0x20400, length: 0x00f8, crc_offset: 0x204fa, mirror_offset: 0x25f5c }
+            - { id: block_47, offset: 0x20500, length: 0x02fc, crc_offset: 0x207fe, mirror_offset: 0x25f5e }
+            - { id: block_48, offset: 0x20800, length: 0x0094, crc_offset: 0x20896, mirror_offset: 0x25f60 }
+            - { id: block_49, offset: 0x20900, length: 0x035c, crc_offset: 0x20c5e, mirror_offset: 0x25f62 }
+            - { id: block_50, offset: 0x20d00, length: 0x01d4, crc_offset: 0x20ed6, mirror_offset: 0x25f64 }
+            - { id: block_51, offset: 0x20f00, length: 0x01e0, crc_offset: 0x210e2, mirror_offset: 0x25f66 }
+            - { id: block_52, offset: 0x21100, length: 0x00f0, crc_offset: 0x211f2, mirror_offset: 0x25f68 }
+            - { id: block_53, offset: 0x21200, length: 0x01b4, crc_offset: 0x213b6, mirror_offset: 0x25f6a }
+            - { id: block_54, offset: 0x21400, length: 0x04dc, crc_offset: 0x218de, mirror_offset: 0x25f6c }
+            - { id: block_55, offset: 0x21900, length: 0x0034, crc_offset: 0x21936, mirror_offset: 0x25f6e }
+            - { id: block_56, offset: 0x21a00, length: 0x003c, crc_offset: 0x21a3e, mirror_offset: 0x25f70 }
+            - { id: block_57, offset: 0x21b00, length: 0x01ac, crc_offset: 0x21cae, mirror_offset: 0x25f72 }
+            - { id: block_58, offset: 0x21d00, length: 0x0b90, crc_offset: 0x22892, mirror_offset: 0x25f74 }
+            - { id: block_59, offset: 0x22900, length: 0x00ac, crc_offset: 0x229ae, mirror_offset: 0x25f76 }
+            - { id: block_60, offset: 0x22a00, length: 0x0850, crc_offset: 0x23252, mirror_offset: 0x25f78 }
+            - { id: block_61, offset: 0x23300, length: 0x0284, crc_offset: 0x23586, mirror_offset: 0x25f7a }
+            - { id: block_62, offset: 0x23600, length: 0x0010, crc_offset: 0x23612, mirror_offset: 0x25f7c }
+            - { id: block_63, offset: 0x23700, length: 0x00a8, crc_offset: 0x237aa, mirror_offset: 0x25f7e }
+            - { id: block_64, offset: 0x23800, length: 0x016c, crc_offset: 0x2396e, mirror_offset: 0x25f80 }
+            - { id: block_65, offset: 0x23a00, length: 0x0080, crc_offset: 0x23a82, mirror_offset: 0x25f82 }
+            - { id: block_66, offset: 0x23b00, length: 0x00fc, crc_offset: 0x23bfe, mirror_offset: 0x25f84 }
+            - { id: block_67, offset: 0x23c00, length: 0x16a8, crc_offset: 0x252aa, mirror_offset: 0x25f86 }
+            - { id: block_68, offset: 0x25300, length: 0x0498, crc_offset: 0x2579a, mirror_offset: 0x25f88 }
+            - { id: block_69, offset: 0x25800, length: 0x0060, crc_offset: 0x25862, mirror_offset: 0x25f8a }
+            - { id: block_70, offset: 0x25900, length: 0x00fc, crc_offset: 0x259fe, mirror_offset: 0x25f8c }
+            - { id: block_71, offset: 0x25a00, length: 0x03e4, crc_offset: 0x25de6, mirror_offset: 0x25f8e }
+            - { id: block_72, offset: 0x25e00, length: 0x00f0, crc_offset: 0x25ef2, mirror_offset: 0x25f90 }
         - id: backup
           label: Backup Save Slot (0x26000)
           offset: 0x26000
@@ -65,9 +135,79 @@ layouts:
           checksum_table_length: 0x0094
           master_crc_offset: 0x4BFA2
           checked_blocks:
-            - { id: party, offset: 0x3EE00, length: 0x0534, crc_offset: 0x3F336 }
-            - { id: trainer, offset: 0x3F400, length: 0x00B8, crc_offset: 0x3F4BA }
-            - { id: money_badges, offset: 0x47100, length: 0x00EA, crc_offset: 0x471EC }
+            - { id: block_0, offset: 0x26000, length: 0x03e0, crc_offset: 0x263e2, mirror_offset: 0x4bf00 }
+            - { id: block_1, offset: 0x26400, length: 0x0ff0, crc_offset: 0x273f2, mirror_offset: 0x4bf02 }
+            - { id: block_2, offset: 0x27400, length: 0x0ff0, crc_offset: 0x283f2, mirror_offset: 0x4bf04 }
+            - { id: block_3, offset: 0x28400, length: 0x0ff0, crc_offset: 0x293f2, mirror_offset: 0x4bf06 }
+            - { id: block_4, offset: 0x29400, length: 0x0ff0, crc_offset: 0x2a3f2, mirror_offset: 0x4bf08 }
+            - { id: block_5, offset: 0x2a400, length: 0x0ff0, crc_offset: 0x2b3f2, mirror_offset: 0x4bf0a }
+            - { id: block_6, offset: 0x2b400, length: 0x0ff0, crc_offset: 0x2c3f2, mirror_offset: 0x4bf0c }
+            - { id: block_7, offset: 0x2c400, length: 0x0ff0, crc_offset: 0x2d3f2, mirror_offset: 0x4bf0e }
+            - { id: block_8, offset: 0x2d400, length: 0x0ff0, crc_offset: 0x2e3f2, mirror_offset: 0x4bf10 }
+            - { id: block_9, offset: 0x2e400, length: 0x0ff0, crc_offset: 0x2f3f2, mirror_offset: 0x4bf12 }
+            - { id: block_10, offset: 0x2f400, length: 0x0ff0, crc_offset: 0x303f2, mirror_offset: 0x4bf14 }
+            - { id: block_11, offset: 0x30400, length: 0x0ff0, crc_offset: 0x313f2, mirror_offset: 0x4bf16 }
+            - { id: block_12, offset: 0x31400, length: 0x0ff0, crc_offset: 0x323f2, mirror_offset: 0x4bf18 }
+            - { id: block_13, offset: 0x32400, length: 0x0ff0, crc_offset: 0x333f2, mirror_offset: 0x4bf1a }
+            - { id: block_14, offset: 0x33400, length: 0x0ff0, crc_offset: 0x343f2, mirror_offset: 0x4bf1c }
+            - { id: block_15, offset: 0x34400, length: 0x0ff0, crc_offset: 0x353f2, mirror_offset: 0x4bf1e }
+            - { id: block_16, offset: 0x35400, length: 0x0ff0, crc_offset: 0x363f2, mirror_offset: 0x4bf20 }
+            - { id: block_17, offset: 0x36400, length: 0x0ff0, crc_offset: 0x373f2, mirror_offset: 0x4bf22 }
+            - { id: block_18, offset: 0x37400, length: 0x0ff0, crc_offset: 0x383f2, mirror_offset: 0x4bf24 }
+            - { id: block_19, offset: 0x38400, length: 0x0ff0, crc_offset: 0x393f2, mirror_offset: 0x4bf26 }
+            - { id: block_20, offset: 0x39400, length: 0x0ff0, crc_offset: 0x3a3f2, mirror_offset: 0x4bf28 }
+            - { id: block_21, offset: 0x3a400, length: 0x0ff0, crc_offset: 0x3b3f2, mirror_offset: 0x4bf2a }
+            - { id: block_22, offset: 0x3b400, length: 0x0ff0, crc_offset: 0x3c3f2, mirror_offset: 0x4bf2c }
+            - { id: block_23, offset: 0x3c400, length: 0x0ff0, crc_offset: 0x3d3f2, mirror_offset: 0x4bf2e }
+            - { id: block_24, offset: 0x3d400, length: 0x0ff0, crc_offset: 0x3e3f2, mirror_offset: 0x4bf30 }
+            - { id: block_25, offset: 0x3e400, length: 0x09ec, crc_offset: 0x3edee, mirror_offset: 0x4bf32 }
+            - { id: block_26, offset: 0x3ee00, length: 0x0534, crc_offset: 0x3f336, mirror_offset: 0x4bf34 }
+            - { id: block_27, offset: 0x3f400, length: 0x00b0, crc_offset: 0x3f4b2, mirror_offset: 0x4bf36 }
+            - { id: block_28, offset: 0x3f500, length: 0x00a8, crc_offset: 0x3f5aa, mirror_offset: 0x4bf38 }
+            - { id: block_29, offset: 0x3f600, length: 0x1338, crc_offset: 0x4093a, mirror_offset: 0x4bf3a }
+            - { id: block_30, offset: 0x40a00, length: 0x07c4, crc_offset: 0x411c6, mirror_offset: 0x4bf3c }
+            - { id: block_31, offset: 0x41200, length: 0x0d54, crc_offset: 0x41f56, mirror_offset: 0x4bf3e }
+            - { id: block_32, offset: 0x42000, length: 0x0094, crc_offset: 0x42096, mirror_offset: 0x4bf40 }
+            - { id: block_33, offset: 0x42100, length: 0x0658, crc_offset: 0x4275a, mirror_offset: 0x4bf42 }
+            - { id: block_34, offset: 0x42800, length: 0x0a94, crc_offset: 0x43296, mirror_offset: 0x4bf44 }
+            - { id: block_35, offset: 0x43300, length: 0x01ac, crc_offset: 0x434ae, mirror_offset: 0x4bf46 }
+            - { id: block_36, offset: 0x43500, length: 0x03ec, crc_offset: 0x438ee, mirror_offset: 0x4bf48 }
+            - { id: block_37, offset: 0x43900, length: 0x005c, crc_offset: 0x4395e, mirror_offset: 0x4bf4a }
+            - { id: block_38, offset: 0x43a00, length: 0x01e0, crc_offset: 0x43be2, mirror_offset: 0x4bf4c }
+            - { id: block_39, offset: 0x43c00, length: 0x00a8, crc_offset: 0x43caa, mirror_offset: 0x4bf4e }
+            - { id: block_40, offset: 0x43d00, length: 0x0460, crc_offset: 0x44162, mirror_offset: 0x4bf50 }
+            - { id: block_41, offset: 0x44200, length: 0x1400, crc_offset: 0x45602, mirror_offset: 0x4bf52 }
+            - { id: block_42, offset: 0x45700, length: 0x02a4, crc_offset: 0x459a6, mirror_offset: 0x4bf54 }
+            - { id: block_43, offset: 0x45a00, length: 0x00e0, crc_offset: 0x45ae2, mirror_offset: 0x4bf56 }
+            - { id: block_44, offset: 0x45b00, length: 0x034c, crc_offset: 0x45e4e, mirror_offset: 0x4bf58 }
+            - { id: block_45, offset: 0x45f00, length: 0x04e0, crc_offset: 0x463e2, mirror_offset: 0x4bf5a }
+            - { id: block_46, offset: 0x46400, length: 0x00f8, crc_offset: 0x464fa, mirror_offset: 0x4bf5c }
+            - { id: block_47, offset: 0x46500, length: 0x02fc, crc_offset: 0x467fe, mirror_offset: 0x4bf5e }
+            - { id: block_48, offset: 0x46800, length: 0x0094, crc_offset: 0x46896, mirror_offset: 0x4bf60 }
+            - { id: block_49, offset: 0x46900, length: 0x035c, crc_offset: 0x46c5e, mirror_offset: 0x4bf62 }
+            - { id: block_50, offset: 0x46d00, length: 0x01d4, crc_offset: 0x46ed6, mirror_offset: 0x4bf64 }
+            - { id: block_51, offset: 0x46f00, length: 0x01e0, crc_offset: 0x470e2, mirror_offset: 0x4bf66 }
+            - { id: block_52, offset: 0x47100, length: 0x00f0, crc_offset: 0x471f2, mirror_offset: 0x4bf68 }
+            - { id: block_53, offset: 0x47200, length: 0x01b4, crc_offset: 0x473b6, mirror_offset: 0x4bf6a }
+            - { id: block_54, offset: 0x47400, length: 0x04dc, crc_offset: 0x478de, mirror_offset: 0x4bf6c }
+            - { id: block_55, offset: 0x47900, length: 0x0034, crc_offset: 0x47936, mirror_offset: 0x4bf6e }
+            - { id: block_56, offset: 0x47a00, length: 0x003c, crc_offset: 0x47a3e, mirror_offset: 0x4bf70 }
+            - { id: block_57, offset: 0x47b00, length: 0x01ac, crc_offset: 0x47cae, mirror_offset: 0x4bf72 }
+            - { id: block_58, offset: 0x47d00, length: 0x0b90, crc_offset: 0x48892, mirror_offset: 0x4bf74 }
+            - { id: block_59, offset: 0x48900, length: 0x00ac, crc_offset: 0x489ae, mirror_offset: 0x4bf76 }
+            - { id: block_60, offset: 0x48a00, length: 0x0850, crc_offset: 0x49252, mirror_offset: 0x4bf78 }
+            - { id: block_61, offset: 0x49300, length: 0x0284, crc_offset: 0x49586, mirror_offset: 0x4bf7a }
+            - { id: block_62, offset: 0x49600, length: 0x0010, crc_offset: 0x49612, mirror_offset: 0x4bf7c }
+            - { id: block_63, offset: 0x49700, length: 0x00a8, crc_offset: 0x497aa, mirror_offset: 0x4bf7e }
+            - { id: block_64, offset: 0x49800, length: 0x016c, crc_offset: 0x4996e, mirror_offset: 0x4bf80 }
+            - { id: block_65, offset: 0x49a00, length: 0x0080, crc_offset: 0x49a82, mirror_offset: 0x4bf82 }
+            - { id: block_66, offset: 0x49b00, length: 0x00fc, crc_offset: 0x49bfe, mirror_offset: 0x4bf84 }
+            - { id: block_67, offset: 0x49c00, length: 0x16a8, crc_offset: 0x4b2aa, mirror_offset: 0x4bf86 }
+            - { id: block_68, offset: 0x4b300, length: 0x0498, crc_offset: 0x4b79a, mirror_offset: 0x4bf88 }
+            - { id: block_69, offset: 0x4b800, length: 0x0060, crc_offset: 0x4b862, mirror_offset: 0x4bf8a }
+            - { id: block_70, offset: 0x4b900, length: 0x00fc, crc_offset: 0x4b9fe, mirror_offset: 0x4bf8c }
+            - { id: block_71, offset: 0x4ba00, length: 0x03e4, crc_offset: 0x4bde6, mirror_offset: 0x4bf8e }
+            - { id: block_72, offset: 0x4be00, length: 0x00f0, crc_offset: 0x4bef2, mirror_offset: 0x4bf90 }
     memory_map:
       - id: main_box_layout
         offset: 0x00000
@@ -140,6 +280,7 @@ layouts:
           endian: little
           min: 0
           max: 6
+    fields: fields.yaml
     canonical:
       charset: gen5_utf16
       trainer:

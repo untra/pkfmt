@@ -1,4 +1,5 @@
 """Pure-Python save checksums, Gen 3-5 PKM block decryptors, and Gen 1-5 English text decoders."""
+import binascii
 import struct
 
 # 24 substruct/block permutations used by Gen 3, Gen 4, and Gen 5 Pokémon records.
@@ -33,15 +34,7 @@ def gen3_sector_checksum(data: bytes, offset: int, length: int) -> int:
 
 def crc16_ccitt(data: bytes, start: int, end: int) -> int:
     """CRC-16-CCITT (poly 0x1021, init 0xFFFF) used by Gen 4 and Gen 5 DS saves."""
-    crc = 0xFFFF
-    for byte in data[start:end]:
-        crc ^= byte << 8
-        for _ in range(8):
-            if crc & 0x8000:
-                crc = ((crc << 1) ^ 0x1021) & 0xFFFF
-            else:
-                crc = (crc << 1) & 0xFFFF
-    return crc
+    return binascii.crc_hqx(data[start:end], 0xFFFF)
 
 
 def compute_checksum(algorithm: str, data: bytes, start: int, end: int) -> int:
@@ -80,7 +73,7 @@ def decrypt_pk3(raw: bytes) -> bytes:
         struct.pack_into('<I', xored, i, word)
     order = BLOCK_ORDERS[pid % 24]
     unshuffled = bytearray(48)
-    for phys_idx, logical_idx in enumerate(order):
+    for logical_idx, phys_idx in enumerate(order):
         unshuffled[logical_idx * 12:(logical_idx + 1) * 12] = xored[phys_idx * 12:(phys_idx + 1) * 12]
     return bytes(raw[:0x20]) + bytes(unshuffled) + bytes(raw[0x50:])
 
@@ -93,7 +86,7 @@ def encrypt_pk3(decoded: bytes) -> bytes:
     key = pid ^ ot_id
     order = BLOCK_ORDERS[pid % 24]
     shuffled = bytearray(48)
-    for phys_idx, logical_idx in enumerate(order):
+    for logical_idx, phys_idx in enumerate(order):
         shuffled[phys_idx * 12:(phys_idx + 1) * 12] = decoded[0x20 + logical_idx * 12:0x20 + (logical_idx + 1) * 12]
     xored = bytearray(48)
     for i in range(0, 48, 4):
@@ -117,7 +110,7 @@ def decrypt_pk45(raw: bytes) -> bytes:
     shift = ((pid >> 13) & 31) % 24
     order = BLOCK_ORDERS[shift]
     unshuffled = bytearray(128)
-    for phys_idx, logical_idx in enumerate(order):
+    for logical_idx, phys_idx in enumerate(order):
         unshuffled[logical_idx * 32:(logical_idx + 1) * 32] = xored[phys_idx * 32:(phys_idx + 1) * 32]
     tail = bytearray()
     if len(raw) > 136:
@@ -140,7 +133,7 @@ def encrypt_pk45(decoded: bytes) -> bytes:
     shift = ((pid >> 13) & 31) % 24
     order = BLOCK_ORDERS[shift]
     shuffled = bytearray(128)
-    for phys_idx, logical_idx in enumerate(order):
+    for logical_idx, phys_idx in enumerate(order):
         shuffled[phys_idx * 32:(phys_idx + 1) * 32] = decoded[8 + logical_idx * 32:8 + (logical_idx + 1) * 32]
     seed = checksum
     xored = bytearray(128)

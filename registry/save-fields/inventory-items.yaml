@@ -1,0 +1,5 @@
+schema_version: 1
+id: inventory.items
+type: list
+policy: unmapped
+path: inventory

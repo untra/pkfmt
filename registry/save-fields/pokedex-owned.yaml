@@ -1,0 +1,5 @@
+schema_version: 1
+id: pokedex.owned
+type: bitset
+policy: documentation_only
+path: trainer.pokedex.owned

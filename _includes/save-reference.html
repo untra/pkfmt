@@ -89,3 +89,9 @@
   </table></div>
 </details>
 {% endfor %}
+{% include save-links.html %}
+<ul class="buttons compact">
+{% for binding in layout.bindings %}{% assign field_doc = d.save_fields[binding[0]] %}
+<li><a class="button" href="{{site.baseurl}}/save-fields/{{field_doc.slug}}/">{{binding[0] | escape}}</a></li>
+{% endfor %}
+</ul>

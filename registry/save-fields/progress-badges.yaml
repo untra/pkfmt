@@ -1,0 +1,5 @@
+schema_version: 1
+id: progress.badges
+type: bitset
+policy: documentation_only
+path: trainer.badges

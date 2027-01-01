@@ -111,7 +111,11 @@
             "enum": [
               "draft",
               "reviewed",
-              "verified"
+              "verified",
+              "compiled",
+              "synthetic",
+              "reference_verified",
+              "save_verified"
             ]
           },
           "version_markers": {
@@ -487,6 +491,9 @@
         },
         "notes": {
           "$ref": "#/$defs/localized_text"
+        },
+        "fields": {
+          "type": "string"
         }
       },
       "required": [
@@ -495,8 +502,7 @@
         "ksy",
         "slot_selection",
         "memory_map",
-        "validation",
-        "canonical"
+        "validation"
       ],
       "additionalProperties": false
     }

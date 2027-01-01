@@ -5,7 +5,7 @@ from: pk2
 to: pk3
 from_version: "1"
 to_version: "1"
-revision: 1
+revision: 3
 status: draft
 description:
   en: "Convert Generation 2 stored/party Pokémon (.pk2) to Generation 3 (.pk3)."
@@ -20,10 +20,10 @@ fields:
     notes: "Translate Gen 2 species index (1–251) to Gen 3 internal species ID."
   - from: moves
     to: attacks.moves
-    transform: identity
+    transform: encounter_moves
     mode: catalog
     catalog: moves
-    lossy: false
+    lossy: true
     notes: "Gen 2 move IDs 1–251 match Gen 3 move IDs directly."
   - from: held_item
     to: growth.held_item
@@ -32,7 +32,7 @@ fields:
     catalog: items
     lossy: true
     notes: "Translate Gen 2 held item ID to Gen 3 item ID; Gen 2-only items drop or replace."
-  - from: exp
+  - from: experience
     to: growth.experience
     transform: widen_u24_to_u32
     mode: direct
@@ -56,13 +56,25 @@ fields:
     mode: convert
     lossy: true
     notes: "Transcode Gen 2 OT name to Gen 3 7-byte OT name."
-defaults:
-  - field: pid
-    value: random_or_zero
-    notes: "Gen 2 has no PID; synthesize a PID consistent with gender/shininess."
-  - field: misc.ivs
-    from: ivs
+  - from: stat_experience
+    to: training.evs
+    transform: reset_ev
+    lossy: true
+  - from: dvs
+    to: misc.ivs
     transform: dv_to_iv
-    notes: "Scale 4-bit Gen 2 DVs (0–15) to 5-bit Gen 3 IVs (0–31)."
+    lossy: true
+    notes: "Prefer twice each DV plus one, splitting Special. A compatible encounter can require different IVs."
+defaults:
+  - field: secret_id
+    value: resolved_encounter_sid
+  - field: misc.origins
+    value: resolved_encounter_origin
+  - field: pid
+    value: resolved_encounter_pid
+    notes: "Gen 2 has no PID; synthesize a PID consistent with gender/shininess."
 notes: |
+  This unofficial reconstruction uses an explicit recipe when supplied. Otherwise the resolver
+  searches ordinary GBA static and wild encounters with the original moves, gender and shiny status.
+  The PID and IVs must match the encounter method. Failure to find a candidate stops the chain.
   Markings, contest stats, ribbons, and Secret ID have no direct Gen 2 equivalent and are defaulted or synthesized.

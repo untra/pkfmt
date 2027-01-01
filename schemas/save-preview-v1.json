@@ -1,0 +1,43 @@
+{
+  "type": "object",
+  "required": [
+    "schema_version",
+    "eligible",
+    "binary_write",
+    "save_route",
+    "save_fields",
+    "losses",
+    "unmapped_fields",
+    "documentation_only",
+    "pokemon_preview"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "eligible": {
+      "type": "boolean"
+    },
+    "binary_write": {
+      "const": false
+    },
+    "save_route": {
+      "type": "array"
+    },
+    "save_fields": {
+      "type": "array"
+    },
+    "losses": {
+      "type": "array"
+    },
+    "unmapped_fields": {
+      "type": "array"
+    },
+    "documentation_only": {
+      "type": "array"
+    },
+    "pokemon_preview": {
+      "type": "object"
+    }
+  }
+}

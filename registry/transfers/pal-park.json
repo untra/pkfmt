@@ -30,14 +30,14 @@
     "Refuses Eggs and Pokémon knowing HM moves; original Gen 3 met location is replaced by Pal Park."
   ],
   "evidence": "https://bulbapedia.bulbagarden.net/wiki/Pal_Park",
-  "revision": 1,
+  "revision": 2,
   "status": "draft",
   "routes": [
     {
       "source_format": "pk3",
       "target_format": "pk4",
       "lossy": true,
-      "format_mapping": null,
+      "format_mapping": "pk3--pk4",
       "note": "One-way migration; overwrites met location with Pal Park and disallows HM moves and Eggs."
     }
   ],

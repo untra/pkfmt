@@ -33,3 +33,14 @@ Open [the local site](http://localhost:4000/). The [Pages workflow](.github/work
 Original tooling is [MIT licensed](LICENSE). Original prose and specification data are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 See [credits](https://pkfmt.untra.io/credits/) for authors and sources. Third-party licenses cover the [theme](LICENSE.css-pokemon-gameboy), [Flipper imports](LICENSE.flipper), [PKHeX catalogs](data/vanilla/LICENSE.PKHeX) and [cartridge artwork](assets/icons/cartridges/LICENSE). Pokémon trademarks belong to their respective owners.
+
+## Transfer integration tests
+
+Install the .NET 10 SDK alongside the Python and Node dependencies above. From the repository root run
+
+```sh
+dotnet build tools/legality
+python -m unittest -v tools.test_transfers tools.test_saves tools.test_kaitai
+```
+
+The synthetic control exercises PK1 through PK5 with a pinned PKHeX.Core legality check at every step. The [six-file suite](fixtures/transfers/gen1-to-gen5/README.md) supports an anonymous automatic run with `python -m tools.transfers gauntlet`. Reviewed snapshot tests use separate expectations.

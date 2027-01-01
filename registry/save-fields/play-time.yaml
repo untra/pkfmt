@@ -1,0 +1,5 @@
+schema_version: 1
+id: player.play_time
+type: duration
+policy: explicit
+path: trainer.play_time

@@ -29,7 +29,11 @@ jobs:
       - run: npm ci --ignore-scripts
       - run: npm run build && npm test
       - run: pip install kaitaistruct==0.11
-      - run: python -m unittest tools.test_kaitai
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - run: dotnet build tools/legality
+      - run: python -m unittest tools.test_kaitai tools.test_saves tools.test_transfers
       - run: bundle exec jekyll build
         env:
           JEKYLL_ENV: production

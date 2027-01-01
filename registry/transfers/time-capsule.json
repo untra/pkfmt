@@ -29,14 +29,14 @@
     "Gen 2 held items, friendship, Pokérus, and Crystal encounter metadata are discarded when sent back to Gen 1."
   ],
   "evidence": "https://github.com/pret/pokecrystal/blob/master/engine/link/time_capsule.asm",
-  "revision": 1,
+  "revision": 2,
   "status": "draft",
   "routes": [
     {
       "source_format": "pk1",
       "target_format": "pk2",
-      "lossy": false,
-      "format_mapping": null,
+      "lossy": true,
+      "format_mapping": "pk1--pk2",
       "note": "Converts Gen 1 species indices to Pokédex numbers and maps catch_rate to a Gen 2 held item."
     },
     {

@@ -17,7 +17,7 @@ games:
   - id: crystal
     name: Pokémon Crystal (English)
     region: en
-    status: verified
+    status: synthetic
     version_markers:
       game_family: crystal
       checksum_1_offset: 0x2D0D
@@ -223,6 +223,7 @@ layouts:
           width: 1
           min: 0
           max: 1
+    fields: fields.yaml
     canonical:
       charset: gen2_en
       trainer:

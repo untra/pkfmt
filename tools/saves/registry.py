@@ -1,5 +1,7 @@
 """Load and validate save format manifests (save-manifest-v1.json) and physical memory maps."""
 from pathlib import Path
+import yaml
+from tools.saves.fields import resolve_bindings
 
 from jsonschema import validate
 
@@ -98,7 +100,13 @@ def normalize_save_package(doc, pkg_dir, manifest_file, formats, root_dir=ROOT):
                 if cid not in checksum_ids:
                     raise ValueError(f'{fam_id}[{region}]: validation rule {rule["id"]!r} references unknown checksum {cid!r}')
 
+        actual = yaml.safe_load((pkg_dir / ksy['main']).read_text())['meta'].get('imports', [])
+        if {i.removesuffix('.ksy') for i in actual} != {i.removesuffix('.ksy') for i in ksy.get('imports', [])}:
+            raise ValueError(f'{fam_id}: undeclared Kaitai dependencies')
+        if doc['official'] and 'canonical' not in layout:
+            raise ValueError('Official saves require canonical extraction')
         nl = dict(layout)
+        nl['bindings'] = resolve_bindings(pkg_dir, layout)
         nl['notes'] = _normalize_localized(layout.get('notes', ''))
         nl['ksy_path'] = f'saves/{fam_id}/{ksy["main"]}'
         norm_layouts[region] = nl
