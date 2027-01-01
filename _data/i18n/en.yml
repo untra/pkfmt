@@ -189,11 +189,11 @@ pages:
       - **[pret](https://github.com/pret) disassembly contributors** — Maintainers
       of [pokered](https://github.com/pret/pokered), [pokecrystal](https://github.com/pret/pokecrystal),
       and [pokeemerald](https://github.com/pret/pokeemerald) documenting Generations
-      1–3 record layouts.
+      1-3 record layouts.
 
       - **Kurt ([kwsch](https://github.com/kwsch)) & [PKHeX](https://github.com/kwsch/PKHeX)
       contributors** — Authors of PKHeX ([GPL-3.0](%baseurl%/data/vanilla/LICENSE.PKHeX)),
-      providing Gen 3–5 record structure references and vanilla catalog data.
+      providing Gen 3-5 record structure references and vanilla catalog data.
 
 
       ## Licensing & trademarks
@@ -221,7 +221,7 @@ pages:
       Run `archive` after export to save the transfer report and both file digests. Use `recover` with the unchanged export to restore the original level, moves and other data.
   formats:
     title: Record layouts
-    intro: Official `.pkx` record formats (`pk1`–`pk5`) alongside versioned custom
+    intro: Official `.pkx` record formats (`pk1`-`pk5`) alongside versioned custom
       ROM hack formats (at most one active format per ROM hack). Select a format to
       inspect its byte offsets, bit segments, version history, and format-to-format
       mappings.
@@ -232,7 +232,7 @@ pages:
 
 
       Shared technical documentation and JSON-schema-validated definitions for official
-      `.pkx` formats (`pk1`–`pk5`), custom ROM hack formats such as [Polished Crystal
+      `.pkx` formats (`pk1`-`pk5`), custom ROM hack formats such as [Polished Crystal
       (`newbox`)](formats/newbox/) and [`pokeemerald-expansion` (`pk3e`)](formats/pk3e/),
       Pokédex schemas, and directional mappings that let Pokémon records be adjusted
       and transformed cleanly across different systems. [Browse all formats](formats/),
@@ -253,8 +253,8 @@ pages:
     title: Save formats
     intro: Complete physical save memory maps, Kaitai Struct `.ksy` specifications,
       executable validation rules, and read-only canonical extractors for all 20 English-language
-      Pokémon games across Generations I–V (raw cartridge and battery-backed `.sav` files only).
-official_saves: Official Gen I–V save families
+      Pokémon games across Generations I-V (raw cartridge and battery-backed `.sav` files only).
+official_saves: Official Gen I-V save families
 custom_saves: Custom save formats
 save_games: Covered games & individual verification
 save_game: Game

@@ -172,7 +172,7 @@ class Profiles(unittest.TestCase):
         self.assertEqual((pk3e['stored'], pk3e['party']), (80, 100))
         self.assertTrue({'newbox--pk2', 'newbox--pk3', 'newbox--pk4', 'newbox--pk5', 'pk2--pk3', 'pk3e--pk3', 'pkjl--pk2', 'pkjl--pk4'} <= set(INDEX['format_mappings']))
         self.assertTrue({'pk1-rb', 'pk3-emerald', 'example-romhack-dex', 'example-index-map'} <= set(INDEX['dex']))
-        self.assertTrue({'gb-link-cable', 'time-capsule', 'gba-link-cable', 'pal-park', 'ds-wireless', 'poke-transfer', 'flipper-gb-trading', 'pkhex', 'pk3e-bridge', 'openhome', 'pkforge', 'pksm', 'poke-transporter-gb'} <= INDEX['transfers'].keys())
+        self.assertTrue({'gb-link-cable', 'time-capsule', 'gba-link-cable', 'pal-park', 'ds-wireless', 'poke-transfer', 'flipper-gb-trading', 'pkhex', 'pk3e-bridge', 'pk2-pk3-bridge', 'openhome', 'pkforge', 'pksm', 'poke-transporter-gb'} <= INDEX['transfers'].keys())
         self.assertNotIn('pokebridge', INDEX['transfers'])
         for key, entry in INDEX['profiles'].items():
             if key.startswith('polished-crystal-'):
@@ -243,6 +243,25 @@ class Profiles(unittest.TestCase):
             mutator(bad_tr_i18n)
             with self.subTest(invalid=bad_key), self.assertRaises(ValidationError):
                 validate_transfer_mechanism(bad_tr_i18n, layouts, fms)
+
+    def test_pk2_crystal_to_pk3_emerald_route(self):
+        self.assertIn('pk3-emerald', INDEX['profiles']['pk2-crystal']['targets'])
+        src = profile('pk2-crystal')
+        dst = profile('pk3-emerald')
+        mapped = assess(src, dst, dict(species_forms='1', moves=['33', '45'], items='1'))
+        self.assertFalse(mapped['refused'])
+        self.assertFalse(mapped['requires_consent'])
+        self.assertEqual(mapped['decisions'][0]['destination']['id'], 1)
+        self.assertEqual(mapped['decisions'][1]['action'], 'map')
+        replaced = assess(src, dst, dict(species_forms='1', items='83'))
+        self.assertTrue(replaced['requires_consent'])
+        self.assertEqual(replaced['decisions'][1]['action'], 'replace')
+        self.assertEqual(replaced['decisions'][1]['destination']['name'], 'Persim Berry')
+        dropped = assess(src, dst, dict(species_forms='1', items='152'))
+        self.assertEqual(dropped['decisions'][1]['action'], 'drop')
+        refused = assess(src, dst, dict(species_forms='1', items='7'))
+        self.assertTrue(refused['refused'])
+        self.assertEqual(refused['decisions'][1]['action'], 'refuse')
 
     def test_private_archive(self):
         with TemporaryDirectory() as folder:

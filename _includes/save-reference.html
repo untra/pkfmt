@@ -35,7 +35,7 @@
 
 <h2 class="section-title">{{t.save_memory_map}}</h2>
 <div class="region-bar">
-  {% for r in view.memory_map %}<a style="flex-grow:{{r.size}}" href="#region-{{r.id}}" title="{{r.hex_offset}}–{{r.hex_end}} · {{r.label | escape}}">{{r.label | escape}} <small>{{r.size}} B</small></a>{% endfor %}
+  {% for r in view.memory_map %}<a style="flex-grow:{{r.size}}" href="#region-{{r.id}}" title="{{r.hex_offset}}-{{r.hex_end}} · {{r.label | escape}}">{{r.label | escape}} <small>{{r.size}} B</small></a>{% endfor %}
 </div>
 <div class="table-wrap"><table>
   <thead><tr><th>Offset</th><th>End</th><th>{{t.bytes}}</th><th>Kind</th><th>{{t.field}}</th></tr></thead>

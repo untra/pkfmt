@@ -153,29 +153,46 @@ def encrypt_pk45(decoded: bytes) -> bytes:
     return bytes(decoded[:8]) + bytes(xored) + bytes(tail)
 
 
-# Minimal English character set decoders for Gen 1-5 save text fields
+# English character set tables for Gen 1-5 save/record text fields
 _GEN12_CHARS = {
     0x7F: ' ',
     **{0x80 + i: chr(ord('A') + i) for i in range(26)},
+    0x9A: '(', 0x9B: ')', 0x9C: ':', 0x9D: ';', 0x9E: '[', 0x9F: ']',
     **{0xA0 + i: chr(ord('a') + i) for i in range(26)},
+    0xBA: 'é', 0xBB: "'d", 0xBC: "'l", 0xBD: "'s", 0xBE: "'t", 0xBF: "'v",
+    0xE0: "'", 0xE1: 'PK', 0xE2: 'MN', 0xE3: '-', 0xE4: "'r", 0xE5: "'m",
+    0xE6: '?', 0xE7: '!', 0xE8: '.',
+    0xEF: '♂', 0xF1: '×', 0xF2: '.', 0xF3: '/', 0xF4: ',', 0xF5: '♀',
     **{0xF6 + i: chr(ord('0') + i) for i in range(10)},
-    0xE3: '-', 0xE6: '?', 0xE7: '!', 0xE8: '.', 0xF3: '/', 0xF4: ',',
 }
 
 _GEN3_CHARS = {
-    0x00: ' ',
+    0x00: ' ', 0x1B: 'é',
     **{0xA1 + i: chr(ord('0') + i) for i in range(10)},
+    0xAB: '!', 0xAC: '?', 0xAD: '.', 0xAE: '-', 0xAF: '·',
+    0xB0: '…', 0xB1: '“', 0xB2: '”', 0xB3: '‘', 0xB4: "'",
+    0xB5: '♂', 0xB6: '♀', 0xB8: ',', 0xB9: '×', 0xBA: '/',
     **{0xBB + i: chr(ord('A') + i) for i in range(26)},
     **{0xD5 + i: chr(ord('a') + i) for i in range(26)},
-    0xAB: '!', 0xAC: '?', 0xAD: '.', 0xAE: '-', 0xB8: ',',
 }
+_GEN3_ENCODE_ALIASES = {'’': 0xB4, '\u2019': 0xB4, '\u2018': 0xB3, '\u201c': 0xB1, '\u201d': 0xB2}
 
 _GEN4_CHARS = {
     0x01DE: ' ',
     **{0x0121 + i: chr(ord('0') + i) for i in range(10)},
     **{0x012B + i: chr(ord('A') + i) for i in range(26)},
     **{0x0145 + i: chr(ord('a') + i) for i in range(26)},
-    0x01AB: '!', 0x01AC: '?', 0x01AD: ',', 0x01AE: '.', 0x01BE: '-',
+    0x01AB: '!', 0x01AC: '?', 0x01AD: ',', 0x01AE: '.', 0x01AF: '…',
+    0x01B1: '“', 0x01B2: '”', 0x01B3: '‘', 0x01B4: "'",
+    0x01B5: '♂', 0x01B6: '♀', 0x01BA: '/', 0x01BB: '~', 0x01BD: '×',
+    0x01BE: '-', 0x01C0: ':', 0x01C1: '(', 0x01C2: ')',
+}
+_GEN4_ENCODE_ALIASES = {'’': 0x01B4, '\u2019': 0x01B4, '\u2018': 0x01B3, '\u201c': 0x01B1, '\u201d': 0x01B2}
+
+_GEN2_TO_GEN3_FALLBACK = {
+    '’': "'", '\u2019': "'", '\uE081': 'PK', '\uE082': 'MN',
+    '(': '-', ')': '-', '[': '-', ']': '-',
+    ':': '.', ';': ',', '–': '-', '—': '-',
 }
 
 
@@ -214,21 +231,24 @@ def decode_text(raw: bytes, charset: str) -> str:
 
 
 def encode_text(text: str, length: int, charset: str) -> bytes:
-    """Encode ASCII/English text into Gen 1-5 fixed-width save buffers (for test fixtures)."""
+    """Encode ASCII/English text into Gen 1-5 fixed-width save buffers."""
     if charset in ('gen1_en', 'gen2_en'):
-        inv = {v: k for k, v in _GEN12_CHARS.items()}
+        inv = {v: k for k, v in _GEN12_CHARS.items() if len(v) == 1}
+        inv['’'] = 0xE0
         buf = bytearray([0x50] * length)
         for i, ch in enumerate(text[:length - 1]):
             buf[i] = inv.get(ch, 0x7F)
         return bytes(buf)
     if charset == 'gen3_en':
         inv = {v: k for k, v in _GEN3_CHARS.items()}
+        inv.update(_GEN3_ENCODE_ALIASES)
         buf = bytearray([0xFF] * length)
         for i, ch in enumerate(text[:length - 1]):
             buf[i] = inv.get(ch, 0x00)
         return bytes(buf)
     if charset == 'gen4_en':
         inv = {v: k for k, v in _GEN4_CHARS.items()}
+        inv.update(_GEN4_ENCODE_ALIASES)
         chars = length // 2
         buf = bytearray(length)
         for i in range(chars):
@@ -245,3 +265,34 @@ def encode_text(text: str, length: int, charset: str) -> bytes:
             struct.pack_into('<H', buf, i * 2, ord(ch))
         return bytes(buf)
     raise ValueError(f'unsupported charset: {charset!r}')
+
+
+def transcode_gen2_to_gen3(text: str, max_len: int, *, compatibility: bool = False) -> tuple[str, str | None]:
+    """Transcode decoded Gen 2 English text to a Gen 3 representable string of at most max_len chars."""
+    valid = set(_GEN3_CHARS.values()) | set(_GEN3_ENCODE_ALIASES)
+    out = []
+    changed = False
+    for ch in text:
+        if ch in valid:
+            mapped = "'" if ch in ('’', '\u2019') else ch
+            out.append(mapped)
+        elif compatibility:
+            changed = True
+            rep = _GEN2_TO_GEN3_FALLBACK.get(ch)
+            if rep is not None:
+                out.append(rep)
+        else:
+            raise ValueError(f'Cannot represent {text!r} in gen3_en')
+    result = ''.join(out)
+    truncated = len(result) > max_len
+    if truncated:
+        if not compatibility:
+            raise ValueError(f'Cannot represent {text!r} in gen3_en (exceeds {max_len} chars)')
+        result = result[:max_len]
+    if truncated and changed:
+        return result, 'transcoded_and_truncated'
+    if truncated:
+        return result, 'truncated'
+    if changed:
+        return result, 'transcoded'
+    return result, None

@@ -9,7 +9,7 @@ from tools.saves.checksums import encrypt_pk3, decrypt_pk3, encrypt_pk45, decryp
 from .converter import ROOT, CHECKER, ROUTE, SIZES, checksum, convert_record, national, mappings
 
 SUITE = ROOT / 'fixtures/transfers/gen1-to-gen5'
-IDENTITY = {'Species', 'Nickname', 'OriginalTrainerName', 'TID16', 'CurrentLevel', 'EXP', 'Gender', 'IsShiny', 'IsNicknamed'}
+IDENTITY = {'Species', 'Form', 'Nickname', 'OriginalTrainerName', 'TID16', 'CurrentLevel', 'EXP', 'Gender', 'IsShiny', 'IsNicknamed'}
 MODERN = {'Ability', 'PID', 'SID16', 'Ball', 'MetLocation', 'MetLevel', 'Nature', 'Version'}
 
 
@@ -58,6 +58,7 @@ def validate(path, parsers):
         if fmt == 'pk1':
             info.pop('OriginalTrainerFriendship')
             info.pop('HeldItem')
+            info.pop('Pokerus', None)
             info['CatchRate'] = data[10]
     if fmt in ('pk1', 'pk2', 'pk3'):
         info.pop('MetDate')
@@ -65,7 +66,7 @@ def validate(path, parsers):
                 report=info.pop('report'), fields=info)
 
 
-def classify(key, before, after, target):
+def classify(key, before, after, target, *, mode='strict', resolution=None):
     if key not in after:
         return 'dropped'
     if key not in before:
@@ -77,44 +78,98 @@ def classify(key, before, after, target):
                 or (key == 'Species' and target == 'pk2')):
             return 'reencoded'
         return 'preserved'
+    if target == 'pk3' and mode == 'compatibility':
+        identity_decisions = (resolution or {}).get('decisions', {}).get('identity', {})
+        if key == 'Nickname':
+            if not before.get('IsNicknamed') and not after.get('IsNicknamed'):
+                return 'reencoded'
+            if identity_decisions.get('nickname') in ('transcoded', 'truncated', 'transcoded_and_truncated'):
+                return 'overwritten'
+        if key == 'IsNicknamed':
+            if before.get('Nickname') == after.get('Nickname') or identity_decisions.get('nickname') == 'default_species_name':
+                return 'reencoded'
+        if key == 'OriginalTrainerName':
+            if identity_decisions.get('trainer_name') in ('transcoded', 'truncated', 'transcoded_and_truncated'):
+                return 'overwritten'
     if key in IDENTITY:
         raise ValueError(f'{target} changed {key} from {before[key]} to {after[key]}')
     if key == 'HeldItem':
         if not after[key]:
             return 'dropped'
-        return 'overwritten' if target == 'pk3' else 'reencoded'
+        if target == 'pk3':
+            item_action = (resolution or {}).get('decisions', {}).get('held_item', {}).get('action')
+            if item_action == 'map':
+                return 'reencoded'
+            return 'overwritten'
+        return 'reencoded'
     if key.startswith('Move') and key.endswith('_PP'):
         return 'reset'
     return 'overwritten'
 
 
 FIELD_NAMES = {
-    'species': 'Species', 'held_item': 'HeldItem', 'ivs': 'IVs', 'dvs': 'IVs', 'evs': 'EVs',
-    'experience': 'EXP', 'moves': 'Moves', 'friendship': 'OriginalTrainerFriendship',
-    'nickname': 'Nickname', 'trainer_name': 'OriginalTrainerName', 'met_location': 'MetLocation',
-    'pid': 'PID', 'nature': 'Nature',
+    'species': ('Species',),
+    'trainer_id': ('TID16',),
+    'secret_id': ('SID16',),
+    'held_item': ('HeldItem',),
+    'ivs': ('IVs',),
+    'dvs': ('IVs',),
+    'evs': ('EVs',),
+    'experience': ('EXP',),
+    'moves': ('Moves',),
+    'pp': ('Move1_PP', 'Move2_PP', 'Move3_PP', 'Move4_PP'),
+    'pp_ups': ('PPups',),
+    'friendship': ('OriginalTrainerFriendship',),
+    'nickname': ('Nickname',),
+    'trainer_name': ('OriginalTrainerName',),
+    'pokerus': ('Pokerus',),
+    'met_location': ('MetLocation',),
+    'origins': ('MetLevel', 'Version', 'Ball'),
+    'game': ('Version',),
+    'ball': ('Ball',),
+    'pid': ('PID',),
+    'nature': ('Nature',),
+    'ability_slot': ('Ability',),
+    'form': ('Form',),
+    'markings': (),
+    'contest': (),
+    'ribbons': (),
+    'checksum': (),
+    'language': (),
+    'flags': (),
 }
 
 
 def compare_mapping(mapping_id, changes):
     rules = {}
     for field in mappings()[mapping_id]['fields']:
-        name = FIELD_NAMES[field['to'].split('.')[-1]]
-        change = changes[name]
-        if not field['lossy'] and change not in ('preserved', 'reencoded', 'derived', 'synthesized'):
-            raise ValueError(f"{mapping_id} violated {field['rule']} for {name}")
-        rules[name] = dict(rule=field['rule'], potentially_lossy=field['lossy'])
+        targets = field.get('target')
+        if targets is None:
+            raw_to = field['to']
+            targets = raw_to if isinstance(raw_to, list) else [raw_to]
+        for target_path in targets:
+            leaf = target_path.split('.')[-1]
+            if leaf not in FIELD_NAMES:
+                raise KeyError(f'{mapping_id}: unbound target field {target_path!r}')
+            for name in FIELD_NAMES[leaf]:
+                if name not in changes:
+                    continue
+                change = changes[name]
+                if not field['lossy'] and change not in ('preserved', 'reencoded', 'derived', 'synthesized'):
+                    raise ValueError(f"{mapping_id} violated {field['rule']} for {name}")
+                if name not in rules or not rules[name]['potentially_lossy']:
+                    rules[name] = dict(rule=field['rule'], potentially_lossy=field['lossy'])
     return rules
 
 
-def run_chain(source, recipe, parsers, *, on_pass=None):
+def run_chain(source, recipe, parsers, *, on_pass=None, mode='strict'):
     stages, steps = {}, {}
     with TemporaryDirectory() as directory:
         data = source
         for index, fmt in enumerate(ROUTE):
             if index:
                 previous = ROUTE[index-1]
-                result = convert_record(data, previous, fmt, recipe)
+                result = convert_record(data, previous, fmt, recipe, mode=mode)
                 data = result.data
             path = Path(directory) / f'record.{fmt}'
             path.write_bytes(data)
@@ -122,9 +177,10 @@ def run_chain(source, recipe, parsers, *, on_pass=None):
             data = path.read_bytes()
             if index:
                 old, new = stages[previous]['fields'], stages[fmt]['fields']
-                if result.resolution and old['Moves'] != new['Moves']:
+                if mode == 'strict' and result.resolution and old['Moves'] != new['Moves']:
                     raise ValueError('Automatic bridge changed moves')
-                changes = {k: classify(k, old, new, fmt) for k in sorted(old.keys() | new.keys())}
+                changes = {k: classify(k, old, new, fmt, mode=mode, resolution=result.resolution)
+                           for k in sorted(old.keys() | new.keys())}
                 steps[result.mapping] = dict(revision=result.revision, mechanism=result.mechanism,
                                              rules=compare_mapping(result.mapping, changes),
                                              changes=changes, counts=dict(Counter(changes.values())))

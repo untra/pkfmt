@@ -192,15 +192,25 @@ def load_format_mappings(formats, root=None):
             raise ValueError(f'{mid}: unknown target format {dst!r}')
 
         norm_fields = []
+        valid_catalogs = {'species_forms', 'moves', 'items', 'abilities', 'balls', 'locations'}
         for row in doc['fields']:
             f_src = row['from'] if isinstance(row['from'], list) else [row['from']]
             f_dst = row['to'] if isinstance(row['to'], list) else [row['to']]
+            mode = row.get('mode', 'convert')
+            if mode == 'drop' and (not f_src or f_dst):
+                raise ValueError(f'{mid}: drop rule {row["transform"]!r} must have non-empty from and empty to')
+            if mode == 'synthesize' and (f_src or not f_dst):
+                raise ValueError(f'{mid}: synthesize rule {row["transform"]!r} must have empty from and non-empty to')
+            if mode in ('direct', 'catalog', 'convert', 'derive') and (not f_src or not f_dst):
+                raise ValueError(f'{mid}: {mode} rule {row["transform"]!r} must have non-empty from and to')
+            if mode == 'catalog' and row.get('catalog') not in valid_catalogs:
+                raise ValueError(f'{mid}: catalog rule {row["transform"]!r} has invalid catalog {row.get("catalog")!r}')
             norm_fields.append(dict(
                 row,
                 source=f_src,
                 target=f_dst,
                 rule=row['transform'],
-                mode=row.get('mode', 'convert'),
+                mode=mode,
                 lossy=row.get('lossy', False),
                 notes=row.get('notes', ''),
             ))

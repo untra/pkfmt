@@ -1,6 +1,6 @@
 # pkfmt
 
-[pkfmt](https://pkfmt.untra.io/) documents Pokémon record formats and transfers across Generations I–V and selected custom file formats used by intrepid ROM HACKS.
+[pkfmt](https://pkfmt.untra.io/) documents Pokémon record formats and transfers across Generations I-V and selected custom file formats used by intrepid ROM HACKS.
 
 ## Reference
 

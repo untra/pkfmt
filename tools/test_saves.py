@@ -499,9 +499,10 @@ class SaveRegistryTests(unittest.TestCase):
         hg = extract_canonical_save(hg_raw, self.saves['heartgold-soulsilver'])
         b2 = extract_canonical_save(b2_raw, self.saves['black2-white2'])
 
-        # Gen 2 -> Gen 3 (uses registered pk2--pk3 format mapping)
+        # Gen 2 -> Gen 3 (uses registered pk2--pk3 format mapping and pk2-pk3-bridge mechanism)
         p23 = preview_transfer(gs, 'emerald', self.saves, self.formats, self.format_mappings, self.transfers)
         self.assertEqual(p23['format_mapping_id'], 'pk2--pk3')
+        self.assertTrue(any(step['mechanism_id'] == 'pk2-pk3-bridge' for step in p23['route']))
         self.assertFalse(p23['binary_write'])
         self.assertFalse(p23['badges_and_story']['converted'])
         self.assertEqual(p23['summary']['total_pokemon'], 2)

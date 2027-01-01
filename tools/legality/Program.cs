@@ -4,7 +4,13 @@ using System.Text.Json;
 var data = File.ReadAllBytes(args[1]);
 if (args[0] == "resolve-pk3")
 {
-    Console.WriteLine(JsonSerializer.Serialize(EncounterResolver.Resolve(PokeList2.ReadFromSingle(data))));
+    bool compatibility = false;
+    for (int i = 2; i < args.Length - 1; i++)
+    {
+        if (args[i] == "--mode")
+            compatibility = args[i + 1].Equals("compatibility", StringComparison.OrdinalIgnoreCase);
+    }
+    Console.WriteLine(JsonSerializer.Serialize(EncounterResolver.Resolve(PokeList2.ReadFromSingle(data), compatibility)));
     return;
 }
 
@@ -25,10 +31,11 @@ if (pk.Format >= 3) pk.WriteEncryptedDataStored(storage);
 Console.WriteLine(JsonSerializer.Serialize(new {
     analysis.Parsed, analysis.Valid, report = analysis.Report(),
     encounter = analysis.EncounterMatch.ToString(),
-    pk.Species, pk.Nickname, pk.OriginalTrainerName, pk.TID16, pk.EXP, pk.CurrentLevel,
+    pk.Species, pk.Form, pk.Nickname, pk.OriginalTrainerName, pk.TID16, pk.EXP, pk.CurrentLevel,
     pk.Moves, pk.Gender, pk.IsShiny, pk.IsNicknamed, IVs = ivs, pk.HeldItem,
     pk.PID, pk.SID16, pk.Ability, pk.MetLocation, pk.Version, pk.Ball,
     pk.OriginalTrainerFriendship, pk.Nature, pk.MetLevel, pk.MetDate,
+    Pokerus = (pk.PokerusStrain << 4) | pk.PokerusDays,
     PPups = new[] {pk.Move1_PPUps, pk.Move2_PPUps, pk.Move3_PPUps, pk.Move4_PPUps},
     EVs = new[] {pk.EV_HP, pk.EV_ATK, pk.EV_DEF, pk.EV_SPE, pk.EV_SPA, pk.EV_SPD}, pk.Move1_PP, pk.Move2_PP, pk.Move3_PP, pk.Move4_PP,
     encrypted = pk.Format >= 3 ? Convert.ToHexString(storage) : null

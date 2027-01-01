@@ -15,6 +15,8 @@ def _find_transfer_path(src_fmt: str, dst_fmt: str, transfers: dict) -> list[dic
             continue
         for r in doc.get('routes', []):
             adj.setdefault(r['source_format'], []).append((r['target_format'], mid, doc, r))
+    for edges in adj.values():
+        edges.sort(key=lambda e: (e[3].get('format_mapping') is None, e[1]))
 
     queue = deque([(src_fmt, [])])
     visited = {src_fmt}

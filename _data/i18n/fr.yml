@@ -251,7 +251,7 @@ pages:
     intro: Cartes mémoire physiques complètes, spécifications Kaitai Struct `.ksy`,
       règles de validation exécutables et extraction canonique en lecture seule pour
       les 20 jeux anglais des générations I à V (fichiers `.sav` bruts uniquement).
-official_saves: Familles officielles de sauvegardes (Gén. I–V)
+official_saves: Familles officielles de sauvegardes (Gén. I-V)
 custom_saves: Formats de sauvegarde personnalisés
 save_games: Jeux couverts et vérification individuelle
 save_game: Jeu

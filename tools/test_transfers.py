@@ -52,7 +52,7 @@ class TransferTests(unittest.TestCase):
         self.assertEqual(result['steps']['pk2--pk3']['changes']['EVs'], 'reset')
 
     def test_anonymous_benchmark(self):
-        def pipeline(source, recipe, parsers, *, on_pass):
+        def pipeline(source, recipe, parsers, *, on_pass, mode='strict'):
             on_pass('pk1', {'Nickname': 'PRIVATE'}, None)
             raise ValueError('PRIVATE failed legality check: PRIVATE')
 
@@ -70,11 +70,70 @@ class TransferTests(unittest.TestCase):
     def test_automatic_bridge(self):
         result = run_chain(control(), {}, self.parsers)
         self.assertEqual(result, run_chain(control(), {}, self.parsers))
+        self.assertEqual(result['steps']['pk2--pk3']['mechanism'], 'pk2-pk3-bridge')
+        self.assertEqual(result['steps']['pk2--pk3']['revision'], 4)
         self.assertEqual(result['steps']['pk2--pk3']['resolution']['method'], 'method_1')
         self.assertTrue(all(s['fields']['IsShiny'] for s in result['stages'].values()))
         second = convert_record(control(), 'pk1', 'pk2', {}).data
         with self.assertRaisesRegex(ValueError, 'Incomplete'):
             convert_record(second, 'pk2', 'pk3', {'pid': 1})
+
+    def test_compatibility_mode(self):
+        compat = run_chain(control(), {}, self.parsers, mode='compatibility')
+        self.assertEqual(compat, run_chain(control(), {}, self.parsers, mode='compatibility'))
+        self.assertEqual(compat['steps']['pk2--pk3']['mechanism'], 'pk2-pk3-bridge')
+        self.assertEqual(compat['stages']['pk3']['fields']['HeldItem'], 140)
+        self.assertEqual(compat['steps']['pk2--pk3']['resolution']['decisions']['held_item']['action'], 'replace')
+
+        # Incompatible moveset resolves with minimum changes while preserving legal move + PP Ups
+        base = bytearray(convert_record(control(), 'pk1', 'pk2', {}).data)
+        base[5:9] = bytes([33, 150, 45, 0])
+        base[26:30] = bytes([(2 << 6) | 35, (1 << 6) | 40, (3 << 6) | 40, 0])
+        with self.assertRaisesRegex(ValueError, 'INCOMPATIBLE_MOVESET'):
+            convert_record(bytes(base), 'pk2', 'pk3', {}, mode='strict')
+        resolved = convert_record(bytes(base), 'pk2', 'pk3', {}, mode='compatibility')
+        with TemporaryDirectory() as tmp:
+            p = Path(tmp) / 'moves.pk3'
+            p.write_bytes(resolved.data)
+            fields = validate(p, self.parsers)['fields']
+            self.assertEqual(fields['Moves'], [33, 45, 0, 0])
+            self.assertEqual(fields['PPups'], [2, 3, 0, 0])
+        actions = {d['source_move']: d['action'] for d in resolved.resolution['decisions']['moves']}
+        self.assertEqual(actions, {33: 'preserved', 150: 'dropped', 45: 'reordered'})
+
+        # Expanded encounter discovery: GBA Egg (Jynx from Smoochum egg) & Roaming (Raikou)
+        for species, name, exp, level, moves, expected_family in [
+            (124, 'JYNX', 27000, 30, [1], 'gba_egg'),
+            (243, 'RAIKOU', 156250, 50, [85, 43], 'gba_roaming'),
+            (249, 'LUGIA', 428750, 70, [177, 56], 'gba_fateful_static'),
+        ]:
+            with self.subTest(species=species, family=expected_family):
+                src = bytearray(convert_record(control(), 'pk1', 'pk2', {}).data)
+                src[1] = src[3] = species
+                src[5:9] = bytes(moves).ljust(4, bytes(1))
+                src[11:14] = exp.to_bytes(3, 'big')
+                src[24:26] = (0xffff).to_bytes(2, 'big')
+                src[34] = level
+                src[62:] = text_field(name, 11, 'gen2_en')
+                out = convert_record(bytes(src), 'pk2', 'pk3', {}, mode='compatibility')
+                self.assertEqual(out.resolution['encounter_family'], expected_family)
+                with TemporaryDirectory() as tmp:
+                    p = Path(tmp) / 'exp.pk3'
+                    p.write_bytes(out.data)
+                    self.assertTrue(validate(p, self.parsers)['legal'])
+
+        # Pokérus preservation & extended Gen 2 -> Gen 3 characters
+        src = bytearray(convert_record(control(), 'pk1', 'pk2', {}).data)
+        src[31] = 0x12  # strain 1, 2 days
+        src[51:62] = text_field('A[B]', 11, 'gen2_en')
+        out = convert_record(bytes(src), 'pk2', 'pk3', {}, mode='compatibility')
+        with TemporaryDirectory() as tmp:
+            p = Path(tmp) / 'pkrs.pk3'
+            p.write_bytes(out.data)
+            fields = validate(p, self.parsers)['fields']
+            self.assertEqual(fields['Pokerus'], 0x12)
+            self.assertEqual(fields['OriginalTrainerName'], 'A-B-')
+            self.assertEqual(out.resolution['decisions']['identity']['trainer_name'], 'transcoded')
 
     def test_encounter_families(self):
         cases = [

@@ -10,12 +10,13 @@ from .audit import SUITE, report, run_chain, validate
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('command', choices=('intake', 'review', 'gauntlet'))
+parser.add_argument('--mode', choices=('strict', 'compatibility'), default='strict')
 args = parser.parse_args()
 parsers = compile_parsers()
 failed = False
 if args.command == 'gauntlet':
     from .gauntlet import benchmark
-    sys.exit(benchmark(SUITE / 'sources', parsers))
+    sys.exit(benchmark(SUITE / 'sources', parsers, mode=args.mode))
 if args.command == 'intake':
     files = sorted((SUITE / 'sources').glob('*.pk1'))
     if len(files) != 6:

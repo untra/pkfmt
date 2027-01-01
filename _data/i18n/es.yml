@@ -223,7 +223,7 @@ pages:
       Tras exportar, usa `archive` para guardar el informe y ambos resúmenes. Usa `recover` con el archivo exportado sin modificar para restaurar el nivel, los movimientos y los demás datos originales.
   formats:
     title: Estructuras de datos
-    intro: Formatos oficiales `.pkx` (`pk1`–`pk5`) junto con formatos propios versionados
+    intro: Formatos oficiales `.pkx` (`pk1`-`pk5`) junto con formatos propios versionados
       de ROM hacks (como máximo un formato activo por ROM hack). Selecciona un formato
       para consultar sus desplazamientos, segmentos de bits, historial de versiones
       y correspondencias entre formatos.
@@ -235,7 +235,7 @@ pages:
 
 
       Documentación técnica compartida y definiciones validadas con esquemas JSON
-      para los formatos oficiales `.pkx` (`pk1`–`pk5`), formatos propios de ROM hacks
+      para los formatos oficiales `.pkx` (`pk1`-`pk5`), formatos propios de ROM hacks
       como [Polished Crystal (`newbox`)](formats/newbox/) y [`pokeemerald-expansion`
       (`pk3e`)](formats/pk3e/), esquemas de Pokédex y correspondencias direccionales
       que permiten ajustar y transformar registros Pokémon entre distintos sistemas.
@@ -257,8 +257,8 @@ pages:
     title: Formatos de guardado
     intro: Mapas físicos completos de memoria de guardado, especificaciones Kaitai
       Struct `.ksy`, reglas de validación ejecutables y extracción canónica de solo
-      lectura para los 20 juegos en inglés de las generaciones I–V (solo archivos `.sav` sin procesar).
-official_saves: Familias oficiales de guardado (Gen I–V)
+      lectura para los 20 juegos en inglés de las generaciones I-V (solo archivos `.sav` sin procesar).
+official_saves: Familias oficiales de guardado (Gen I-V)
 custom_saves: Formatos de guardado personalizados
 save_games: Juegos cubiertos y verificación individual
 save_game: Juego

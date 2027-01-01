@@ -164,7 +164,7 @@ fields:
   mode: synthesize
   lossy: false
   notes: Initialize Gen 5 metadata defaults (met date unset) and compute the 16-bit
-    checksum over decoded words 0x08–0x87.
+    checksum over decoded words 0x08-0x87.
 - from:
   - caught_time
   - hyper_training
@@ -179,48 +179,48 @@ defaults:
 - field: sanity
   transform: synthesize-pk5-headers-and-checksum
   notes: Initialize Gen 5 metadata defaults (met date unset) and compute the 16-bit
-    checksum over decoded words 0x08–0x87.
+    checksum over decoded words 0x08-0x87.
 - field: checksum
   transform: synthesize-pk5-headers-and-checksum
   notes: Initialize Gen 5 metadata defaults (met date unset) and compute the 16-bit
-    checksum over decoded words 0x08–0x87.
+    checksum over decoded words 0x08-0x87.
 - field: markings
   transform: synthesize-pk5-headers-and-checksum
   notes: Initialize Gen 5 metadata defaults (met date unset) and compute the 16-bit
-    checksum over decoded words 0x08–0x87.
+    checksum over decoded words 0x08-0x87.
 - field: language
   transform: synthesize-pk5-headers-and-checksum
   notes: Initialize Gen 5 metadata defaults (met date unset) and compute the 16-bit
-    checksum over decoded words 0x08–0x87.
+    checksum over decoded words 0x08-0x87.
 - field: contest_stats
   transform: synthesize-pk5-headers-and-checksum
   notes: Initialize Gen 5 metadata defaults (met date unset) and compute the 16-bit
-    checksum over decoded words 0x08–0x87.
+    checksum over decoded words 0x08-0x87.
 - field: ribbons
   transform: synthesize-pk5-headers-and-checksum
   notes: Initialize Gen 5 metadata defaults (met date unset) and compute the 16-bit
-    checksum over decoded words 0x08–0x87.
+    checksum over decoded words 0x08-0x87.
 - field: ribbons_60
   transform: synthesize-pk5-headers-and-checksum
   notes: Initialize Gen 5 metadata defaults (met date unset) and compute the 16-bit
-    checksum over decoded words 0x08–0x87.
+    checksum over decoded words 0x08-0x87.
 - field: ribbons_and_padding
   transform: synthesize-pk5-headers-and-checksum
   notes: Initialize Gen 5 metadata defaults (met date unset) and compute the 16-bit
-    checksum over decoded words 0x08–0x87.
+    checksum over decoded words 0x08-0x87.
 - field: egg_date
   transform: synthesize-pk5-headers-and-checksum
   notes: Initialize Gen 5 metadata defaults (met date unset) and compute the 16-bit
-    checksum over decoded words 0x08–0x87.
+    checksum over decoded words 0x08-0x87.
 - field: met_date
   transform: synthesize-pk5-headers-and-checksum
   notes: Initialize Gen 5 metadata defaults (met date unset) and compute the 16-bit
-    checksum over decoded words 0x08–0x87.
+    checksum over decoded words 0x08-0x87.
 - field: egg_location
   transform: synthesize-pk5-headers-and-checksum
   notes: Initialize Gen 5 metadata defaults (met date unset) and compute the 16-bit
-    checksum over decoded words 0x08–0x87.
+    checksum over decoded words 0x08-0x87.
 - field: encounter_details
   transform: synthesize-pk5-headers-and-checksum
   notes: Initialize Gen 5 metadata defaults (met date unset) and compute the 16-bit
-    checksum over decoded words 0x08–0x87.
+    checksum over decoded words 0x08-0x87.

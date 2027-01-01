@@ -33,7 +33,12 @@ class PackageTests(unittest.TestCase):
         mappings = load_format_mappings(formats)
         self.assertIn('pk2--pk3', mappings)
         self.assertIn('pk3e--pk3', mappings)
-        self.assertTrue(mappings['pk2--pk3']['defaults'])
+        pk23 = mappings['pk2--pk3']
+        self.assertEqual(pk23['revision'], 4)
+        self.assertEqual(pk23['status'], 'draft')
+        self.assertGreaterEqual(len(pk23['fields']), 17)
+        self.assertTrue(any(len(f['source']) > 1 or len(f['target']) > 1 for f in pk23['fields']))
+        self.assertTrue(pk23['defaults'])
 
         tables = load_table_mappings(formats)
         self.assertIn('example-romhack-moves', tables)
@@ -110,6 +115,30 @@ class PackageTests(unittest.TestCase):
             root = Path(tmp)
             (root / 'bad.yaml').write_text(
                 "id: bad\nfrom: pk3\nto: nonexistent\ndescription: bad\nfields:\n  - {from: a, to: b, transform: identity}\n"
+            )
+            with self.assertRaises(ValueError):
+                load_format_mappings(formats, root=root)
+
+    def test_mapping_multifield_validation(self):
+        formats = load_format_packages()
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'bad-drop.yaml').write_text(
+                "id: bad-drop\nfrom: pk2\nto: pk3\ndescription: bad\nfields:\n  - {from: a, to: b, transform: t, mode: drop}\n"
+            )
+            with self.assertRaises(ValueError):
+                load_format_mappings(formats, root=root)
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'bad-synth.yaml').write_text(
+                "id: bad-synth\nfrom: pk2\nto: pk3\ndescription: bad\nfields:\n  - {from: a, to: b, transform: t, mode: synthesize}\n"
+            )
+            with self.assertRaises(ValueError):
+                load_format_mappings(formats, root=root)
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'bad-cat.yaml').write_text(
+                "id: bad-cat\nfrom: pk2\nto: pk3\ndescription: bad\nfields:\n  - {from: a, to: b, transform: t, mode: catalog}\n"
             )
             with self.assertRaises(ValueError):
                 load_format_mappings(formats, root=root)

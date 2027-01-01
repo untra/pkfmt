@@ -25,13 +25,13 @@ def diagnostic(error):
     return type(error).__name__
 
 
-def benchmark(directory, parsers):
+def benchmark(directory, parsers, *, mode='strict'):
     paths = sorted(p for p in directory.iterdir() if p.suffix.lower() == '.pk1'
                    and p.is_file() and not p.name.startswith('.'))
     if len(paths) != len(LABELS):
         print('Expected six PK1 inputs')
         return 2
-    passed, failed, changes, methods = Counter(), Counter(), Counter(), Counter()
+    passed, failed, changes, methods, families = Counter(), Counter(), Counter(), Counter(), Counter()
     retained, totals = Counter(), Counter()
     deviations = []
     for label, path in zip(LABELS, paths, strict=True):
@@ -52,6 +52,8 @@ def benchmark(directory, parsers):
                 target.extend(2*dv + 1 for dv in fields['IVs'])
             if fmt == 'pk3':
                 methods[step['resolution']['method']] += 1
+                if 'encounter_family' in step['resolution']:
+                    families[step['resolution']['encounter_family']] += 1
                 deviations.extend(abs(a-b) for a, b in zip(target, fields['IVs'], strict=True))
             passed[fmt] += 1
             trace.append(fmt.upper() + ' PASS')
@@ -59,7 +61,7 @@ def benchmark(directory, parsers):
             totals[fmt] += original_count
 
         try:
-            run_chain(path.read_bytes(), {}, parsers, on_pass=on_pass)
+            run_chain(path.read_bytes(), {}, parsers, on_pass=on_pass, mode=mode)
         except Exception as error:
             fmt = ROUTE[len(trace)]
             failed[fmt] += 1
@@ -76,5 +78,7 @@ def benchmark(directory, parsers):
     print('Changes', dict(changes))
     if deviations:
         print('Methods', dict(methods))
+        if families:
+            print('Families', dict(families))
         print(f'IVs exact={deviations.count(0)}/{len(deviations)} mean deviation={sum(deviations)/len(deviations):.2f} max={max(deviations)}')
     return int(bool(failed))

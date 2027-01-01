@@ -7,7 +7,7 @@ from functools import cache
 from math import isqrt
 from pathlib import Path
 
-from tools.saves.checksums import encode_text, decode_text
+from tools.saves.checksums import encode_text, decode_text, transcode_gen2_to_gen3
 from tools.packages import load_format_mappings, load_format_packages
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -105,14 +105,51 @@ class ResolutionError(ValueError):
     pass
 
 
-def resolve_pk3_encounter(data, timeout=RESOLVER_TIMEOUT):
+@cache
+def pk2_item_rules():
+    path = ROOT / 'registry' / 'profiles' / 'pk2-crystal.json'
+    return json.loads(path.read_text())['translations']['pk3-emerald']['rules']['items']
+
+
+@cache
+def pk3_to_pk4_items():
+    pk3 = catalog('pk3', 'items')
+    pk4_by_key = {
+        v['canonical_key']: int(k)
+        for k, v in catalog('pk4', 'items').items()
+        if v.get('holdable', True) and v.get('present', True)
+    }
+    return {
+        int(k): pk4_by_key[v['canonical_key']]
+        for k, v in pk3.items()
+        if v.get('canonical_key') in pk4_by_key
+    }
+
+
+def translate_pk2_item(item_id):
+    if item_id == 0:
+        return 0, dict(source_item=0, target_item=0, action='preserved')
+    rule = pk2_item_rules().get(str(item_id))
+    if not rule:
+        return 0, dict(source_item=item_id, target_item=0, action='drop', reason='Unknown Gen 2 item ID')
+    action = rule['action']
+    if action in ('map', 'replace'):
+        target = int(rule['key'])
+        out = dict(source_item=item_id, target_item=target, action=action)
+        if 'reason' in rule:
+            out['reason'] = rule['reason']
+        return target, out
+    return 0, dict(source_item=item_id, target_item=0, action=action, reason=rule.get('reason'))
+
+
+def resolve_pk3_encounter(data, timeout=RESOLVER_TIMEOUT, mode='strict'):
     if len(data) != 73:
         raise ResolutionError('UNSUPPORTED_ENCOUNTER')
     with TemporaryDirectory() as tmp:
         path = Path(tmp) / 'source.pk2'
         path.write_bytes(data)
         try:
-            raw = subprocess.check_output(['dotnet', CHECKER, 'resolve-pk3', path],
+            raw = subprocess.check_output(['dotnet', CHECKER, 'resolve-pk3', path, '--mode', mode],
                                           stderr=subprocess.PIPE, timeout=timeout)
         except subprocess.TimeoutExpired as error:
             raise ResolutionError('RESOLVER_TIMEOUT') from error
@@ -122,7 +159,14 @@ def resolve_pk3_encounter(data, timeout=RESOLVER_TIMEOUT):
     return result['recipe'], result['resolution']
 
 
-def bridge(data, recipe):
+def _compatible_pokerus(byte):
+    strain, days = byte >> 4, byte & 0xF
+    if strain == 0:
+        return days == 0
+    return days <= (strain & 3) + 1
+
+
+def bridge(data, recipe, *, mode='strict'):
     if len(data) != 73:
         raise ValueError('Bridge currently requires international names')
     src = data[3:51]
@@ -130,19 +174,45 @@ def bridge(data, recipe):
     pid, sid = recipe['pid'], recipe['sid']
     out = bytearray(80)
     struct.pack_into('<IHH', out, 0, pid, int.from_bytes(src[6:8], 'big'), sid)
-    out[8:18] = text_field(decode_text(data[62:], 'gen2_en'), 10, 'gen3_en')
+    if 'nickname' in recipe:
+        nick = recipe['nickname']
+    else:
+        nick, _ = transcode_gen2_to_gen3(decode_text(data[62:], 'gen2_en'), 10, compatibility=(mode == 'compatibility'))
+    if 'trainer_name' in recipe:
+        ot_name = recipe['trainer_name']
+    else:
+        ot_name, _ = transcode_gen2_to_gen3(decode_text(data[51:62], 'gen2_en'), 7, compatibility=(mode == 'compatibility'))
+    out[8:18] = text_field(nick, 10, 'gen3_en')
     out[18:20] = bytes((2, 2))
-    out[20:27] = text_field(decode_text(data[51:62], 'gen2_en'), 7, 'gen3_en')
-    moves = recipe.get('moves', list(src[2:6]))
-    ups = [v >> 6 if m == old else 0 for v, m, old in zip(src[23:27], moves, src[2:6], strict=True)]
+    out[20:27] = text_field(ot_name, 7, 'gen3_en')
+    src_moves = list(src[2:6])
+    src_ups = [v >> 6 for v in src[23:27]]
+    moves = list(recipe.get('moves', src_moves))
+    used = set()
+    ups = []
+    for m in moves:
+        slot = next((i for i, old in enumerate(src_moves) if old == m and m != 0 and i not in used), None)
+        if slot is not None:
+            used.add(slot)
+            ups.append(src_ups[slot])
+        else:
+            ups.append(0)
     packed = sum(v << (2*i) for i, v in enumerate(ups))
-    struct.pack_into('<HHIBB', out, 32, species, recipe.get('item3', 0),
+    if 'item3' in recipe:
+        held_item = recipe['item3']
+    elif mode == 'compatibility':
+        held_item, _ = translate_pk2_item(src[1])
+    else:
+        held_item = 0
+    struct.pack_into('<HHIBB', out, 32, species, held_item,
                      int.from_bytes(src[8:11], 'big'), packed, src[27])
     out[44:56] = move_data('pk3', moves, ups)
+    if mode == 'compatibility' and _compatible_pokerus(src[28]):
+        out[68] = src[28]
     out[69] = recipe['location']
-    if not (1 <= recipe['level'] <= 100 and 1 <= recipe['game'] <= 15 and 1 <= recipe.get('ball', 4) <= 15):
+    if not (0 <= recipe['level'] <= 100 and 1 <= recipe['game'] <= 15 and 1 <= recipe.get('ball', 4) <= 15):
         raise ValueError('Invalid encounter origin')
-    origin = recipe['level'] | recipe['game'] << 7 | recipe.get('ball', 4) << 11
+    origin = recipe['level'] | (recipe['game'] << 7) | (recipe.get('ball', 4) << 11) | ((recipe.get('ot_gender', 0) & 1) << 15)
     dvs = [n for b in src[21:23] for n in (b >> 4, b & 15)]
     hp = sum((v & 1) << (3-i) for i, v in enumerate(dvs))
     ivs = recipe.get('ivs', [2*n+1 for n in [hp, *dvs, dvs[-1]]])
@@ -151,7 +221,8 @@ def bridge(data, recipe):
     abilities = catalog('pk3', 'personal')[f'{species}:0']['abilities']
     slot = pid & 1 if len({a["id"] for a in abilities}) > 1 else 0
     word = sum(v << (5*i) for i, v in enumerate(ivs)) | slot << 31
-    struct.pack_into('<HI', out, 70, origin, word)
+    ribbons = (1 << 24 if recipe.get('national_ribbon') else 0) | (1 << 31 if recipe.get('fateful') else 0)
+    struct.pack_into('<HII', out, 70, origin, word, ribbons)
     return out
 
 
@@ -168,7 +239,7 @@ def pal_park(data, recipe):
     gender = 2 if ratio == 255 else int(ratio == 254 or (pid & 255) < ratio)
     out = bytearray(136)
     out[:4] = data[:4]
-    item4 = recipe['item4'] if item else 0
+    item4 = (recipe['item4'] if 'item4' in recipe else pk3_to_pk4_items().get(item, 0)) if item else 0
     struct.pack_into('<HH', out, 8, species, item4)
     out[12:16] = data[4:8]
     struct.pack_into('<I4B', out, 16, exp, 70, ability, data[27], data[18])
@@ -218,7 +289,7 @@ def poke_transfer(data, recipe):
 
 
 STEPS = {('pk1', 'pk2'): ('time-capsule', time_capsule),
-         ('pk2', 'pk3'): ('unofficial-bridge', bridge),
+         ('pk2', 'pk3'): ('pk2-pk3-bridge', bridge),
          ('pk3', 'pk4'): ('pal-park', pal_park),
          ('pk4', 'pk5'): ('poke-transfer', poke_transfer)}
 
@@ -228,7 +299,7 @@ def mappings():
     return load_format_mappings(load_format_packages())
 
 
-def convert_record(data, source_format, target_format, context):
+def convert_record(data, source_format, target_format, context, *, mode='strict'):
     if (source_format, target_format) not in STEPS:
         raise ValueError(f'Unsupported transfer {source_format} to {target_format}')
     if len(data) not in SIZES[source_format]:
@@ -245,10 +316,15 @@ def convert_record(data, source_format, target_format, context):
     resolution = None
     if writer is bridge:
         if not context:
-            context, resolution = resolve_pk3_encounter(data)
+            context, resolution = resolve_pk3_encounter(data, mode=mode)
         elif not REQUIRED_ORIGIN.issubset(context):
             raise ValueError('Incomplete Gen III encounter recipe')
-    output = writer(data, context)
+        if resolution is not None and mode == 'compatibility':
+            _, item_decision = translate_pk2_item(data[4])
+            resolution.setdefault('decisions', {})['held_item'] = item_decision
+        output = writer(data, context, mode=mode)
+    else:
+        output = writer(data, context)
     if target_format != 'pk2':
         struct.pack_into('<H', output, 28 if target_format == 'pk3' else 6, checksum(output))
     return ConversionResult(bytes(output), mapping['id'], mapping['revision'], mechanism, resolution)
