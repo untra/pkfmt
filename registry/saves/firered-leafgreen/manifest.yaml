@@ -1,0 +1,172 @@
+$schema: ../../../schemas/save-manifest-v1.json
+schema_version: 1
+id: firered-leafgreen
+name: Generation 3 Save (FireRed / LeafGreen)
+official: true
+pokemon_format: pk3
+generation: 3
+console: gba
+storage_medium: flash_128k
+extensions: [.sav]
+version: "1"
+revision: 1
+status: draft
+evidence: https://github.com/pret/pokefirered/blob/master/include/save.h
+
+games:
+  - id: firered
+    name: Pokémon FireRed (English)
+    region: en
+    status: synthetic
+    version_markers:
+      game_family: firered-leafgreen
+      sector_signature: 0x08012025
+      security_key_offset: 0x0F20
+    evidence: https://github.com/pret/pokefirered/blob/master/include/save.h
+    verified_by: synthetic-regression-v1
+  - id: leafgreen
+    name: Pokémon LeafGreen (English)
+    region: en
+    status: synthetic
+    version_markers:
+      game_family: firered-leafgreen
+      sector_signature: 0x08012025
+      security_key_offset: 0x0F20
+    evidence: https://github.com/pret/pokefirered/blob/master/include/save.h
+    verified_by: synthetic-regression-v1
+
+layouts:
+  en:
+    size: 131072
+    byte_order: little
+    ksy:
+      main: sav_gen3_frlg.ksy
+      imports:
+        - ../../formats/pk3/pk3.ksy
+    slot_selection:
+      mode: dual_14_sector
+      slots:
+        - id: slot_a
+          label: Save Slot A (Sectors 0–13)
+          offset: 0x00000
+          sector_count: 14
+          sector_size: 4096
+          signature: 0x08012025
+          section_lengths: [3884, 3968, 3968, 3968, 3848, 3968, 3968, 3968, 3968, 3968, 3968, 3968, 3968, 2000]
+        - id: slot_b
+          label: Save Slot B (Sectors 14–27)
+          offset: 0x0E000
+          sector_count: 14
+          sector_size: 4096
+          signature: 0x08012025
+          section_lengths: [3884, 3968, 3968, 3968, 3848, 3968, 3968, 3968, 3968, 3968, 3968, 3968, 3968, 2000]
+    memory_map:
+      - id: save_slot_a
+        offset: 0x00000
+        size: 0x0E000
+        kind: main
+        sector_count: 14
+        checksum_id: sector_checksums
+        label: Save Slot A (14 × 4 KiB Sectors)
+      - id: save_slot_b
+        offset: 0x0E000
+        size: 0x0E000
+        kind: backup
+        sector_count: 14
+        checksum_id: sector_checksums
+        label: Save Slot B (14 × 4 KiB Sectors)
+      - id: hall_of_fame
+        offset: 0x1C000
+        size: 0x02000
+        kind: hall_of_fame
+        sector_count: 2
+        label: Hall of Fame (2 Sectors)
+      - id: mystery_gift
+        offset: 0x1E000
+        size: 0x01000
+        kind: extra
+        sector_count: 1
+        label: Mystery Gift / Wonder Card Sector
+      - id: trainer_tower
+        offset: 0x1F000
+        size: 0x01000
+        kind: extra
+        sector_count: 1
+        label: Trainer Tower Sector
+    checksums:
+      - id: sector_checksums
+        algorithm: gen3_sector_sum16
+        notes: "Each 4 KiB sector stores a 16-bit folded 32-bit word sum at +0x0FF6 over its logical section length."
+    validation:
+      - id: file_size
+        kind: file_size
+        severity: error
+        description: "Raw GBA 128 KiB Flash dump must be exactly 131,072 bytes."
+        params:
+          expected: 131072
+      - id: active_slot_integrity
+        kind: slot_integrity
+        severity: error
+        description: "At least one 14-sector save slot must contain all section IDs 0..13 with valid signatures (0x08012025) and valid sector checksums."
+        params:
+          mode: dual_14_sector
+      - id: party_count_range
+        kind: range
+        severity: error
+        description: "Active party count at Section 1 + 0x0034 must be between 0 and 6."
+        params:
+          section_id: 1
+          offset: 0x0034
+          width: 4
+          endian: little
+          min: 0
+          max: 6
+    fields: fields.yaml
+    canonical:
+      charset: gen3_en
+      trainer:
+        section_id: 0
+        name_offset: 0x0000
+        name_length: 8
+        gender_offset: 0x0008
+        tid_offset: 0x000A
+        sid_offset: 0x000C
+        tid_endian: little
+        play_time_offset: 0x000E
+        play_time_format: gen3
+        pokedex_owned_offset: 0x0028
+        pokedex_seen_offset: 0x005C
+        pokedex_bytes: 52
+        money_section_id: 1
+        coins_offset: 0x294
+        money_offset: 0x0290
+        money_format: u32le_xor_key
+        security_key_offset: 0x0F20
+      badges:
+        section_id: 2
+        offset: 0x0FE4
+        bit_offset: 0
+        names: [boulder, cascade, thunder, rainbow, soul, marsh, volcano, earth]
+      story_flags:
+        - id: security_key
+          label: "FRLG security key (Section 0 + 0x0F20)"
+          section_id: 0
+          offset: 0x0F20
+          width: 4
+      party:
+        section_id: 1
+        count_offset: 0x0034
+        records_offset: 0x0038
+        format: gen3_party
+        max_slots: 6
+        entry_size: 100
+      pc_boxes:
+        format: gen3_pc_buffer
+        start_section_id: 5
+        end_section_id: 13
+        box_count: 14
+        slots_per_box: 30
+        entry_size: 80
+        box_names_offset: 0x8344
+    notes:
+      en: "English Pokémon FireRed and LeafGreen use the 128 KiB dual 14-sector Flash container with FRLG-specific offsets: Section 0 security key at +0x0F20, Section 1 party at +0x0034, money at +0x0290, and Kanto badges."

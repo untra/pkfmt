@@ -1,0 +1,65 @@
+$schema: ../../../schemas/format-manifest-v1.json
+schema_version: 1
+id: pkpc
+name: PKPC link capture
+extensions: [.pkpc]
+official: false
+category: capture
+generation: 2
+console: gbc
+version: "2"
+revision: 1
+status: draft
+codec: pkpc-v2
+evidence: https://github.com/Rangi42/polishedcrystal/blob/v3.3.0/engine/link/link.asm#L437-L469
+
+sizes:
+  record: 94
+
+ksy:
+  main: pkpc.ksy
+
+layout:
+  encrypted: false
+  shuffled: false
+  byte_order: little
+  offset_basis: decoded
+  notes:
+    en: "One completed trade. Header and CRC are little endian. Party bytes retain Game Boy byte order. Validate CRC-32 over bytes 0 through 89. Choose the dex separately."
+    es: "Un intercambio completado. Cabecera y CRC en little endian. El equipo conserva el orden de Game Boy. Verificar CRC-32 de los bytes 0 a 89. Elegir la Pokédex por separado."
+
+processors:
+  - id: checksum
+    type: ieee_crc32
+    range: [0x00, 0x5A]
+    field: crc32
+    validate: true
+    notes: "IEEE 802.3 CRC-32 over bytes 0x00..0x59 stored little-endian at 0x5A..0x5D."
+
+table_references: []
+
+validation:
+  - expr: "_io.size == 94"
+    description: "PKPC v2 capture record is always 94 bytes."
+  - expr: "magic == 'PKPC'"
+    description: "4-byte ASCII magic header."
+  - expr: "crc32 == computed_crc32"
+    description: "Trailing IEEE CRC-32 must match bytes 0..89."
+
+regions:
+  - id: header
+    offset: 0
+    size: 20
+    label: Capture header
+  - id: party_data
+    offset: 20
+    size: 48
+    label: "Party member (Game Boy byte order)"
+  - id: names
+    offset: 68
+    size: 22
+    label: "OT name & Nickname"
+  - id: checksum
+    offset: 90
+    size: 4
+    label: CRC-32 checksum

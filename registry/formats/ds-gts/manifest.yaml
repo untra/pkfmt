@@ -1,0 +1,70 @@
+$schema: ../../../schemas/format-manifest-v1.json
+schema_version: 1
+id: ds-gts
+name: DS Wi-Fi GTS Trade Specification (Gen 4 & Gen 5)
+extensions: [.gts, .pkm]
+official: true
+category: trade
+generation: 4
+console: ds
+encompasses: [pk4, pk5]
+version: "1"
+revision: 1
+status: draft
+codec: ds-gts-v1
+evidence: https://projectpokemon.org/home/docs/gen-4/gts-protocol-r89/
+
+sizes:
+  gen4: 292
+  gen5: 296
+
+ksy:
+  main: ds_gts.ksy
+  imports:
+    - ../pk4/pk4.ksy
+    - ../pk5/pk5.ksy
+  variants:
+    gen4: gts_gen4_record
+    gen5: gts_gen5_record
+
+layout:
+  encrypted: true
+  shuffled: true
+  byte_order: little
+  offset_basis: decoded
+  notes:
+    en: "Official Nintendo DS Wi-Fi Global Trade Station (GTS) transfer envelope (post.asp / search.asp / result.asp). Wraps a single encrypted party Pokémon (236-byte pk4 in Gen 4, or 220-byte pk5 in Gen 5—each encompassing its 136-byte box mon) followed by GTS trade metadata (56 bytes in Gen 4 = 292 B total; 76 bytes in Gen 5 = 296 B total) containing offered/requested species, gender, level bounds, UTC timestamps, and trainer Geonet country/region."
+    es: "Envoltorio oficial de transferencia de la GTS Wi-Fi de Nintendo DS (4.ª y 5.ª generación). Envuelve un Pokémon de equipo cifrado (pk4 de 236 bytes o pk5 de 220 bytes) seguido de los metadatos de intercambio GTS (56 bytes en 4.ª gen. = 292 B; 76 bytes en 5.ª gen. = 296 B)."
+
+processors:
+  - id: wfc_transport
+    type: wfc_gts_obfuscation
+    notes: "Decode Nintendo WFC HTTP base64/obfuscated GTS payload stream."
+  - id: decrypt_pokemon
+    type: gen4_prng_shuffle
+    depends_on: [checksum, pid]
+    notes: "Decrypt and unshuffle the inner 236-byte pk4 (or 220-byte pk5) party record."
+  - id: checksum
+    type: sum16_mod_65536
+    validate: true
+    notes: "Verify the inner pk4/pk5 16-bit block checksum."
+
+table_references:
+  - field: metadata.species
+    table: species
+  - field: metadata.requested_species
+    table: species
+
+validation:
+  - expr: "_io.size == 292 or _io.size == 296"
+    description: "Gen 4 GTS envelope is 292 bytes (236 B PK4 + 56 B metadata); Gen 5 GTS envelope is 296 bytes (220 B PK5 + 76 B metadata)."
+
+regions:
+  - id: pokemon
+    offset: 0
+    size: 236
+    label: "Inner Party Pokémon (pk4 236 B / pk5 220 B)"
+  - id: gts_metadata
+    offset: 236
+    size: 56
+    label: "GTS Trade Metadata"

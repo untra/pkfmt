@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/transfer-mechanism-v1.json",
+  "schema_version": 1,
+  "mechanism_id": "pk2-pk3-bridge",
+  "category": "unofficial",
+  "medium": "software",
+  "name": {
+    "en": "PK2 → PK3 Legality-Aware Bridge",
+    "es": "Puente PK2 → PK3 consciente de legalidad"
+  },
+  "short_label": {
+    "en": "PK2→PK3 Bridge",
+    "es": "Puente PK2→PK3"
+  },
+  "summary": {
+    "en": "Deterministic, legality-aware offline software converter from Generation 2 (.pk2) to Generation 3 (.pk3) with strict baseline and compatibility modes.",
+    "es": "Conversor de software sin conexión, determinista y consciente de legalidad de 2.ª generación (.pk2) a 3.ª generación (.pk3) con modos estricto y de compatibilidad."
+  },
+  "description": [
+    "Because Generation 2 and Generation 3 have no official migration path, PK2 → PK3 Bridge reconstructs a legal Generation 3 (.pk3) record from a Generation 2 (.pk2) record using PKHeX.Core encounter validation and the pk2--pk3 format mapping (revision 4) paired with the pk2-crystal → pk3-emerald profile-v3 catalog route.",
+    "Supported encounter families in strict mode cover ordinary GBA static (Method 1) and wild (Method H) encounters across FireRed, LeafGreen, Emerald, Ruby, and Sapphire. Compatibility mode expands discovery to GBA breeding eggs (EncounterEgg3), GBA gift eggs, GBA fateful static encounters (Navel Rock, Birth Island, Faraway Island), GBA roaming encounters, and GameCube Colosseum/XD static, purified Shadow (National Ribbon), and Poké Spot encounters (CXD RNG).",
+    "Identity preservation guarantees: species (with evolutionary eligibility checks), Trainer ID, experience and current level, gender, shininess, supported Unown form (A-Z), and compatible Pokérus are preserved. In compatibility mode, unnicknamed Pokémon preserve semantic unnicknamed status via Gen 3 default species names, custom names and OT names use generation-aware Gen 2 → Gen 3 transcoding, incompatible movesets are resolved with minimum changes while preserving PP Ups for kept moves, held items translate through the pk2-crystal → pk3-emerald catalog, and individual move, item, and identity decisions are recorded."
+  ],
+  "requirements": [
+    "Valid decoded international Generation 2 single-entry Pokémon record (.pk2, 73 bytes)",
+    "PKHeX.Core legality resolver (tools/legality) and the pk2--pk3 format mapping + pk2-crystal → pk3-emerald catalog route"
+  ],
+  "limitations": [
+    "Unofficial offline reconstruction; passing Generation 3 legality checks does not establish official provenance across the Gen 2 → Gen 3 gap.",
+    "Lossy conversion: Gen 2 Stat Experience resets to zero EVs, 4-bit DVs are approximated as encounter-constrained 5-bit IVs, Gen 2-only items/moves/characters may be replaced or dropped in compatibility mode, and Gen 3-only metadata (nature, ability slot, Secret ID, origin game, ball, markings, contest stats, ribbons) is synthesized.",
+    "Currently targets English international non-egg Gen 1/2 records; Japanese 63-byte records and Gen 2 eggs are outside current scope."
+  ],
+  "evidence": "registry/format-mappings/pk2--pk3.yaml",
+  "revision": 1,
+  "status": "draft",
+  "routes": [
+    {
+      "source_format": "pk2",
+      "target_format": "pk3",
+      "lossy": true,
+      "format_mapping": "pk2--pk3",
+      "note": "Reconstructs a legal Gen 3 (.pk3) encounter from a Gen 2 (.pk2) record; supports strict baseline mode and compatibility mode with documented move, item, encounter, and text decisions."
+    }
+  ],
+  "license": "MIT",
+  "scope": "route-specific",
+  "links": [
+    {
+      "label": "Format Mapping · pk2--pk3",
+      "url": "https://github.com/samuelvolin/pkfmt/blob/master/registry/format-mappings/pk2--pk3.yaml"
+    },
+    {
+      "label": "PKHeX.Core",
+      "url": "https://github.com/kwsch/PKHeX"
+    }
+  ]
+}

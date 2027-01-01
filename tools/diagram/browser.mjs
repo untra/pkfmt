@@ -16,7 +16,7 @@ try {
     let loads = 0;
     await page.route(root+'**',route => {
       const path = new URL(route.request().url()).pathname.slice(new URL(root).pathname.length);
-      if (path === 'data/ksy/pk1.ksy') loads++;
+      if (path === 'registry/formats/pk1/pk1.ksy') loads++;
       return route.fulfill({path:resolve(process.env.PKFMT_SITE || '_site',path,!path || path.endsWith('/')?'index.html':'')});
     });
     for (const path of ['', 'formats/', 'romhacks/', 'databases/', 'compare/']) {

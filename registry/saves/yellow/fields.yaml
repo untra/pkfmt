@@ -1,0 +1,30 @@
+player.money:
+  ref: trainer.money_offset
+  ksy_path: sram_bank1_yellow.money.bytes
+player.trainer_id:
+  ref: trainer.tid_offset
+  ksy_path: sram_bank1_yellow.player_id
+player.name:
+  ref: trainer.name_offset
+  ksy_path: sram_bank1_yellow.player_name.raw
+player.play_time:
+  ref: trainer.play_time_offset
+  ksy_path: sram_bank1_yellow.play_time
+progress.badges:
+  ref: badges
+pokedex.seen:
+  ref: trainer.pokedex_seen_offset
+pokedex.owned:
+  ref: trainer.pokedex_owned_offset
+party.pokemon:
+  ref: party
+storage.pokemon:
+  ref: pc_boxes
+player.coins:
+  ksy_path: sram_bank1_yellow.casino_coins
+  offset: 0x2850
+  codec: bcd2
+inventory.items:
+  ksy_path: sram_bank1_yellow.bag_items
+  offset: 0x25c9
+  codec: item_list20

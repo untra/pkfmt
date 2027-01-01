@@ -1,0 +1,2 @@
+field: player.name
+transform: transcode_text

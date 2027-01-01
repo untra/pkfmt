@@ -6925,5 +6925,922 @@
       }
     }
   },
-  "translations": {}
+  "translations": {
+    "pk3-emerald": {
+      "target_sha256": "617b8363c5ca0ef7797ef46cd07a14d9f6611206e0f0c54aaa5a7a3910d07e96",
+      "identity": true,
+      "rules": {
+        "items": {
+          "1": {
+            "action": "map",
+            "key": "1"
+          },
+          "2": {
+            "action": "map",
+            "key": "2"
+          },
+          "3": {
+            "action": "map",
+            "key": "179"
+          },
+          "4": {
+            "action": "map",
+            "key": "3"
+          },
+          "5": {
+            "action": "map",
+            "key": "4"
+          },
+          "7": {
+            "action": "refuse",
+            "reason": "Non-holdable Key Item or HM cannot be transferred as a held item"
+          },
+          "8": {
+            "action": "map",
+            "key": "94"
+          },
+          "9": {
+            "action": "map",
+            "key": "14"
+          },
+          "10": {
+            "action": "map",
+            "key": "15"
+          },
+          "11": {
+            "action": "map",
+            "key": "16"
+          },
+          "12": {
+            "action": "map",
+            "key": "17"
+          },
+          "13": {
+            "action": "map",
+            "key": "18"
+          },
+          "14": {
+            "action": "map",
+            "key": "19"
+          },
+          "15": {
+            "action": "map",
+            "key": "20"
+          },
+          "16": {
+            "action": "map",
+            "key": "21"
+          },
+          "17": {
+            "action": "map",
+            "key": "22"
+          },
+          "18": {
+            "action": "map",
+            "key": "13"
+          },
+          "19": {
+            "action": "map",
+            "key": "85"
+          },
+          "20": {
+            "action": "map",
+            "key": "86"
+          },
+          "21": {
+            "action": "map",
+            "key": "37"
+          },
+          "22": {
+            "action": "map",
+            "key": "95"
+          },
+          "23": {
+            "action": "map",
+            "key": "96"
+          },
+          "24": {
+            "action": "map",
+            "key": "97"
+          },
+          "26": {
+            "action": "map",
+            "key": "63"
+          },
+          "27": {
+            "action": "map",
+            "key": "64"
+          },
+          "28": {
+            "action": "map",
+            "key": "65"
+          },
+          "29": {
+            "action": "map",
+            "key": "66"
+          },
+          "30": {
+            "action": "map",
+            "key": "222"
+          },
+          "31": {
+            "action": "map",
+            "key": "67"
+          },
+          "32": {
+            "action": "map",
+            "key": "68"
+          },
+          "33": {
+            "action": "map",
+            "key": "78"
+          },
+          "34": {
+            "action": "map",
+            "key": "98"
+          },
+          "35": {
+            "action": "map",
+            "key": "223"
+          },
+          "36": {
+            "action": "map",
+            "key": "110"
+          },
+          "37": {
+            "action": "map",
+            "key": "80"
+          },
+          "38": {
+            "action": "map",
+            "key": "23"
+          },
+          "39": {
+            "action": "map",
+            "key": "24"
+          },
+          "40": {
+            "action": "map",
+            "key": "25"
+          },
+          "41": {
+            "action": "map",
+            "key": "73"
+          },
+          "42": {
+            "action": "map",
+            "key": "83"
+          },
+          "43": {
+            "action": "map",
+            "key": "84"
+          },
+          "44": {
+            "action": "map",
+            "key": "74"
+          },
+          "46": {
+            "action": "map",
+            "key": "26"
+          },
+          "47": {
+            "action": "map",
+            "key": "27"
+          },
+          "48": {
+            "action": "map",
+            "key": "28"
+          },
+          "49": {
+            "action": "map",
+            "key": "75"
+          },
+          "51": {
+            "action": "map",
+            "key": "76"
+          },
+          "52": {
+            "action": "map",
+            "key": "77"
+          },
+          "53": {
+            "action": "map",
+            "key": "79"
+          },
+          "54": {
+            "action": "refuse",
+            "reason": "Non-holdable Key Item or HM cannot be transferred as a held item"
+          },
+          "55": {
+            "action": "refuse",
+            "reason": "Non-holdable Key Item or HM cannot be transferred as a held item"
+          },
+          "57": {
+            "action": "map",
+            "key": "182"
+          },
+          "58": {
+            "action": "refuse",
+            "reason": "Non-holdable Key Item or HM cannot be transferred as a held item"
+          },
+          "59": {
+            "action": "refuse",
+            "reason": "Non-holdable Key Item or HM cannot be transferred as a held item"
+          },
+          "60": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "61": {
+            "action": "refuse",
+            "reason": "Non-holdable Key Item or HM cannot be transferred as a held item"
+          },
+          "62": {
+            "action": "map",
+            "key": "69"
+          },
+          "63": {
+            "action": "map",
+            "key": "34"
+          },
+          "64": {
+            "action": "map",
+            "key": "35"
+          },
+          "65": {
+            "action": "map",
+            "key": "36"
+          },
+          "66": {
+            "action": "refuse",
+            "reason": "Non-holdable Key Item or HM cannot be transferred as a held item"
+          },
+          "67": {
+            "action": "refuse",
+            "reason": "Non-holdable Key Item or HM cannot be transferred as a held item"
+          },
+          "68": {
+            "action": "refuse",
+            "reason": "Non-holdable Key Item or HM cannot be transferred as a held item"
+          },
+          "69": {
+            "action": "refuse",
+            "reason": "Non-holdable Key Item or HM cannot be transferred as a held item"
+          },
+          "70": {
+            "action": "refuse",
+            "reason": "Non-holdable Key Item or HM cannot be transferred as a held item"
+          },
+          "71": {
+            "action": "refuse",
+            "reason": "Non-holdable Key Item or HM cannot be transferred as a held item"
+          },
+          "72": {
+            "action": "map",
+            "key": "29"
+          },
+          "73": {
+            "action": "map",
+            "key": "183"
+          },
+          "74": {
+            "action": "replace",
+            "key": "135",
+            "reason": "Gen 2 PSNCureBerry replaced by Gen 3 Pecha Berry"
+          },
+          "75": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "76": {
+            "action": "map",
+            "key": "203"
+          },
+          "77": {
+            "action": "map",
+            "key": "210"
+          },
+          "78": {
+            "action": "replace",
+            "key": "133",
+            "reason": "Gen 2 PRZCureBerry replaced by Gen 3 Cheri Berry"
+          },
+          "79": {
+            "action": "replace",
+            "key": "137",
+            "reason": "Gen 2 Burnt Berry replaced by Gen 3 Aspear Berry"
+          },
+          "80": {
+            "action": "replace",
+            "key": "136",
+            "reason": "Gen 2 Ice Berry replaced by Gen 3 Rawst Berry"
+          },
+          "81": {
+            "action": "map",
+            "key": "211"
+          },
+          "82": {
+            "action": "map",
+            "key": "187"
+          },
+          "83": {
+            "action": "replace",
+            "key": "140",
+            "reason": "Gen 2 Bitter Berry replaced by Gen 3 Persim Berry"
+          },
+          "84": {
+            "action": "replace",
+            "key": "134",
+            "reason": "Gen 2 Mint Berry replaced by Gen 3 Chesto Berry"
+          },
+          "85": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "86": {
+            "action": "map",
+            "key": "103"
+          },
+          "87": {
+            "action": "map",
+            "key": "104"
+          },
+          "88": {
+            "action": "map",
+            "key": "188"
+          },
+          "89": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "91": {
+            "action": "map",
+            "key": "189"
+          },
+          "92": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "93": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "94": {
+            "action": "map",
+            "key": "190"
+          },
+          "95": {
+            "action": "map",
+            "key": "209"
+          },
+          "96": {
+            "action": "map",
+            "key": "214"
+          },
+          "97": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "98": {
+            "action": "map",
+            "key": "207"
+          },
+          "99": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "101": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "102": {
+            "action": "map",
+            "key": "206"
+          },
+          "103": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "104": {
+            "action": "replace",
+            "key": "217",
+            "reason": "Gen 2 Pink Bow replaced by Gen 3 Silk Scarf"
+          },
+          "105": {
+            "action": "map",
+            "key": "225"
+          },
+          "106": {
+            "action": "map",
+            "key": "194"
+          },
+          "107": {
+            "action": "map",
+            "key": "212"
+          },
+          "108": {
+            "action": "map",
+            "key": "208"
+          },
+          "109": {
+            "action": "replace",
+            "key": "141",
+            "reason": "Gen 2 MiracleBerry replaced by Gen 3 Lum Berry"
+          },
+          "110": {
+            "action": "map",
+            "key": "106"
+          },
+          "111": {
+            "action": "map",
+            "key": "107"
+          },
+          "112": {
+            "action": "map",
+            "key": "195"
+          },
+          "113": {
+            "action": "map",
+            "key": "213"
+          },
+          "114": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "115": {
+            "action": "refuse",
+            "reason": "Non-holdable Key Item or HM cannot be transferred as a held item"
+          },
+          "116": {
+            "action": "refuse",
+            "reason": "Non-holdable Key Item or HM cannot be transferred as a held item"
+          },
+          "117": {
+            "action": "map",
+            "key": "205"
+          },
+          "118": {
+            "action": "map",
+            "key": "224"
+          },
+          "119": {
+            "action": "map",
+            "key": "196"
+          },
+          "121": {
+            "action": "map",
+            "key": "30"
+          },
+          "122": {
+            "action": "map",
+            "key": "31"
+          },
+          "123": {
+            "action": "map",
+            "key": "32"
+          },
+          "124": {
+            "action": "map",
+            "key": "33"
+          },
+          "125": {
+            "action": "map",
+            "key": "204"
+          },
+          "126": {
+            "action": "map",
+            "key": "197"
+          },
+          "127": {
+            "action": "refuse",
+            "reason": "Non-holdable Key Item or HM cannot be transferred as a held item"
+          },
+          "128": {
+            "action": "refuse",
+            "reason": "Non-holdable Key Item or HM cannot be transferred as a held item"
+          },
+          "129": {
+            "action": "refuse",
+            "reason": "Non-holdable Key Item or HM cannot be transferred as a held item"
+          },
+          "130": {
+            "action": "refuse",
+            "reason": "Non-holdable Key Item or HM cannot be transferred as a held item"
+          },
+          "131": {
+            "action": "map",
+            "key": "108"
+          },
+          "132": {
+            "action": "map",
+            "key": "109"
+          },
+          "133": {
+            "action": "refuse",
+            "reason": "Non-holdable Key Item or HM cannot be transferred as a held item"
+          },
+          "134": {
+            "action": "refuse",
+            "reason": "Non-holdable Key Item or HM cannot be transferred as a held item"
+          },
+          "138": {
+            "action": "map",
+            "key": "215"
+          },
+          "139": {
+            "action": "map",
+            "key": "44"
+          },
+          "140": {
+            "action": "map",
+            "key": "198"
+          },
+          "143": {
+            "action": "map",
+            "key": "199"
+          },
+          "144": {
+            "action": "map",
+            "key": "216"
+          },
+          "146": {
+            "action": "map",
+            "key": "200"
+          },
+          "150": {
+            "action": "replace",
+            "key": "138",
+            "reason": "Gen 2 MysteryBerry replaced by Gen 3 Leppa Berry"
+          },
+          "151": {
+            "action": "map",
+            "key": "201"
+          },
+          "152": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "156": {
+            "action": "map",
+            "key": "45"
+          },
+          "157": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "158": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "159": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "160": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "161": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "163": {
+            "action": "map",
+            "key": "202"
+          },
+          "164": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "165": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "166": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "167": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "168": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "169": {
+            "action": "map",
+            "key": "93"
+          },
+          "170": {
+            "action": "replace",
+            "key": "217",
+            "reason": "Gen 2 Polkadot Bow replaced by Gen 3 Silk Scarf"
+          },
+          "172": {
+            "action": "map",
+            "key": "218"
+          },
+          "173": {
+            "action": "replace",
+            "key": "139",
+            "reason": "Gen 2 Berry replaced by Gen 3 Oran Berry"
+          },
+          "174": {
+            "action": "replace",
+            "key": "142",
+            "reason": "Gen 2 Gold Berry replaced by Gen 3 Sitrus Berry"
+          },
+          "175": {
+            "action": "refuse",
+            "reason": "Non-holdable Key Item or HM cannot be transferred as a held item"
+          },
+          "177": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "178": {
+            "action": "refuse",
+            "reason": "Non-holdable Key Item or HM cannot be transferred as a held item"
+          },
+          "180": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "181": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "182": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "183": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "184": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "185": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "186": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "187": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "188": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "189": {
+            "action": "drop",
+            "reason": "Gen 2-only item has no direct Gen 3 equivalent"
+          },
+          "191": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "192": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "193": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "194": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "196": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "197": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "198": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "199": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "200": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "201": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "202": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "203": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "204": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "205": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "206": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "207": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "208": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "209": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "210": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "211": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "212": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "213": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "214": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "215": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "216": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "217": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "218": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "219": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "221": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "222": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "223": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "224": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "225": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "226": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "227": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "228": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "229": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "230": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "231": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "232": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "233": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "234": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "235": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "236": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "237": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "238": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "239": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "240": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "241": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "242": {
+            "action": "drop",
+            "reason": "Gen 2 TM move assignments differ from Gen 3"
+          },
+          "243": {
+            "action": "refuse",
+            "reason": "Non-holdable Key Item or HM cannot be transferred as a held item"
+          },
+          "244": {
+            "action": "refuse",
+            "reason": "Non-holdable Key Item or HM cannot be transferred as a held item"
+          },
+          "245": {
+            "action": "refuse",
+            "reason": "Non-holdable Key Item or HM cannot be transferred as a held item"
+          },
+          "246": {
+            "action": "refuse",
+            "reason": "Non-holdable Key Item or HM cannot be transferred as a held item"
+          },
+          "247": {
+            "action": "refuse",
+            "reason": "Non-holdable Key Item or HM cannot be transferred as a held item"
+          },
+          "248": {
+            "action": "refuse",
+            "reason": "Non-holdable Key Item or HM cannot be transferred as a held item"
+          },
+          "249": {
+            "action": "refuse",
+            "reason": "Non-holdable Key Item or HM cannot be transferred as a held item"
+          }
+        }
+      },
+      "policy": {
+        "catalog_scope": "emerald-shared-gen3-identifiers",
+        "encounter_validation": "pkhex-core-game-specific",
+        "modes": [
+          "strict",
+          "compatibility"
+        ]
+      }
+    }
+  }
 }

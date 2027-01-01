@@ -1,0 +1,39 @@
+{
+  "type": "object",
+  "minProperties": 1,
+  "additionalProperties": {
+    "type": "object",
+    "properties": {
+      "ref": {
+        "type": "string",
+        "minLength": 1
+      },
+      "offset": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "codec": {
+        "enum": [
+          "u8",
+          "u16le",
+          "u16be",
+          "u24be",
+          "u32le",
+          "bit",
+          "bcd2",
+          "item_list20"
+        ]
+      },
+      "bit": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 7
+      },
+      "ksy_path": {
+        "type": "string"
+      }
+    },
+    "required": [],
+    "additionalProperties": false
+  }
+}

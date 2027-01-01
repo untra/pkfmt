@@ -13,3 +13,8 @@ registry/kaitai/
 
 node_modules/
 assets/ksy-diagram.js*
+
+tools/legality/bin/
+tools/legality/obj/
+fixtures/transfers/**/sources/*.pk1
+fixtures/transfers/**/reports/

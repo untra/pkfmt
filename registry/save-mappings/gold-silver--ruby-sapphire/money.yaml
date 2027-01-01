@@ -1,0 +1,2 @@
+field: player.money
+transform: preserve_numeric_value

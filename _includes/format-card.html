@@ -1,10 +1,11 @@
 {% assign format = d.layouts[include.id] %}
-{% assign cartridge = site.data.cartridges[include.id] %}
+{% assign cartridge = site.data.cartridges[include.id] | default: format.console %}
+{% assign format_name = t.formats[include.id].name | default: format.name %}
 <a class="card{% if format.category == 'custom' or format.category == 'capture' %} card-custom{% endif %} framed no-hd neutral" href="{{site.baseurl}}/formats/{{include.id}}/">
   <span class="card-top">
     <span class="card-id">{{include.id}}{% unless include.compact %} · v{{format.format_version}}{% endunless %}</span>
     {% if cartridge %}<span class="cartridge cartridge-{{cartridge}}" aria-hidden="true"><span>{{ cartridge | upcase }}</span></span>{% endif %}
   </span>
-  <strong class="card-title">{{t.formats[include.id].name}}</strong>
+  <strong class="card-title">{{format_name | escape}}</strong>
   <span class="card-bytes">{{format.stored}} / {{format.party}} B{% unless include.compact %} · {{format.extensions | join: ", "}}{% endunless %}</span>
 </a>

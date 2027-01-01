@@ -1,0 +1,5 @@
+schema_version: 1
+id: player.trainer_id
+type: integer
+policy: explicit
+path: trainer.trainer_id

@@ -1,0 +1,136 @@
+$schema: ../../schemas/format-mapping-v2.json
+schema_version: 2
+id: newbox--pk2
+from: newbox
+to: pk2
+from_version: '1'
+to_version: '1'
+revision: 1
+status: draft
+evidence: https://github.com/Rangi42/polishedcrystal/blob/master/docs/newbox_format.md
+description:
+  en: Partial structural and encoding conversion from Polished Crystal 49-byte newbox
+    pokedb record (v1) to vanilla Gen 2 Crystal (.pk2 v1) for Gen 1–2 compatible Pokémon.
+  es: Conversión estructural parcial del registro newbox pokedb de 49 bytes (v1) de
+    Polished Crystal a Pokémon Cristal de 2.ª generación (.pk2 v1) para especies compatibles
+    de 1.ª–2.ª gen.
+fields:
+- from:
+  - species
+  - form
+  to: species
+  transform: unpack-9bit-species-gen1-2-only
+  mode: catalog
+  lossy: true
+  notes: Reassemble 9-bit species and 5-bit form; only Gen 1–2 base species (1–251)
+    transfer to Crystal (Unown letter is re-encoded via DVs). Extended 9-bit species
+    (256+) and regional forms refuse.
+  catalog: species_forms
+- from: held_item
+  to: held_item
+  transform: catalog-gen2-item-id
+  mode: catalog
+  lossy: true
+  notes: Translate held item to vanilla Crystal item ID; Polished Crystal-only items
+    drop or refuse.
+  catalog: items
+- from: moves
+  to: moves
+  transform: catalog-gen2-move-ids
+  mode: catalog
+  lossy: true
+  notes: Translate moves 1–251 directly; Gen 3–9 moves drop, replace, or refuse per
+    policy.
+  catalog: moves
+- from:
+  - ot_id
+  - experience
+  to:
+  - trainer_id
+  - experience
+  transform: copy-big-endian-identity-and-exp
+  mode: direct
+  lossy: false
+  notes: Copy 16-bit big-endian OT ID and 24-bit big-endian experience directly.
+- from: evs
+  to: stat_experience
+  transform: scale-6-evs-to-5-stat-exp
+  mode: convert
+  lossy: true
+  notes: Convert 6 modern 1-byte EVs into 5 Gen 2 16-bit Stat Experience words (merging
+    SpA/SpD into Special, scaled up to 65535).
+- from:
+  - dvs
+  - shiny
+  - gender
+  to: dvs
+  transform: collapse-3byte-dvs-to-2byte-gen2-dvs
+  mode: convert
+  lossy: true
+  notes: Pack 3-byte 6-stat DVs into 2-byte Gen 2 DVs (Atk/Def/Spe/Spc; HP derived
+    from LSBs; SpA/SpD merged). Because Crystal derives shiny status and gender from
+    DVs, preserving shiny/gender may alter DVs.
+- from: pp_ups
+  to: packed_pp
+  transform: pack-pp-ups-and-derive-max-pp
+  mode: convert
+  lossy: false
+  notes: Write 2-bit PP Ups into bits 6–7 of each packed_pp byte and set bits 0–5
+    to each destination move's max PP.
+- from:
+  - friendship
+  - pokerus
+  to:
+  - friendship
+  - pok_rus
+  transform: copy-bytes
+  mode: direct
+  lossy: false
+  notes: Copy friendship and Pokérus bytes directly.
+- from:
+  - caught_time
+  - caught_level
+  - caught_ot_gender
+  - caught_location
+  to: encounter
+  transform: pack-crystal-2byte-encounter
+  mode: catalog
+  lossy: true
+  notes: Pack caught time (2b), caught level (6b), OT gender (1b), and mapped Crystal
+    landmark (7b) into the 2-byte Crystal encounter field; Polished Crystal-only landmarks
+    fallback to 0.
+  catalog: locations
+- from: level
+  to:
+  - level
+  - status_and_padding
+  - hp
+  - stats
+  transform: copy-level-recompute-pk2-party-stats
+  mode: derive
+  lossy: true
+  notes: Copy level directly and recompute Gen 2 party stats/HP for 48-byte party
+    .pk2, or omit party tail for 32-byte stored .pk2.
+- from:
+  - nickname
+  - trainer_name
+  to: []
+  transform: move-names-to-pk2-list-wrapper
+  mode: drop
+  lossy: true
+  notes: Core 32/48-byte .pk2 omits names; strip newbox checksum MSBs, restore 8-bit
+    GSC characters (0xFA/0xFB/0xFC), and write them into the outer .pk2 list wrapper
+    (11 B OT + 11 B nickname).
+- from:
+  - ability_slot
+  - nature
+  - egg
+  - caught_ball
+  - hyper_training
+  - extra
+  to: []
+  transform: drop-non-gen2-mechanics
+  mode: drop
+  lossy: true
+  notes: Drop abilities, natures, caught Poké Ball, Hyper Training, and unused bytes
+    absent from vanilla Crystal (eggs use species 0xFD in the outer list header).

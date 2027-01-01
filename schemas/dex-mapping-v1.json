@@ -1,0 +1,186 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "pkfmt Dex Mapping v1",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "$schema": {
+          "type": "string",
+          "minLength": 1
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]*$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "official": {
+          "type": "boolean"
+        },
+        "compatible_formats": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]*$"
+          }
+        },
+        "mapping": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "local": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "national": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "form": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "required": [
+              "local",
+              "national"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "extra": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "local": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "required": [
+              "local"
+            ],
+            "additionalProperties": true
+          }
+        },
+        "fallback": {
+          "enum": [
+            "identity",
+            "error",
+            "zero"
+          ]
+        },
+        "tables": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9._-]*$"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "compatible_formats",
+        "mapping"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "$schema": {
+          "type": "string",
+          "minLength": 1
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]*$"
+        },
+        "type": {
+          "const": "index_map"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "official": {
+          "type": "boolean"
+        },
+        "base_format": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]*$"
+        },
+        "compatible_formats": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]*$"
+          }
+        },
+        "map": {
+          "type": "object",
+          "propertyNames": {
+            "pattern": "^[0-9]+$"
+          },
+          "additionalProperties": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          }
+        },
+        "fallback": {
+          "enum": [
+            "identity",
+            "error",
+            "zero"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "type",
+        "map"
+      ],
+      "anyOf": [
+        {
+          "required": [
+            "base_format"
+          ]
+        },
+        {
+          "required": [
+            "compatible_formats"
+          ]
+        }
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

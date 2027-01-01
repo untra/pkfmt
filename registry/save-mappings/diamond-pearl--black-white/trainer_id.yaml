@@ -1,0 +1,2 @@
+field: player.trainer_id
+transform: identity

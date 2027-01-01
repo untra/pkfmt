@@ -20,7 +20,12 @@ jobs:
           ruby-version: '3.3'
           bundler-cache: true
       - run: pip install -r requirements.txt
-      - run: python -m tools.build
+      - run: |
+          python -m tools.build
+          sha256sum downloads/pkfmt.zip > "$RUNNER_TEMP/pkfmt.sha256"
+          python -m tools.build
+          sha256sum --check "$RUNNER_TEMP/pkfmt.sha256"
+          python examples/read-save-fields.py downloads/pkfmt.zip
       - run: python -m unittest tools.test_johto_legends
       - uses: actions/setup-node@v4
         with:
@@ -29,11 +34,15 @@ jobs:
       - run: npm ci --ignore-scripts
       - run: npm run build && npm test
       - run: pip install kaitaistruct==0.11
-      - run: python -m unittest tools.test_kaitai
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - run: dotnet build tools/legality
+      - run: python -m unittest tools.test_kaitai tools.test_saves tools.test_save_fields tools.test_transfers
       - run: bundle exec jekyll build
         env:
           JEKYLL_ENV: production
-      - run: python -m unittest tools.test_profiles && python -m tools.check && node --check assets/site.js
+      - run: python -m unittest tools.test_packages tools.test_profiles && python -m tools.check && node --check assets/site.js
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site

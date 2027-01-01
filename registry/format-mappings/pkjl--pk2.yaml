@@ -1,0 +1,139 @@
+$schema: ../../schemas/format-mapping-v2.json
+schema_version: 2
+id: pkjl--pk2
+from: pkjl
+to: pk2
+from_version: '1'
+to_version: '1'
+revision: 1
+status: draft
+evidence: https://github.com/aforward9600/JohtoLegends/blob/2eaecf670af24ccf1deca7f8ecfc39cca86257ec/engine/link/link.asm
+description:
+  en: Original trade slot to PK2 with exact form preservation.
+  es: Intercambio Original a PK2 conservando la forma.
+fields:
+- from:
+  - species
+  - form
+  - list_species
+  - dvs
+  to:
+  - species
+  - dvs
+  transform: exact-form
+  mode: catalog
+  lossy: true
+  notes: Use the link index and preserve form, including DV-derived Unown. Refuse
+    eggs and unsupported forms.
+  catalog: species_forms
+- from: moves
+  to: moves
+  transform: link-moves
+  mode: catalog
+  lossy: true
+  notes: Translate each nonzero link index in order. Refuse missing moves.
+  catalog: moves
+- from: held_item
+  to: held_item
+  transform: item
+  mode: catalog
+  lossy: true
+  notes: Map verified held items only. Zero means empty.
+  catalog: items
+- from:
+  - species_ref
+  - move_refs
+  - reserved
+  - unused
+  to: []
+  transform: sender-local
+  mode: drop
+  lossy: true
+  notes: Discard temporary IDs and padding.
+- from:
+  - packed_pp
+  - moves
+  to: packed_pp
+  transform: clamp-pp
+  mode: convert
+  lossy: true
+  notes: Keep PP Ups and clamp current PP to destination maximum.
+- from:
+  - friendship
+  - pokerus
+  to:
+  - friendship
+  - pok_rus
+  transform: copy
+  mode: direct
+  lossy: false
+  notes: Copy in order.
+- from:
+  - experience
+  - level
+  to:
+  - experience
+  - level
+  transform: growth
+  mode: convert
+  lossy: true
+  notes: Preserve experience only for compatible growth curves. Otherwise refuse.
+- from:
+  - status
+  - hp
+  - max_hp
+  - stats
+  to:
+  - status_and_padding
+  - hp
+  - stats
+  transform: party
+  mode: derive
+  lossy: false
+  notes: Recalculate party stats and clamp HP.
+- from:
+  - trainer_name
+  - nickname
+  to: []
+  transform: names
+  mode: drop
+  lossy: true
+  notes: Use the PK2 list wrapper for names omitted from the core.
+- from:
+  - caught_level
+  - location
+  - time
+  - ot_gender
+  to: encounter
+  transform: encounter
+  mode: convert
+  lossy: true
+  notes: Preserve OT gender. Use unknown location when unmapped. Refuse levels exceeding
+    field width.
+- from: ot_id
+  to: trainer_id
+  transform: trainer
+  mode: direct
+  lossy: false
+  notes: Copy OT ID.
+- from: caught_ability
+  to: []
+  transform: no-ability
+  mode: drop
+  lossy: true
+  notes: Crystal lacks abilities.
+- from: evs
+  to: stat_experience
+  transform: stat-exp
+  mode: convert
+  lossy: true
+  notes: Average Special EVs rounding down, then multiply each EV by 257.
+- from:
+  - dvs
+  - gender
+  - shiny
+  to: dvs
+  transform: dv-check
+  mode: convert
+  lossy: true
+  notes: Keep DVs. Refuse inconsistent shiny status or gender.

@@ -1,0 +1,6 @@
+fields:
+- money.yaml
+revision: 1
+schema_version: 1
+source: gold-silver
+target: custom-save

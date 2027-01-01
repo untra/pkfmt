@@ -1,0 +1,5 @@
+schema_version: 1
+id: storage.pokemon
+type: list
+policy: record
+path: pc_boxes

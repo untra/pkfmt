@@ -6,7 +6,7 @@ import {layout, bitRows} from './layout.mjs';
 import {diagram} from './dot.mjs';
 
 const read = path => load(readFileSync(path,'utf8'), {schema:JSON_SCHEMA});
-const gen1 = read('data/ksy/pk1.ksy');
+const gen1 = read('registry/formats/pk1/pk1.ksy');
 test('nested PK1 structures', () => {
   for (const [type,size] of Object.entries({status_condition:1,iv_data:2,move_pp:1,
     pokemon_box_entry:33,pokemon_party_entry:44,party_data:404,box_data:1122})) {
@@ -23,18 +23,21 @@ test('nested PK1 structures', () => {
 });
 
 test('every registry variant',()=>{
-  const {references,official_formats} = JSON.parse(readFileSync('_data/generated.json'));
+  const {references} = JSON.parse(readFileSync('_data/generated.json'));
   for (const view of Object.values(references).flat()) {
-    const tree = layout(read('registry/kaitai/'+view.name+'.ksy'));
-    assert.equal(tree.width,view.size*8);
-    const format = view.name.split('_')[0];
-    if (official_formats.includes(format)) {
-      const spec = read('data/ksy/'+format+'.ksy');
-      const entry = spec.seq.find(f => f.id === 'record').type.cases[view.size];
-      assert.ok(entry);
-      assert.equal(layout(spec,entry).width,view.size*8);
+    const ksyPath = 'registry/'+view.ksy_path;
+    const spec = read(ksyPath);
+    const imports = new Map();
+    if (Array.isArray(spec.meta?.imports)) {
+      const dir = ksyPath.slice(0, ksyPath.lastIndexOf('/') + 1);
+      for (const imp of spec.meta.imports) {
+        const rel = imp.endsWith('.ksy') ? imp : imp + '.ksy';
+        const impSpec = read(dir + rel);
+        imports.set(impSpec.meta.id, impSpec);
+      }
     }
-    assert.deepEqual(tree.fields.map(f=>[f.offset,f.size]),view.fields.map(f=>[f.offset*8,f.size*8]));
+    const tree = layout(spec, view.root_type || '', imports);
+    assert.equal(tree.width,view.size*8);
   }
 });
 

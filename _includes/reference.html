@@ -8,24 +8,15 @@
 {% endif %}
 {% for v in views %}
 {% assign prefix = '' %}{% unless forloop.first %}{% assign prefix = v.variant | append: '-' %}{% endunless %}
-{% capture download %}{{site.baseurl}}/registry/kaitai/{{v.name}}{% endcapture %}
+{% capture bin_download %}{{site.baseurl}}/registry/kaitai/{{v.name}}.bin{% endcapture %}
+{% assign ksy_path = '/registry/' | append: v.ksy_path %}
 <section class="reference" id="{{v.name}}">
   <div class="ref-head">
     <strong>{{t[v.variant] | default: v.variant}} · {{v.size}} B</strong>
-    <a download href="{{download}}.ksy">Kaitai .ksy</a>
-    <a download href="{{download}}.bin">{{t.sample}} .bin</a>
+    <a download href="{{site.baseurl}}{{ksy_path}}">Kaitai .ksy</a>
+    <a download href="{{bin_download}}">{{t.sample}} .bin</a>
   </div>
-  {% assign ksy_path = '/registry/kaitai/' | append: v.name | append: '.ksy' %}
-  {% include ksy-diagram.html src=ksy_path %}
-  {% if f.category == 'official' %}
-    {% assign official_path = '/data/ksy/' | append: page.format | append: '.ksy' %}
-    {% case v.variant %}
-      {% when 'party' %}{% assign root_type = 'pokemon_party_entry' %}
-      {% when 'stored' %}{% assign root_type = 'pokemon_box_entry' %}
-      {% else %}{% assign root_type = v.variant | append: '_entry' %}
-    {% endcase %}
-    {% include ksy-diagram.html src=official_path root_type=root_type title=t.ksy.detailed %}
-  {% endif %}
+  {% include ksy-diagram.html src=ksy_path root_type=v.root_type %}
   <div class="region-bar">
     {% for r in v.regions %}<a style="flex-grow:{{r.size}}" href="#{{prefix}}b{{r.offset}}">{% if lang != site.default_lang %}<span lang="{{site.default_lang}}">{{ r.label | escape }}</span>{% else %}{{ r.label | escape }}{% endif %} <small>{{r.size}} B</small></a>{% endfor %}
   </div>
@@ -34,7 +25,7 @@
       <span></span>{% assign columns = '0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F' | split: ',' %}{% for col in columns %}<span>{{col}}</span>{% endfor %}
       {% for line in v.lines %}
         <span>{{line.first.offset}}</span>
-        {% for c in line %}<a class="tone-{{c.tone}}" data-key="{{c.key}}" href="#{{prefix}}field-{{c.key}}" title="{{c.offset}} · {{c.key}}" aria-label="{{c.offset}} {{c.key}} {{c.hex}}">{{c.hex}}</a>{% endfor %}
+        {% for c in line %}<a class="tone-{{c.tone}}" data-key="{{c.key}}" href="#{{prefix}}field-{{c.key}}" title="{{c.offset}} · {{c.label}}" aria-label="{{c.offset}} {{c.label}} {{c.hex}}">{{c.hex}}</a>{% endfor %}
       {% endfor %}
     </div>
   </div>
@@ -45,22 +36,22 @@
     <thead><tr><th>HEX</th>{% for i in (0..7) reversed %}<th>{{i}}</th>{% endfor %}</tr></thead>
     <tbody>{% for c in v.packed %}<tr>
       <th><a href="#{{prefix}}field-{{c.key}}" data-key="{{c.key}}">{{c.offset}}</a></th>
-      {% for bit in c.bits %}<td>{% if bit != '' %}<a data-key="{{bit.key}}" href="#{{prefix}}segment-{{bit.key}}">{{bit.key}}<sub>{{bit.position}}</sub></a>{% else %}—{% endif %}</td>{% endfor %}
+      {% for bit in c.bits %}<td>{% if bit != '' %}<a data-key="{{bit.key}}" href="#{{prefix}}segment-{{bit.key}}">{{bit.label}}<sub>{{bit.position}}</sub></a>{% else %}—{% endif %}</td>{% endfor %}
     </tr>{% endfor %}</tbody>
   </table></div>
   {% for seg in v.segments %}
-  <div class="formula" id="{{prefix}}segment-{{seg.id}}" data-key="{{seg.id}}" data-offsets="{{seg.offsets | join: ','}}">
-    <a href="#{{prefix}}segment-{{seg.id}}">{{seg.id}}</a> = <code>{{seg.expression | escape}}</code> · {{t.result}} <strong>{{seg.value}}</strong>
+  <div class="formula" id="{{prefix}}segment-{{seg.html_id}}" data-key="{{seg.html_id}}" data-offsets="{{seg.offsets | join: ','}}">
+    <a href="#{{prefix}}segment-{{seg.html_id}}">{{seg.id}}</a> = <code>{{seg.expression | escape}}</code> · {{t.result}} <strong>{{seg.value}}</strong>
   </div>
   {% endfor %}
   {% endif %}
   <div class="table-wrap"><table>
     <thead><tr><th>HEX</th><th>DEC</th><th>{{t.bytes}}</th><th>{{t.datatype}}</th><th>{{t.field}}</th></tr></thead>
     <tbody>{% for field in v.fields %}
-    <tr id="{{prefix}}field-{{field.id}}" data-key="{{field.id}}">
+    <tr id="{{prefix}}field-{{field.html_id}}" data-key="{{field.html_id}}">
       <td id="{{prefix}}b{{field.offset}}">{{field.hex}}</td><td>{{field.offset}}</td><td>{{field.size}}</td>
       <td>{{field.display}} {{field.encoding | escape}}</td>
-      <td><a href="#{{prefix}}field-{{field.id}}">{{field.id}}</a> {{field.catalog}}<br>{% if lang != site.default_lang %}<span lang="{{site.default_lang}}">{{ field.label | escape }}</span>{% else %}{{ field.label | escape }}{% endif %}</td>
+      <td><a href="#{{prefix}}field-{{field.html_id}}">{{field.id}}</a> {% if field.catalog %}<code>{{field.catalog}}</code>{% endif %}<br>{% if lang != site.default_lang %}<span lang="{{site.default_lang}}">{{ field.label | escape }}</span>{% else %}{{ field.label | escape }}{% endif %}</td>
     </tr>{% endfor %}</tbody>
   </table></div>
 </section>

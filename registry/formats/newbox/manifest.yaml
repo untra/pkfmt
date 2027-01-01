@@ -1,0 +1,68 @@
+$schema: ../../../schemas/format-manifest-v1.json
+schema_version: 1
+id: newbox
+name: Polished Crystal (Newbox)
+extensions: [.newbox]
+official: false
+category: custom
+generation: 2
+console: gbc
+romhack: polished-crystal
+romhack_versions: ["3.1.x", "3.2.x"]
+version: "1"
+revision: 1
+status: draft
+codec: newbox-v1
+evidence: https://github.com/Rangi42/polishedcrystal/blob/master/docs/newbox_format.md
+
+sizes:
+  record: 49
+
+ksy:
+  main: newbox.ksy
+
+layout:
+  encrypted: false
+  shuffled: false
+  byte_order: big
+  offset_basis: decoded
+  notes:
+    en: "Big endian. 49-byte (0x31) newbox pokedb entry (savemon_struct) shared by both standard and faithful Polished Crystal builds. Saved newbox metadata spans SRAM 0x2F20–0x3130 (16 boxes × 33 bytes) referencing 334 indirect pokedb entries across two banks (0x4000–0x5FF7 and 0x6000–0x7FF7). Bytes 0x00–0x15 match party_struct. Species uses 9 bits (byte 0x00 plus bit 5 of byte 0x15). Nickname (0x20–0x29) and OT (0x2A–0x30) store modified 7-bit GSC characters (0xFA=space, 0xFB=terminator, 0xFC=zero) while their MSBs pack the 16-bit checksum (seed 127; 0x30 MSB must be 0)."
+    es: "Orden big endian. Registro newbox pokedb (savemon_struct) de 49 bytes (0x31) compartido por las compilaciones estándar y faithful de Polished Crystal. Los metadatos guardados de newbox ocupan SRAM 0x2F20–0x3130 (16 cajas × 33 bytes) y apuntan a 334 registros pokedb en dos bancos (0x4000–0x5FF7 y 0x6000–0x7FF7). Los bytes 0x00–0x15 coinciden con party_struct. La especie usa 9 bits (byte 0x00 más el bit 5 del byte 0x15). El mote (0x20–0x29) y el EO (0x2A–0x30) almacenan caracteres GSC modificados de 7 bits (0xFA=espacio, 0xFB=terminador, 0xFC=cero) y sus bits más significativos guardan la suma de control de 16 bits (semilla 127; el bit alto de 0x30 debe ser 0)."
+
+processors:
+  - id: checksum
+    type: newbox_msb_checksum
+    range: [0x00, 0x31]
+    validate: true
+    notes: "16-bit weighted checksum (seed 127) packed across MSBs of bytes 0x20..0x2F; byte 0x30 MSB must be 0."
+
+table_references:
+  - field: species
+    table: species
+  - field: held_item
+    table: items
+  - field: moves
+    table: moves
+  - field: caught_location
+    table: locations
+
+validation:
+  - expr: "_io.size == 49"
+    description: "Newbox pokedb record is always 49 bytes."
+  - expr: "checksum == computed_checksum"
+    description: "MSB-packed 16-bit checksum in nickname/OT bytes must match weighted sum."
+
+regions:
+  - id: core
+    offset: 0
+    size: 22
+    label: "Core (matches party_struct)"
+  - id: storage_meta
+    offset: 22
+    size: 10
+    label: "Storage & Encounter"
+  - id: names_and_checksum
+    offset: 32
+    size: 17
+    label: "Names & Checksum"

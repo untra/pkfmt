@@ -1,0 +1,84 @@
+$schema: ../../../schemas/format-manifest-v1.json
+schema_version: 1
+id: pk4
+name: Generation 4 Pokémon (Diamond / Pearl / Platinum / HeartGold / SoulSilver)
+extensions: [.pk4, .pkm, .ek4]
+official: true
+category: official
+generation: 4
+console: ds
+version: "1"
+revision: 3
+status: draft
+codec: pk4-v1
+evidence: https://github.com/kwsch/PKHeX/blob/master/PKHeX.Core/PKM/PK4.cs
+
+sizes:
+  stored: 136
+  party: 236
+
+ksy:
+  main: pk4.ksy
+  variants:
+    party: pokemon_party_entry
+    stored: pokemon_box_entry
+
+layout:
+  encrypted: true
+  shuffled: true
+  byte_order: little
+  offset_basis: decoded
+  notes:
+    en: "Party General + 0x98 · PC 0xF700 · 18 × 30. Little endian. Verify block integrity before reading. Box stride 0x1000. Checksum covers decoded words at 0x08–0x87. Offsets below use the decoded, unshuffled block order."
+    es: "Equipo General + 0x98 · PC 0xF700 · 18 × 30. Orden little endian. Verifica los bloques antes de leer. Distancia entre cajas de 0x1000. La suma cubre las palabras descodificadas en 0x08–0x87. Los desplazamientos corresponden a los bloques descodificados en su orden original."
+
+processors:
+  - id: decrypt_blocks
+    type: gen4_prng_shuffle
+    depends_on: [checksum, pid]
+    range: [0x08, 0x88]
+    notes: "Decrypt bytes 0x08..0x87 with LCRNG seeded by checksum and unshuffle the four 32-byte blocks by ((pid >> 13) & 31) % 24."
+  - id: decrypt_party
+    type: gen4_prng_party
+    depends_on: [pid]
+    range: [0x88, 0xEC]
+    notes: "Decrypt party battle stats (when 236 bytes) with LCRNG seeded by pid."
+  - id: checksum
+    type: sum16_mod_65536
+    range: [0x08, 0x88]
+    field: checksum
+    validate: true
+
+table_references:
+  - field: growth.species
+    table: species
+  - field: growth.held_item
+    table: items
+  - field: growth.ability
+    table: abilities
+  - field: attacks.moves
+    table: moves
+  - field: trainer.ball
+    table: balls
+  - field: trainer.met_location
+    table: locations
+
+validation:
+  - expr: "_io.size == 136 or _io.size == 236"
+    description: "Record must be 136 bytes (stored) or 236 bytes (party)."
+  - expr: "checksum == computed_checksum"
+    description: "Decoded block 16-bit word sum must match header checksum."
+
+regions:
+  - id: header
+    offset: 0
+    size: 8
+    label: Header
+  - id: blocks
+    offset: 8
+    size: 128
+    label: Decoded blocks
+  - id: party
+    offset: 136
+    size: 100
+    label: Party extras

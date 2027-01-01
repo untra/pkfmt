@@ -1,0 +1,31 @@
+$schema: ../../schemas/format-mapping-v2.json
+schema_version: 2
+id: pk3--pk4
+from: pk3
+to: pk4
+from_version: '1'
+to_version: '1'
+revision: 1
+status: draft
+description: pal-park conversion from pk3 to pk4.
+fields:
+- from: pid
+  to: pid
+  transform: identity
+  lossy: false
+- from: growth.species
+  to: growth.species
+  transform: national_species
+  lossy: false
+- from: misc.met_location
+  to: trainer.met_location
+  transform: pal_park_location
+  lossy: true
+- from: nickname
+  to: identity.nickname
+  transform: gen3_to_gen4_text
+  lossy: false
+- from: growth.held_item
+  to: growth.held_item
+  transform: convert_item
+  lossy: false

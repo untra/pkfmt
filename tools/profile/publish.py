@@ -4,11 +4,8 @@ from tools.profile import (
     check_romhack_targets,
     check_route,
     digest,
-    layout,
     read,
     resolve,
-    validate_format_mapping,
-    validate_registry_formats,
     validate_transfer_mechanism,
 )
 
@@ -18,18 +15,18 @@ PC = Path('data/polished-crystal')
 def retail(path):
     m = read(path)
     tables = {}
-    personal = read(path.parent/'personal.json')['entries']
+    personal = read(path.parent / 'personal.json')['entries']
     for kind in KINDS:
         rows = {}
-        for key, data in read(path.parent/(kind.replace('_','-')+'.json'))['entries'].items():
+        for key, data in read(path.parent / (kind.replace('_', '-') + '.json'))['entries'].items():
             row = dict(data, identity=data['canonical_key'])
             if kind == 'species_forms':
                 row.update(id=data['internal_id'], available=data['present'] and data['persistable'],
-                           slots={str(a['slot']):str(a['id']) for a in personal[key]['abilities']})
+                           slots={str(a['slot']): str(a['id']) for a in personal[key]['abilities']})
             if kind == 'items':
                 row['available'] = data['holdable']
             if kind == 'moves':
-                row['available'] = data['id']==0 or data['usable']
+                row['available'] = data['id'] == 0 or data['usable']
             rows[key] = row
         tables[kind] = rows
     return dict(profile_id=m['catalog_id'], kind='official', schema_version=3, revision=m['revision'],
@@ -50,11 +47,11 @@ def polished(m, profiles):
     tables = {}
     for kind, file in m['catalogs'].items():
         rows = {}
-        for key, data in read(PC/file)['entries'].items():
+        for key, data in read(PC / file)['entries'].items():
             row = data.copy()
             if kind == 'species_forms':
                 row.update(id=data['encoded']['species'], form=data['encoded']['form'],
-                           slots={str(a['slot']):a['ability'] for a in data['ability_slots']})
+                           slots={str(a['slot']): a['ability'] for a in data['ability_slots']})
                 if 'official' in data:
                     official = data['official']
                     row['identity'] = f"species:{official['national']}:{official['form']}"
@@ -64,17 +61,17 @@ def polished(m, profiles):
                     row['identity'] = data['official_key']
             rows[key] = row
         tables[kind] = rows
-    tables['balls'] = {k:dict(id=v['id'],name=v['name']) for k,v in tables['items'].items() if v['kind']=='ball'}
+    tables['balls'] = {k: dict(id=v['id'], name=v['name']) for k, v in tables['items'].items() if v['kind'] == 'ball'}
     routes = {}
     for file in m['outputs'].values():
-        d = read(PC/file)
+        d = read(PC / file)
         target = d['vanilla_reference']['catalog_id']
         rules = {}
         slots = {}
         for kind, path in d['mappings'].items():
-            rows = read(PC/path)['entries']
+            rows = read(PC / path)['entries']
             if kind == 'abilities':
-                slots = {k:{s:rule(r) for s,r in values.items()} for k,values in rows.items()}
+                slots = {k: {s: rule(r) for s, r in values.items()} for k, values in rows.items()}
             else:
                 if kind == 'species_forms':
                     for key, entry in tables[kind].items():
@@ -83,25 +80,12 @@ def polished(m, profiles):
                             raise ValueError(f'{key}: form loss is forbidden')
                         if entry['kind'] in ('cosmetic', 'regional', 'custom') and decision['action'] != 'refuse':
                             raise ValueError(f'{key}: unsupported form must be refused')
-                rules[kind] = {k:rule(r) for k,r in rows.items()}
-        routes[target] = dict(target_sha256=digest(profiles[target]['catalogs']),identity=False,
-                              rules=rules,by_species=slots,policy=read(PC/d['policy']))
+                rules[kind] = {k: rule(r) for k, r in rows.items()}
+        routes[target] = dict(target_sha256=digest(profiles[target]['catalogs']), identity=False,
+                              rules=rules, by_species=slots, policy=read(PC / d['policy']))
     return dict(profile_id=m['pack_id'], kind='romhack', romhack=m['source']['hack_id'], format='newbox',
                 schema_version=3, revision=m['pack_revision'], catalogs=tables,
                 provenance=m['source']['provenance']['revision'], translations=routes)
-
-
-def load_format_mappings(layouts):
-    mappings = {}
-    root = Path('registry/format-mappings')
-    if root.is_dir():
-        for path in sorted(root.glob('*.json')):
-            doc = read(path)
-            if path.stem != doc.get('mapping_id'):
-                raise ValueError(f'{path}: filename does not match mapping_id')
-            validate_format_mapping(doc, layouts)
-            mappings[path.stem] = doc
-    return mappings
 
 
 def load_transfer_mechanisms(layouts, format_mappings):
@@ -121,25 +105,25 @@ def load_transfer_mechanisms(layouts, format_mappings):
     return transfers
 
 
-def publish(layouts, packs, write):
-    for doc in layouts.values():
-        layout(doc)
-    validate_registry_formats(layouts)
-    format_mappings = load_format_mappings(layouts)
+def publish(layouts, format_mappings, dex_mappings, table_mappings, packs, write, saves=None, save_views=None):
+    saves = saves or {}
+    save_views = save_views or {}
     transfers = load_transfer_mechanisms(layouts, format_mappings)
     profiles = {}
+
     def add(doc):
         key = doc['profile_id']
         if key in profiles:
             raise ValueError(key)
         profiles[key] = doc
+
     for path in sorted(Path('data/vanilla').glob('pk*/manifest.json')):
         add(retail(path))
     for m in packs.values():
         add(polished(m, profiles))
     for path in sorted(Path('registry/profiles').glob('*.json')):
         add(read(path))
-    resolved = {k:resolve(v, profiles, layouts) for k,v in profiles.items()}
+    resolved = {k: resolve(v, profiles, layouts) for k, v in profiles.items()}
     index = {}
     for key, profile in resolved.items():
         check_romhack_targets(profile, resolved)
@@ -152,21 +136,64 @@ def publish(layouts, packs, write):
                 pair = f'{src_fmt}--{dst_fmt}'
                 if pair not in format_mappings:
                     raise ValueError(f'{key} -> {target}: missing format mapping {pair}')
-        path = Path('registry/generated')/(key+'.json')
+        path = Path('registry/generated') / (key + '.json')
         if 'base' in profile:
             profile['provenance'] += ' | base ' + profile['base']['profile_id'] + '@' + profile['base']['sha256']
             profile.pop('base')
         write(path, profile)
-        entry = dict(path='generated/'+path.name, kind=profile['kind'], format=src_fmt,
+        entry = dict(path='generated/' + path.name, kind=profile['kind'], format=src_fmt,
                      sha256=digest(profile), database_sha256=digest(profile['catalogs']),
                      targets=sorted(profile['translations']))
         if 'romhack' in profile:
             entry['romhack'] = profile['romhack']
         index[key] = entry
+
+    saves_index = {}
+    saves_gen_dir = Path('registry/generated/saves')
+    saves_gen_dir.mkdir(exist_ok=True, parents=True)
+    for fam_id, sdoc in saves.items():
+        bundle_doc = dict(
+            schema_version=1,
+            id=fam_id,
+            name=sdoc['name'],
+            official=sdoc['official'],
+            pokemon_format=sdoc['pokemon_format'],
+            generation=sdoc['generation'],
+            console=sdoc['console'],
+            storage_medium=sdoc['storage_medium'],
+            extensions=sdoc['extensions'],
+            version=sdoc['version'],
+            revision=sdoc['revision'],
+            status=sdoc['status'],
+            evidence=sdoc.get('evidence'),
+            games=sdoc['games'],
+            default_region=sdoc['default_region'],
+            regions_available=sdoc['regions_available'],
+            layouts=sdoc['layouts'],
+            ksy_views=save_views.get(fam_id, {}),
+        )
+        gen_path = saves_gen_dir / f'{fam_id}.json'
+        write(gen_path, bundle_doc)
+        saves_index[fam_id] = dict(
+            manifest=sdoc['manifest_path'],
+            ksy=sdoc['ksy_path'],
+            generated=f'generated/saves/{fam_id}.json',
+            sha256=digest(bundle_doc),
+            official=sdoc['official'],
+            pokemon_format=sdoc['pokemon_format'],
+            generation=sdoc['generation'],
+            size=sdoc['size'],
+            regions=sdoc['regions_available'],
+            games=[g['id'] for g in sdoc['games']],
+        )
+
     write(Path('registry/index.json'), dict(
         profiles=index,
-        formats={k: f'formats/{k}.json' for k in layouts},
-        format_mappings={k: f'format-mappings/{k}.json' for k in format_mappings},
+        formats={k: v['manifest_path'] for k, v in layouts.items()},
+        saves=saves_index,
+        format_mappings={k: v['path'] for k, v in format_mappings.items()},
+        dex={k: v['path'] for k, v in dex_mappings.items()},
+        tables={k: v['path'] for k, v in table_mappings.items()},
         transfers={k: f'transfers/{k}.json' for k in transfers},
     ))
-    return index, format_mappings, transfers
+    return index, transfers

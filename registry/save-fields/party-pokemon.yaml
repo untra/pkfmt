@@ -1,0 +1,5 @@
+schema_version: 1
+id: party.pokemon
+type: list
+policy: record
+path: party

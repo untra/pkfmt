@@ -1,0 +1,22 @@
+player.money:
+  ref: trainer.money_offset
+  ksy_path: sram_bank1_gs.money
+player.trainer_id:
+  ref: trainer.tid_offset
+  ksy_path: sram_bank1_gs.player_id
+player.name:
+  ref: trainer.name_offset
+  ksy_path: sram_bank1_gs.player_name
+player.play_time:
+  ref: trainer.play_time_offset
+  ksy_path: sram_bank1_gs.play_time
+progress.badges:
+  ref: badges
+pokedex.seen:
+  ref: trainer.pokedex_seen_offset
+pokedex.owned:
+  ref: trainer.pokedex_owned_offset
+party.pokemon:
+  ref: party
+storage.pokemon:
+  ref: pc_boxes

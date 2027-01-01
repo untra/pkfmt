@@ -1,0 +1,71 @@
+$schema: ../../../schemas/format-manifest-v1.json
+schema_version: 1
+id: pk2
+name: Generation 2 Pokémon (Gold / Silver / Crystal)
+extensions: [.pk2, .pkm]
+official: true
+category: official
+generation: 2
+console: gbc
+version: "1"
+revision: 3
+status: draft
+codec: pk2-v1
+evidence: https://github.com/pret/pokecrystal/blob/master/macros/ram.asm
+
+sizes:
+  stored: 32
+  party: 48
+  international: 73
+  japanese: 63
+
+ksy:
+  main: pk2.ksy
+  variants:
+    party: pokemon_party_entry
+    stored: pokemon_box_entry
+    international: international_entry
+    japanese: japanese_entry
+
+layout:
+  encrypted: false
+  shuffled: false
+  byte_order: big
+  offset_basis: decoded
+  notes:
+    en: "English SRAM · Party list 0x2865, current box 0x2D10. Big endian. Standalone .pk2 uses a one-entry list with two 11-byte names. Shiny status depends on DVs."
+    es: "SRAM inglesa · Equipo en 0x2865, caja actual en 0x2D10. Orden big endian. El archivo .pk2 contiene una lista de un registro y dos nombres de 11 bytes. Los VD determinan si es variocolor."
+
+processors: []
+
+table_references:
+  - field: species
+    table: species
+  - field: held_item
+    table: items
+  - field: moves
+    table: moves
+
+validation:
+  - expr: "_io.size == 32 or _io.size == 48 or _io.size == 73 or _io.size == 63"
+    description: "Validates stored (32 B), party (48 B), Japanese wrapper (63 B), or international wrapper (73 B) length."
+
+wrappers:
+  international:
+    size: 73
+    party_offset: 3
+    name_length: 11
+  japanese:
+    size: 63
+    party_offset: 3
+    name_length: 6
+
+regions:
+  - id: core
+    offset: 0
+    size: 32
+    label: Core
+  - id: party
+    offset: 32
+    size: 16
+    label: Party extras

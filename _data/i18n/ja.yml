@@ -33,6 +33,7 @@ party: 手持ち
 identity: 共通識別子
 nav:
   formats: 形式
+  saves: セーブデータ
   transfers: 転送手段
   databases: データベース
   compare: 比較
@@ -54,10 +55,18 @@ footer: コミュニティによる非公式資料
 credits: クレジット
 theme_credit: テーマ：css-pokemon-gameboy
 official_formats: 公式の .pkx 形式
+trade_formats: 公式通信交換仕様
 capture_formats: キャプチャコンテナ形式
 custom_formats: ROM ハック独自の形式
 category_official: 公式
+category_trade: 通信交換仕様
 category_capture: キャプチャ
+encompasses: 内包形式
+party_block: 手持ちブロック
+party_with_mail: 手持ち＋メール
+single_slot: 単体スロット
+gen4: 第4世代
+gen5: 第5世代
 category_custom: 独自
 version: バージョン
 romhack: ROM ハック
@@ -73,6 +82,20 @@ lossy_yes: あり
 lossy_no: なし
 dex_schema: 図鑑スキーマ
 format_label: 形式
+encrypted: 暗号化
+shuffled: シャッフル
+processors: プロセッサ
+details: 詳細
+table_references: テーブル参照
+validation_rules: 検証ルール
+compatible_dexes: 対応図鑑マッピング
+mapping_defaults: デフォルト・生成フィールド
+standalone_dexes: 独立図鑑マッピング
+local_id: ローカルID
+national_id: 全国図鑑
+alt_tables: 代替値テーブル
+compatible_formats: 対応形式
+fallback: フォールバック
 how_title: 移動時のデータ変換の仕組み
 pillar_format_title: 1. バイナリ構造
 pillar_format_desc: バイト位置やビット範囲、独自形式を layout-v2 で検証します。
@@ -104,6 +127,10 @@ artifacts: レジストリのファイル
 bytes: バイト数
 reference: 基準となるゲーム
 pages:
+  save-fields:
+    title: セーブ項目
+  save-mappings:
+    title: セーブ変換
   home:
     title: 捕まえたポケモンを、これからも。
     intro: '[移動結果を比較](compare/)して、何が変わるか、何が失われるか、移動できない場合があるかを確認しましょう。移動前に[元のデータを保存](developers/#preservation)してください。
@@ -190,6 +217,20 @@ pages:
     title: 転送手段
     intro: バイナリフォーマット間でポケモンデータを移動するための公式ハードウェア通信および非公式コミュニティツールの一覧です。各ページは `registry/transfers/`
       のスキーマ検証済み JSON から生成されます。
+  saves:
+    title: セーブデータ形式
+    intro: 第1～5世代の英語版全20作品を対象とした物理メモリマップ、Kaitai Struct `.ksy` 仕様、独立実行可能な検証ルール、読み取り専用の正規フィールド抽出仕様（生のカートリッジ `.sav` のみ対応）。
+official_saves: 公式第1～5世代セーブファミリー
+custom_saves: カスタムセーブ形式
+save_games: 対象ゲームと個別検証
+save_game: ゲーム
+save_region: 地域
+save_regions: 地域
+save_verification: 検証
+save_memory_map: 物理セーブメモリマップ
+save_validation_note: 各ルールは `python -m tools.pkfmt save validate <file.sav>` で独立実行できます。生の `.sav` のみ対応（ステートセーブは非対応）。
+save_structures: 構造体とビットフィールド仕様
+save_doc_only_note: バッジやストーリー進行フラグは参照ドキュメント専用であり、世代間変換は行いません。
 formats:
   pk1:
     title: PK1 · 赤 / 青 / ピカチュウ
@@ -243,3 +284,8 @@ medium_labels:
 universal_transfers: 全世代対応セーブ管理・保管ツール（非公式）
 universal_transfers_desc: ほぼすべての世代間でオフライン転送を行えるオープンソースツール（使用前に必ずセーブデータをバックアップしてください）。
 extensions: ファイル拡張子
+
+save_encoding: 表現
+save_compare: 比較
+no_save_mapping: 変換未定義
+synthetic: 合成データ検証

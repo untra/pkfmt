@@ -1,0 +1,67 @@
+$schema: ../../../schemas/format-manifest-v1.json
+schema_version: 1
+id: pkjl
+name: Johto Legends (Original)
+extensions: [.pkjl]
+official: false
+category: custom
+generation: 2
+console: gbc
+romhack: johto-legends
+romhack_versions: ["0.8.9.1-original"]
+version: "1"
+revision: 1
+status: draft
+codec: pkjl-v1
+evidence: https://github.com/aforward9600/JohtoLegends/blob/2eaecf670af24ccf1deca7f8ecfc39cca86257ec/engine/link/link.asm
+
+sizes:
+  record: 81
+
+ksy:
+  main: pkjl.ksy
+
+layout:
+  encrypted: false
+  shuffled: false
+  byte_order: big
+  offset_basis: decoded
+  notes:
+    en: "pkfmt convention for one decoded Original link trade slot. Keep the list marker, 48-byte big-endian party record and two raw names. The five little-endian link indexes override sender-local IDs. Serial framing, checksums and mail belong to the session."
+    es: "Convención de pkfmt para un Pokémon intercambiado en Original. Conserva la marca de lista, los 48 bytes del equipo en big endian y dos nombres. Los cinco índices en little endian prevalecen sobre los ID del emisor. El protocolo, las sumas de control y el correo pertenecen a la sesión."
+
+processors: []
+
+table_references:
+  - field: species
+    table: species
+  - field: held_item
+    table: items
+  - field: moves
+    table: moves
+
+validation:
+  - expr: "_io.size == 81"
+    description: "Decoded Original link trade slot is always 81 bytes."
+
+regions:
+  - id: marker
+    offset: 0
+    size: 1
+    label: Party list
+  - id: core
+    offset: 1
+    size: 32
+    label: Native core
+  - id: party
+    offset: 33
+    size: 16
+    label: Party stats
+  - id: names
+    offset: 49
+    size: 22
+    label: Names
+  - id: indexes
+    offset: 71
+    size: 10
+    label: Link indexes

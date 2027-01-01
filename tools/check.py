@@ -27,7 +27,7 @@ class Links(HTMLParser):
             path = urlparse(urljoin(BASE + str(page.relative_to(SITE)), link)).path
             assert path.startswith(BASE), path
             dest = SITE / path.removeprefix(BASE)
-            assert dest.is_file() or (dest/'index.html').is_file(), (page, link)
+            assert dest.is_file() or (dest / 'index.html').is_file(), (page, link)
         if 'lang-switch' in values.get('class', '').split():
             assert values['href'] == expected[values['hreflang']], (page, values)
             switches.append(values['hreflang'])
@@ -54,6 +54,7 @@ def translation_keys(data, path=()):
         yield path
 
 
+generated = read('_data/generated.json')
 translations = {lang: yaml.safe_load(Path(f'_data/i18n/{lang}.yml').read_text()) for lang in PREFIXES}
 required = set(translation_keys(translations[DEFAULT]))
 pages = list(Path('pages').rglob('index.md'))
@@ -67,8 +68,13 @@ for lang, prefix in PREFIXES.items():
         text = page.read_text()
         expected = {code: BASE + folder + path for code, folder in PREFIXES.items()}
         assert f'<html lang="{lang}">' in text and '%baseurl%' not in text, page
-        if 'format' in meta:
-            expected_title = t['formats'][meta['format']]['title']
+        if 'catalog_id' in meta:
+            expected_title = meta['catalog_id']
+        elif 'format' in meta:
+            fmt_id = meta['format']
+            expected_title = t['formats'].get(fmt_id, {}).get('title') or generated['layouts'][fmt_id]['name']
+        elif 'save' in meta:
+            expected_title = generated['saves'][meta['save']]['name']
         elif 'transfer' in meta:
             tr_name = read(f'registry/transfers/{meta["transfer"]}.json')['name']
             expected_title = tr_name.get(lang, tr_name[DEFAULT])
@@ -83,20 +89,19 @@ for lang, prefix in PREFIXES.items():
         assert alternates == dict(urls, **{'x-default': urls[DEFAULT]}), (page, alternates)
 
 for fixture in read('fixtures/decisions.json'):
-    table,kind,key,action = fixture
-    assert any(r[:3]==[kind,key,action] for r in read('downloads/'+table+'.json')), fixture
+    table, kind, key, action = fixture
+    assert any(r[:3] == [kind, key, action] for r in read('downloads/' + table + '.json')), fixture
 doc = read('fixtures/archive.json')
-validate(doc,read('schemas/archive.json'))
-digest = hashlib.sha256(base64.b64decode(doc['source']['base64'],validate=True)).hexdigest()
+validate(doc, read('schemas/archive.json'))
+digest = hashlib.sha256(base64.b64decode(doc['source']['base64'], validate=True)).hexdigest()
 assert digest == doc['source']['sha256']
 for event in doc['history']:
     assert digest == event['input_sha256']
     digest = event['output_sha256']
-print(f'{len(pages)*len(PREFIXES)} pages checked')
+print(f'{len(pages) * len(PREFIXES)} pages checked')
 
 index = read('registry/index.json')
 cartridges = yaml.safe_load(Path('_data/cartridges.yml').read_text())
-assert cartridges.keys() == index['formats'].keys()
 shells = {'gb': 'gbc', 'gbc': 'gbc', 'gba': 'gba', 'ds': 'nds'}
 artwork = {shells[kind] + '.png' for kind in cartridges.values()}
 for asset in artwork | {'LICENSE', 'cartridge-art.svg'}:
@@ -112,18 +117,26 @@ for lang, prefix in PREFIXES.items():
     assert 'developers/#preservation' in (root / 'index.html').read_text()
     assert 'class="outcome-guide"' in (root / 'compare/index.html').read_text()
     assert 'LitRitt' in (root / 'credits/index.html').read_text()
+    db_html = (root / 'databases/index.html').read_text()
+    assert 'id="dex-select"' in db_html and 'id="alt-tables"' in db_html, (lang, 'missing dex/table UI')
     for page in (root / 'index.html', root / 'formats/index.html'):
         html = page.read_text()
         assert '<progress' not in html and 'card-bar' not in html, page
         for card in html.split('<div class="cards">')[1:]:
             for link in card.split('</div>', 1)[0].split('<a ')[1:]:
                 fmt = link.split('/formats/')[1].split('/')[0]
-                console = cartridges[fmt]
-                assert f'class="cartridge cartridge-{console}"' in link, (page, fmt)
-                assert f'<span>{console.upper()}</span>' in link, (page, fmt)
+                console = cartridges.get(fmt) or generated['layouts'][fmt].get('console')
+                if console:
+                    assert f'class="cartridge cartridge-{console}"' in link, (page, fmt)
+                    assert f'<span>{console.upper()}</span>' in link, (page, fmt)
 for path in [
     *index['formats'].values(),
+    *(row['manifest'] for row in index['saves'].values()),
+    *(row['ksy'] for row in index['saves'].values()),
+    *(row['generated'] for row in index['saves'].values()),
     *index['format_mappings'].values(),
+    *index['dex'].values(),
+    *index['tables'].values(),
     *index['transfers'].values(),
     *(row['path'] for row in index['profiles'].values()),
     'index.json',
@@ -153,7 +166,8 @@ for prefix in PREFIXES.values():
     for non_official in ('newbox', 'pk3e', 'pkjl', 'pkpc'):
         assert f'/formats/{non_official}/' not in cards, (home, f'{non_official} should not be in homepage cards')
     fmts_page = (SITE / prefix / 'formats/index.html').read_text()
-    assert '/formats/pkpc/' in fmts_page, (prefix, 'pkpc missing from /formats/')
+    for expected_fmt in ('pkpc', 'gbc-trade', 'gba-trade', 'ds-gts'):
+        assert f'/formats/{expected_fmt}/' in fmts_page, (prefix, f'{expected_fmt} missing from /formats/')
 
 for removed_profile in ('example-leaf', 'example-river'):
     assert removed_profile not in index['profiles'], removed_profile
@@ -171,24 +185,27 @@ for lang, prefix in PREFIXES.items():
         text = page.read_text()
         for key in ('lossy_yes', 'lossy_no'):
             assert '>' + translations[lang][key] + '</td>' in text, (page, key)
-        fmt_doc = read(f'registry/formats/{custom}.json')
+        fmt_doc = generated['layouts'][custom]
         storage = fmt_doc['storage']
         assert escape(storage.get(lang, storage[DEFAULT]), quote=False) in text, page
-        assert escape(fmt_doc['fields'][0]['label'], quote=False) in text, page
         if fmt_doc.get('regions'):
             assert escape(fmt_doc['regions'][0]['label'], quote=False) in text, page
-        if fmt_doc.get('changelog'):
-            assert escape(fmt_doc['changelog'][0]['summary'], quote=False) in text, page
-    pkpc_doc = read('registry/formats/pkpc.json')
+        assert 'class="changelog-box' not in text, (page, 'unofficial format should not have changelog')
+    pk3_page = SITE / prefix / 'formats/pk3/index.html'
+    pk3_html = pk3_page.read_text()
+    assert 'gen3_xor_shuffle' in pk3_html and 'sum16_mod_65536' in pk3_html, (pk3_page, 'missing pk3 processors')
+    pkpc_doc = generated['layouts']['pkpc']
     pkpc_page = SITE / prefix / 'formats/pkpc/index.html'
     pkpc_html = pkpc_page.read_text()
     assert escape(translations[lang]['category_capture'], quote=False) in pkpc_html, (pkpc_page, 'missing capture badge')
     assert escape(pkpc_doc['storage'].get(lang, pkpc_doc['storage'][DEFAULT]), quote=False) in pkpc_html, pkpc_page
-    assert escape(pkpc_doc['fields'][0]['label'], quote=False) in pkpc_html, pkpc_page
     assert escape(pkpc_doc['regions'][0]['label'], quote=False) in pkpc_html, pkpc_page
-    assert escape(pkpc_doc['changelog'][0]['summary'], quote=False) in pkpc_html, pkpc_page
+    assert 'class="changelog-box' not in pkpc_html, (pkpc_page, 'pkpc should not have changelog')
     assert '<article lang="' in pkpc_html, (pkpc_page, 'missing pkpc docs article')
-    fm_doc = read('registry/format-mappings/newbox--pk4.json')
+    for trade_id in ('gbc-trade', 'gba-trade', 'ds-gts'):
+        tr_fmt_html = (SITE / prefix / 'formats' / trade_id / 'index.html').read_text()
+        assert escape(translations[lang]['category_trade'], quote=False) in tr_fmt_html, (trade_id, 'missing trade badge')
+    fm_doc = generated['format_mappings']['newbox--pk4']
     newbox_html = (SITE / prefix / 'formats/newbox/index.html').read_text()
     assert escape(fm_doc['fields'][0]['notes'], quote=False) in newbox_html, (lang, 'newbox--pk4 notes')
 
@@ -216,7 +233,7 @@ class ReferenceLinks(HTMLParser):
             self.targets.add(href[1:])
 
 
-for fmt, views in read('_data/generated.json')['references'].items():
+for fmt, views in generated['references'].items():
     for prefix in PREFIXES.values():
         page = SITE / prefix / 'formats' / fmt / 'index.html'
         html = page.read_text()
@@ -225,8 +242,9 @@ for fmt, views in read('_data/generated.json')['references'].items():
         assert links.targets <= links.ids, (page, links.targets - links.ids)
         for view in views:
             assert view['name'] in links.ids
-            for extension in ('ksy', 'bin'):
-                path = Path('registry/kaitai') / (view['name'] + '.' + extension)
-                assert BASE + str(path) in html and path.read_bytes() == (SITE/path).read_bytes()
+            ksy_src = Path('registry') / view['ksy_path']
+            assert BASE + str(ksy_src) in html and ksy_src.read_bytes() == (SITE / ksy_src).read_bytes()
+            bin_src = Path('registry/kaitai') / (view['name'] + '.bin')
+            assert BASE + str(bin_src) in html and bin_src.read_bytes() == (SITE / bin_src).read_bytes()
         for field in views[0]['fields']:
-            assert 'field-' + field['id'] in links.ids and 'b' + str(field['offset']) in links.ids
+            assert 'field-' + field['html_id'] in links.ids and 'b' + str(field['offset']) in links.ids

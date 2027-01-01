@@ -1,0 +1,31 @@
+player.money:
+  ref: trainer.money_offset
+  ksy_path: section1_team_items_rs.money
+player.trainer_id:
+  ref: trainer.tid_offset
+  ksy_path: section0_trainer_rs.trainer_id
+player.secret_id:
+  ref: trainer.sid_offset
+  ksy_path: section0_trainer_rs.secret_id
+player.name:
+  ref: trainer.name_offset
+  ksy_path: section0_trainer_rs.player_name
+player.gender:
+  ref: trainer.gender_offset
+  ksy_path: section0_trainer_rs.player_gender
+player.play_time:
+  ref: trainer.play_time_offset
+  ksy_path: section0_trainer_rs.play_time
+progress.badges:
+  ref: badges
+pokedex.seen:
+  ref: trainer.pokedex_seen_offset
+pokedex.owned:
+  ref: trainer.pokedex_owned_offset
+party.pokemon:
+  ref: party
+storage.pokemon:
+  ref: pc_boxes
+player.coins:
+  ref: trainer.coins_offset
+  ksy_path: section1_team_items_rs.coins

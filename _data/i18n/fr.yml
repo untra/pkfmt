@@ -35,6 +35,7 @@ party: Équipe
 identity: Identité
 nav:
   formats: Formats
+  saves: Sauvegardes
   transfers: Transferts
   databases: Bases de données
   compare: Comparer
@@ -56,10 +57,18 @@ footer: Référence communautaire indépendante
 credits: Crédits
 theme_credit: 'Thème : css-pokemon-gameboy'
 official_formats: Formats .pkx officiels
+trade_formats: Spécifications officielles d'échange
 capture_formats: Formats de capture
 custom_formats: Formats propres aux ROM hacks
 category_official: Officiel
+category_trade: Échange
 category_capture: Capture
+encompasses: Englobe
+party_block: Bloc d'équipe
+party_with_mail: Équipe + Lettre
+single_slot: Emplacement unique
+gen4: Gén. 4
+gen5: Gén. 5
 category_custom: Personnalisé
 version: Version
 romhack: ROM hack
@@ -75,6 +84,20 @@ lossy_yes: Oui
 lossy_no: Non
 dex_schema: Schéma du Pokédex
 format_label: Format
+encrypted: Chiffré
+shuffled: Mélangé
+processors: Processeurs
+details: Détails
+table_references: Références de tables
+validation_rules: Règles de validation
+compatible_dexes: Pokédex compatibles
+mapping_defaults: Valeurs par défaut et synthétisées
+standalone_dexes: Mappages Pokédex autonomes
+local_id: ID local
+national_id: Pokédex National
+alt_tables: Tables de valeurs alternatives
+compatible_formats: Formats compatibles
+fallback: Repli
 how_title: Comment les données sont transférées
 pillar_format_title: 1. Structures binaires
 pillar_format_desc: Positions des octets, segments de bits et formats personnalisés
@@ -109,6 +132,10 @@ artifacts: Fichiers du registre
 bytes: Octets
 reference: Jeu de référence
 pages:
+  save-fields:
+    title: Champs de sauvegarde
+  save-mappings:
+    title: Conversions de sauvegarde
   home:
     title: Gardez les Pokémon que vous avez attrapés.
     intro: '[Comparez les transferts](compare/) pour savoir ce qui change, ce qui
@@ -219,6 +246,22 @@ pages:
     intro: Liaisons matérielles officielles et passerelles communautaires non officielles
       permettant de déplacer des enregistrements Pokémon entre formats binaires. Chaque
       page est générée depuis une définition JSON validée dans `registry/transfers/`.
+  saves:
+    title: Formats de sauvegarde
+    intro: Cartes mémoire physiques complètes, spécifications Kaitai Struct `.ksy`,
+      règles de validation exécutables et extraction canonique en lecture seule pour
+      les 20 jeux anglais des générations I à V (fichiers `.sav` bruts uniquement).
+official_saves: Familles officielles de sauvegardes (Gén. I-V)
+custom_saves: Formats de sauvegarde personnalisés
+save_games: Jeux couverts et vérification individuelle
+save_game: Jeu
+save_region: Région
+save_regions: Régions
+save_verification: Vérification
+save_memory_map: Carte mémoire physique
+save_validation_note: Les règles s’exécutent indépendamment via `python -m tools.pkfmt save validate <fichier.sav>`. Fichiers `.sav` bruts uniquement ; pas d’instantanés d’émulateur.
+save_structures: Structures et champs de bits documentés
+save_doc_only_note: Les badges et drapeaux d’histoire sont documentés en lecture seule et ne sont pas convertis entre générations.
 formats:
   pk1:
     title: PK1 · Rouge / Bleu / Jaune
@@ -275,3 +318,8 @@ universal_transfers: Gestionnaires de sauvegardes multigénérations (non offici
 universal_transfers_desc: Outils open source permettant de déplacer des Pokémon entre
   la plupart ou toutes les générations hors ligne (sauvegardez toujours vos fichiers).
 extensions: Extensions de fichier
+
+save_encoding: Représentation
+save_compare: Comparer
+no_save_mapping: Aucune conversion déclarée
+synthetic: Tests synthétiques

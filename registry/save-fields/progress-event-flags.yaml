@@ -1,0 +1,5 @@
+schema_version: 1
+id: progress.event_flags
+type: bitset
+policy: documentation_only
+path: story_progression.flags

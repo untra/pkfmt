@@ -15,23 +15,22 @@
     "en": "PKHeX"
   },
   "summary": {
-    "en": "Open-source desktop save editor supporting offline export, import, and unofficial cross-generation conversion across pk1–pk5 (including bridging the Gen 2 → Gen 3 cutoff).",
-    "es": "Editor de partidas de escritorio de código abierto para exportar, importar y convertir registros entre pk1–pk5 sin conexión (incluido el salto no oficial de 2.ª → 3.ª gen.)."
+    "en": "Desktop editor for Pokémon saves, standalone records and supported transfer routes.",
+    "es": "Editor de escritorio para partidas, registros individuales y rutas de transferencia compatibles."
   },
   "description": [
-    "PKHeX reads and writes raw save files and standalone .pk1–.pk5 records offline, allowing players with cartridge dumpers or emulators to move Pokémon freely within or across generations.",
-    "Notably, PKHeX provides an unofficial community bridge across the famous Gen 2 → Gen 3 hardware divide (pk2 → pk3) by synthesizing a PID/SID, scaling 4-bit DVs to 5-bit IVs, resetting EVs, and transcoding GSC text to Gen 3 encoding."
+    "PKHeX reads and writes standalone records and checks encounter legality. Its PK2 converter supports Generation I and VII destinations."
   ],
   "requirements": [
     "Desktop computer running PKHeX",
     "Extracted source and destination save files (via cartridge dumper, homebrew, or emulator)"
   ],
   "limitations": [
-    "Unofficial software conversion; records bridged across pk2 → pk3 or downgraded across generations are not legally obtainable via retail hardware.",
+    "Generation II to III requires a separate reconstruction tool.",
     "Custom ROM hack formats (newbox, pk3e) are not natively supported by upstream PKHeX without specialized forks or converters."
   ],
   "evidence": "https://github.com/kwsch/PKHeX",
-  "revision": 1,
+  "revision": 2,
   "status": "draft",
   "routes": [
     {
@@ -40,13 +39,6 @@
       "lossy": false,
       "format_mapping": null,
       "note": "Offline Time Capsule-equivalent conversion from pk1 to pk2."
-    },
-    {
-      "source_format": "pk2",
-      "target_format": "pk3",
-      "lossy": true,
-      "format_mapping": null,
-      "note": "Unofficial community bridge across the Gen 2 → Gen 3 hardware divide; synthesizes PID/SID and scales DVs to IVs."
     },
     {
       "source_format": "pk3",

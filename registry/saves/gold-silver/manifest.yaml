@@ -1,0 +1,297 @@
+$schema: ../../../schemas/save-manifest-v1.json
+schema_version: 1
+id: gold-silver
+name: Generation 2 Save (Gold / Silver)
+official: true
+pokemon_format: pk2
+generation: 2
+console: gbc
+storage_medium: sram_32k
+extensions: [.sav]
+version: "1"
+revision: 1
+status: draft
+evidence: https://github.com/pret/pokegold/blob/master/ram/sram.asm
+
+games:
+  - id: gold
+    name: Pokémon Gold (English)
+    region: en
+    status: synthetic
+    version_markers:
+      game_family: gold-silver
+      checksum_1_offset: 0x2D69
+    evidence: https://github.com/pret/pokegold/blob/master/ram/sram.asm
+    verified_by: synthetic-regression-v1
+  - id: silver
+    name: Pokémon Silver (English)
+    region: en
+    status: synthetic
+    version_markers:
+      game_family: gold-silver
+      checksum_1_offset: 0x2D69
+    evidence: https://github.com/pret/pokegold/blob/master/ram/sram.asm
+    verified_by: synthetic-regression-v1
+
+layouts:
+  en:
+    size: 32768
+    byte_order: big
+    ksy:
+      main: sav_gen2_gs.ksy
+      imports:
+        - ../../formats/pk2/pk2.ksy
+    slot_selection:
+      mode: dual_backup
+      slots:
+        - id: primary
+          label: Bank 1 Primary Save
+          offset: 0x2009
+          size: 0x0D60
+          logical_base: 0x2009
+          segments:
+            - [0x2009, 0x2D69]
+          checksum_id: primary_checksum
+        - id: backup
+          label: Split Backup Save (Banks 0, 1, 3)
+          offset: 0x15C7
+          size: 0x0D60
+          logical_base: 0x2009
+          segments:
+            - [0x15C7, 0x17ED]
+            - [0x3D96, 0x3F40]
+            - [0x0C6B, 0x10E8]
+            - [0x7E39, 0x7E6D]
+            - [0x10E8, 0x15C7]
+          checksum_id: backup_checksum
+    memory_map:
+      - id: bank0_scratch_hof
+        offset: 0x0000
+        size: 0x0C6B
+        kind: hall_of_fame
+        bank: 0
+        label: Bank 0 Scratch, Mystery Gift & Hall of Fame
+      - id: bank0_backup_segments
+        offset: 0x0C6B
+        size: 0x0B82
+        kind: backup
+        bank: 0
+        checksum_id: backup_checksum
+        label: Backup Save Segments 3, 5 & 1 (Bank 0)
+      - id: bank0_unused
+        offset: 0x17ED
+        size: 0x0813
+        kind: padding
+        bank: 0
+        label: Bank 0 Unused
+      - id: bank1_options_header
+        offset: 0x2000
+        size: 0x0009
+        kind: main
+        bank: 1
+        label: Options & Save Header
+      - id: bank1_primary_save
+        offset: 0x2009
+        size: 0x0D60
+        kind: main
+        bank: 1
+        checksum_id: primary_checksum
+        label: Primary Save Data (Trainer, Badges, Party, Pokédex)
+      - id: bank1_primary_checksum
+        offset: 0x2D69
+        size: 0x0002
+        kind: checksum
+        bank: 1
+        checksum_id: primary_checksum
+        label: Primary 16-bit Additive Checksum
+      - id: bank1_current_box
+        offset: 0x2D6B
+        size: 0x102B
+        kind: extra
+        bank: 1
+        label: Current Box Mirror & Link Data
+      - id: bank1_backup_seg2
+        offset: 0x3D96
+        size: 0x01AA
+        kind: backup
+        bank: 1
+        checksum_id: backup_checksum
+        label: Backup Save Segment 2 (Bank 1)
+      - id: bank1_unused
+        offset: 0x3F40
+        size: 0x00C0
+        kind: padding
+        bank: 1
+        label: Bank 1 Unused
+      - id: bank2_boxes
+        offset: 0x4000
+        size: 0x1E30
+        kind: pc_boxes
+        bank: 2
+        label: PC Boxes 1–7
+      - id: bank2_unused
+        offset: 0x5E30
+        size: 0x01D0
+        kind: padding
+        bank: 2
+        label: Bank 2 Unused
+      - id: bank3_boxes
+        offset: 0x6000
+        size: 0x1E30
+        kind: pc_boxes
+        bank: 3
+        label: PC Boxes 8–14
+      - id: bank3_pad_pre_backup
+        offset: 0x7E30
+        size: 0x0009
+        kind: padding
+        bank: 3
+        label: Bank 3 Pre-Backup Padding
+      - id: bank3_backup_seg4
+        offset: 0x7E39
+        size: 0x0034
+        kind: backup
+        bank: 3
+        checksum_id: backup_checksum
+        label: Backup Save Segment 4 (Bank 3)
+      - id: bank3_backup_checksum
+        offset: 0x7E6D
+        size: 0x0002
+        kind: checksum
+        bank: 3
+        checksum_id: backup_checksum
+        label: Backup 16-bit Additive Checksum
+      - id: bank3_unused
+        offset: 0x7E6F
+        size: 0x0191
+        kind: padding
+        bank: 3
+        label: Bank 3 Unused
+    checksums:
+      - id: primary_checksum
+        algorithm: gen2_16bit_sum
+        range: [0x2009, 0x2D69]
+        target_offset: 0x2D69
+        endian: little
+        width_bytes: 2
+        notes: "16-bit little-endian sum of bytes 0x2009..0x2D68."
+      - id: backup_checksum
+        algorithm: gen2_16bit_sum
+        ranges:
+          - [0x15C7, 0x17ED]
+          - [0x3D96, 0x3F40]
+          - [0x0C6B, 0x10E8]
+          - [0x7E39, 0x7E6D]
+          - [0x10E8, 0x15C7]
+        target_offset: 0x7E6D
+        endian: little
+        width_bytes: 2
+        notes: "16-bit little-endian sum across the 5 discontiguous Gold/Silver backup segments (0x0D60 bytes total) stored at 0x7E6D."
+    validation:
+      - id: file_size
+        kind: file_size
+        severity: error
+        description: "Raw cartridge SRAM dump must be exactly 32,768 bytes (32 KiB)."
+        params:
+          expected: 32768
+      - id: active_slot_integrity
+        kind: slot_integrity
+        severity: error
+        description: "At least one of the primary (0x2D69) or split-backup (0x7E6D) 16-bit additive checksums must be valid."
+        params:
+          mode: dual_backup
+      - id: primary_checksum
+        kind: checksum
+        severity: warning
+        description: "Primary 16-bit additive checksum at 0x2D69 should match bytes 0x2009..0x2D68 (falls back to backup if invalid)."
+        params:
+          checksum_id: primary_checksum
+      - id: backup_checksum
+        kind: checksum
+        severity: warning
+        description: "Backup 16-bit additive checksum at 0x7E6D should match the 5 backup segments."
+        params:
+          checksum_id: backup_checksum
+      - id: party_count_range
+        kind: range
+        severity: error
+        description: "Active party count at 0x288A must be between 0 and 6."
+        params:
+          offset: 0x288A
+          width: 1
+          min: 0
+          max: 6
+      - id: party_terminator
+        kind: terminator
+        severity: error
+        description: "Party species list must be terminated by 0xFF at index party_count."
+        params:
+          count_offset: 0x288A
+          list_offset: 0x288B
+          max_entries: 6
+          value: 0xFF
+      - id: current_box_range
+        kind: range
+        severity: error
+        description: "Active PC box index at 0x2724 must be 0..13."
+        params:
+          offset: 0x2724
+          width: 1
+          min: 0
+          max: 13
+    fields: fields.yaml
+    canonical:
+      charset: gen2_en
+      trainer:
+        name_offset: 0x200B
+        name_length: 11
+        tid_offset: 0x2009
+        tid_endian: big
+        money_offset: 0x23DB
+        money_format: u24be
+        play_time_offset: 0x2053
+        play_time_format: gen2
+        pokedex_owned_offset: 0x2A4C
+        pokedex_seen_offset: 0x2A6C
+        pokedex_bytes: 32
+      badges:
+        offset: 0x23E4
+        names:
+          - zephyr
+          - hive
+          - plain
+          - fog
+          - storm
+          - mineral
+          - glacier
+          - rising
+          - boulder
+          - cascade
+          - thunder
+          - rainbow
+          - soul
+          - marsh
+          - volcano
+          - earth
+      story_flags:
+        - id: current_box_num
+          label: "Active PC box index (0x2724)"
+          offset: 0x2724
+          width: 1
+      party:
+        offset: 0x288A
+        format: gen2_list
+        max_slots: 6
+        entry_size: 48
+        name_length: 11
+      pc_boxes:
+        format: gen2_banks
+        bank2_offset: 0x4000
+        bank3_offset: 0x6000
+        boxes_per_bank: 7
+        box_size: 1104
+        max_per_box: 20
+        entry_size: 32
+        name_length: 11
+    notes:
+      en: "English Pokémon Gold and Silver share a 32 KiB 4-bank SRAM layout with a 16-bit little-endian additive checksum at 0x2D69 (covering 0x2009..0x2D68) and 14 PC boxes across Banks 2–3."

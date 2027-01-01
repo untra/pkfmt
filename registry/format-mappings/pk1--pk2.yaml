@@ -1,0 +1,31 @@
+$schema: ../../schemas/format-mapping-v2.json
+schema_version: 2
+id: pk1--pk2
+from: pk1
+to: pk2
+from_version: '1'
+to_version: '1'
+revision: 1
+status: draft
+description: time-capsule conversion from pk1 to pk2.
+fields:
+- from: species
+  to: species
+  transform: national_species
+  lossy: false
+- from: catch_rate_or_held_item
+  to: held_item
+  transform: catch_item
+  lossy: true
+- from: ivs
+  to: dvs
+  transform: identity
+  lossy: false
+- from: moves
+  to: moves
+  transform: identity
+  lossy: false
+- from: exp
+  to: experience
+  transform: identity
+  lossy: false

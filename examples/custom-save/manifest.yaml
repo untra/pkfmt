@@ -1,0 +1,28 @@
+schema_version: 1
+id: custom-save
+name: Synthetic wallet
+official: false
+pokemon_format: pk1
+generation: 1
+console: gb
+storage_medium: custom
+extensions: [.sav]
+version: "1"
+games: [{id: custom-demo, name: Demo, region: en, status: synthetic}]
+layouts:
+  en:
+    size: 8
+    byte_order: little
+    ksy: {main: example.ksy}
+    slot_selection:
+      mode: single
+      slots: [{id: main, offset: 0, size: 8, checksum_id: sum}]
+    memory_map:
+      - {id: wallet, offset: 0, size: 7, kind: main, label: Wallet}
+      - {id: sum, offset: 7, size: 1, kind: checksum, label: Checksum}
+    checksums:
+      - {id: sum, algorithm: gen1_8bit_complement, range: [0, 7], target_offset: 7, width_bytes: 1}
+    validation:
+      - {id: length, kind: file_size, severity: error, description: Eight bytes, params: {expected: 8}}
+      - {id: sum, kind: checksum, severity: error, description: Wallet checksum, params: {checksum_id: sum}}
+    fields: fields/wallet.yaml

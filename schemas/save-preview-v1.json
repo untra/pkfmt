@@ -1,0 +1,73 @@
+{
+  "type": "object",
+  "required": [
+    "schema_version",
+    "eligible",
+    "binary_write",
+    "save_route",
+    "save_fields",
+    "losses",
+    "unmapped_fields",
+    "documentation_only",
+    "pokemon_preview"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "eligible": {
+      "type": "boolean"
+    },
+    "binary_write": {
+      "const": false
+    },
+    "save_route": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "save_fields": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "route",
+          "field",
+          "source"
+        ]
+      }
+    },
+    "losses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "route",
+          "field",
+          "source"
+        ]
+      }
+    },
+    "unmapped_fields": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "route",
+          "field",
+          "source"
+        ]
+      }
+    },
+    "documentation_only": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "pokemon_preview": {
+      "type": "object"
+    }
+  }
+}

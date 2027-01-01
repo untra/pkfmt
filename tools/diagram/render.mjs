@@ -46,7 +46,16 @@ function connect(element, canvas, links) {
 export async function render(element) {
   const {src,root,headings} = element.dataset;
   const [schema] = await Promise.all([source(src),Graphviz.load()]);
-  const tree = layout(schema,root);
+  const imports = new Map();
+  if (Array.isArray(schema.meta?.imports)) {
+    const base = new URL(src, location.href);
+    await Promise.all(schema.meta.imports.map(async imp => {
+      const rel = imp.endsWith('.ksy') ? imp : imp + '.ksy';
+      const impSchema = await source(new URL(rel, base).href);
+      if (impSchema?.meta?.id) imports.set(impSchema.meta.id, impSchema);
+    }));
+  }
+  const tree = layout(schema,root,imports);
   const expected = element.closest('.reference')?.querySelectorAll('.hex-map a').length;
   if (root && expected && tree.width !== expected*8) throw Error(root);
   const canvas = element.querySelector('.ksy-canvas');

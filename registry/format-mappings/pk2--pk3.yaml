@@ -1,0 +1,179 @@
+$schema: ../../schemas/format-mapping-v2.json
+schema_version: 2
+id: pk2--pk3
+from: pk2
+to: pk3
+from_version: "1"
+to_version: "1"
+revision: 4
+status: draft
+description:
+  en: "Unofficial, deterministic, legality-aware conversion from Generation 2 stored/party Pokémon (.pk2) to Generation 3 (.pk3) with strict and compatibility modes."
+  es: "Conversión no oficial, determinista y consciente de legalidad de Pokémon de 2.ª generación (.pk2) a 3.ª generación (.pk3) con modos estricto y de compatibilidad."
+fields:
+  - from: species
+    to: growth.species
+    transform: national_species_gen2_to_gen3
+    mode: catalog
+    catalog: species_forms
+    lossy: false
+    notes: "Translate Gen 2 National Dex species (1-251) to Gen 3 internal species ID and validate evolutionary eligibility against the resolved encounter."
+  - from: trainer_id
+    to: trainer_id
+    transform: endian_swap_u16
+    mode: direct
+    lossy: false
+    notes: "Convert 16-bit big-endian Trainer ID to 16-bit little-endian Trainer ID."
+  - from: trainer_name
+    to: trainer_name
+    transform: gen2_to_gen3_ot_name
+    mode: convert
+    lossy: true
+    notes: "Transcode Gen 2 11-byte OT name to Gen 3 7-byte OT name; strict mode refuses unrepresentable characters while compatibility mode normalizes or truncates with recorded decisions."
+  - from: nickname
+    to: nickname
+    transform: semantic_nickname_gen2_to_gen3
+    mode: convert
+    lossy: true
+    notes: "Preserve unnicknamed Pokémon using Gen 3 default species names (e.g. MR.MIME → MR. MIME) so IsNicknamed remains false; transcode custom nicknames to Gen 3 10-byte text."
+  - from: experience
+    to: growth.experience
+    transform: widen_u24_to_u32
+    mode: direct
+    lossy: false
+    notes: "Zero-extend 24-bit big-endian experience to 32-bit little-endian experience."
+  - from: friendship
+    to: growth.friendship
+    transform: identity
+    mode: direct
+    lossy: false
+    notes: "Copy 8-bit friendship value directly."
+  - from: moves
+    to: attacks.moves
+    transform: encounter_aware_moves
+    mode: catalog
+    catalog: moves
+    lossy: true
+    notes: "Translate Gen 2 move IDs (1-251) via catalog; strict mode requires all original moves unchanged while compatibility mode applies minimum-change moveset resolution."
+  - from: packed_pp
+    to:
+      - attacks.pp
+      - growth.pp_ups
+    transform: unpack_pp_ups_and_recalculate_pp
+    mode: convert
+    lossy: true
+    notes: "Unpack 2-bit PP Ups for preserved moves (following slot compaction when moves are dropped) and recalculate Gen 3 current PP to each move's max PP."
+  - from: held_item
+    to: growth.held_item
+    transform: catalog_item_gen2_to_gen3
+    mode: catalog
+    catalog: items
+    lossy: true
+    notes: "Translate Gen 2 held item via the pk2-crystal → pk3-emerald profile-v3 route (map, replace Gen 2 berries/equivalents, drop Gen 2-only items, refuse non-holdable items)."
+  - from: dvs
+    to: misc.ivs
+    transform: encounter_constrained_dv_to_iv
+    mode: convert
+    lossy: true
+    notes: "Approximate 5-bit IVs from 4-bit DVs preferring 2*DV + 1 (splitting Special); uncorrelated Egg encounters achieve exact targets while RNG-correlated encounters minimize total and max deviation."
+  - from: stat_experience
+    to: training.evs
+    transform: reset_ev
+    mode: convert
+    lossy: true
+    notes: "Reset Gen 2 16-bit Stat Experience values to zero Gen 3 8-bit EVs (510 total cap)."
+  - from: pokerus
+    to: misc.pokerus
+    transform: preserve_compatible_pokerus
+    mode: direct
+    lossy: false
+    notes: "Preserve compatible Pokérus strain and remaining days byte directly."
+  - from: encounter
+    to:
+      - misc.met_location
+      - misc.origins
+    transform: reconstruct_legal_origin
+    mode: derive
+    lossy: true
+    notes: "Reconstruct legal Gen 3 encounter metadata (met location, met level, origin game, Poké Ball, OT gender) from the resolved GBA or GameCube encounter; Gen 2 time-of-day is not representable."
+  - from:
+      - dvs
+      - species
+    to: pid
+    transform: preserve_derived_gender
+    mode: derive
+    lossy: false
+    notes: "Constrain synthesized 32-bit PID low byte against Gen 3 species gender ratio to preserve Gen 2 Attack-DV-derived gender."
+  - from:
+      - dvs
+      - trainer_id
+    to:
+      - pid
+      - secret_id
+    transform: preserve_derived_shininess
+    mode: derive
+    lossy: false
+    notes: "Choose Secret ID (TID ^ PID_hi ^ PID_lo ^ (shiny ? 0 : 8)) to preserve Gen 2 DV-derived shininess."
+  - from:
+      - dvs
+      - species
+    to:
+      - pid
+      - growth.species
+    transform: preserve_supported_form
+    mode: derive
+    lossy: false
+    notes: "Preserve supported Gen 2 forms (Unown A-Z) by constraining synthesized PID letter bits alongside species."
+  - from: []
+    to:
+      - nature
+      - misc.ivs.ability_slot
+      - secret_id
+      - misc.origins.game
+      - misc.origins.ball
+      - language
+      - flags
+      - markings
+      - training.contest
+      - misc.ribbons
+      - checksum
+    transform: synthesize_pk3_metadata_and_checksum
+    mode: synthesize
+    lossy: false
+    notes: "Synthesize Gen 3-only fields: nature (PID % 25), ability slot, Secret ID, origin game, ball, language/header flags, markings, contest stats, ribbons (including Fateful/National flags when required by the resolved encounter), and 16-bit substructure checksum."
+defaults:
+  - field: nature
+    transform: derive_nature_from_pid
+    notes: "Synthesized as PID % 25; Gen 2 has no natures."
+  - field: misc.ivs.ability_slot
+    transform: derive_ability_slot_from_pid
+    notes: "Synthesized from PID & 1 for dual-ability species (0 for single-ability species); Gen 2 has no abilities."
+  - field: secret_id
+    value: resolved_encounter_sid
+    notes: "Synthesized 16-bit Secret ID chosen to preserve Gen 2 shiny status."
+  - field: misc.origins.game
+    value: resolved_encounter_game
+    notes: "Synthesized Gen 3 origin game (FireRed, LeafGreen, Emerald, Ruby, Sapphire, or Colosseum/XD)."
+  - field: misc.origins.ball
+    value: resolved_encounter_ball
+    notes: "Synthesized Poké Ball (defaults to Poké Ball or encounter fixed ball)."
+  - field: markings
+    value: 0
+    notes: "Zeroed; Gen 2 has no PC box markings."
+  - field: training.contest
+    value: [0, 0, 0, 0, 0, 0]
+    notes: "Zeroed; Gen 2 has no Contest stats or Sheen."
+  - field: misc.ribbons
+    value: resolved_encounter_ribbons
+    notes: "Zeroed except encounter-required flags (e.g. Fateful Encounter bit or National Ribbon for purified GameCube Shadow encounters)."
+  - field: checksum
+    transform: recompute_16bit_substruct_checksum
+    notes: "16-bit additive word sum over the 48-byte unshuffled decoded substructs."
+notes: |
+  This unofficial transformation supports an explicit reviewed recipe or automatic legality-aware resolution.
+  Strict mode retains the baseline behavior: ordinary GBA static and wild encounters only, exact original moveset,
+  and exact string equality. Compatibility mode expands encounter discovery (adding GBA breeding eggs, gift eggs,
+  roaming, fateful static, and GameCube Colosseum/XD encounters), applies minimum-change moveset resolution,
+  translates held items via the pk2-crystal → pk3-emerald profile-v3 catalog route, performs semantic nickname
+  and character transcoding, continues past non-matching candidates, and records individual move, item, and
+  identity decisions. Passing Gen III legality checks does not establish official cross-generation provenance.
