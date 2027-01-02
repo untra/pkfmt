@@ -39,6 +39,7 @@ nav:
   transfers: Transferts
   databases: Bases de données
   compare: Comparer
+  convert: Convertir
   romhacks: ROM hacks
   developers: Développement
 from: Source
@@ -132,6 +133,11 @@ artifacts: Fichiers du registre
 bytes: Octets
 reference: Jeu de référence
 pages:
+  convert:
+    title: Convertir des fichiers
+    intro: Validez localement des fichiers binaires Pokémon dans votre navigateur, prévisualisez
+      les transformations champ par champ sur les 21 routes déclarées `format-mapping-v2`
+      et téléchargez les fichiers revalidés sans rien envoyer en ligne.
   save-fields:
     title: Champs de sauvegarde
   save-mappings:
@@ -190,44 +196,44 @@ pages:
       ## Graphismes et typographie
 
 
-      - **[luttje](https://github.com/luttje)** — Création de [css-pokemon-gameboy](https://github.com/luttje/css-pokemon-gameboy/releases/tag/v0.6.1)
+      - **[luttje](https://github.com/luttje)** - Création de [css-pokemon-gameboy](https://github.com/luttje/css-pokemon-gameboy/releases/tag/v0.6.1)
       ([licence MIT](%baseurl%/LICENSE.css-pokemon-gameboy)), de ses cadres, curseurs et couleurs.
 
-      - **LitRitt** — Icônes des cartouches Game Boy, Game Boy Advance et Nintendo DS · [Cartridge Art (Logo Alt)](https://design.litritt.com/graphics/cartridge-art) · [GPL-3.0](%baseurl%/assets/icons/cartridges/LICENSE) · [SVG](%baseurl%/assets/icons/cartridges/cartridge-art.svg)
+      - **LitRitt** - Icônes des cartouches Game Boy, Game Boy Advance et Nintendo DS · [Cartridge Art (Logo Alt)](https://design.litritt.com/graphics/cartridge-art) · [GPL-3.0](%baseurl%/assets/icons/cartridges/LICENSE) · [SVG](%baseurl%/assets/icons/cartridges/cartridge-art.svg)
 
-      - **Cody Boisclair ([CodeMan38](https://www.zone38.net/))** — Création de **Press
+      - **Cody Boisclair ([CodeMan38](https://www.zone38.net/))** - Création de **Press
       Start 2P** (SIL Open Font License 1.1).
 
-      - **Jackster Productions (Jackster3000)** — Création de la police bitmap **Pokemon
+      - **Jackster Productions (Jackster3000)** - Création de la police bitmap **Pokemon
       GB** incluse dans `css-pokemon-gameboy`.
 
       - **B.C.Rikko et [NES.css](https://github.com/nostalgic-css/NES.css) et les
-      contributeurs** — Création du framework CSS rétro qui a inspiré ce thème.
+      contributeurs** - Création du framework CSS rétro qui a inspiré ce thème.
 
 
       ## Formats, désassemblages et conservation
 
 
       - **Esteban Fuentealba**, **KBEmbedded**, et **[untra](https://github.com/untra)**
-      — Création de [Flipper Pokémon Trading](https://github.com/untra/Flipper-Zero-Game-Boy-Pokemon-Trading/tree/polished-crystal)
+      - Création de [Flipper Pokémon Trading](https://github.com/untra/Flipper-Zero-Game-Boy-Pokemon-Trading/tree/polished-crystal)
       ([licence MIT](%baseurl%/LICENSE.flipper)) et des schémas, chargeurs et correspondances
       de `pkfmt`.
 
       - **Rangi ([Rangi42](https://github.com/Rangi42)) et [Polished Crystal](https://github.com/Rangi42/polishedcrystal)
-      et les contributeurs** — Création de Polished Crystal et de la documentation
+      et les contributeurs** - Création de Polished Crystal et de la documentation
       de `party_struct` et `newbox`.
 
       - **[rh-hideout](https://github.com/rh-hideout) et [pokeemerald-expansion](https://github.com/rh-hideout/pokeemerald-expansion)
-      et les contributeurs** — Maintenance du moteur étendu de troisième génération
+      et les contributeurs** - Maintenance du moteur étendu de troisième génération
       et de ses structures `BoxPokemon` et `Pokemon` (`pk3e`).
 
-      - **[pret](https://github.com/pret) et les contributeurs** — Maintenance des
+      - **[pret](https://github.com/pret) et les contributeurs** - Maintenance des
       désassemblages [pokered](https://github.com/pret/pokered), [pokecrystal](https://github.com/pret/pokecrystal)
       et [pokeemerald](https://github.com/pret/pokeemerald) pour les générations 1
       à 3.
 
       - **Kurt ([kwsch](https://github.com/kwsch)) et [PKHeX](https://github.com/kwsch/PKHeX)
-      et les contributeurs** — Création de PKHeX ([GPL-3.0](%baseurl%/data/vanilla/LICENSE.PKHeX)),
+      et les contributeurs** - Création de PKHeX ([GPL-3.0](%baseurl%/data/vanilla/LICENSE.PKHeX)),
       source des catalogues et des références des générations 3 à 5.
 
 
@@ -296,7 +302,7 @@ matrix_desc: Les lignes indiquent les formats source et les colonnes les formats
   Sélectionnez un format personnalisé ci-dessous pour remplir la ligne et la colonne
   (+1). Cliquez sur un mécanisme pour voir ses détails.
 matrix_custom_label: Comparer un format personnalisé (+1)
-matrix_custom_none: — Aucun sélectionné —
+matrix_custom_none: '- Aucun sélectionné -'
 matrix_custom_col: Perso (+1)
 matrix_source_target: Source \ Cible
 matrix_none: Aucun chemin documenté
@@ -323,3 +329,11 @@ save_encoding: Représentation
 save_compare: Comparer
 no_save_mapping: Aucune conversion déclarée
 synthetic: Tests synthétiques
+convert_file: Fichier Pokémon
+convert_sample: Exemple
+convert_src_profile: Profil source
+convert_dst_profile: Profil cible
+convert_strict: Strict
+convert_compatibility: Compatibilité
+convert_accept_loss: Accepter les pertes
+convert_download: Télécharger le fichier converti

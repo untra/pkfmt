@@ -1,14 +1,37 @@
+"""Bidirectional, mapping-driven Pokémon record converter consuming format-mapping-v2, dex, tables, and profiles."""
+from __future__ import annotations
+
 import json
 import struct
 import subprocess
-from tempfile import TemporaryDirectory
 from dataclasses import dataclass
 from functools import cache
 from math import isqrt
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
-from tools.saves.checksums import encode_text, decode_text, transcode_gen2_to_gen3
 from tools.packages import load_format_mappings, load_format_packages
+from tools.saves.checksums import decode_text, encode_text, transcode_gen2_to_gen3
+from tools.transfers.catalogs import (
+    ConversionRefusalError,
+    compatible_dexes,
+    compatible_profiles,
+    load_registry,
+    resolve_catalog_context,
+    validate_record_catalogs,
+)
+from tools.transfers.codecs import (
+    FORMAT_SIZES,
+    decode_record,
+    detect_format,
+    encode_cse_newbox,
+    encode_lbc,
+    encode_pk2,
+    encode_pk3,
+    encode_pk45,
+    validate_record_structure,
+)
+from tools.transfers.transforms import TransformState, execute_transform
 
 ROOT = Path(__file__).resolve().parents[2]
 CHECKER = ROOT / 'tools/legality/bin/Debug/net10.0/Pkfmt.Legality.dll'
@@ -34,6 +57,7 @@ class ConversionResult:
     revision: int
     mechanism: str
     resolution: dict | None = None
+    report: dict | None = None
 
 
 @cache
@@ -288,10 +312,12 @@ def poke_transfer(data, recipe):
     return out
 
 
-STEPS = {('pk1', 'pk2'): ('time-capsule', time_capsule),
-         ('pk2', 'pk3'): ('pk2-pk3-bridge', bridge),
-         ('pk3', 'pk4'): ('pal-park', pal_park),
-         ('pk4', 'pk5'): ('poke-transfer', poke_transfer)}
+STEPS = {
+    ('pk1', 'pk2'): ('time-capsule', time_capsule),
+    ('pk2', 'pk3'): ('pk2-pk3-bridge', bridge),
+    ('pk3', 'pk4'): ('pal-park', pal_park),
+    ('pk4', 'pk5'): ('poke-transfer', poke_transfer),
+}
 
 
 @cache
@@ -299,9 +325,110 @@ def mappings():
     return load_format_mappings(load_format_packages())
 
 
-def convert_record(data, source_format, target_format, context, *, mode='strict'):
-    if (source_format, target_format) not in STEPS:
-        raise ValueError(f'Unsupported transfer {source_format} to {target_format}')
+def _mechanism_for(mapping_id: str) -> str:
+    src, dst = mapping_id.split('--', 1)
+    if (src, dst) in STEPS:
+        return STEPS[src, dst][0]
+    if 'cse-newbox' in (src, dst) or 'lbc' in (src, dst):
+        return 'cse-bridge'
+    if src == 'pk3e':
+        return 'pk3e-bridge'
+    return 'pkfmt-mapping'
+
+
+def list_routes(source_format: str | None = None, target_format: str | None = None) -> list[dict]:
+    """Return metadata for all declared format-mapping-v2 routes, optionally filtered."""
+    reg = load_registry()
+    out = []
+    for mid, doc in sorted(reg['mappings'].items()):
+        s, t = doc['from'], doc['to']
+        if source_format and s != source_format:
+            continue
+        if target_format and t != target_format:
+            continue
+        out.append({
+            'id': mid,
+            'from': s,
+            'to': t,
+            'revision': doc['revision'],
+            'status': doc['status'],
+            'mechanism': _mechanism_for(mid),
+            'field_count': len(doc['fields']),
+            'lossy_fields': sum(1 for f in doc['fields'] if f.get('lossy')),
+            'source_dexes': compatible_dexes(s),
+            'target_dexes': compatible_dexes(t),
+            'source_profiles': compatible_profiles(s),
+            'target_profiles': compatible_profiles(t),
+        })
+    return out
+
+
+def validate_record(
+    data: bytes,
+    fmt: str | None = None,
+    *,
+    filename: str | Path | None = None,
+    dex: str | None = None,
+    profile: str | None = None,
+) -> dict:
+    """Validate record structure, checksum, and catalog membership."""
+    resolved_fmt = fmt or detect_format(data, filename=filename)
+    struct_report = validate_record_structure(resolved_fmt, data)
+    if not struct_report['valid']:
+        return struct_report
+
+    decoded = decode_record(resolved_fmt, data)
+    ctx = resolve_catalog_context(resolved_fmt, dex_id=dex, profile_id=profile, require_unambiguous=False)
+    cat_errors, cat_warnings = validate_record_catalogs(resolved_fmt, decoded, ctx)
+    errors = list(struct_report['errors']) + cat_errors
+    warnings = list(struct_report['warnings']) + cat_warnings
+    return {
+        **struct_report,
+        'valid': not errors,
+        'dex': ctx.dex_id,
+        'profile': ctx.profile_id,
+        'errors': errors,
+        'warnings': warnings,
+    }
+
+
+def _encode_target(target_format: str, dst_fields: dict, *, src_size: int = 80, compatibility: bool = False) -> bytes:
+    if target_format == 'pk2':
+        return encode_pk2(dst_fields, compatibility=compatibility)
+    if target_format == 'pk3':
+        size = 100 if (src_size == 100 and 'party_tail' in dst_fields) else 80
+        return encode_pk3(dst_fields, size=size, compatibility=compatibility)
+    if target_format in ('pk4', 'pk5'):
+        return encode_pk45(dst_fields, target_format, compatibility=compatibility)
+    if target_format == 'cse-newbox':
+        return encode_cse_newbox(dst_fields, compatibility=compatibility)
+    if target_format == 'lbc':
+        return encode_lbc(dst_fields, compatibility=compatibility)
+    raise ConversionRefusalError('UNSUPPORTED_TARGET', f'No encoder available for target format {target_format!r}')
+
+
+def _rule_priority(rule: dict) -> int:
+    """Ensure species/moves/items resolve before PP, EV/DV, PID, and stat derivations."""
+    mode = rule['mode']
+    cat = rule.get('catalog')
+    if mode == 'catalog' and cat == 'species_forms':
+        return 0
+    if mode == 'catalog' and cat in ('moves', 'items'):
+        return 1
+    if mode == 'direct':
+        return 2
+    if mode == 'convert':
+        return 3
+    if mode == 'catalog':
+        return 4
+    if mode == 'derive':
+        return 5
+    if mode == 'synthesize':
+        return 6
+    return 7
+
+
+def _convert_vanilla(data, source_format, target_format, context, *, mode='strict', accept_loss=None):
     if len(data) not in SIZES[source_format]:
         raise ValueError(f'Invalid {source_format} size')
     if source_format in ('pk1', 'pk2'):
@@ -314,17 +441,158 @@ def convert_record(data, source_format, target_format, context, *, mode='strict'
     mechanism, writer = STEPS[source_format, target_format]
     mapping = mappings()[f'{source_format}--{target_format}']
     resolution = None
+    ctx = context or {}
     if writer is bridge:
-        if not context:
-            context, resolution = resolve_pk3_encounter(data, mode=mode)
-        elif not REQUIRED_ORIGIN.issubset(context):
+        if not ctx:
+            ctx, resolution = resolve_pk3_encounter(data, mode=mode)
+        elif not REQUIRED_ORIGIN.issubset(ctx):
             raise ValueError('Incomplete Gen III encounter recipe')
         if resolution is not None and mode == 'compatibility':
             _, item_decision = translate_pk2_item(data[4])
             resolution.setdefault('decisions', {})['held_item'] = item_decision
-        output = writer(data, context, mode=mode)
+        output = writer(data, ctx, mode=mode)
     else:
-        output = writer(data, context)
+        output = writer(data, ctx)
     if target_format != 'pk2':
         struct.pack_into('<H', output, 28 if target_format == 'pk3' else 6, checksum(output))
-    return ConversionResult(bytes(output), mapping['id'], mapping['revision'], mechanism, resolution)
+    out_bytes = bytes(output)
+    out_val = validate_record_structure(target_format, out_bytes)
+    if not out_val['valid']:
+        raise ValueError(f'Generated {target_format} failed validation: {out_val["errors"]}')
+    losses = [
+        {'transform': f['transform'], 'fields': f['source'] or f['target'], 'action': f['mode'], 'reason': f.get('notes', '')}
+        for f in mapping['fields']
+        if f.get('lossy')
+    ]
+    if accept_loss is False and losses:
+        raise ConversionRefusalError(
+            'LOSS_NOT_ACCEPTED',
+            f'Conversion {mapping["id"]} has {len(losses)} lossy field(s); pass --accept-loss to proceed',
+            details={'losses': losses},
+        )
+    report = {
+        'mapping_id': mapping['id'],
+        'revision': mapping['revision'],
+        'source_format': source_format,
+        'target_format': target_format,
+        'mechanism': mechanism,
+        'mode': mode,
+        'field_changes': [
+            {'transform': f['transform'], 'mode': f['mode'], 'from': f['source'], 'to': f['target'], 'lossy': f.get('lossy', False)}
+            for f in mapping['fields']
+        ],
+        'synthesized': [{'field': d['field'], 'value': d.get('value'), 'transform': d.get('transform')} for d in mapping.get('defaults', [])],
+        'losses': losses,
+        'warnings': [],
+        'refusals': [],
+        'validation': out_val,
+    }
+    return ConversionResult(out_bytes, mapping['id'], mapping['revision'], mechanism, resolution, report)
+
+
+def convert_record(
+    data: bytes,
+    source_format: str,
+    target_format: str,
+    context: dict | None = None,
+    *,
+    mode: str = 'strict',
+    source_dex: str | None = None,
+    target_dex: str | None = None,
+    source_profile: str | None = None,
+    target_profile: str | None = None,
+    accept_loss: bool | None = None,
+) -> ConversionResult:
+    """Convert a binary Pokémon record using the declared format-mapping-v2 rules."""
+    mapping_id = f'{source_format}--{target_format}'
+    all_mappings = mappings()
+    if mapping_id not in all_mappings:
+        raise ValueError(f'Unsupported transfer {source_format} to {target_format}')
+
+    # Preserve exact vanilla transfer behavior (including encounter resolution)
+    if (source_format, target_format) in STEPS and not any((source_dex, target_dex, source_profile, target_profile)):
+        return _convert_vanilla(data, source_format, target_format, context, mode=mode, accept_loss=accept_loss)
+
+    mapping = all_mappings[mapping_id]
+    src_val = validate_record_structure(source_format, data)
+    if not src_val['valid']:
+        raise ValueError(f'Invalid {source_format} record: {"; ".join(src_val["errors"])}')
+
+    src_ctx = resolve_catalog_context(source_format, dex_id=source_dex, profile_id=source_profile, require_unambiguous=True)
+    dst_ctx = resolve_catalog_context(target_format, dex_id=target_dex, profile_id=target_profile, require_unambiguous=True)
+
+    decoded = decode_record(source_format, data)
+    state = TransformState(
+        source_format=source_format,
+        target_format=target_format,
+        src=decoded,
+        dst={},
+        src_ctx=src_ctx,
+        dst_ctx=dst_ctx,
+        mode=mode,
+        context=dict(context or {}),
+    )
+
+    ordered_rules = sorted(mapping['fields'], key=_rule_priority)
+    for rule in ordered_rules:
+        execute_transform(state, rule)
+
+    # Apply declared mapping defaults
+    for default in mapping.get('defaults', []):
+        leaf = default['field'].split('.')[-1]
+        if 'value' in default and leaf not in state.dst:
+            state.dst[leaf] = default['value']
+        state.synthesized.append({
+            'field': default['field'],
+            'value': default.get('value'),
+            'transform': default.get('transform'),
+            'notes': default.get('notes', ''),
+        })
+
+    if accept_loss is False and state.losses:
+        raise ConversionRefusalError(
+            'LOSS_NOT_ACCEPTED',
+            f'Conversion {mapping_id} has {len(state.losses)} lossy field(s); pass --accept-loss to proceed',
+            details={'losses': state.losses},
+        )
+
+    out_bytes = _encode_target(target_format, state.dst, src_size=len(data), compatibility=(mode == 'compatibility'))
+
+    # Revalidate generated record before releasing it
+    out_val = validate_record_structure(target_format, out_bytes)
+    if not out_val['valid']:
+        raise ConversionRefusalError(
+            'INVALID_OUTPUT',
+            f'Generated {target_format} record failed validation: {"; ".join(out_val["errors"])}',
+            details={'errors': out_val['errors']},
+        )
+    out_decoded = decode_record(target_format, out_bytes)
+    cat_errors, cat_warnings = validate_record_catalogs(target_format, out_decoded, dst_ctx)
+    if cat_errors:
+        raise ConversionRefusalError(
+            'INVALID_OUTPUT_CATALOG',
+            f'Generated {target_format} record failed catalog validation: {"; ".join(cat_errors)}',
+            details={'errors': cat_errors},
+        )
+    state.warnings.extend(cat_warnings)
+
+    mechanism = _mechanism_for(mapping_id)
+    report = {
+        'mapping_id': mapping['id'],
+        'revision': mapping['revision'],
+        'source_format': source_format,
+        'target_format': target_format,
+        'source_dex': src_ctx.dex_id,
+        'target_dex': dst_ctx.dex_id,
+        'source_profile': src_ctx.profile_id,
+        'target_profile': dst_ctx.profile_id,
+        'mechanism': mechanism,
+        'mode': mode,
+        'field_changes': state.field_changes,
+        'synthesized': state.synthesized,
+        'losses': state.losses,
+        'warnings': state.warnings,
+        'refusals': [],
+        'validation': out_val,
+    }
+    return ConversionResult(out_bytes, mapping['id'], mapping['revision'], mechanism, None, report)

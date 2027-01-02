@@ -123,16 +123,16 @@
       {% for dst in d.official_formats %}
       {% assign mechs = d.transfer_matrix[src][dst] %}
       <td class="matrix-cell{% unless mechs %} matrix-empty{% endunless %}">
-        {% if mechs %}<div class="matrix-pills">{% for mid in mechs %}{% assign tr = d.transfers[mid] %}<a class="matrix-pill matrix-pill-{{tr.category}}" href="{{site.baseurl}}/transfers/{{mid}}/" title="{{tr.name[lang] | default: tr.name[site.default_lang] | escape}}">{% include transfer-icon.html icon=tr.icon medium=tr.medium %}<span>{% include localized.html text=tr.short_label %}</span></a>{% endfor %}</div>{% else %}<span class="matrix-dash" aria-label="{{t.matrix_none}}">—</span>{% endif %}
+        {% if mechs %}<div class="matrix-pills">{% for mid in mechs %}{% assign tr = d.transfers[mid] %}<a class="matrix-pill matrix-pill-{{tr.category}}" href="{{site.baseurl}}/transfers/{{mid}}/" title="{{tr.name[lang] | default: tr.name[site.default_lang] | escape}}">{% include transfer-icon.html icon=tr.icon medium=tr.medium %}<span>{% include localized.html text=tr.short_label %}</span></a>{% endfor %}</div>{% else %}<span class="matrix-dash" aria-label="{{t.matrix_none}}">-</span>{% endif %}
       </td>
       {% endfor %}
-      <td class="matrix-cell matrix-custom-cell matrix-empty" data-custom-col-for="{{src}}"><span class="matrix-dash">—</span></td>
+      <td class="matrix-cell matrix-custom-cell matrix-empty" data-custom-col-for="{{src}}"><span class="matrix-dash">-</span></td>
     </tr>
     {% endfor %}
     <tr id="matrix-custom-row" class="matrix-custom-row">
       <th id="matrix-custom-row-head" class="matrix-custom-head">{{t.matrix_custom_col}}</th>
-      {% for dst in d.official_formats %}<td class="matrix-cell matrix-custom-cell matrix-empty" data-custom-row-for="{{dst}}"><span class="matrix-dash">—</span></td>{% endfor %}
-      <td class="matrix-cell matrix-custom-cell matrix-empty" id="matrix-custom-self"><span class="matrix-dash">—</span></td>
+      {% for dst in d.official_formats %}<td class="matrix-cell matrix-custom-cell matrix-empty" data-custom-row-for="{{dst}}"><span class="matrix-dash">-</span></td>{% endfor %}
+      <td class="matrix-cell matrix-custom-cell matrix-empty" id="matrix-custom-self"><span class="matrix-dash">-</span></td>
     </tr>
   </tbody>
 </table>
@@ -217,7 +217,7 @@
   {% endif %}
   {% if f.validation.size > 0 %}
   <h3>{{t.validation_rules}}</h3>
-  <ul>{% for rule in f.validation %}<li><code>{{rule.expr | escape}}</code>{% if rule.description %} — {{rule.description | escape}}{% endif %}</li>{% endfor %}</ul>
+  <ul>{% for rule in f.validation %}<li><code>{{rule.expr | escape}}</code>{% if rule.description %} - {{rule.description | escape}}{% endif %}</li>{% endfor %}</ul>
   {% endif %}
 </section>
 {% endif %}
@@ -240,7 +240,7 @@
 {% if f.changelog %}
 <section class="changelog-box framed no-hd neutral">
   <h2>{{t.changelog}}</h2>
-  <ul>{% for entry in f.changelog %}<li><strong>v{{entry.version}}</strong> — {% if lang != site.default_lang %}<span lang="{{site.default_lang}}">{{ entry.summary | escape }}</span>{% else %}{{ entry.summary | escape }}{% endif %}</li>{% endfor %}</ul>
+  <ul>{% for entry in f.changelog %}<li><strong>v{{entry.version}}</strong> - {% if lang != site.default_lang %}<span lang="{{site.default_lang}}">{{ entry.summary | escape }}</span>{% else %}{{ entry.summary | escape }}{% endif %}</li>{% endfor %}</ul>
 </section>
 {% endif %}
 {% assign has_fm = false %}{% for pair in d.format_mappings %}{% if pair[1].source_format == page.format or pair[1].target_format == page.format %}{% assign has_fm = true %}{% endif %}{% endfor %}
@@ -286,6 +286,33 @@
 {% endif %}
 {% elsif page.save %}
 {% include save-reference.html %}
+{% elsif page.section == 'convert' %}
+{{body}}
+<section id="convert-app" class="meta-box framed no-hd neutral">
+  <div class="filters">
+    <label>{{t.convert_file}}<input id="convert-file" type="file"></label>
+    <label>{{t.convert_sample}}<select id="convert-sample"><option value="">-</option></select></label>
+    <label>{{t.from}}<select id="convert-src-format"></select></label>
+    <label>{{t.to}}<select id="convert-dst-format"></select></label>
+    <label>{{t.convert_src_profile}}<select id="convert-src-profile"></select></label>
+    <label>{{t.convert_dst_profile}}<select id="convert-dst-profile"></select></label>
+    <label>{{t.mode}}<select id="convert-mode"><option value="strict">{{t.convert_strict}}</option><option value="compatibility">{{t.convert_compatibility}}</option></select></label>
+    <label><input id="convert-accept-loss" type="checkbox"> {{t.convert_accept_loss}}</label>
+  </div>
+  <p id="convert-status" role="status"></p>
+  <p id="convert-validation" role="status"></p>
+  <p id="convert-outcome" role="status"></p>
+  <div class="toolbar-meta">
+    <button id="convert-download" class="button" type="button" disabled>{{t.convert_download}}</button>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>{{t.source_fields}}</th><th>{{t.target_fields}}</th><th>{{t.mode}}</th><th>{{t.rule}}</th><th>{{t.lossy}}</th></tr></thead>
+      <tbody id="convert-report"></tbody>
+    </table>
+  </div>
+</section>
+<script type="module" src="{{ site.baseurl }}/assets/convert.js"></script>
 {% elsif page.section == 'compare' %}
 {{body}}
 <details class="outcome-guide">

@@ -37,6 +37,7 @@ nav:
   transfers: 転送手段
   databases: データベース
   compare: 比較
+  convert: 変換
   romhacks: ROM ハック
   developers: 開発者向け
 from: 送り元
@@ -127,6 +128,10 @@ artifacts: レジストリのファイル
 bytes: バイト数
 reference: 基準となるゲーム
 pages:
+  convert:
+    title: レコード変換
+    intro: ブラウザ上でローカルにポケモンレコードを検証し、宣言された全21方向の `format-mapping-v2`
+      ルートでのフィールド変更をプレビューして、再検証済みのバイナリをダウンロードできます。
   save-fields:
     title: セーブ項目
   save-mappings:
@@ -170,18 +175,18 @@ pages:
       ## デザインとフォント
 
 
-      - **[luttje](https://github.com/luttje)** — [css-pokemon-gameboy](https://github.com/luttje/css-pokemon-gameboy/releases/tag/v0.6.1)（[MIT
+      - **[luttje](https://github.com/luttje)** - [css-pokemon-gameboy](https://github.com/luttje/css-pokemon-gameboy/releases/tag/v0.6.1)（[MIT
       ライセンス](%baseurl%/LICENSE.css-pokemon-gameboy)）の枠、カーソル、配色を制作。
 
-      - **LitRitt** — ゲームボーイ、ゲームボーイアドバンス、ニンテンドーDS のカートリッジアイコン · [Cartridge Art (Logo Alt)](https://design.litritt.com/graphics/cartridge-art) · [GPL-3.0](%baseurl%/assets/icons/cartridges/LICENSE) · [SVG](%baseurl%/assets/icons/cartridges/cartridge-art.svg)
+      - **LitRitt** - ゲームボーイ、ゲームボーイアドバンス、ニンテンドーDS のカートリッジアイコン · [Cartridge Art (Logo Alt)](https://design.litritt.com/graphics/cartridge-art) · [GPL-3.0](%baseurl%/assets/icons/cartridges/LICENSE) · [SVG](%baseurl%/assets/icons/cartridges/cartridge-art.svg)
 
-      - **Cody Boisclair ([CodeMan38](https://www.zone38.net/))** — **Press Start
+      - **Cody Boisclair ([CodeMan38](https://www.zone38.net/))** - **Press Start
       2P**（SIL Open Font License 1.1）を制作。
 
-      - **Jackster Productions (Jackster3000)** — `css-pokemon-gameboy` 同梱のビットマップフォント
+      - **Jackster Productions (Jackster3000)** - `css-pokemon-gameboy` 同梱のビットマップフォント
       **Pokemon GB** を制作。
 
-      - **B.C.Rikko・[NES.css](https://github.com/nostalgic-css/NES.css) の貢献者** — テーマのもとになったレトロな
+      - **B.C.Rikko・[NES.css](https://github.com/nostalgic-css/NES.css) の貢献者** - テーマのもとになったレトロな
       CSS フレームワークを制作。
 
 
@@ -189,20 +194,20 @@ pages:
 
 
       - **Esteban Fuentealba**, **KBEmbedded**,・**[untra](https://github.com/untra)**
-      — [Flipper Pokémon Trading](https://github.com/untra/Flipper-Zero-Game-Boy-Pokemon-Trading/tree/polished-crystal)（[MIT
+      - [Flipper Pokémon Trading](https://github.com/untra/Flipper-Zero-Game-Boy-Pokemon-Trading/tree/polished-crystal)（[MIT
       ライセンス](%baseurl%/LICENSE.flipper)）と `pkfmt` のスキーマ、ローダー、対応表を制作。
 
       - **Rangi ([Rangi42](https://github.com/Rangi42))・[Polished Crystal](https://github.com/Rangi42/polishedcrystal)
-      の貢献者** — Polished Crystal と `party_struct`、`newbox` の資料を制作。
+      の貢献者** - Polished Crystal と `party_struct`、`newbox` の資料を制作。
 
       - **[rh-hideout](https://github.com/rh-hideout)・[pokeemerald-expansion](https://github.com/rh-hideout/pokeemerald-expansion)
-      の貢献者** — 第3世代の拡張エンジンと `BoxPokemon`、`Pokemon` の再構成形式（`pk3e`）を保守。
+      の貢献者** - 第3世代の拡張エンジンと `BoxPokemon`、`Pokemon` の再構成形式（`pk3e`）を保守。
 
-      - **[pret](https://github.com/pret) の貢献者** — 第1～3世代の構造を記録した [pokered](https://github.com/pret/pokered)、[pokecrystal](https://github.com/pret/pokecrystal)、[pokeemerald](https://github.com/pret/pokeemerald)
+      - **[pret](https://github.com/pret) の貢献者** - 第1～3世代の構造を記録した [pokered](https://github.com/pret/pokered)、[pokecrystal](https://github.com/pret/pokecrystal)、[pokeemerald](https://github.com/pret/pokeemerald)
       を保守。
 
       - **Kurt ([kwsch](https://github.com/kwsch))・[PKHeX](https://github.com/kwsch/PKHeX)
-      の貢献者** — 第3～5世代の構造資料とカタログの出典である PKHeX（[GPL-3.0](%baseurl%/data/vanilla/LICENSE.PKHeX)）を制作。
+      の貢献者** - 第3～5世代の構造資料とカタログの出典である PKHeX（[GPL-3.0](%baseurl%/data/vanilla/LICENSE.PKHeX)）を制作。
 
 
       ## ライセンスと商標
@@ -263,7 +268,7 @@ category_unofficial: 非公式
 matrix_title: 転送対応マトリクス
 matrix_desc: 行が転送元、列が転送先のフォーマットです。下のメニューからカスタムフォーマットを選ぶと (+1) の行と列が表示されます。各手段をクリックすると詳細ページへ移動します。
 matrix_custom_label: カスタムフォーマットを比較 (+1)
-matrix_custom_none: — 未選択 —
+matrix_custom_none: '- 未選択 -'
 matrix_custom_col: カスタム (+1)
 matrix_source_target: 転送元 \ 転送先
 matrix_none: 記録された経路なし
@@ -289,3 +294,11 @@ save_encoding: 表現
 save_compare: 比較
 no_save_mapping: 変換未定義
 synthetic: 合成データ検証
+convert_file: レコードファイル
+convert_sample: サンプル
+convert_src_profile: 変換元プロファイル
+convert_dst_profile: 変換先プロファイル
+convert_strict: 厳格モード
+convert_compatibility: 互換モード
+convert_accept_loss: 損失のある変換を許可
+convert_download: 変換済みレコードをダウンロード

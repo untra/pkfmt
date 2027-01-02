@@ -23,6 +23,10 @@ from tools.saves import (
     resolve_save_family,
     validate_save,
 )
+from tools.transfers.bridge_export import build_bridge_bundle, encode_pkb, render_c_header
+from tools.transfers.catalogs import AmbiguousCatalogError, ConversionRefusalError
+from tools.transfers.codecs import AmbiguousFormatError, detect_format
+from tools.transfers.converter import convert_record, list_routes, validate_record
 
 LIMIT = 8 * 1024 * 1024
 
@@ -166,9 +170,93 @@ def run_save(args):
     raise ValueError(f'unknown save subcommand: {args.save_command!r}')
 
 
+def run_record(args):
+    if args.record_command == 'routes':
+        routes = list_routes(source_format=args.source_format, target_format=args.to)
+        return dict(count=len(routes), routes=routes)
+    raw = args.file.read_bytes()
+    if args.record_command == 'validate':
+        return validate_record(raw, args.format, filename=args.file, dex=args.dex, profile=args.profile)
+    if args.record_command == 'convert':
+        src_fmt = args.source_format or detect_format(raw, filename=args.file)
+        ctx = json.loads(args.context) if args.context else None
+        result = convert_record(
+            raw,
+            src_fmt,
+            args.to,
+            ctx,
+            mode=args.mode,
+            source_dex=args.dex,
+            target_dex=args.target_dex,
+            source_profile=args.profile,
+            target_profile=args.target_profile,
+            accept_loss=args.accept_loss,
+        )
+        with args.out.open('xb') as dest:
+            dest.write(result.data)
+        out = dict(result.report or {})
+        out.update(
+            mapping=result.mapping,
+            revision=result.revision,
+            mechanism=result.mechanism,
+            output=str(args.out),
+            output_size=len(result.data),
+            output_sha256=sha(result.data),
+        )
+        if result.resolution is not None:
+            out['resolution'] = result.resolution
+        return out
+    raise ValueError(f'unknown record subcommand: {args.record_command!r}')
+
+
+def run_export_bridge(args):
+    bundle = build_bridge_bundle(
+        args.mapping,
+        source_dex=args.dex,
+        target_dex=args.target_dex,
+        source_profile=args.profile,
+        target_profile=args.target_profile,
+    )
+    written = []
+    fmt = args.format
+    if fmt == 'bin':
+        blob = encode_pkb(bundle)
+        with args.out.open('xb') as dest:
+            dest.write(blob)
+        written.append({'path': str(args.out), 'format': 'pkb', 'size': len(blob), 'sha256': sha(blob)})
+    elif fmt == 'c':
+        header = render_c_header(bundle, prefix=args.prefix)
+        with args.out.open('x', encoding='utf-8') as dest:
+            dest.write(header)
+        written.append({'path': str(args.out), 'format': 'c99', 'size': len(header.encode('utf-8')), 'sha256': sha(header.encode('utf-8'))})
+    elif fmt == 'both':
+        bin_path = args.out.with_suffix('.pkb')
+        c_path = args.out.with_suffix('.h')
+        blob = encode_pkb(bundle)
+        header = render_c_header(bundle, prefix=args.prefix)
+        with bin_path.open('xb') as dest:
+            dest.write(blob)
+        with c_path.open('x', encoding='utf-8') as dest:
+            dest.write(header)
+        written.append({'path': str(bin_path), 'format': 'pkb', 'size': len(blob), 'sha256': sha(blob)})
+        written.append({'path': str(c_path), 'format': 'c99', 'size': len(header.encode('utf-8')), 'sha256': sha(header.encode('utf-8'))})
+    return {
+        'mapping_id': bundle['mapping_id'],
+        'revision': bundle['revision'],
+        'source_format': bundle['source_format'],
+        'target_format': bundle['target_format'],
+        'sections': {k: len(v['entries']) for k, v in bundle['sections'].items()},
+        'outputs': written,
+    }
+
+
 def run(args):
     if args.command == 'save':
         return run_save(args)
+    if args.command == 'record':
+        return run_record(args)
+    if args.command == 'export-bridge':
+        return run_export_bridge(args)
     if args.command == 'recover':
         raw = recover(read(Path(args.profile)), args.current.read_bytes())
         with args.out.open('xb') as dest:
@@ -266,6 +354,41 @@ def main():
     cmp_p.add_argument('--family-b', default=None)
     cmp_p.add_argument('--region', default='en')
 
+    rec_parser = commands.add_parser('record')
+    rec_cmds = rec_parser.add_subparsers(dest='record_command', required=True)
+    rec_val = rec_cmds.add_parser('validate')
+    rec_val.add_argument('file', type=Path)
+    rec_val.add_argument('--format', default=None)
+    rec_val.add_argument('--dex', default=None)
+    rec_val.add_argument('--profile', default=None)
+
+    rec_conv = rec_cmds.add_parser('convert')
+    rec_conv.add_argument('file', type=Path)
+    rec_conv.add_argument('--from', dest='source_format', default=None)
+    rec_conv.add_argument('--to', required=True)
+    rec_conv.add_argument('--out', type=Path, required=True)
+    rec_conv.add_argument('--dex', default=None)
+    rec_conv.add_argument('--target-dex', default=None)
+    rec_conv.add_argument('--profile', default=None)
+    rec_conv.add_argument('--target-profile', default=None)
+    rec_conv.add_argument('--mode', choices=('strict', 'compatibility'), default='strict')
+    rec_conv.add_argument('--accept-loss', action='store_true')
+    rec_conv.add_argument('--context', default=None)
+
+    rec_routes = rec_cmds.add_parser('routes')
+    rec_routes.add_argument('--from', dest='source_format', default=None)
+    rec_routes.add_argument('--to', default=None)
+
+    eb_parser = commands.add_parser('export-bridge')
+    eb_parser.add_argument('mapping')
+    eb_parser.add_argument('--out', type=Path, required=True)
+    eb_parser.add_argument('--format', choices=('bin', 'c', 'both'), default='bin')
+    eb_parser.add_argument('--dex', default=None)
+    eb_parser.add_argument('--target-dex', default=None)
+    eb_parser.add_argument('--profile', default=None)
+    eb_parser.add_argument('--target-profile', default=None)
+    eb_parser.add_argument('--prefix', default=None)
+
     try:
         result = run(cli.parse_args())
         if result:
@@ -277,8 +400,11 @@ def main():
             if 'validation' in result and isinstance(result['validation'], dict):
                 return int(not result['validation'].get('valid', True))
             return int(not result.get('mappings_accepted', True))
-    except AmbiguousSaveFamilyError as exc:
+    except (AmbiguousSaveFamilyError, AmbiguousFormatError, AmbiguousCatalogError) as exc:
         print(json.dumps(dict(error=str(exc), candidates=exc.candidates), indent=2), file=sys.stderr)
+        return 2
+    except ConversionRefusalError as exc:
+        print(json.dumps(dict(error=str(exc), code=exc.code, details=exc.details), indent=2), file=sys.stderr)
         return 2
     except (ValueError, KeyError, TypeError, OSError, ValidationError) as exc:
         print(json.dumps(dict(error=str(exc))),file=sys.stderr)

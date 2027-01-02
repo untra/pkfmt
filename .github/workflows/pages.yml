@@ -22,7 +22,7 @@ jobs:
       - run: pip install -r requirements.txt
       - run: |
           python -m tools.build
-          sha256sum downloads/pkfmt.zip > "$RUNNER_TEMP/pkfmt.sha256"
+          sha256sum downloads/pkfmt.zip downloads/convert-bundle.json > "$RUNNER_TEMP/pkfmt.sha256"
           python -m tools.build
           sha256sum --check "$RUNNER_TEMP/pkfmt.sha256"
           python examples/read-save-fields.py downloads/pkfmt.zip
@@ -38,11 +38,11 @@ jobs:
         with:
           dotnet-version: '10.0.x'
       - run: dotnet build tools/legality
-      - run: python -m unittest tools.test_kaitai tools.test_saves tools.test_save_fields tools.test_transfers
+      - run: python -m unittest tools.test_kaitai tools.test_saves tools.test_save_fields tools.test_transfers tools.test_record_converter tools.test_bridge_export
       - run: bundle exec jekyll build
         env:
           JEKYLL_ENV: production
-      - run: python -m unittest tools.test_packages tools.test_profiles && python -m tools.check && node --check assets/site.js
+      - run: python -m unittest tools.test_packages tools.test_profiles && python -m tools.check && node --check assets/site.js && node --check assets/convert.js
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site

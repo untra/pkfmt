@@ -88,7 +88,7 @@ class KaitaiTests(unittest.TestCase):
                 parser = compiled['formats/lbc/lbc.ksy']
                 raw = example_bytes(doc, 'record', 51)
                 record = parser.from_bytes(raw)
-                self.assertEqual((record.species, record.shiny_format_flag, record.flags_format_flag), (252, 1, 1))
+                self.assertEqual((record.species, record.shiny_format_flag, record.flags_format_flag), (253, 1, 1))
                 self.assertEqual(record.held_item, 0x008E)
                 self.assertEqual((record.move_1, record.move_2, record.move_3, record.move_4), (1, 43, 71, 0))
                 self.assertEqual((record.pp_up_1, record.pp_up_2, record.pp_up_3, record.pp_up_4), (0, 0, 1, 0))
