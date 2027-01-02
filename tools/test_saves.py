@@ -421,7 +421,22 @@ class SaveRegistryTests(unittest.TestCase):
         self.assertEqual(len(games), 20)
         self.assertEqual(set(games), set(OFFICIAL_ENGLISH_GAMES))
 
+    def test_checksum_vectors(self):
+        data = b'!123456789!'
+        self.assertEqual(gen1_checksum(data, 1, 10), 0x22)
+        self.assertEqual(gen2_checksum(data, 1, 10), 477)
+        self.assertEqual(crc16_ccitt(data, 1, 10), 0x29B1)
+        words = bytes.fromhex('ffffffff 01000200 03000400 ffffffff')
+        self.assertEqual(gen3_sector_checksum(words, 4, 8), 10)
+
     def test_all_20_games_ksy_validate_extract_and_negative_cases(self):
+        expected_rosters = {
+            1: [(84, 'PIKA', 25), (153, 'BULBA', 10)],
+            2: [(155, 'CYNDA', 18), (152, 'CHIKO', 5)],
+            3: [(252, 'TREECKO', 36), (255, 'TORCHIC', None)],
+            4: [(393, 'PIPLUP', 42), (387, 'TURTWIG', None)],
+            5: [(495, 'SNIVY', 50), (498, 'TEPIG', None)],
+        }
         for fam_id in OFFICIAL_SAVE_FAMILIES:
             fam_doc = self.saves[fam_id]
             parser = self.parsers[fam_id]
@@ -454,7 +469,10 @@ class SaveRegistryTests(unittest.TestCase):
                     self.assertFalse(canon['story_progression']['convertible'])
                     self.assertGreater(canon['trainer']['badges']['count'], 0)
                     self.assertEqual(len(canon['party']), 1)
-                    self.assertEqual(sum(len(b['pokemon']) for b in canon['pc_boxes']), 1)
+                    boxed = [mon for box in canon['pc_boxes'] for mon in box['pokemon']]
+                    self.assertEqual(len(boxed), 1)
+                    self.assertEqual([(m['species_local'], m['nickname'], m['level'])
+                                      for m in canon['party'] + boxed], expected_rosters[fam_doc['generation']])
 
                     # 5. Negative: wrong size (savestate / RTC trailer) fails file_size rule
                     bad_size_report = validate_save(raw + b'\x00' * 48, fam_doc, region='en')
@@ -594,17 +612,49 @@ class SaveRegistryTests(unittest.TestCase):
             em_path.write_bytes(build_synthetic_save('emerald', 'emerald'))
             hg_path.write_bytes(build_synthetic_save('heartgold-soulsilver', 'heartgold'))
 
-            for cmd in (
-                [sys.executable, '-m', 'tools.pkfmt', 'save', 'validate', str(em_path), '--family', 'emerald'],
-                [sys.executable, '-m', 'tools.pkfmt', 'save', 'inspect', str(em_path), '--family', 'emerald'],
-                [sys.executable, '-m', 'tools.pkfmt', 'save', 'extract', str(em_path), '--family', 'emerald'],
-                [sys.executable, '-m', 'tools.pkfmt', 'save', 'preview', str(em_path), '--family', 'emerald', '--to', 'heartgold-soulsilver'],
-                [sys.executable, '-m', 'tools.pkfmt', 'save', 'compare', str(em_path), str(hg_path), '--family-a', 'emerald', '--family-b', 'heartgold-soulsilver'],
-                [sys.executable, '-m', 'tools.pkfmt', 'save', 'verify', str(em_path), '--game', 'emerald'],
-            ):
-                out = subprocess.check_output(cmd, text=True)
-                data = json.loads(out)
-                self.assertIsInstance(data, dict)
+            cli = [sys.executable, '-m', 'tools.pkfmt', 'save']
+            emerald = [em_path, '--family', 'emerald']
+            commands = {
+                'validate': emerald,
+                'inspect': emerald,
+                'extract': emerald,
+                'preview': [*emerald, '--to', 'heartgold-soulsilver'],
+                'compare': [em_path, hg_path, '--family-a', 'emerald', '--family-b', 'heartgold-soulsilver'],
+                'verify': [em_path, '--game', 'emerald'],
+            }
+            for command, args in commands.items():
+                with self.subTest(command=command):
+                    data = json.loads(subprocess.check_output([*cli, command, *args], text=True))
+                    self.assertTrue(data, 'Empty CLI response')
+                    if command == 'validate':
+                        self.assertEqual(data['family_id'], 'emerald')
+                        self.assertTrue(data['valid'])
+                        self.assertEqual(data['errors'], 0)
+                    elif command == 'inspect':
+                        self.assertEqual((data['generation'], data['pokemon_format']), (3, 'pk3'))
+                        self.assertEqual((data['party_count'], data['pc_pokemon_count']), (1, 1))
+                    elif command == 'extract':
+                        self.assertEqual(data['trainer']['name'], 'EMERALD')
+                        self.assertEqual(data['trainer']['money'], 55000)
+                        self.assertEqual(data['party'][0]['nickname'], 'TREECKO')
+                        self.assertEqual(data['pc_boxes'][0]['pokemon'][0]['nickname'], 'TORCHIC')
+                    elif command == 'preview':
+                        self.assertTrue(data['eligible'])
+                        self.assertFalse(data['binary_write'])
+                        self.assertEqual(data['save_route'], ['emerald--heartgold-soulsilver'])
+                        self.assertEqual([step['mechanism_id'] for step in data['route']], ['pal-park'])
+                        self.assertEqual(data['summary']['transferable'], 2)
+                        self.assertEqual(data['summary']['blocked'], 0)
+                    elif command == 'compare':
+                        self.assertFalse(data['identical'])
+                        self.assertEqual((data['a']['family_id'], data['b']['family_id']),
+                                         ('emerald', 'heartgold-soulsilver'))
+                        self.assertEqual(data['trainer_diffs']['name'], {'a': 'EMERALD', 'b': 'HEARTGO'})
+                    elif command == 'verify':
+                        self.assertEqual(data['game'], 'emerald')
+                        self.assertTrue(data['validation']['valid'])
+                        self.assertEqual(data['canonical']['game_id'], 'emerald')
+                        self.assertEqual(data['canonical']['trainer']['name'], 'EMERALD')
 
     def test_p0_ambiguous_save_identification(self):
         for fam_id, game_id in (('red-blue', 'red'), ('yellow', 'yellow')):
@@ -663,7 +713,7 @@ class SaveRegistryTests(unittest.TestCase):
         rb_bad[0x3523] ^= 0xFF  # Corrupt main checksum
 
         # Default extraction refuses invalid save
-        with self.assertRaises(ValueError):
+        with self.assertRaisesRegex(ValueError, 'save failed validation'):
             extract_canonical_save(bytes(rb_bad), self.saves['red-blue'])
 
         # Forensic extraction succeeds with valid=False, but transfer preview blocks all Pokémon

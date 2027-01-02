@@ -38,6 +38,7 @@ nav:
   transfers: Transfers
   databases: Databases
   compare: Compare
+  convert: Convert
   romhacks: ROM hacks
   developers: Developers
 from: Source
@@ -131,6 +132,11 @@ artifacts: Registry artifacts
 bytes: Bytes
 reference: Reference ruleset
 pages:
+  convert:
+    title: Convert records
+    intro: Validate Pokémon record binaries locally in your browser, preview field-level
+      changes across all 21 declared `format-mapping-v2` routes, and download revalidated
+      output records without uploading any files.
   save-fields:
     title: Save fields
   save-mappings:
@@ -153,46 +159,46 @@ pages:
       ## Visual theme, pixel art & typography
 
 
-      - **[luttje](https://github.com/luttje)** — Creator of [css-pokemon-gameboy](https://github.com/luttje/css-pokemon-gameboy/releases/tag/v0.6.1)
+      - **[luttje](https://github.com/luttje)** - Creator of [css-pokemon-gameboy](https://github.com/luttje/css-pokemon-gameboy/releases/tag/v0.6.1)
       (v0.6.1, [MIT License](%baseurl%/LICENSE.css-pokemon-gameboy)), including the
       Game Boy Color pixel frames, menu selection cursors, and palette
       that shape this site.
 
-      - **LitRitt** — Game Boy, Game Boy Advance and Nintendo DS cartridge icons · [Cartridge Art (Logo Alt)](https://design.litritt.com/graphics/cartridge-art) · [GPL-3.0](%baseurl%/assets/icons/cartridges/LICENSE) · [SVG](%baseurl%/assets/icons/cartridges/cartridge-art.svg)
+      - **LitRitt** - Game Boy, Game Boy Advance and Nintendo DS cartridge icons · [Cartridge Art (Logo Alt)](https://design.litritt.com/graphics/cartridge-art) · [GPL-3.0](%baseurl%/assets/icons/cartridges/LICENSE) · [SVG](%baseurl%/assets/icons/cartridges/cartridge-art.svg)
 
-      - **Cody Boisclair ([CodeMan38](https://www.zone38.net/))** — Designer of the
+      - **Cody Boisclair ([CodeMan38](https://www.zone38.net/))** - Designer of the
       **Press Start 2P** pixel typeface (SIL Open Font License 1.1).
 
-      - **Jackster Productions (Jackster3000)** — Creator of the **Pokemon GB** bitmap
+      - **Jackster Productions (Jackster3000)** - Creator of the **Pokemon GB** bitmap
       typeface bundled in `css-pokemon-gameboy`.
 
       - **B.C.Rikko & [NES.css](https://github.com/nostalgic-css/NES.css) contributors**
-      — Designers of the retro CSS framework that inspired `css-pokemon-gameboy`.
+      - Designers of the retro CSS framework that inspired `css-pokemon-gameboy`.
 
 
       ## Formats, disassemblies, loaders & preservation
 
 
       - **Esteban Fuentealba**, **KBEmbedded**, & **[untra](https://github.com/untra)**
-      — Authors of [Flipper Pokémon Trading](https://github.com/untra/Flipper-Zero-Game-Boy-Pokemon-Trading/tree/polished-crystal)
+      - Authors of [Flipper Pokémon Trading](https://github.com/untra/Flipper-Zero-Game-Boy-Pokemon-Trading/tree/polished-crystal)
       ([MIT License](%baseurl%/LICENSE.flipper)) and the `pkfmt` schemas, loaders,
       and mapping packs.
 
       - **Rangi ([Rangi42](https://github.com/Rangi42)) & [Polished Crystal](https://github.com/Rangi42/polishedcrystal)
-      contributors** — Creators of Polished Crystal and its `party_struct` / `newbox`
+      contributors** - Creators of Polished Crystal and its `party_struct` / `newbox`
       format documentation.
 
       - **[rh-hideout](https://github.com/rh-hideout) & [pokeemerald-expansion](https://github.com/rh-hideout/pokeemerald-expansion)
-      contributors** — Maintainers of the expanded Gen 3 engine and its repacked `BoxPokemon`
+      contributors** - Maintainers of the expanded Gen 3 engine and its repacked `BoxPokemon`
       / `Pokemon` (`pk3e`) record structure.
 
-      - **[pret](https://github.com/pret) disassembly contributors** — Maintainers
+      - **[pret](https://github.com/pret) disassembly contributors** - Maintainers
       of [pokered](https://github.com/pret/pokered), [pokecrystal](https://github.com/pret/pokecrystal),
       and [pokeemerald](https://github.com/pret/pokeemerald) documenting Generations
       1-3 record layouts.
 
       - **Kurt ([kwsch](https://github.com/kwsch)) & [PKHeX](https://github.com/kwsch/PKHeX)
-      contributors** — Authors of PKHeX ([GPL-3.0](%baseurl%/data/vanilla/LICENSE.PKHeX)),
+      contributors** - Authors of PKHeX ([GPL-3.0](%baseurl%/data/vanilla/LICENSE.PKHeX)),
       providing Gen 3-5 record structure references and vanilla catalog data.
 
 
@@ -299,7 +305,7 @@ matrix_desc: Rows are source formats and columns are target formats. Select an u
   custom format below to populate the (+1) row and column. Click any mechanism to
   view details.
 matrix_custom_label: Compare custom format (+1)
-matrix_custom_none: — None selected —
+matrix_custom_none: '- None selected -'
 matrix_custom_col: Custom (+1)
 matrix_source_target: Source \ Target
 matrix_none: No documented path
@@ -326,3 +332,11 @@ save_encoding: Representation
 save_compare: Compare
 no_save_mapping: No declared mapping
 synthetic: Synthetic tests
+convert_file: Record file
+convert_sample: Sample record
+convert_src_profile: Source profile
+convert_dst_profile: Target profile
+convert_strict: Strict
+convert_compatibility: Compatibility
+convert_accept_loss: Accept lossy fields
+convert_download: Download converted record

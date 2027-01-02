@@ -10,6 +10,6 @@
   },
   "scripts": {
     "build": "esbuild tools/diagram/render.mjs --bundle --format=esm --minify --legal-comments=linked --outfile=assets/ksy-diagram.js",
-    "test": "node --test tools/diagram/*.test.mjs"
+    "test": "node --test tools/diagram/*.test.mjs tools/transfers/*.test.mjs"
   }
 }

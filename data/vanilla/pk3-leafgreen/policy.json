@@ -1,0 +1,67 @@
+{
+  "profile_id": "pk3-leafgreen",
+  "format": "pk3",
+  "generation": 3,
+  "origin_game_id": 5,
+  "origin_game_name": "LeafGreen",
+  "base_catalog_profile": "pk3-emerald",
+  "save_family": "firered-leafgreen",
+  "native_location_ranges": [
+    {
+      "start": 88,
+      "end": 196,
+      "region": "Kanto & Sevii Islands"
+    }
+  ],
+  "progression_restrictions": {
+    "national_dex_required_for": [
+      "Trading with Ruby, Sapphire, Emerald, Colosseum, or XD",
+      "Receiving non-Kanto species (National Dex 152–386) via in-game trade",
+      "Completing Gen 1 to Gen 2 cross-gen evolutions (Crobat, Bellossom, Politoed, Espeon, Umbreon, Slowking, Steelix, Scizor, Kingdra, Porygon2, Blissey)"
+    ],
+    "national_dex_unlock_requirements": [
+      "Enter Hall of Fame",
+      "Register at least 60 Kanto Pokédex species",
+      "Restore the Sevii Islands Network Machine (Ruby and Sapphire plates) for RSE link trading"
+    ]
+  },
+  "version_availability": {
+    "leafgreen_exclusives": [
+      "sandshrew", "sandslash",
+      "vulpix", "ninetales",
+      "bellsprout", "weepinbell", "victreebel",
+      "slowpoke", "slowbro", "slowking",
+      "staryu", "starmie",
+      "magmar",
+      "pinsir",
+      "marill", "azumarill",
+      "misdreavus",
+      "sneasel",
+      "remoraid", "octillery",
+      "mantine"
+    ],
+    "firered_exclusives_unavailable_wild": [
+      "ekans", "arbok",
+      "oddish", "gloom", "vileplume", "bellossom",
+      "psyduck", "golduck",
+      "growlithe", "arcanine",
+      "shellder", "cloyster",
+      "electabuzz",
+      "scyther", "scizor",
+      "wooper", "quagsire",
+      "murkrow",
+      "qwilfish",
+      "delibird",
+      "skarmory"
+    ]
+  },
+  "trade_evolutions": {
+    "kanto_unrestricted": ["kadabra", "machoke", "graveler", "haunter"],
+    "national_dex_gated_item_trades": ["poliwhirl", "slowpoke", "onix", "scyther", "seadra", "porygon"]
+  },
+  "encounter_legality": {
+    "rng_methods": ["Method 1 (static, starter, gift, roaming)", "Method H (wild grass, surfing, fishing)"],
+    "native_origin_game": 5,
+    "notes": "Legal LeafGreen-origin .pk3 records must use origin_game=5, Kanto/Sevii met locations (88–196) or special Gen 3 met codes (253–255), and LeafGreen-valid encounter slots and move/ball combinations."
+  }
+}

@@ -210,6 +210,18 @@ for lang, prefix in PREFIXES.items():
     assert escape(fm_doc['fields'][0]['notes'], quote=False) in newbox_html, (lang, 'newbox--pk4 notes')
 
 assert (SITE / 'assets' / 'css-pokemon-gameboy.css').is_file(), 'missing vendored css-pokemon-gameboy.css'
+assert (SITE / 'assets' / 'convert.js').is_file(), 'missing assets/convert.js'
+convert_bundle = read('downloads/convert-bundle.json')
+assert set(convert_bundle['mappings']) == set(generated['format_mappings']), 'convert-bundle mappings drift'
+assert set(convert_bundle['dexes']) == set(generated['dex_mappings']), 'convert-bundle dexes drift'
+assert set(convert_bundle['tables']) == set(generated['table_mappings']), 'convert-bundle tables drift'
+assert set(convert_bundle['profiles']) == set(generated['profiles']), 'convert-bundle profiles drift'
+for mid, m in convert_bundle['mappings'].items():
+    assert m['from'] in convert_bundle['formats'], (mid, m['from'])
+    assert m['to'] in convert_bundle['formats'], (mid, m['to'])
+for prefix in PREFIXES.values():
+    conv_html = (SITE / prefix / 'convert/index.html').read_text()
+    assert 'id="convert-app"' in conv_html and 'assets/convert.js' in conv_html, (prefix, 'missing /convert/ UI')
 for prefix in PREFIXES.values():
     credits = SITE / prefix / 'credits/index.html'
     text = credits.read_text()

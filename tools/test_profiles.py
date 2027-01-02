@@ -162,17 +162,90 @@ class Profiles(unittest.TestCase):
             self.assertEqual((doc['stored'], doc['party']), sizes)
             self.assertTrue(doc['official'])
             self.assertEqual(doc['category'], 'official')
-        self.assertEqual(sorted(INDEX['formats']), sorted((*OFFICIAL_FORMATS, 'gbc-trade', 'gba-trade', 'ds-gts', 'newbox', 'pk3e', 'pkjl', 'pkpc')))
+        self.assertEqual(sorted(INDEX['formats']), sorted((*OFFICIAL_FORMATS, 'gbc-trade', 'gba-trade', 'ds-gts', 'cse-newbox', 'lbc', 'newbox', 'pk3e', 'pkjl', 'pkpc')))
         for removed in ('pc', 'pcbox', 'pk2-party-v1'):
             self.assertNotIn(removed, INDEX['formats'])
+        cse = formats['cse-newbox']
+        self.assertEqual((cse['category'], cse['romhack'], cse['format_version']), ('custom', 'crystal-shire-engine', '1'))
+        lbc = formats['lbc']
+        self.assertEqual((lbc['category'], lbc['romhack'], lbc['format_version']), ('custom', 'aarons-low-budget-crystal', '1'))
         newbox = formats['newbox']
         self.assertEqual((newbox['category'], newbox['romhack'], newbox['format_version']), ('custom', 'polished-crystal', '1'))
         pk3e = formats['pk3e']
         self.assertEqual((pk3e['category'], pk3e['romhack'], pk3e['format_version']), ('custom', 'pokeemerald-expansion', '1'))
         self.assertEqual((pk3e['stored'], pk3e['party']), (80, 100))
-        self.assertTrue({'newbox--pk2', 'newbox--pk3', 'newbox--pk4', 'newbox--pk5', 'pk2--pk3', 'pk3e--pk3', 'pkjl--pk2', 'pkjl--pk4'} <= set(INDEX['format_mappings']))
-        self.assertTrue({'pk1-rb', 'pk3-emerald', 'example-romhack-dex', 'example-index-map'} <= set(INDEX['dex']))
-        self.assertTrue({'gb-link-cable', 'time-capsule', 'gba-link-cable', 'pal-park', 'ds-wireless', 'poke-transfer', 'flipper-gb-trading', 'pkhex', 'pk3e-bridge', 'pk2-pk3-bridge', 'openhome', 'pkforge', 'pksm', 'poke-transporter-gb'} <= INDEX['transfers'].keys())
+        self.assertTrue({'cse-newbox--pk2', 'pk2--cse-newbox', 'cse-newbox--pk3', 'pk3--cse-newbox', 'cse-newbox--pk4', 'lbc--pk2', 'pk2--lbc', 'lbc--pk3', 'pk3--lbc', 'lbc--pk4', 'newbox--pk2', 'newbox--pk3', 'newbox--pk4', 'newbox--pk5', 'pk2--pk3', 'pk3e--pk3', 'pkjl--pk2', 'pkjl--pk4'} <= set(INDEX['format_mappings']))
+        self.assertTrue({'pk1-rb', 'pk3-emerald', 'cse-core', 'lbc-dex', 'example-romhack-dex', 'example-index-map'} <= set(INDEX['dex']))
+        self.assertTrue({'gb-link-cable', 'time-capsule', 'gba-link-cable', 'pal-park', 'ds-wireless', 'poke-transfer', 'flipper-gb-trading', 'pkhex', 'pk3e-bridge', 'pk2-pk3-bridge', 'cse-bridge', 'openhome', 'pkforge', 'pksm', 'poke-transporter-gb'} <= INDEX['transfers'].keys())
+        self.assertIn('aarons-low-budget-crystal', INDEX['profiles'])
+        self.assertEqual(INDEX['profiles']['aarons-low-budget-crystal']['format'], 'lbc')
+        self.assertEqual(INDEX['profiles']['aarons-low-budget-crystal']['targets'], ['pk2-crystal', 'pk3-emerald', 'pk3-leafgreen', 'pk4-hgss'])
+        self.assertIn('pk3-leafgreen', INDEX['profiles'])
+        self.assertEqual(INDEX['profiles']['pk3-leafgreen']['kind'], 'official')
+        self.assertEqual(INDEX['profiles']['pk3-leafgreen']['format'], 'pk3')
+        lbc_prof = profile('aarons-low-budget-crystal')
+        self.assertEqual(assess(lbc_prof, profile('pk2-crystal'), {'species_forms': 'bulbasaur'}, checked=True)['decisions'][0]['action'], 'map')
+        self.assertEqual(assess(lbc_prof, profile('pk2-crystal'), {'species_forms': 'treecko'}, checked=True)['decisions'][0]['action'], 'refuse')
+        self.assertEqual(assess(lbc_prof, profile('pk3-emerald'), {'species_forms': 'treecko'}, checked=True)['decisions'][0]['action'], 'map')
+        self.assertEqual(assess(lbc_prof, profile('pk3-emerald'), {'species_forms': 'weavile'}, checked=True)['decisions'][0]['action'], 'refuse')
+        self.assertEqual(assess(lbc_prof, profile('pk4-hgss'), {'species_forms': 'weavile'}, checked=True)['decisions'][0]['action'], 'map')
+        self.assertEqual(assess(lbc_prof, profile('pk4-hgss'), {'species_forms': 'togekiss'}, checked=True)['decisions'][0]['action'], 'map')
+        self.assertEqual(assess(lbc_prof, profile('pk4-hgss'), {'species_forms': 'rowlet'}, checked=True)['decisions'][0]['action'], 'refuse')
+        self.assertEqual(assess(lbc_prof, profile('pk4-hgss'), {'species_forms': 'pidgeotx'}, checked=True)['decisions'][0]['action'], 'refuse')
+
+    def test_lbc_complete_catalogs(self):
+        lbc = profile('aarons-low-budget-crystal')
+        cats = lbc['catalogs']
+        self.assertEqual(set(cats), {'species_forms', 'moves', 'items', 'abilities', 'balls', 'locations'})
+        self.assertEqual(len(cats['species_forms']), 525)
+        self.assertEqual(len(cats['moves']), 396)
+        self.assertEqual(len(cats['items']), 332)
+        self.assertEqual(len(cats['abilities']), 114)
+        self.assertEqual(len(cats['balls']), 12)
+        self.assertEqual(len(cats['locations']), 151)
+        for key, sp in cats['species_forms'].items():
+            self.assertEqual(len(sp['stats']), 6, key)
+            self.assertTrue(sp['types'], key)
+            self.assertIn('gender_ratio', sp, key)
+            self.assertIn('growth_rate', sp, key)
+            self.assertEqual(set(sp['slots']), {'1', '2', '3'}, key)
+            self.assertIsInstance(sp['evolutions'], list, key)
+        lock = read(Path('downloads/pkfmt.lock.json'))['files']
+        for name in ('experience-curves.json', 'charset.json', 'mechanics.json'):
+            rel = f'data/aarons-low-budget-crystal/{name}'
+            self.assertTrue(Path(rel).is_file(), rel)
+            self.assertIn(rel, lock)
+        # Cross-catalog assess() checks for LBC -> pk4-hgss and pk3-emerald
+        pk4 = profile('pk4-hgss')
+        pk3 = profile('pk3-emerald')
+        res_hgss = assess(lbc, pk4, {
+            'species_forms': 'bulbasaur',
+            'moves': ['tackle', 'vine-whip'],
+            'abilities': 'overgrow',
+            'balls': 'heavy-ball',
+            'locations': 'new-bark-town',
+        }, checked=True)
+        self.assertTrue(all(d['action'] == 'map' for d in res_hgss['decisions']), res_hgss['decisions'])
+        res_weavile = assess(lbc, pk4, {
+            'species_forms': 'weavile',
+            'moves': ['ice-punch', 'night-slash'],
+            'abilities': 'inner-focus',
+        }, checked=True)
+        self.assertEqual([d['action'] for d in res_weavile['decisions']], ['map', 'map', 'map', 'refuse'])
+        res_custom_ab = assess(lbc, pk4, {'species_forms': 'jigglypuff', 'abilities': 'mystify'}, checked=True)
+        self.assertEqual(res_custom_ab['decisions'][1]['action'], 'refuse')
+        res_em_ball = assess(lbc, pk3, {'species_forms': 'treecko', 'balls': 'heavy-ball'}, checked=True)
+        self.assertEqual(res_em_ball['decisions'][1]['action'], 'fallback')
+        # Verify pk3-leafgreen shares Gen 3 core catalog with LeafGreen-native Kanto locations and policy
+        pk3_lg = profile('pk3-leafgreen')
+        self.assertEqual(pk3_lg['catalogs']['species_forms'], pk3['catalogs']['species_forms'])
+        self.assertTrue(pk3_lg['catalogs']['locations']['88']['native'])
+        self.assertEqual(pk3_lg['catalogs']['locations']['88']['origin_games'], [5])
+        self.assertFalse(pk3_lg['catalogs']['locations']['0']['native'])
+        self.assertIn('data/vanilla/pk3-leafgreen/policy.json', lock)
+        res_lg = assess(lbc, pk3_lg, {'species_forms': 'bulbasaur', 'locations': 'pallet-town'}, checked=True)
+        self.assertEqual(res_lg['decisions'][0]['action'], 'map')
+        self.assertEqual(res_lg['decisions'][1]['key'], '88')
         self.assertNotIn('pokebridge', INDEX['transfers'])
         for key, entry in INDEX['profiles'].items():
             if key.startswith('polished-crystal-'):
@@ -204,13 +277,13 @@ class Profiles(unittest.TestCase):
 
     def test_pins_and_ids(self):
         a_raw, _, _, base = synthetic_pk3_pair()
-        for invalid in ('duplicate', 'stale'):
+        for invalid, error in [('duplicate', 'duplicate species_forms'), ('stale', 'stale base')]:
             bad = copy.deepcopy(a_raw)
             if invalid == 'duplicate':
                 bad['catalogs']['species_forms']['1:0']['id'] = 2
             else:
                 bad['base']['sha256'] = '0' * 64
-            with self.assertRaises(ValueError):
+            with self.subTest(invalid=invalid), self.assertRaisesRegex(ValueError, error):
                 resolve(bad, {'pk3-emerald': base}, INDEX['formats'])
 
     def test_three_pillar_invariants(self):
@@ -220,14 +293,14 @@ class Profiles(unittest.TestCase):
         all_profiles = {k: profile(k) for k in INDEX['profiles']}
         pc_only = copy.deepcopy(all_profiles[PC])
         pc_only['translations'] = {}
-        with self.assertRaises(ValueError):
+        with self.assertRaisesRegex(ValueError, 'must map to at least one official'):
             check_romhack_targets(pc_only, all_profiles)
 
         for name, rel in INDEX['transfers'].items():
             validate_transfer_mechanism(read(Path('registry') / rel), layouts, fms)
         bad_tr = read(Path('registry/transfers/flipper-gb-trading.json'))
         bad_tr['routes'][0]['source_format'] = 'nonexistent'
-        with self.assertRaises(ValueError):
+        with self.assertRaisesRegex(ValueError, 'unknown source_format'):
             validate_transfer_mechanism(bad_tr, layouts, fms)
 
         en_only_tr = read(Path('registry/transfers/time-capsule.json'))
@@ -251,8 +324,14 @@ class Profiles(unittest.TestCase):
         mapped = assess(src, dst, dict(species_forms='1', moves=['33', '45'], items='1'))
         self.assertFalse(mapped['refused'])
         self.assertFalse(mapped['requires_consent'])
-        self.assertEqual(mapped['decisions'][0]['destination']['id'], 1)
-        self.assertEqual(mapped['decisions'][1]['action'], 'map')
+        self.assertTrue(mapped['mappings_accepted'])
+        self.assertEqual([(d['kind'], d['source'], d['action'], d['destination']['id'])
+                          for d in mapped['decisions']], [
+            ('species_forms', '1', 'map', 1),
+            ('moves', '33', 'map', 33),
+            ('moves', '45', 'map', 45),
+            ('items', '1', 'map', 1),
+        ])
         replaced = assess(src, dst, dict(species_forms='1', items='83'))
         self.assertTrue(replaced['requires_consent'])
         self.assertEqual(replaced['decisions'][1]['action'], 'replace')
@@ -273,5 +352,5 @@ class Profiles(unittest.TestCase):
             args.current.write_bytes(b'changed')
             run(args)
             self.assertEqual(recover(read(args.out), b'changed'), b'original')
-            with self.assertRaises(ValueError):
+            with self.assertRaisesRegex(ValueError, 'changed output'):
                 recover(read(args.out), b'new')

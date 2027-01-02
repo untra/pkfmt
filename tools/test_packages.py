@@ -20,19 +20,21 @@ from tools.packages import (
 class PackageTests(unittest.TestCase):
     def test_load_all_packages(self):
         formats = load_format_packages()
-        self.assertTrue({'pk1', 'pk2', 'pk3', 'pk4', 'pk5', 'gbc-trade', 'gba-trade', 'ds-gts', 'newbox', 'pk3e', 'pkjl', 'pkpc'} <= set(formats))
+        self.assertTrue({'pk1', 'pk2', 'pk3', 'pk4', 'pk5', 'gbc-trade', 'gba-trade', 'ds-gts', 'newbox', 'pk3e', 'pkjl', 'pkpc', 'cse-newbox', 'lbc'} <= set(formats))
         for fmt_id in ('pk1', 'pk2', 'pk3', 'pk4', 'pk5', 'gbc-trade', 'gba-trade', 'ds-gts'):
             self.assertTrue(formats[fmt_id]['official'])
         for fmt_id in ('gbc-trade', 'gba-trade', 'ds-gts'):
             self.assertEqual(formats[fmt_id]['category'], 'trade')
             self.assertTrue(formats[fmt_id].get('encompasses'))
-        for fmt_id in ('newbox', 'pk3e', 'pkjl', 'pkpc'):
+        for fmt_id in ('newbox', 'pk3e', 'pkjl', 'pkpc', 'cse-newbox', 'lbc'):
             self.assertFalse(formats[fmt_id]['official'])
             self.assertNotIn('changelog', formats[fmt_id])
 
         mappings = load_format_mappings(formats)
         self.assertIn('pk2--pk3', mappings)
         self.assertIn('pk3e--pk3', mappings)
+        for mid in ('cse-newbox--pk2', 'pk2--cse-newbox', 'cse-newbox--pk3', 'pk3--cse-newbox', 'cse-newbox--pk4', 'lbc--pk2', 'pk2--lbc', 'lbc--pk3', 'pk3--lbc', 'lbc--pk4'):
+            self.assertIn(mid, mappings)
         pk23 = mappings['pk2--pk3']
         self.assertEqual(pk23['revision'], 4)
         self.assertEqual(pk23['status'], 'draft')
@@ -43,12 +45,22 @@ class PackageTests(unittest.TestCase):
         tables = load_table_mappings(formats)
         self.assertIn('example-romhack-moves', tables)
         self.assertEqual(tables['example-romhack-moves']['table'], 'moves')
+        self.assertIn('cse-items', tables)
+        self.assertEqual(tables['cse-items']['table'], 'items')
+        self.assertEqual(tables['cse-items']['entry_count'], 251)
 
         dexes = load_dex_mappings(formats, tables)
         self.assertIn('pk1-rb', dexes)
         self.assertIn('pk3-emerald', dexes)
         self.assertIn('example-romhack-dex', dexes)
         self.assertIn('example-index-map', dexes)
+        self.assertIn('cse-core', dexes)
+        self.assertEqual(dexes['cse-core']['compatible_formats'], ['cse-newbox'])
+        self.assertEqual(dexes['cse-core']['entry_count'], 251)
+        self.assertEqual(dexes['cse-core']['tables'], {'items': 'cse-items'})
+        self.assertIn('lbc-dex', dexes)
+        self.assertEqual(dexes['lbc-dex']['compatible_formats'], ['lbc'])
+        self.assertEqual(dexes['lbc-dex']['entry_count'], 525)
         self.assertEqual(dexes['example-index-map']['shape'], 'index_map')
         self.assertEqual(dexes['example-romhack-dex']['shape'], 'full')
         # Gen 1 internal index 153 -> National Dex 1 (Bulbasaur)
@@ -81,14 +93,14 @@ class PackageTests(unittest.TestCase):
             # Missing referenced KSY file must fail
             bad = copy.deepcopy(manifest)
             bad['ksy']['main'] = 'missing.ksy'
-            with self.assertRaises(ValueError):
+            with self.assertRaisesRegex(ValueError, 'missing referenced file'):
                 normalize_format_package(bad, pkg, mpath)
 
             # Official=true with category=custom must fail
             bad_cat = copy.deepcopy(manifest)
             bad_cat['official'] = True
             bad_cat['category'] = 'custom'
-            with self.assertRaises(ValueError):
+            with self.assertRaisesRegex(ValueError, 'official=true conflicts'):
                 normalize_format_package(bad_cat, pkg, mpath)
 
     def test_dex_both_shapes_and_errors(self):
@@ -106,7 +118,7 @@ class PackageTests(unittest.TestCase):
             (root / 'dup.yaml').write_text(
                 "id: dup\nname: Dup\ncompatible_formats: [pk3]\nmapping:\n  - {local: 1, national: 1}\n  - {local: 1, national: 2}\n"
             )
-            with self.assertRaises(ValueError):
+            with self.assertRaisesRegex(ValueError, 'duplicate local index 1'):
                 load_dex_mappings(formats, {}, root=root)
 
     def test_mapping_unknown_format_fails(self):
@@ -116,7 +128,7 @@ class PackageTests(unittest.TestCase):
             (root / 'bad.yaml').write_text(
                 "id: bad\nfrom: pk3\nto: nonexistent\ndescription: bad\nfields:\n  - {from: a, to: b, transform: identity}\n"
             )
-            with self.assertRaises(ValueError):
+            with self.assertRaisesRegex(ValueError, 'unknown target format'):
                 load_format_mappings(formats, root=root)
 
     def test_mapping_multifield_validation(self):
@@ -126,21 +138,21 @@ class PackageTests(unittest.TestCase):
             (root / 'bad-drop.yaml').write_text(
                 "id: bad-drop\nfrom: pk2\nto: pk3\ndescription: bad\nfields:\n  - {from: a, to: b, transform: t, mode: drop}\n"
             )
-            with self.assertRaises(ValueError):
+            with self.assertRaisesRegex(ValueError, 'drop rule .* empty to'):
                 load_format_mappings(formats, root=root)
         with TemporaryDirectory() as tmp:
             root = Path(tmp)
             (root / 'bad-synth.yaml').write_text(
                 "id: bad-synth\nfrom: pk2\nto: pk3\ndescription: bad\nfields:\n  - {from: a, to: b, transform: t, mode: synthesize}\n"
             )
-            with self.assertRaises(ValueError):
+            with self.assertRaisesRegex(ValueError, 'synthesize rule .* empty from'):
                 load_format_mappings(formats, root=root)
         with TemporaryDirectory() as tmp:
             root = Path(tmp)
             (root / 'bad-cat.yaml').write_text(
                 "id: bad-cat\nfrom: pk2\nto: pk3\ndescription: bad\nfields:\n  - {from: a, to: b, transform: t, mode: catalog}\n"
             )
-            with self.assertRaises(ValueError):
+            with self.assertRaisesRegex(ValueError, 'catalog rule .* invalid catalog'):
                 load_format_mappings(formats, root=root)
 
     def test_invalid_schema_rejected(self):

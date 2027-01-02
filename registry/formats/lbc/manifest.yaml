@@ -1,0 +1,73 @@
+$schema: ../../../schemas/format-manifest-v1.json
+schema_version: 1
+id: lbc
+name: Low Budget Crystal (LBC)
+extensions: [.lbc]
+official: false
+category: custom
+generation: 2
+console: gbc
+romhack: aarons-low-budget-crystal
+romhack_versions: ["LevelScaling-34171f54"]
+version: "1"
+revision: 1
+status: draft
+codec: lbc-v1
+evidence: https://github.com/aaronjeter/CrystalShireEngine/blob/34171f5456ede474473e7d2e14cb227dec828a5c/constants/pokemon_data_constants.asm
+
+sizes:
+  record: 51
+
+ksy:
+  main: lbc.ksy
+
+sample: sample.bin
+
+layout:
+  encrypted: false
+  shuffled: false
+  byte_order: big
+  offset_basis: decoded
+  notes:
+    en: "Big endian. 51-byte (0x33) Aaron's Low Budget Crystal newbox pokedb entry (savemon_struct, aaronjeter/CrystalShireEngine branch LevelScaling @ 34171f54). Two SRAM pokedb banks hold 160 entries each (320 total) referenced by 15 boxes (300 slots). Diverges from stock cse-newbox by storing 14-bit split species (0x00 low + bits 5-0 of 0x20 high) with SAVEMON_FORMAT_MASK (0xC0) in bits 7-6 of 0x20; repurposing bytes 0x11-0x14 for ability_slot/hidden_power_type/shiny (0x11), favorite/gender/nature (0x12), caught_time/caught_ball (0x13), and mon_color/color_invert (0x14); replacing Pokérus at 0x1C with MON_FLAGS (bit 0 = is_alpha); storing caught_ot_gender (bit 7) + 7-bit caught_level (bits 6-0) at 0x1D and full 8-bit caught_location at 0x1E. Keeps 16-bit newbag held item (0x01/0x21), 14-bit moves + 2-bit PP Ups (0x02-0x05/0x17-0x1A), egg flag in experience MSB (0x08 bit 7), 6 modern 1-byte EVs (0x0B-0x10), and 7-bit modified GSC names (0x22-0x32) packing ChecksumBufferMon in MSBs of 0x22-0x31 with byte 0x32 MSB equal to 0."
+
+processors:
+  - id: checksum
+    type: cse_newbox_msb_checksum
+    range: [0x00, 0x33]
+    validate: true
+    notes: "16-bit weighted checksum (seed 127): bytes 0x00..0x21 weighted by (i + 1) and 7-bit bytes 0x22..0x32 weighted by (i + 2), packed across MSBs of 0x22..0x31; byte 0x32 MSB must be 0."
+
+table_references:
+  - field: species
+    table: species
+  - field: held_item
+    table: items
+  - field: moves
+    table: moves
+  - field: caught_ball
+    table: balls
+  - field: caught_location
+    table: locations
+
+validation:
+  - expr: "_io.size == 51"
+    description: "Aaron's Low Budget Crystal newbox pokedb record is always 51 bytes (SAVEMON_STRUCT_LENGTH = 0x33)."
+  - expr: "(trainer_name[6] & 0x80) == 0"
+    description: "Byte 0x32 MSB is the 17th bit beyond the 16-bit checksum and must be 0."
+  - expr: "checksum == computed_checksum"
+    description: "MSB-packed 16-bit checksum in bytes 0x22..0x31 must match ChecksumBufferMon."
+
+regions:
+  - id: core
+    offset: 0
+    size: 23
+    label: "Core & LBC Traits (0x00-0x16)"
+  - id: storage_meta
+    offset: 23
+    size: 11
+    label: "High IDs, Flags & Encounter (0x17-0x21)"
+  - id: names_and_checksum
+    offset: 34
+    size: 17
+    label: "7-bit Names & Checksum (0x22-0x32)"

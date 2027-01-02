@@ -1,0 +1,168 @@
+$schema: ../../schemas/format-mapping-v2.json
+schema_version: 2
+id: pk3--lbc
+from: pk3
+to: lbc
+from_version: '1'
+to_version: '1'
+revision: 1
+status: draft
+evidence: https://github.com/aaronjeter/CrystalShireEngine/blob/34171f5456ede474473e7d2e14cb227dec828a5c/constants/pokemon_data_constants.asm
+description:
+  en: Partial structural and encoding conversion from Generation 3 (.pk3 v1) to Aaron's Low Budget Crystal 51-byte newbox record (lbc v1) for species present in lbc-dex.
+fields:
+  - from: growth.species
+    to:
+      - species_low
+      - species_high_and_format
+    transform: catalog-pk3-species-to-14bit-lbc
+    mode: catalog
+    catalog: species_forms
+    lossy: true
+    notes: Translate Gen 1–3 species via reverse lbc-dex into 14-bit species across 0x00 (low) and bits 5–0 of 0x20 (high), setting SAVEMON_FORMAT_MASK (0xC0) in bits 7–6 of 0x20; Gen 3 species absent from lbc-dex (e.g. Slakoth/Nincada lines) refuse.
+  - from: growth.held_item
+    to:
+      - item_low
+      - item_high
+    transform: catalog-pk3-item-to-16bit-newbag
+    mode: catalog
+    catalog: items
+    lossy: true
+    notes: Translate Gen 3 held item to 16-bit newbag index across 0x01 (low) and 0x21 (high); unsupported Gen 3-only items drop or refuse.
+  - from: attacks.moves
+    to:
+      - moves_low
+      - moves_high_and_pp_ups
+    transform: catalog-pk3-moves-to-14bit-lbc
+    mode: catalog
+    catalog: moves
+    lossy: true
+    notes: Translate Gen 1–3 move IDs into 14-bit LBC move indexes across 0x02–0x05 (low) and bits 5–0 of 0x17–0x1A (high); unsupported moves drop or refuse.
+  - from: trainer_id
+    to: ot_id
+    transform: endian-swap-u16
+    mode: direct
+    lossy: false
+    notes: Convert 16-bit little-endian Trainer ID to 16-bit big-endian OT ID.
+  - from:
+      - growth.experience
+      - flags.egg
+    to: exp_and_egg_raw
+    transform: narrow-u32-le-exp-and-pack-egg-bit
+    mode: convert
+    lossy: false
+    notes: Narrow 32-bit little-endian experience to 23-bit big-endian experience and pack flags.egg into bit 7 of byte 0x08.
+  - from: training.evs
+    to: evs
+    transform: copy-6-stat-evs
+    mode: direct
+    lossy: false
+    notes: Copy all six 1-byte EVs directly (identical HP, Atk, Def, Spe, SpA, SpD order).
+  - from:
+      - misc.ivs.ability_slot
+      - pid
+      - trainer_id
+      - secret_id
+    to: ability_hp_shiny
+    transform: pack-pk3-ability-and-shiny-into-lbc
+    mode: derive
+    lossy: false
+    notes: Write ability_slot (bits 1–0) and Gen 3 shiny predicate ((TID ^ SID ^ PID_hi ^ PID_lo) < 8) into bit 7 (MON_SHINY_F) of byte 0x11; leave hidden_power_type (bits 6–2) at 0.
+  - from:
+      - pid
+      - growth.species
+    to: marks_and_nature
+    transform: pack-pk3-nature-and-gender-into-lbc
+    mode: derive
+    lossy: false
+    notes: Write nature (PID % 25) into bits 7–3 and PID-derived gender into gender_set/female (bits 1–2) of byte 0x12; clear favorite bit 0.
+  - from:
+      - misc.origins
+      - misc.met_location
+    to:
+      - caught_time_and_ball
+      - caught_level_and_gender
+      - caught_location
+    transform: map-pk3-origin-and-ball-to-lbc
+    mode: catalog
+    catalog: balls
+    lossy: true
+    notes: Map Gen 3 ball to 1-based LBC ball pocket index (bits 7–3 of 0x13, caught_time=0), met_level (7-bit) + ot_gender (bit 7) to 0x1D, and fallback 8-bit landmark to 0x1E.
+  - from: misc.ivs
+    to: dvs_raw
+    transform: collapse-5bit-ivs-to-gen2-dvs
+    mode: convert
+    lossy: true
+    notes: Collapse 5-bit 6-stat Gen 3 IVs into 4-bit 4-stat Gen 2 DVs (merging SpA/SpD into Special, deriving HP DV from LSBs).
+  - from: growth.pp_ups
+    to: moves_high_and_pp_ups
+    transform: pack-pp-ups-into-move-high-bytes
+    mode: convert
+    lossy: false
+    notes: Write each move's 2-bit PP Up count into bits 7–6 of 0x17–0x1A.
+  - from: growth.friendship
+    to: friendship
+    transform: copy-byte
+    mode: direct
+    lossy: false
+    notes: Copy friendship byte directly.
+  - from: level
+    to: level
+    transform: copy-or-derive-level
+    mode: derive
+    lossy: false
+    notes: Copy party level from 100-byte .pk3 or derive level from growth.experience for 80-byte stored .pk3.
+  - from:
+      - nickname
+      - trainer_name
+    to:
+      - nickname
+      - trainer_name
+    transform: transcode-pk3-names-to-7bit-gsc-and-checksum
+    mode: convert
+    lossy: true
+    notes: Transcode Gen 3 10-byte nickname and 7-byte OT name into 7-bit modified GSC (0xC6/0xC7/0xC8) and pack ChecksumBufferMon into MSBs of 0x22–0x31 with 0x32 MSB = 0.
+  - from: []
+    to:
+      - color_and_invert
+      - flags
+    transform: synthesize-lbc-defaults
+    mode: synthesize
+    lossy: false
+    notes: Initialize default species color (0) and non-alpha flags (0).
+  - from:
+      - pid
+      - secret_id
+      - language
+      - flags.bad_egg
+      - flags.has_species
+      - flags.box_rs_block
+      - markings
+      - checksum
+      - reserved
+      - growth.unused
+      - attacks.pp
+      - training.contest
+      - misc.pokerus
+      - misc.ribbons
+      - status
+      - mail_index
+      - hp
+      - max_hp
+      - attack
+      - defense
+      - speed
+      - sp_attack
+      - sp_defense
+    to: []
+    transform: drop-pk3-only-fields
+    mode: drop
+    lossy: true
+    notes: Drop Gen 3-only metadata (PID/SID after deriving nature/gender/shiny, language, markings, contest stats, Pokérus, ribbons, checksum, party tail).
+defaults:
+  - field: color_and_invert
+    value: 0
+    notes: Default species palette (0).
+  - field: flags
+    value: 0
+    notes: Non-alpha (MON_ALPHA_F = 0).

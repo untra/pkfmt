@@ -1,0 +1,114 @@
+$schema: ../../schemas/format-mapping-v2.json
+schema_version: 2
+id: cse-newbox--pk2
+from: cse-newbox
+to: pk2
+from_version: '1'
+to_version: '1'
+revision: 1
+status: draft
+evidence: https://github.com/fellowship-of-the-roms/CrystalShireEngine/blob/5eab7a8029b4cfc36f209be1a4a9c8765ad57d8b/engine/pc/bills_pc.asm
+description:
+  en: Structural and encoding conversion from CrystalShireEngine 51-byte newbox pokedb record (cse-newbox v1) to vanilla Gen 2 Crystal (.pk2 v1).
+fields:
+  - from: species
+    to: species
+    transform: unpack-16bit-species-to-gen2
+    mode: catalog
+    catalog: species_forms
+    lossy: false
+    notes: Reassemble 16-bit species (0x00 low + 0x20 high) via cse-core; indices 1–251 map directly to vanilla Crystal 8-bit species IDs.
+  - from: held_item
+    to: held_item
+    transform: catalog-16bit-newbag-item-to-pk2
+    mode: catalog
+    catalog: items
+    lossy: true
+    notes: Reassemble 16-bit newbag held item (0x01 low + 0x21 high) and translate via cse-items to vanilla Crystal 8-bit item ID; CSE-only items (e.g. Zinc) or non-holdable items drop or refuse.
+  - from:
+      - move_1
+      - move_2
+      - move_3
+      - move_4
+    to: moves
+    transform: unpack-14bit-moves-to-pk2
+    mode: catalog
+    catalog: moves
+    lossy: false
+    notes: Reassemble four 14-bit move IDs (0x02–0x05 low + bits 5–0 of 0x17–0x1A high); moves 1–251 map directly to vanilla Crystal 8-bit move IDs.
+  - from:
+      - ot_id
+      - experience
+    to:
+      - trainer_id
+      - experience
+    transform: copy-ot-id-and-23bit-exp
+    mode: direct
+    lossy: false
+    notes: Copy 16-bit big-endian OT ID and 23-bit big-endian experience (masking off is_egg bit 7 of byte 0x08).
+  - from: evs
+    to: stat_experience
+    transform: scale-6-evs-to-5-stat-exp
+    mode: convert
+    lossy: true
+    notes: Convert 6 modern 1-byte EVs (HP/Atk/Def/Spe/SpA/SpD) into 5 Gen 2 16-bit Stat Experience words (merging SpA/SpD into Special).
+  - from: dvs_raw
+    to: dvs
+    transform: copy-gen2-dvs
+    mode: direct
+    lossy: false
+    notes: Copy 2-byte Gen 2 DVs directly (identical Atk/Def/Spe/Spc nibble layout).
+  - from:
+      - pp_up_1
+      - pp_up_2
+      - pp_up_3
+      - pp_up_4
+    to: packed_pp
+    transform: pack-pp-ups-and-derive-max-pp
+    mode: convert
+    lossy: false
+    notes: Write 2-bit PP Ups (bits 7–6 of 0x17–0x1A) into bits 7–6 of each packed_pp byte and set bits 5–0 to each destination move's max PP.
+  - from:
+      - friendship
+      - pokerus
+    to:
+      - friendship
+      - pokerus
+    transform: copy-bytes
+    mode: direct
+    lossy: false
+    notes: Copy friendship and Pokérus bytes directly.
+  - from:
+      - caught_time_and_level
+      - caught_gender_and_location
+    to: encounter
+    transform: copy-crystal-caught-data
+    mode: direct
+    lossy: false
+    notes: Copy 2-byte Crystal caught data directly (identical 2b time, 6b level, 1b OT gender, 7b landmark layout).
+  - from: level
+    to:
+      - level
+      - status
+      - unused
+      - hp
+      - max_hp
+      - attack
+      - defense
+      - speed
+      - sp_attack
+      - sp_defense
+    transform: copy-level-recompute-pk2-party-stats
+    mode: derive
+    lossy: true
+    notes: Copy level directly and recompute Gen 2 party stats for 48-byte party .pk2, or omit party tail for 32-byte stored .pk2.
+  - from:
+      - is_egg
+      - nickname
+      - trainer_name
+      - padding
+    to: []
+    transform: drop-or-move-to-pk2-wrapper
+    mode: drop
+    lossy: true
+    notes: Core 32/48-byte .pk2 omits names, padding, and inline egg flag; decode 7-bit GSC names (strip checksum MSBs, restore 0xC6/0xC7/0xC8) into the outer .pk2 list wrapper and encode is_egg via species 0xFD in the list header.

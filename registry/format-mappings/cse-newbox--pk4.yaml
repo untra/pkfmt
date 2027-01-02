@@ -1,0 +1,178 @@
+$schema: ../../schemas/format-mapping-v2.json
+schema_version: 2
+id: cse-newbox--pk4
+from: cse-newbox
+to: pk4
+from_version: '1'
+to_version: '1'
+revision: 1
+status: draft
+evidence: https://github.com/fellowship-of-the-roms/CrystalShireEngine/blob/5eab7a8029b4cfc36f209be1a4a9c8765ad57d8b/engine/pc/bills_pc.asm
+description:
+  en: Structural and encoding export from CrystalShireEngine 51-byte newbox pokedb record (cse-newbox v1) to Generation 4 (.pk4 v1, HeartGold / SoulSilver ruleset).
+fields:
+  - from: species
+    to: growth.species
+    transform: catalog-16bit-species-to-pk4
+    mode: catalog
+    catalog: species_forms
+    lossy: false
+    notes: Reassemble 16-bit cse-core species (1-251) and write little-endian Gen 4 species ID.
+  - from: held_item
+    to: growth.held_item
+    transform: catalog-16bit-newbag-item-to-pk4
+    mode: catalog
+    catalog: items
+    lossy: true
+    notes: Resolve 16-bit newbag item via cse-items and translate to Gen 4 item ID; Gen 2-only items drop or replace per policy and non-holdable items refuse.
+  - from:
+      - move_1
+      - move_2
+      - move_3
+      - move_4
+    to: attacks.moves
+    transform: catalog-14bit-moves-to-pk4
+    mode: catalog
+    catalog: moves
+    lossy: true
+    notes: Reassemble four 14-bit move IDs (1-251) and write little-endian Gen 4 move IDs.
+  - from: ot_id
+    to: growth.trainer_id
+    transform: endian-swap-u16
+    mode: direct
+    lossy: false
+    notes: Convert 16-bit big-endian OT ID to 16-bit little-endian Trainer ID.
+  - from: experience
+    to: growth.experience
+    transform: widen-u23-be-to-u32-le
+    mode: direct
+    lossy: false
+    notes: Zero-extend 23-bit big-endian experience (excluding is_egg bit 7 of 0x08) to 32-bit little-endian experience.
+  - from: evs
+    to: growth.evs
+    transform: copy-6-stat-evs
+    mode: direct
+    lossy: false
+    notes: Copy all six 1-byte EVs directly (identical HP, Atk, Def, Spe, SpA, SpD order and 252/510 caps).
+  - from: dvs_raw
+    to: attacks.ivs
+    transform: dv-to-iv-scale
+    mode: convert
+    lossy: true
+    notes: Scale 4-bit Gen 2 DVs (splitting Special and deriving HP DV) to 5-bit Gen 4 IVs (2 * DV + 1).
+  - from:
+      - pp_up_1
+      - pp_up_2
+      - pp_up_3
+      - pp_up_4
+    to:
+      - attacks.pp_ups
+      - attacks.pp
+    transform: unpack-pp-ups-and-derive-max-pp
+    mode: convert
+    lossy: false
+    notes: Unpack four 2-bit PP Ups into attacks.pp_ups (4 bytes) and initialize attacks.pp to each destination move's max PP.
+  - from:
+      - friendship
+      - pokerus
+    to:
+      - growth.friendship
+      - trainer.pokerus
+    transform: copy-bytes
+    mode: direct
+    lossy: false
+    notes: Copy friendship and Pokérus status bytes directly.
+  - from: is_egg
+    to: attacks.ivs.is_egg
+    transform: copy-egg-flag
+    mode: direct
+    lossy: false
+    notes: Copy bit 7 of byte 0x08 into Gen 4 IV-word egg bit.
+  - from:
+      - caught_time_and_level
+      - caught_gender_and_location
+    to:
+      - trainer.met_location
+      - attacks.met_location_extended
+      - trainer.encounter
+      - identity.origin_game
+    transform: map-crystal-encounter-to-pk4-hgss
+    mode: catalog
+    catalog: locations
+    lossy: true
+    notes: Map caught level, OT gender, and Crystal landmark to HGSS met metadata; drop Gen 2 caught time-of-day and synthesize HGSS origin game.
+  - from:
+      - nickname
+      - trainer_name
+    to:
+      - identity.nickname
+      - trainer.trainer_name
+    transform: decode-7bit-gsc-names-to-pk4
+    mode: convert
+    lossy: true
+    notes: Strip ChecksumBufferMon MSBs, restore 7-bit GSC characters (0xC6/0xC7/0xC8), and transcode to Gen 4 16-bit character encoding.
+  - from:
+      - dvs_raw
+      - species
+      - ot_id
+    to:
+      - pid
+      - growth.secret_id
+      - growth.ability
+      - attacks.traits
+    transform: synthesize-pid-sid-ability-preserve-gen2-traits
+    mode: derive
+    lossy: false
+    notes: Synthesize 32-bit PID, 16-bit Secret ID, and species ability preserving DV-derived gender, shininess, and Unown form.
+  - from: level
+    to:
+      - status
+      - level
+      - capsule_index
+      - hp
+      - max_hp
+      - attack
+      - defense
+      - speed
+      - sp_attack
+      - sp_defense
+    transform: copy-level-recompute-pk4-party-stats
+    mode: derive
+    lossy: true
+    notes: Recompute Gen 4 party tail for 236-byte party .pk4 or omit for 136-byte stored .pk4.
+  - from: []
+    to:
+      - sanity
+      - checksum
+      - growth.markings
+      - growth.language
+      - growth.contest
+      - growth.ribbons
+      - attacks.legacy_ribbons
+      - attacks.shiny_leaf
+      - attacks.egg_location_extended
+      - identity.ribbons
+      - trainer.egg_date
+      - trainer.met_date
+      - trainer.egg_location
+      - trainer.ball
+      - trainer.hgss_ball
+      - trainer.ground_tile
+      - trainer.walking_mood
+    transform: synthesize-pk4-headers-and-checksum
+    mode: synthesize
+    lossy: false
+    notes: Initialize Gen 4 metadata defaults (Poké Ball, unset dates, zero ribbons/contest) and compute the 16-bit checksum over decoded words 0x08-0x87.
+  - from: padding
+    to: []
+    transform: drop-savemon-padding
+    mode: drop
+    lossy: false
+    notes: Drop the 4 unused padding bytes at 0x11-0x14.
+defaults:
+  - field: trainer.ball
+    value: 4
+    notes: Defaults to Poké Ball (ID 4); stock cse-newbox does not store caught ball.
+  - field: checksum
+    transform: synthesize-pk4-headers-and-checksum
+    notes: 16-bit sum of decoded 16-bit words across bytes 0x08-0x87.

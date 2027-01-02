@@ -1,0 +1,352 @@
+{
+  "romhack": "aarons-low-budget-crystal",
+  "source": "constants/pokemon_data_constants.asm @ 34171f5456ede474473e7d2e14cb227dec828a5c",
+  "savemon_length": 51,
+  "ev_limits": {
+    "max_per_stat": 252,
+    "max_total": 510,
+    "stat_order": [
+      "HP",
+      "Attack",
+      "Defense",
+      "Speed",
+      "Sp. Atk",
+      "Sp. Def"
+    ]
+  },
+  "savemon_format_mask": {
+    "byte_offset": 32,
+    "mask": "0xC0",
+    "bit_7": "SAVEMON_FORMAT_F (MON_FLAGS replaced Pokérus at 0x1C)",
+    "bit_6": "SAVEMON_SHINY_FORMAT_F (MON_SHINY_F at 0x11 bit 7 replaced DV shininess)"
+  },
+  "bitfields": {
+    "0x08_exp_and_egg": {
+      "is_egg_bit": 7,
+      "exp_bits": "22..0"
+    },
+    "0x11_ability_hp_shiny": {
+      "ability_slot": "bits 1..0",
+      "hidden_power_type": "bits 6..2",
+      "shiny": "bit 7"
+    },
+    "0x12_marks_and_nature": {
+      "favorite": "bit 0",
+      "gender_set": "bit 1",
+      "female": "bit 2",
+      "nature": "bits 7..3"
+    },
+    "0x13_caught_time_and_ball": {
+      "caught_time_plus_1": "bits 2..0",
+      "caught_ball_1based": "bits 7..3"
+    },
+    "0x14_color_and_invert": {
+      "mon_color": "bits 6..0",
+      "color_invert": "bit 7"
+    },
+    "0x1C_flags": {
+      "is_alpha": "bit 0",
+      "replaces_gen2_pokerus": true
+    },
+    "0x1D_caught_level_and_gender": {
+      "caught_level": "bits 6..0",
+      "caught_ot_gender": "bit 7"
+    },
+    "0x1E_caught_location": {
+      "caught_location": "bits 7..0 (8-bit landmark ID)"
+    }
+  },
+  "gender_ratios": {
+    "GENDER_F0": 0,
+    "GENDER_F12_5": 31,
+    "GENDER_F25": 63,
+    "GENDER_F50": 127,
+    "GENDER_F75": 191,
+    "GENDER_F100": 254,
+    "GENDER_UNKNOWN": 255
+  },
+  "natures": [
+    {
+      "id": 0,
+      "name": "Hardy",
+      "raises": null,
+      "lowers": null
+    },
+    {
+      "id": 1,
+      "name": "Lonely",
+      "raises": "Attack",
+      "lowers": "Defense"
+    },
+    {
+      "id": 2,
+      "name": "Brave",
+      "raises": "Attack",
+      "lowers": "Speed"
+    },
+    {
+      "id": 3,
+      "name": "Adamant",
+      "raises": "Attack",
+      "lowers": "Sp. Atk"
+    },
+    {
+      "id": 4,
+      "name": "Naughty",
+      "raises": "Attack",
+      "lowers": "Sp. Def"
+    },
+    {
+      "id": 5,
+      "name": "Bold",
+      "raises": "Defense",
+      "lowers": "Attack"
+    },
+    {
+      "id": 6,
+      "name": "Docile",
+      "raises": null,
+      "lowers": null
+    },
+    {
+      "id": 7,
+      "name": "Relaxed",
+      "raises": "Defense",
+      "lowers": "Speed"
+    },
+    {
+      "id": 8,
+      "name": "Impish",
+      "raises": "Defense",
+      "lowers": "Sp. Atk"
+    },
+    {
+      "id": 9,
+      "name": "Lax",
+      "raises": "Defense",
+      "lowers": "Sp. Def"
+    },
+    {
+      "id": 10,
+      "name": "Timid",
+      "raises": "Speed",
+      "lowers": "Attack"
+    },
+    {
+      "id": 11,
+      "name": "Hasty",
+      "raises": "Speed",
+      "lowers": "Defense"
+    },
+    {
+      "id": 12,
+      "name": "Serious",
+      "raises": null,
+      "lowers": null
+    },
+    {
+      "id": 13,
+      "name": "Jolly",
+      "raises": "Speed",
+      "lowers": "Sp. Atk"
+    },
+    {
+      "id": 14,
+      "name": "Naive",
+      "raises": "Speed",
+      "lowers": "Sp. Def"
+    },
+    {
+      "id": 15,
+      "name": "Modest",
+      "raises": "Sp. Atk",
+      "lowers": "Attack"
+    },
+    {
+      "id": 16,
+      "name": "Mild",
+      "raises": "Sp. Atk",
+      "lowers": "Defense"
+    },
+    {
+      "id": 17,
+      "name": "Quiet",
+      "raises": "Sp. Atk",
+      "lowers": "Speed"
+    },
+    {
+      "id": 18,
+      "name": "Bashful",
+      "raises": null,
+      "lowers": null
+    },
+    {
+      "id": 19,
+      "name": "Rash",
+      "raises": "Sp. Atk",
+      "lowers": "Sp. Def"
+    },
+    {
+      "id": 20,
+      "name": "Calm",
+      "raises": "Sp. Def",
+      "lowers": "Attack"
+    },
+    {
+      "id": 21,
+      "name": "Gentle",
+      "raises": "Sp. Def",
+      "lowers": "Defense"
+    },
+    {
+      "id": 22,
+      "name": "Sassy",
+      "raises": "Sp. Def",
+      "lowers": "Speed"
+    },
+    {
+      "id": 23,
+      "name": "Careful",
+      "raises": "Sp. Def",
+      "lowers": "Sp. Atk"
+    },
+    {
+      "id": 24,
+      "name": "Quirky",
+      "raises": null,
+      "lowers": null
+    }
+  ],
+  "mon_colors": [
+    {
+      "id": 0,
+      "constant": "MONCOLOR_FIGHTING"
+    },
+    {
+      "id": 1,
+      "constant": "MONCOLOR_FLYING"
+    },
+    {
+      "id": 2,
+      "constant": "MONCOLOR_POISON"
+    },
+    {
+      "id": 3,
+      "constant": "MONCOLOR_GROUND"
+    },
+    {
+      "id": 4,
+      "constant": "MONCOLOR_ROCK"
+    },
+    {
+      "id": 5,
+      "constant": "MONCOLOR_BUG"
+    },
+    {
+      "id": 6,
+      "constant": "MONCOLOR_GHOST"
+    },
+    {
+      "id": 7,
+      "constant": "MONCOLOR_STEEL"
+    },
+    {
+      "id": 8,
+      "constant": "MONCOLOR_FIRE"
+    },
+    {
+      "id": 9,
+      "constant": "MONCOLOR_WATER"
+    },
+    {
+      "id": 10,
+      "constant": "MONCOLOR_GRASS"
+    },
+    {
+      "id": 11,
+      "constant": "MONCOLOR_ELECTRIC"
+    },
+    {
+      "id": 12,
+      "constant": "MONCOLOR_PSYCHIC"
+    },
+    {
+      "id": 13,
+      "constant": "MONCOLOR_ICE"
+    },
+    {
+      "id": 14,
+      "constant": "MONCOLOR_DRAGON"
+    },
+    {
+      "id": 15,
+      "constant": "MONCOLOR_DARK"
+    },
+    {
+      "id": 16,
+      "constant": "MONCOLOR_FAIRY"
+    },
+    {
+      "id": 17,
+      "constant": "MONCOLOR_RAYQUAZA"
+    },
+    {
+      "id": 18,
+      "constant": "MONCOLOR_KYOGRE"
+    },
+    {
+      "id": 19,
+      "constant": "MONCOLOR_GROUDON"
+    },
+    {
+      "id": 20,
+      "constant": "MONCOLOR_JIRACHI"
+    },
+    {
+      "id": 21,
+      "constant": "MONCOLOR_HO_OH"
+    },
+    {
+      "id": 22,
+      "constant": "MONCOLOR_LUGIA"
+    },
+    {
+      "id": 23,
+      "constant": "MONCOLOR_CELEBI"
+    },
+    {
+      "id": 24,
+      "constant": "MONCOLOR_MEWTWO"
+    },
+    {
+      "id": 25,
+      "constant": "MONCOLOR_MEW"
+    },
+    {
+      "id": 26,
+      "constant": "MONCOLOR_ALPHA"
+    }
+  ],
+  "evolution_methods": [
+    {
+      "id": 1,
+      "constant": "EVOLVE_LEVEL"
+    },
+    {
+      "id": 2,
+      "constant": "EVOLVE_ITEM"
+    },
+    {
+      "id": 3,
+      "constant": "EVOLVE_TRADE"
+    },
+    {
+      "id": 4,
+      "constant": "EVOLVE_HAPPINESS"
+    },
+    {
+      "id": 5,
+      "constant": "EVOLVE_STAT"
+    }
+  ]
+}

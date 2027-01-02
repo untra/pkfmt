@@ -1,0 +1,136 @@
+$schema: ../../schemas/format-mapping-v2.json
+schema_version: 2
+id: pk2--lbc
+from: pk2
+to: lbc
+from_version: '1'
+to_version: '1'
+revision: 1
+status: draft
+evidence: https://github.com/aaronjeter/CrystalShireEngine/blob/34171f5456ede474473e7d2e14cb227dec828a5c/constants/pokemon_data_constants.asm
+description:
+  en: Structural and encoding conversion from vanilla Gen 2 Crystal (.pk2 v1) to Aaron's Low Budget Crystal 51-byte newbox record (lbc v1).
+fields:
+  - from: species
+    to:
+      - species_low
+      - species_high_and_format
+    transform: widen-gen2-species-and-set-lbc-format-mask
+    mode: catalog
+    catalog: species_forms
+    lossy: false
+    notes: Zero-extend 8-bit Crystal species (1–251) into 14-bit lbc-dex species across 0x00 (low) and bits 5–0 of 0x20 (high), setting SAVEMON_FORMAT_MASK (0xC0) in bits 7–6 of 0x20.
+  - from: held_item
+    to:
+      - item_low
+      - item_high
+    transform: catalog-pk2-item-to-16bit-newbag
+    mode: catalog
+    catalog: items
+    lossy: false
+    notes: Translate vanilla Crystal 8-bit item ID into 16-bit pocket-aligned newbag index split across 0x01 (low) and 0x21 (high).
+  - from: moves
+    to:
+      - moves_low
+      - moves_high_and_pp_ups
+    transform: widen-gen2-moves-to-14bit-split
+    mode: catalog
+    catalog: moves
+    lossy: false
+    notes: Zero-extend 8-bit Crystal move IDs (1–251) into 14-bit move indexes across 0x02–0x05 (low) and bits 5–0 of 0x17–0x1A (high).
+  - from:
+      - trainer_id
+      - experience
+    to:
+      - ot_id
+      - exp_and_egg_raw
+    transform: copy-ot-id-and-pack-exp-egg
+    mode: direct
+    lossy: false
+    notes: Copy 16-bit big-endian OT ID and 23-bit big-endian experience; set bit 7 of 0x08 (is_egg) if outer .pk2 list species is 0xFD.
+  - from: stat_experience
+    to: evs
+    transform: convert-5-stat-exp-to-6-evs
+    mode: convert
+    lossy: true
+    notes: Convert 5 Gen 2 16-bit Stat Experience words to 6 modern 1-byte EVs (max 252 each, 510 total cap).
+  - from: dvs
+    to:
+      - dvs_raw
+      - ability_hp_shiny
+    transform: copy-gen2-dvs-and-derive-lbc-shiny
+    mode: derive
+    lossy: false
+    notes: Copy 2-byte Gen 2 DVs directly and set bit 7 of 0x11 (MON_SHINY_F) when Gen 2 DVs satisfy the Crystal shiny predicate.
+  - from: packed_pp
+    to: moves_high_and_pp_ups
+    transform: extract-pp-ups-drop-current-pp
+    mode: convert
+    lossy: true
+    notes: Copy bits 7–6 (PP Ups) into bits 7–6 of 0x17–0x1A; drop current PP.
+  - from: friendship
+    to: friendship
+    transform: copy-byte
+    mode: direct
+    lossy: false
+    notes: Copy friendship byte directly.
+  - from: encounter
+    to:
+      - caught_time_and_ball
+      - caught_level_and_gender
+      - caught_location
+    transform: unpack-crystal-encounter-to-lbc
+    mode: convert
+    lossy: false
+    notes: Unpack Crystal encounter into caught_time (bits 2–0 of 0x13 as time+1, default Poké Ball in bits 7–3), caught_level + caught_ot_gender (0x1D), and 8-bit caught_location (0x1E).
+  - from: level
+    to: level
+    transform: copy-byte
+    mode: direct
+    lossy: false
+    notes: Copy level directly.
+  - from:
+      - nickname
+      - trainer_name
+    to:
+      - nickname
+      - trainer_name
+    transform: encode-7bit-gsc-names-and-msb-checksum
+    mode: convert
+    lossy: true
+    notes: Encode 10-byte nickname and 7-byte OT name into 7-bit modified GSC (0xC6/0xC7/0xC8) and pack ChecksumBufferMon into MSBs of 0x22–0x31 with 0x32 MSB = 0.
+  - from: []
+    to:
+      - marks_and_nature
+      - color_and_invert
+      - flags
+    transform: synthesize-lbc-defaults
+    mode: synthesize
+    lossy: false
+    notes: Initialize LBC-only fields (neutral Hardy nature 0, gender_set=0 so DVs determine gender, default species color 0, is_alpha=0).
+  - from:
+      - pokerus
+      - status
+      - unused
+      - hp
+      - max_hp
+      - attack
+      - defense
+      - speed
+      - sp_attack
+      - sp_defense
+    to: []
+    transform: drop-pokerus-and-pk2-party-tail
+    mode: drop
+    lossy: true
+    notes: Drop Pokérus (replaced by MON_FLAGS in LBC) and Gen 2 party status/battle stats.
+defaults:
+  - field: marks_and_nature
+    value: 0
+    notes: Hardy nature (0), favorite=0, gender_set=0 (falls back to DV gender).
+  - field: color_and_invert
+    value: 0
+    notes: Default species palette (MONCOLOR_NONE = 0, color_invert=0).
+  - field: flags
+    value: 0
+    notes: Non-alpha (MON_ALPHA_F = 0).

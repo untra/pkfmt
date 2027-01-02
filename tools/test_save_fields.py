@@ -40,7 +40,7 @@ class SaveFieldTests(unittest.TestCase):
         self.assertEqual(money, [123456] * len(CHAIN))
         self.assertEqual(result['losses'][0]['field'], 'player.play_time')
         self.assertFalse(result['binary_write'])
-        with self.assertRaises(ValueError):
+        with self.assertRaisesRegex(ValueError, 'no explicit save mapping red-blue--ruby-sapphire'):
             preview_fields(export, CHAIN[1:], self.saves, self.fields, self.routes)
 
     def test_invalid_value_stops_at_first_hop(self):
@@ -49,17 +49,44 @@ class SaveFieldTests(unittest.TestCase):
         export['fields']['player.name']['value'] = 'LONGNAME'
         result = preview_fields(export, CHAIN, self.saves, self.fields, self.routes)
         self.assertFalse(result['eligible'])
-        self.assertEqual(sum('error' in row for row in result['save_fields']), 2)
-        self.assertFalse(any(row['field'] == 'player.money' and 'target' in row for row in result['save_fields']))
+        failures = [row for row in result['save_fields'] if 'error' in row]
+        self.assertCountEqual([(r['route'], r['field'], r['error']) for r in failures], [
+            ('red-blue--gold-silver', 'player.money', 'numeric overflow'),
+            ('red-blue--gold-silver', 'player.name', 'unrepresentable trainer name'),
+        ])
+        for row in result['save_fields'] + result['unmapped_fields']:
+            if row['field'] in ('player.money', 'player.name'):
+                self.assertIn(row, failures)
+                self.assertNotIn('target', row)
 
     def test_official_exports(self):
+        expected = {
+            1: (123456, 12345, (12, 34, 56, 7)),
+            2: (98765, 23456, (45, 12, 30, 15)),
+            3: (55000, 34567, (88, 20, 10, 5)),
+            4: (250000, 45678, (120, 45, 30, None)),
+            5: (777777, 56789, (99, 15, 40, None)),
+        }
+        games = set()
         for family, doc in self.saves.items():
             if doc['official']:
                 for game in doc['games']:
                     with self.subTest(game=game['id']):
                         export = self.export(family, game['id'])
-                        for field in ('player.name', 'player.money', 'player.trainer_id', 'player.play_time'):
-                            self.assertIn('ksy_path', export['fields'][field]['binding'])
+                        games.add(game['id'])
+                        money, tid, duration = expected[doc['generation']]
+                        values = {
+                            'player.name': game['id'][:7].upper(),
+                            'player.money': money,
+                            'player.trainer_id': tid,
+                            'player.play_time': dict(zip(('hours', 'minutes', 'seconds', 'frames'), duration, strict=True)),
+                        }
+                        for field, value in values.items():
+                            row = export['fields'][field]
+                            self.assertIn('ksy_path', row['binding'])
+                            self.assertTrue(row['available'], field)
+                            self.assertEqual(row['value'], value, field)
+        self.assertEqual(len(games), 20)
 
     def test_custom(self):
         package = Path('examples/custom-save')
@@ -82,7 +109,7 @@ class SaveFieldTests(unittest.TestCase):
             self.assertEqual(reverse['save_fields'][0]['target'], 98765)
             mapping = root / 'save-mappings/custom-save--gold-silver/money.yaml'
             mapping.write_text('field: progress.badges\ntransform: identity\n')
-            with self.assertRaises(ValueError):
+            with self.assertRaisesRegex(ValueError, 'forbidden mapping .*progress.badges'):
                 catalog(saves, root)
 
     def test_integrity(self):
@@ -128,18 +155,21 @@ class SaveFieldTests(unittest.TestCase):
 
     def test_rejected_encodings(self):
         from tools.saves.extractor import decode_bcd, _extract_pk45_mon
-        with self.assertRaises(ValueError):
+        with self.assertRaisesRegex(ValueError, 'Invalid packed BCD'):
             decode_bcd(bytes.fromhex('0a0000'))
         raw = build_synthetic_save('black-white', 'black')
         record = bytearray(raw[0x400:0x488])
         record[12] ^= 1
-        with self.assertRaises(ValueError):
+        with self.assertRaisesRegex(ValueError, 'invalid DS record checksum'):
             _extract_pk45_mon(record, 0, False, 'gen5_utf16')
 
     def test_offline_bundle(self):
         with zipfile.ZipFile('downloads/pkfmt.zip') as archive:
             index = json.loads(archive.read('registry/index.json'))
+            registry = json.loads(Path('registry/index.json').read_text())
             for kind in ('save_fields', 'save_mappings'):
+                self.assertTrue(index[kind], kind)
+                self.assertEqual(index[kind], registry[kind], kind)
                 for entry in index[kind].values():
                     content = archive.read('registry/' + entry['generated'])
                     self.assertEqual(hashlib.sha256(content).hexdigest(), entry['sha256'])
